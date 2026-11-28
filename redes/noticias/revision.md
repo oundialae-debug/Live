@@ -1215,3 +1215,21 @@
 - talkSPORT: Football news LIVE: Pogba on Drive, Chelsea fitness update as Alonso addresses Fofana interview, Spurs injury blow
 - Daily Mail: Harry Maguire - the coach! Man United star spearheading innovative new AI training app Feedz - with Man United, Chelsea and Sunderland among those signing up for platform
 
+## 28/11 23:35 · Fernandes signs new deal · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Manchester
+- Guardian: Manchester United extend Fernandes’s contract to 2028; Raya back in Arsenal training – football live
+- talkSPORT: Lionel Messi’s heir makes £67million transfer decision – and Manchester United could benefit
+- FourFourTwo: ‘No disrespect to anybody, but the only team in control is Arsenal’ Thierry Henry dismisses Liverpool and Manchester City title threat
+- FourFourTwo: 'Nothing will change at Manchester United until owners leave' Lianne Sanderson on the Glazers at Old Trafford
+- FourFourTwo: ‘Mauricio Pochettino is an incredible manager – I don’t understand why the US gave him an out on his new four-year contract, it’s left a gaping hole’ American great gives his verdict to FFT after national team coach’s exit to Manchester Uni
+
+## 28/11 23:35 · Musiala out for season · revisar
+- Motivo: categoría sensible: injury
+- Temas: Bayern
+- BBC: What happens now for Bayern Munich and Musiala?
+- Yahoo: Bayern Munich take the lead in the race to sign Barcelona attacking target
+- Yahoo: Jamal Musiala suffers hamstring injury amid difficult spell for Bayern Munich star
+- Mundo Deportivo: El Bayern confirma el parte médico de Musiala, "baja hasta nuevo aviso"
+- Kicker: HSV und Bayern im Duell der Extreme: Die Laufleistung der 18 Bundesligisten
+
