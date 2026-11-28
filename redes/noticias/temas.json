@@ -1,11 +1,12 @@
 {
- "generado": "2026-11-28T15:46+00:00",
+ "generado": "2026-11-28T22:34+00:00",
  "temas": [
   {
    "tema": "Manchester",
-   "medios": 16,
+   "medios": 17,
    "lista_medios": [
     "AS",
+    "Daily Mail",
     "Foot Mercato",
     "Football Italia",
     "FourFourTwo",
@@ -99,296 +100,115 @@
    ]
   },
   {
-   "tema": "Arsenal",
-   "medios": 13,
+   "tema": "Madrid",
+   "medios": 16,
    "lista_medios": [
-    "BBC",
-    "Football Italia",
-    "FourFourTwo",
-    "Google News EN",
-    "Google News ES",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Record",
-    "Sky Sports",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Arsenal head coach Slegers leaves by mutual consent",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T16:14+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cknv47dee54zo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T14:37+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United extend Fernandes’s contract to 2028; Raya back in Arsenal training – football live",
-     "url": "https://www.theguardian.com/football/live/2026/nov/27/premier-league-news-levski-fans-marseille-violence-football",
-     "pub": "2026-11-27T16:45+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Renée Slegers leaves job as Arsenal Women’s coach after dismal run of results",
-     "url": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach",
-     "pub": "2026-11-27T15:11+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Slegers sacked by Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13592850/renee-slegers-sacked-by-arsenal-only-18-months-after-winning-champions-league-following-poor-start-to-wsl-season",
-     "pub": "2026-11-27T15:00+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Where did it go wrong for Slegers at Arsenal?",
-     "url": "https://www.skysports.com/football/news/12040/13615727/renee-slegers-has-left-arsenal-by-mutual-consent-how-her-tenure-went-from-hero-to-zero-in-such-a-short-space-of-time",
-     "pub": "2026-11-27T15:00+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Maresca: You can't compare Man City and Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13617231/arsenal-vs-man-city-enzo-maresca-says-two-teams-cannot-be-compared-due-to-being-in-different-stages-of-project",
-     "pub": "2026-11-27T14:47+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Tottenham beat Arsenal to highly-rated teenager as new signing quietly announced",
-     "url": "https://talksport.com/football/4734718/tottenham-beat-arsenal-highly-rated-signing-isaac-allen/",
-     "pub": "2026-11-27T11:23+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Paul Pogba urges Man Utd to copy Arsenal as he gives Mauricio Pochettino verdict",
-     "url": "https://www.mirror.co.uk/sport/football/news/paul-pogba-man-utd-pochettino-37920840",
-     "pub": "2026-11-27T07:33+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "‘No disrespect to anybody, but the only team in control is Arsenal’ Thierry Henry dismisses Liverpool and Manchester City title threat",
-     "url": "https://www.fourfourtwo.com/team/no-disrespect-to-anybody-but-the-only-team-in-control-is-arsenal-thierry-henry-dismisses-liverpool-and-manchester-city-title-threat",
-     "pub": "2026-11-27T16:06+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "'Arsenal wouldn't be in this position if Michele Kang was in charge' Lianne Sanderson on struggling Gunners",
-     "url": "https://www.fourfourtwo.com/team/arsenal-wouldnt-be-in-this-position-if-michele-kang-was-in-charge-lianne-sanderson-on-struggling-gunners",
-     "pub": "2026-11-27T11:22+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "“I really wanted to stay”: Willian explains Chelsea exit for Arsenal",
-     "url": "https://www.fourfourtwo.com/person/player/i-really-wanted-to-stay-at-chelsea-willian-reveals-why-he-left-stamford-bridge-for-arsenal-and-the-contract-dispute-that-ended-his-seven-year-spell",
-     "pub": "2026-11-27T09:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Chelsea",
-   "medios": 13,
-   "lista_medios": [
-    "BBC",
+    "AS",
     "Daily Mail",
     "Foot Mercato",
     "Football Italia",
-    "FourFourTwo",
+    "Google News AR",
     "Google News EN",
-    "Guardian",
-    "Infobae",
-    "Mirror",
+    "Google News ES",
+    "Kicker",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Ole",
     "Planet Football",
-    "Telegraph",
+    "Record",
+    "Sky Sports",
     "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-11-27T16:55+00:00",
    "titulares": [
     {
-     "medio": "Guardian",
-     "titulo": "Liam Delap’s struggles are symbolic of damaging Chelsea churn",
-     "url": "https://www.theguardian.com/football/2026/nov/27/liam-delap-struggles-damaging-chelsea-churn",
-     "pub": "2026-11-27T08:00+00:00"
-    },
-    {
      "medio": "Daily Mail",
-     "titulo": "Xabi Alonso hits back at former Liverpool team-mate Jamie Carragher's scathing criticism of his Chelsea centre-backs Levi Colwill and Wesley Fofana",
-     "url": "https://www.dailymail.com/sport/football/article-16326111/Xabi-Alonso-hits-former-Liverpool-team-mate-Jamie-Carraghers-scathing-criticism-Chelsea-centre-backs-Levi-Colwill-Wesley-Fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T08:35+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Xabi Alonso in disagreement with Jamie Carragher after comments on two Chelsea stars",
-     "url": "https://www.mirror.co.uk/sport/football/news/alonso-carragher-chelsea-colwill-fofana-37920812",
-     "pub": "2026-11-27T07:07+00:00"
+     "titulo": "'He will be at Real Madrid within 18 months: Gary Neville makes bold Erling Haaland prediction as pundit claims 'the mood has changed at Man City' after charges verdict",
+     "url": "https://www.dailymail.com/sport/football/article-16326389/Real-Madrid-18-months-Gary-Neville-Erling-Haaland-prediction-Man-City.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T15:51+00:00"
     },
     {
      "medio": "Planet Football",
-     "titulo": "Chelsea quiz: Name their top 35 Premier League appearance makers",
-     "url": "https://www.planetfootball.com/quizzes/chelsea-top-premier-league-appearance-makers",
-     "pub": "2026-11-27T11:58+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "“I really wanted to stay”: Willian explains Chelsea exit for Arsenal",
-     "url": "https://www.fourfourtwo.com/person/player/i-really-wanted-to-stay-at-chelsea-willian-reveals-why-he-left-stamford-bridge-for-arsenal-and-the-contract-dispute-that-ended-his-seven-year-spell",
-     "pub": "2026-11-27T09:00+00:00"
+     "titulo": "Real Madrid: Comparing Jude Bellingham to Zinedine Zidane after 100 La Liga games",
+     "url": "https://www.planetfootball.com/real-madrid/bellingham-zidane-100-la-liga-games-real-madrid-compared",
+     "pub": "2026-11-27T13:11+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Chelsea are in the race to sign South American wonderkid",
-     "url": "https://sports.yahoo.com/college-sports/articles/chelsea-race-sign-south-american-162000000.html",
-     "pub": "2026-11-27T16:20+00:00"
+     "titulo": "Former Real Madrid striker opens up on the expectations at the club: ‘It’s not easy’",
+     "url": "https://sports.yahoo.com/soccer/articles/former-real-madrid-striker-opens-155500475.html",
+     "pub": "2026-11-27T15:55+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Chelsea Starting XI vs Nottingham Forest: Confirmed Team News and Predicted Lineup",
-     "url": "https://sports.yahoo.com/soccer/articles/chelsea-starting-xi-vs-nottingham-155000835.html",
-     "pub": "2026-11-27T15:50+00:00"
+     "titulo": "Brahim Diaz sends heartfelt message after Real Madrid renewal: ‘Stories that deserve to continue living’",
+     "url": "https://sports.yahoo.com/soccer/articles/brahim-diaz-sends-heartfelt-message-151300755.html",
+     "pub": "2026-11-27T15:13+00:00"
     },
     {
      "medio": "Google News EN",
-     "titulo": "STAR FOOTBALL PREVIEW Fri: Nottingham Forest v Chelsea",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWJHU2Q5Rk5WRGtDRzlXZ1VsUGxvOV81SU1GT1pIdXJBQWlWMUl4RWRieEVvcWRRWExlMkhKNzRSSVUxSjhMWjd3ZDBpN2I3dXpORHljSGswenBmNExhREc4TU9DYkFIYXdsQjhiRXRFdkFuQnhCdmozd0RGTll5RFBsMWdDVHB4V1R0ckF3NA?oc=5",
-     "pub": "2026-11-27T14:12+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Chelsea chase Jacobo Ramon and make Badiashile transfer decision",
-     "url": "https://football-italia.net/chelsea-chase-ramon-badiashile-transfer-2027/",
-     "pub": "2026-11-27T13:45+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea veut vendre Malo Gusto",
-     "url": "https://www.footmercato.net/a5551943114341376160-chelsea-veut-vendre-malo-gusto",
-     "pub": "2026-11-27T15:38+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-28T11:53+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T21:31+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Fernandes",
-   "medios": 12,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Mundo Deportivo",
-    "Record",
-    "Sky Sports",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Man Utd trigger Fernandes' one-year contract extension",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T15:08+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Man Utd activate Fernandes contract extension clause",
-     "url": "https://www.skysports.com/football/news/12040/13617215/bruno-fernandes-man-utd-activate-captains-12-month-option-to-extend-contract-which-now-ends-in-2028",
-     "pub": "2026-11-27T14:10+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Bruno Fernandes future still in doubt despite Man United contract decision",
-     "url": "https://talksport.com/football/4735396/bruno-fernandes-man-united-contract-transfer-future/",
-     "pub": "2026-11-27T15:03+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Bruno Fernandes is STAYING at Man United - for now! Red Devils trigger 12-month extension clause to prevent losing captain for free - as he weighs up long-term deal",
-     "url": "https://www.dailymail.com/sport/football/article-16326907/Bruno-Fernandes-Man-United-new-contract-extension.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T16:17+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd trigger new Bruno Fernandes contract extension - but he could still leave this summer",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-contract-37922963",
-     "pub": "2026-11-27T14:48+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd suffer major blow as Mauricio Pochettino gives Bruno Fernandes update for Brentford",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-brentford-37922824",
-     "pub": "2026-11-27T14:11+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Bruno Fernandes absent from Man Utd training as worrying comment made before Brentford tie",
-     "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-man-utd-brentford-37922119",
-     "pub": "2026-11-27T11:49+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd identify Bruno Fernandes replacement after captain makes contract stance clear",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-fernandes-replacement-37921330",
-     "pub": "2026-11-27T10:28+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Bruno Fernandes: Man Utd activate captain's 12-month option to extend contract which now ends in 2028",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZERGcTN6YXZzRFR2dUFZQU04Z0VHY3g0Q3FGcHdCdXhBdTlKNGxZcjdmMGxDdmsxVlZaN0xXc3Ntcy1JMmNmdDRHcmlTenZHMFVXR2hvdUZQYUdqRkJoU3Y4eGtSOXhQVnpZMTRONXNFT3RhMVJxeFZ2S28zUUZzMlFjWk9oTlA5d1ZNMlZyM3FaeHNDSUtPX1hyQ1I1V1RDOUExenlSMHZyWnMxNi1NeW43eGdGWGQtbFg3SjNDakxVekdlYnIzMFdNNnVON3FvWFVaTVdJR2VWaTdaSDE5ekZR?oc=5",
-     "pub": "2026-11-27T15:33+00:00"
+     "titulo": "Saturday Football Cheat Sheet: Best bets from the big games featuring United, Leeds, Real Madrid and more",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaGwzT0k4c2dwTGRzY19IdzYwdDBsSlp0Uk0yVy1JRjBPV1hLNGM2aWJpOExjS2kzS0hjb3VORHJrUGZTR3RVbjZLaURlN1pSZDFRSE1sdFFVTnFCUGRTLXRSX3B5YklwSExMSW1KQWFQMHRnVE9xSkh6bUVqYUZuMFRCOFpmT3loMmd3dDJYdjRkRGlLWHlhUTd0SU1zaGRGVVh2U2RKNHhOWGE2cUNadDV1cDVVek03Q3FfZUpfdlJJYmpFVVZ1OTJMZ0VvY0RKd1BMWUZfYzVUVGpqeXlIMndsQjh2SHpnazFYTHAtRmszQ2lvSXFIbHRVRzDSAYQCQVVfeXFMTzdoc21oMklYQlFpeFZ5eEpoM2FKWHZPcGVLNUg3QkpqSHN4QkM5WnBMVm1PVDRlTE0yWjgxT25oNGI1anpDU1hZY1BuSENmS0JIMFRySEh3OGFUdGV4cmhHdmk0LUdnSy1yVUNaOS1vSTIyREdBTnN4ZVlhdTg1YzRDTjhsMlNreVVxY2VlMmV6aDZhNUFzVnVaM0pWMDlKR3gxZlI1Zzdkci0zaEtrWjNQb2dqZ1NMMWVTYk5TMUFoM0pCRDVnRmFzTENMZnZpR3hNYmxiUHhvS19DMzlBZHhfOU9rakoyVlpaSVZKUHJxQUpvRnhISmNKd2p1RmlmNUlaRnA?oc=5",
+     "pub": "2026-11-27T14:44+00:00"
     },
     {
      "medio": "Mundo Deportivo",
-     "titulo": "El Manchester United renueva a Bruno Fernandes",
-     "url": "https://www.mundodeportivo.com/futbol/20261127/1004256286/manchester-united-renueva-bruno-fernandes.html",
+     "titulo": "El Real Madrid se despide de Márquez: \"Uno de los más grandes deportistas españoles de la historia\"",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256279/real-madrid-despide-marquez-grandes-deportistas-espanoles-historia.html",
      "pub": ""
     },
     {
+     "medio": "Mundo Deportivo",
+     "titulo": "Ya se conoce el árbitro del Real Madrid - Alavés",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256274/conoce-arbitro-real-madrid-alaves.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Real Madrid anuncia la renovación de Brahim",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256233/real-madrid-anuncia-renovacion-brahim.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Ya está disponible el Boletín RFFM 212 con el repaso semanal de la actividad federativa y a la actualidad del fútbol y fútbol sala de Madrid",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV3BiMjFvN3dwamhIeDU2S0RpVmpmNzNwRTlXeEs2amlpU0gzVkhNbnNMTzVGMGoyUEhqYjV0S01uS3BERjBjOXZTS3RmRjd2ZXp2LWZ3ZXJIcUR3N2RWcWpWdGNvZC1HdkFDcEFNVjA3Ti1mWndaYmc5ZlBmazg4MkpFSXd2Z3VvRVhVcHZuelZmYzE3TEZlOXBKS05RYTNhZDlIYWxueVJaRXA4ZTBxVWQxdTZDN0JEWm5tTS12UkpKQWN5d25tX1NQOXhFb2oxQzRiOGdOcHJyTUJjdUJHdFZfYVFwRWpWYjRNYm9DckRjWFI1TTB2a0xsSWhWUQ?oc=5",
+     "pub": "2026-11-27T16:29+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Nico Paz’s stance on potential Man Utd move and Real Madrid return revealed",
+     "url": "https://football-italia.net/nico-paz-stance-real-madrid-return-man-utd/",
+     "pub": "2026-11-27T12:12+00:00"
+    },
+    {
      "medio": "L'Equipe",
-     "titulo": "Bruno Fernandes aurait prolongé jusqu'en 2028 avec Manchester United",
-     "url": "https://www.lequipe.fr/Football/Actualites/Bruno-fernandes-aurait-prolonge-jusqu-en-2028-avec-manchester-united/1746641#at_medium=RSS_feeds",
-     "pub": "2026-11-27T14:52+00:00"
+     "titulo": "Brahim Diaz prolonge jusqu'en 2031 avec le Real Madrid",
+     "url": "https://www.lequipe.fr/Football/Actualites/Brahim-diaz-prolonge-jusqu-en-2031-avec-le-real-madrid/1746605#at_medium=RSS_feeds",
+     "pub": "2026-11-27T13:10+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Manchester United active l’année en option de Bruno Fernandes",
-     "url": "https://www.footmercato.net/a2534879503602828362-manchester-united-active-lannee-en-option-de-bruno-fernandes",
-     "pub": "2026-11-27T14:16+00:00"
+     "titulo": "Côme : Nico Paz a posé ses conditions pour revenir au Real Madrid !",
+     "url": "https://www.footmercato.net/a762644023338464960-come-nico-paz-a-pose-ses-conditions-pour-revenir-au-real-madrid",
+     "pub": "2026-11-27T16:03+00:00"
     }
    ]
   },
   {
    "tema": "Brentford",
-   "medios": 12,
+   "medios": 15,
    "lista_medios": [
     "AS",
+    "BBC",
     "Daily Mail",
+    "Foot Mercato",
     "FourFourTwo",
     "Google News EN",
     "Google News ES",
     "Guardian",
+    "L'Equipe",
     "Mirror",
     "Mundo Deportivo",
     "Ole",
@@ -473,6 +293,841 @@
    ]
   },
   {
+   "tema": "Arsenal",
+   "medios": 14,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "Football Italia",
+    "FourFourTwo",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Record",
+    "Sky Sports",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Arsenal head coach Slegers leaves by mutual consent",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T16:14+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cknv47dee54zo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T14:37+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester United extend Fernandes’s contract to 2028; Raya back in Arsenal training – football live",
+     "url": "https://www.theguardian.com/football/live/2026/nov/27/premier-league-news-levski-fans-marseille-violence-football",
+     "pub": "2026-11-27T16:45+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Renée Slegers leaves job as Arsenal Women’s coach after dismal run of results",
+     "url": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach",
+     "pub": "2026-11-27T15:11+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Slegers sacked by Arsenal",
+     "url": "https://www.skysports.com/football/news/12040/13592850/renee-slegers-sacked-by-arsenal-only-18-months-after-winning-champions-league-following-poor-start-to-wsl-season",
+     "pub": "2026-11-27T15:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Where did it go wrong for Slegers at Arsenal?",
+     "url": "https://www.skysports.com/football/news/12040/13615727/renee-slegers-has-left-arsenal-by-mutual-consent-how-her-tenure-went-from-hero-to-zero-in-such-a-short-space-of-time",
+     "pub": "2026-11-27T15:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Maresca: You can't compare Man City and Arsenal",
+     "url": "https://www.skysports.com/football/news/12040/13617231/arsenal-vs-man-city-enzo-maresca-says-two-teams-cannot-be-compared-due-to-being-in-different-stages-of-project",
+     "pub": "2026-11-27T14:47+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Tottenham beat Arsenal to highly-rated teenager as new signing quietly announced",
+     "url": "https://talksport.com/football/4734718/tottenham-beat-arsenal-highly-rated-signing-isaac-allen/",
+     "pub": "2026-11-27T11:23+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "‘No disrespect to anybody, but the only team in control is Arsenal’ Thierry Henry dismisses Liverpool and Manchester City title threat",
+     "url": "https://www.fourfourtwo.com/team/no-disrespect-to-anybody-but-the-only-team-in-control-is-arsenal-thierry-henry-dismisses-liverpool-and-manchester-city-title-threat",
+     "pub": "2026-11-27T16:06+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "'Arsenal wouldn't be in this position if Michele Kang was in charge' Lianne Sanderson on struggling Gunners",
+     "url": "https://www.fourfourtwo.com/team/arsenal-wouldnt-be-in-this-position-if-michele-kang-was-in-charge-lianne-sanderson-on-struggling-gunners",
+     "pub": "2026-11-27T11:22+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Arsenal ready to make a serious move to sign Real Madrid-linked Serie A playmaker",
+     "url": "https://sports.yahoo.com/soccer/articles/arsenal-ready-serious-move-sign-162400438.html",
+     "pub": "2026-11-27T16:24+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Arsenal announce departure of head coach Slegers",
+     "url": "https://sports.yahoo.com/womens-college-basketball/articles/arsenal-announce-departure-head-coach-160800830.html",
+     "pub": "2026-11-27T16:08+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Chelsea",
+   "medios": 13,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football Italia",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Infobae",
+    "Mirror",
+    "Planet Football",
+    "Telegraph",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Planet Football",
+     "titulo": "Chelsea quiz: Name their top 35 Premier League appearance makers",
+     "url": "https://www.planetfootball.com/quizzes/chelsea-top-premier-league-appearance-makers",
+     "pub": "2026-11-27T11:58+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Chelsea are in the race to sign South American wonderkid",
+     "url": "https://sports.yahoo.com/college-sports/articles/chelsea-race-sign-south-american-162000000.html",
+     "pub": "2026-11-27T16:20+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Chelsea Starting XI vs Nottingham Forest: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/chelsea-starting-xi-vs-nottingham-155000835.html",
+     "pub": "2026-11-27T15:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "STAR FOOTBALL PREVIEW Fri: Nottingham Forest v Chelsea",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWJHU2Q5Rk5WRGtDRzlXZ1VsUGxvOV81SU1GT1pIdXJBQWlWMUl4RWRieEVvcWRRWExlMkhKNzRSSVUxSjhMWjd3ZDBpN2I3dXpORHljSGswenBmNExhREc4TU9DYkFIYXdsQjhiRXRFdkFuQnhCdmozd0RGTll5RFBsMWdDVHB4V1R0ckF3NA?oc=5",
+     "pub": "2026-11-27T14:12+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Chelsea chase Jacobo Ramon and make Badiashile transfer decision",
+     "url": "https://football-italia.net/chelsea-chase-ramon-badiashile-transfer-2027/",
+     "pub": "2026-11-27T13:45+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Chelsea veut vendre Malo Gusto",
+     "url": "https://www.footmercato.net/a5551943114341376160-chelsea-veut-vendre-malo-gusto",
+     "pub": "2026-11-27T15:38+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T11:53+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T21:31+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Gibbs-White scores twice as Forest beat struggling Chelsea",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T22:30+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Chelsea must stick together in 'difficult moment' - Alonso",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T22:45+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Glasner praises 'smart' Igor Jesus after Chelsea win",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T22:47+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
+     "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
+     "pub": "2026-11-27T22:10+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Fernandes",
+   "medios": 12,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Google News EN",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Record",
+    "Sky Sports",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Man Utd trigger Fernandes' one-year contract extension",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T15:08+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Man Utd activate Fernandes contract extension clause",
+     "url": "https://www.skysports.com/football/news/12040/13617215/bruno-fernandes-man-utd-activate-captains-12-month-option-to-extend-contract-which-now-ends-in-2028",
+     "pub": "2026-11-27T14:10+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Bruno Fernandes future still in doubt despite Man United contract decision",
+     "url": "https://talksport.com/football/4735396/bruno-fernandes-man-united-contract-transfer-future/",
+     "pub": "2026-11-27T15:03+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Bruno Fernandes is STAYING at Man United - for now! Red Devils trigger 12-month extension clause to prevent losing captain for free - as he weighs up long-term deal",
+     "url": "https://www.dailymail.com/sport/football/article-16326907/Bruno-Fernandes-Man-United-new-contract-extension.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T16:17+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd trigger new Bruno Fernandes contract extension - but he could still leave this summer",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-contract-37922963",
+     "pub": "2026-11-27T14:48+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd suffer major blow as Mauricio Pochettino gives Bruno Fernandes update for Brentford",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-brentford-37922824",
+     "pub": "2026-11-27T14:11+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Bruno Fernandes absent from Man Utd training as worrying comment made before Brentford tie",
+     "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-man-utd-brentford-37922119",
+     "pub": "2026-11-27T11:49+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Bruno Fernandes: Man Utd activate captain's 12-month option to extend contract which now ends in 2028",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZERGcTN6YXZzRFR2dUFZQU04Z0VHY3g0Q3FGcHdCdXhBdTlKNGxZcjdmMGxDdmsxVlZaN0xXc3Ntcy1JMmNmdDRHcmlTenZHMFVXR2hvdUZQYUdqRkJoU3Y4eGtSOXhQVnpZMTRONXNFT3RhMVJxeFZ2S28zUUZzMlFjWk9oTlA5d1ZNMlZyM3FaeHNDSUtPX1hyQ1I1V1RDOUExenlSMHZyWnMxNi1NeW43eGdGWGQtbFg3SjNDakxVekdlYnIzMFdNNnVON3FvWFVaTVdJR2VWaTdaSDE5ekZR?oc=5",
+     "pub": "2026-11-27T15:33+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Manchester United renueva a Bruno Fernandes",
+     "url": "https://www.mundodeportivo.com/futbol/20261127/1004256286/manchester-united-renueva-bruno-fernandes.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Bruno Fernandes aurait prolongé jusqu'en 2028 avec Manchester United",
+     "url": "https://www.lequipe.fr/Football/Actualites/Bruno-fernandes-aurait-prolonge-jusqu-en-2028-avec-manchester-united/1746641#at_medium=RSS_feeds",
+     "pub": "2026-11-27T14:52+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester United active l’année en option de Bruno Fernandes",
+     "url": "https://www.footmercato.net/a2534879503602828362-manchester-united-active-lannee-en-option-de-bruno-fernandes",
+     "pub": "2026-11-27T14:16+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Bruno Fernandes apanhou vírus em Portugal e está em dúvida no Manchester United ]]>",
+     "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/bruno-fernandes-apanhou-virus-no-regresso-a-alvalade-e-esta-em-duvida-no-manchester-united",
+     "pub": "2026-11-27T15:46+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Bayern",
+   "medios": 12,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "FourFourTwo",
+    "Kicker",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Sky Sports",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "What happens now for Bayern Munich and Musiala?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T15:03+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Bayern Munich take the lead in the race to sign Barcelona attacking target",
+     "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-lead-race-sign-163500291.html",
+     "pub": "2026-11-27T16:35+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Jamal Musiala suffers hamstring injury amid difficult spell for Bayern Munich star",
+     "url": "https://sports.yahoo.com/soccer/articles/jamal-musiala-suffers-hamstring-injury-153908486.html",
+     "pub": "2026-11-27T15:39+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Bayern confirma el parte médico de Musiala, \"baja hasta nuevo aviso\"",
+     "url": "https://www.mundodeportivo.com/futbol/bundesliga/20261127/1004256298/bayern-confirma-parte-medico-musiala-baja-nuevo-aviso.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "HSV und Bayern im Duell der Extreme: Die Laufleistung der 18 Bundesligisten",
+     "url": "https://www.kicker.de/hsv-und-bayern-im-duell-der-extreme-die-laufleistung-der-18-bundesligisten-1275414/slideshow#omrss",
+     "pub": "2026-11-27T16:30+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Mourinho nennt Bayern als warnendes Beispiel: \"Sie haben Kane verloren\"",
+     "url": "https://www.kicker.de/mourinho-nennt-bayern-als-warnendes-beispiel-sie-haben-kane-verloren-1275663/video#omrss",
+     "pub": "2026-11-27T14:05+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Ancelotti, un succès face au Bayern qui porte sa griffe",
+     "url": "https://www.lequipe.fr/Football/Article/Comment-la-victoire-face-au-bayern-pourrait-marquer-un-tournant-dans-l-histoire-lilloise-de-davide-ancelotti/1746467#at_medium=RSS_feeds",
+     "pub": "2026-11-27T11:51+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Bayern Munich : Jamal Musiala encore blessé et absent jusqu’à la fin de l’année !",
+     "url": "https://www.footmercato.net/a6932883032541884775-bayern-munich-jamal-musiala-encore-blesse-et-absent-jusqua-la-fin-de-lannee",
+     "pub": "2026-11-27T14:36+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Bayern Munich are at war with themselves over 'unacceptable' treatment of Jamal Musiala, writes CRAIG HOPE - now the £20m-a-year star faces a bitter fight for his future after seizure and injury hell",
+     "url": "https://www.dailymail.com/sport/football/article-16325031/bayern-munich-jamal-musiala-future.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T07:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "You owe an apology to every player you’ve ever booed for leaving - thanks to Bayern Munich",
+     "url": "https://www.fourfourtwo.com/person/player/you-owe-an-apology-to-every-player-youve-ever-booed-for-leaving-thanks-to-bayern-munich",
+     "pub": "2026-11-28T10:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "📸 Bayern star sees straight red: Kimmich completely loses the plot",
+     "url": "https://sports.yahoo.com/soccer/articles/bayern-star-sees-straight-red-152000545.html",
+     "pub": "2026-11-28T15:20+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Hamburger SV - Bayern Múnich, en directo | Bundesliga",
+     "url": "https://www.mundodeportivo.com/futbol/bundesliga/20261128/1004254544/hamburger-sv-bayern-munich-directo-bundesliga.html",
+     "pub": ""
+    }
+   ]
+  },
+  {
+   "tema": "Leeds",
+   "medios": 11,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Football Italia",
+    "FourFourTwo",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Mundo Deportivo",
+    "Sky Sports",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "How Leeds United turned into Champions League contenders: Insiders reveal the ways 'manager's dream' Ethan Ampadu drives standards on and off the pitch, a hidden tougher side to Daniel Farke - and the club's January transfer window strategy",
+     "url": "https://www.dailymail.com/sport/football/article-16324917/leeds-united-champions-league-ampadu-farke.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T15:46+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Saturday Football Cheat Sheet: Best bets from the big games featuring United, Leeds, Real Madrid and more",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaGwzT0k4c2dwTGRzY19IdzYwdDBsSlp0Uk0yVy1JRjBPV1hLNGM2aWJpOExjS2kzS0hjb3VORHJrUGZTR3RVbjZLaURlN1pSZDFRSE1sdFFVTnFCUGRTLXRSX3B5YklwSExMSW1KQWFQMHRnVE9xSkh6bUVqYUZuMFRCOFpmT3loMmd3dDJYdjRkRGlLWHlhUTd0SU1zaGRGVVh2U2RKNHhOWGE2cUNadDV1cDVVek03Q3FfZUpfdlJJYmpFVVZ1OTJMZ0VvY0RKd1BMWUZfYzVUVGpqeXlIMndsQjh2SHpnazFYTHAtRmszQ2lvSXFIbHRVRzDSAYQCQVVfeXFMTzdoc21oMklYQlFpeFZ5eEpoM2FKWHZPcGVLNUg3QkpqSHN4QkM5WnBMVm1PVDRlTE0yWjgxT25oNGI1anpDU1hZY1BuSENmS0JIMFRySEh3OGFUdGV4cmhHdmk0LUdnSy1yVUNaOS1vSTIyREdBTnN4ZVlhdTg1YzRDTjhsMlNreVVxY2VlMmV6aDZhNUFzVnVaM0pWMDlKR3gxZlI1Zzdkci0zaEtrWjNQb2dqZ1NMMWVTYk5TMUFoM0pCRDVnRmFzTENMZnZpR3hNYmxiUHhvS19DMzlBZHhfOU9rakoyVlpaSVZKUHJxQUpvRnhISmNKd2p1RmlmNUlaRnA?oc=5",
+     "pub": "2026-11-27T14:44+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch – live",
+     "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
+     "pub": "2026-11-28T15:32+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Calvert-Lewin nods Leeds ahead vs Coventry LIVE!",
+     "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/live/559560",
+     "pub": "2026-11-28T13:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Ally’s Acca boost: Get 9/1 on Leeds, Brentford, Rangers and Aberdeen to win",
+     "url": "https://talksport.com/football/4735787/allys-acca-boost-leeds-brentford-rangers-aberdeen/",
+     "pub": "2026-11-27T17:04+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Man United vs Brentford - Premier League LIVE: Callum Wilson fires Bees TWO goals in front as hosts are punished for missing string of early chances - plus latest from Leeds vs Coventry",
+     "url": "https://www.dailymail.com/sport/football/article-16324541/man-united-brentford-premier-league-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T15:40+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Farm that became a football factory: Club where Man United, Liverpool, Man City, Leeds and Ireland legends started out is back in national Cup final... and hoping it's the first of many more glory days",
+     "url": "https://www.dailymail.com/sport/football/article-16327277/Farm-football-factory-Club-Man-United-Liverpool-Man-City-Leeds-Ireland-legends-started-national-Cup-final-hoping-glory-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T21:26+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Leeds United vs Coventry City: FREE streams",
+     "url": "https://www.fourfourtwo.com/competition/leeds-united-vs-coventry-premier-league-2026-27-free",
+     "pub": "2026-11-28T12:15+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Jayden Bogle on the clarity that Leeds United boss Daniel Farke has helped him achieve",
+     "url": "https://www.fourfourtwo.com/person/player/chris-wilder-made-me-more-aggressive-but-daniel-farke-helps-you-see-the-game-from-a-calmer-point-of-view-jayden-bogle-on-how-his-leeds-united-boss-is-helping-him-evolve",
+     "pub": "2026-11-28T11:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League LIVE: Leeds v Coventry, Man Utd v Brentford, Ipswich v Villa",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bTlnR3VuYndtTGtJeld6T1RUTWRvZVUwbWV0VUtjQ2U4Ulk2dUQwMFFsWHVHNXFpYUcxX21DUFdvNUhxWmNpR0pvVFE2SzJyZGhxSHoweXNsX1NiSHBtYTdQTDA0YWR3blhB?oc=5",
+     "pub": "2026-11-28T13:51+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Sky blues showdown! How to follow Leeds United vs Coventry",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHlDWEVHcjk3YzJ1bzltN0hxS0pPUWhPTFR5Y2lDYWZxeE9hcW80RUR4R2UtNjgxV0ZoZUlnd1RMYkpybmJmOW5aQTNOc1BzNml5cTl4ak9vS3VPWTVQclFvT21rRXI2U3YxVy1jZjBDeUFWSnpqN1AxNWhvYl9jR1VSTzYxMTlKLWhrZ0lfMHJhWjVjeGcxeQ?oc=5",
+     "pub": "2026-11-28T10:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Leeds vs Coventry LIVE! Premier League match updates, news and score",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjJsM0NYNEw4LWU0Z0h3SWZKRTVPVDE2VUxtYjBhdUpQYW9SSkI1b0tPZFl6VF9sMkhsQ1JsUy1kYU9NcURJRDAtbF9xVkJrNVpEbnV6MzZiMnhSYXdoX1V3VXBpWmxMQm9IbVFGVGoxcVRuSVY0cjNjd3lXcmNRNWdZMlpjTjU1SW5RT2Rjc0s1Tkk2dGV5R1pzZEU3SjU3ODBLdXY4ZDJUUlRLT2piVENEeGF0SThBR0JJQQ?oc=5",
+     "pub": "2026-11-28T15:44+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Pochettino",
+   "medios": 11,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "FourFourTwo",
+    "Infobae",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Ole",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd suffer major blow as Mauricio Pochettino gives Bruno Fernandes update for Brentford",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-brentford-37922824",
+     "pub": "2026-11-27T14:11+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "‘Mauricio Pochettino is an incredible manager – I don’t understand why the US gave him an out on his new four-year contract, it’s left a gaping hole’ American great gives his verdict to FFT after national team coach’s exit to Manchester Uni",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettino-is-an-incredible-manager-i-dont-understand-why-the-us-gave-him-an-out-on-his-new-four-year-contract-its-left-a-gaping-hole-american-great-gives-his-verdict-to-fft-after-national-team-coachs-exit-to-manchester-united",
+     "pub": "2026-11-27T12:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Mauricio Pochettino denies claims he is 'TOO NICE' to manage Man United - after Jamie Redknapp accused him of going soft with bracelets, high-fives, and a fancy haircut",
+     "url": "https://www.dailymail.com/sport/football/article-16327205/mauricio-pochttino-man-united-jamie-redknapp.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T18:58+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "13 players could miss Man Utd vs Brentford as Mauricio Pochettino confirms major doubt",
+     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-brentford-injury-update-37923733",
+     "pub": "2026-11-28T07:00+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Manchester United vs, Brentford, por la Premier League, hoy EN VIVO: Pochettino cae 1-0 en su debut en Old Trafford",
+     "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/manchester-united-vs-brentford-fecha-12-premier-league-hoy-vivo-ver-tv-formaciones-resultado-video-goles-mauricio-pochettino-lisando-martinez_0_ZzexoOoiSS.html",
+     "pub": "2026-11-28T14:04+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El enojo de Mauricio Pochettino en la conferencia de prensa tras ser catalogado de “amable”",
+     "url": "https://www.infobae.com/deportes/2026/11/28/el-enojo-de-mauricio-pochettino-en-la-conferencia-de-prensa-tras-ser-catalogado-de-amable/",
+     "pub": "2026-11-28T13:08+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La filosa respuesta de Mauricio Pochettino antes de un partido clave del Manchester United en la lucha por evitar el descenso",
+     "url": "https://www.infobae.com/deportes/2026/11/27/la-filosa-respuesta-de-mauricio-pochettino-antes-de-un-partido-clave-del-manchester-united-en-la-lucha-por-evitar-el-descenso/",
+     "pub": "2026-11-27T21:36+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T19:36+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Difficult to be positive after Brentford loss - Pochettino",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T17:42+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Pochettino admits Man Utd job is tougher than he expected",
+     "url": "https://www.skysports.com/football/news/12040/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+     "pub": "2026-11-28T19:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Mauricio Pochettino warns Man United stars cannot rely on the 'badge' and 'history' to bail them out of relegation fight - insisting 'the whole club' is to blame for plight after 4-0 defeat",
+     "url": "https://www.dailymail.com/sport/football/article-16329337/Mauricio-Pochettino-warns-Man-United-stars-rely-badge-history-bail-relegation-fight-insisting-club-blame-plight-4-0-defeat.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T19:09+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Mauricio Pochettino responds to Man Utd fans as players booed for actions after Brentford loss",
+     "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-brentford-37925662",
+     "pub": "2026-11-28T17:51+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Libertadores",
+   "medios": 11,
+   "lista_medios": [
+    "AS",
+    "Foot Mercato",
+    "Google News AR",
+    "Google News ES",
+    "Infobae",
+    "L'Equipe",
+    "Ole",
+    "Planet Football",
+    "Record",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Planet Football",
+     "titulo": "Copa Libertadores 2026 final: The 7 former Premier League players in action",
+     "url": "https://www.planetfootball.com/lists-and-rankings/former-premier-league-players-2026-copa-libertadores-final",
+     "pub": "2026-11-27T16:00+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Abel Ferreira: qué dijo sobre dirigir en Argentina y \"me acostumbré a ver siempre a Boca y a River en la Libertadores\"",
+     "url": "https://www.ole.com.ar/futbol-internacional/america/abel-ferreira-libertadores-palmeiras-estudiantes-boca-river-argentina_0_jG9UQ1T6Qb.html",
+     "pub": "2026-11-27T15:42+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "G-7 ou G-8? Veja cenários para o Vasco manter sonho de classificação à Libertadores",
+     "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/27/g-7-ou-g-8-veja-cenarios-para-o-vasco-manter-sonho-de-classificacao-a-libertadores.ghtml",
+     "pub": "2026-11-27T14:37+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Kiricocho! Entenda superstição criada no Estudiantes e usada até pelo Palmeiras na Libertadores",
+     "url": "https://ge.globo.com/rs/futebol/libertadores/noticia/2026/11/27/kiricocho-entenda-supersticao-criada-no-estudiantes-e-usada-ate-pelo-palmeiras-na-libertadores.ghtml",
+     "pub": "2026-11-27T14:03+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Fluminense pode garantir vaga na fase de grupos da Libertadores contra o Cruzeiro; veja cenários",
+     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/11/27/fluminense-pode-garantir-vaga-na-fase-de-grupos-da-libertadores-contra-o-cruzeiro-veja-cenarios.ghtml",
+     "pub": "2026-11-27T14:00+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Palmeiras troca domínio com Abel por sufoco inédito e tira lições para a final da Libertadores",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/27/palmeiras-troca-dominio-com-abel-por-sufoco-inedito-e-tira-licoes-para-a-final-da-libertadores.ghtml",
+     "pub": "2026-11-27T11:00+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Planet Football Weekend Quiz: Relegated champions, Copa Libertadores, Managers as team-mates & more…",
+     "url": "https://www.planetfootball.com/quizzes/football-quiz-weekend-relegated-champions-libertadores",
+     "pub": "2026-11-28T07:56+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Give us your prediction for the Libertadores final 🏆",
+     "url": "https://sports.yahoo.com/soccer/articles/us-prediction-libertadores-final-130100110.html",
+     "pub": "2026-11-28T13:01+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "À quelle heure et sur quelle chaîne voir Palmeiras-Estudiantes en finale de Copa Libertadores ?",
+     "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-palmeiras-estudiantes-en-finale-de-copa-libertadores/1746270#at_medium=RSS_feeds",
+     "pub": "2026-11-28T08:35+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y posibles formaciones",
+     "url": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
+     "pub": "2026-11-28T15:30+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La millonaria suma que lleva acumulada Estudiantes de La Plata en la Copa Libertadores: cuánto recibirá si es campeón",
+     "url": "https://www.infobae.com/deportes/2026/11/28/la-millonaria-suma-que-lleva-acumulada-estudiantes-de-la-plata-en-la-copa-libertadores-cuanto-recibira-si-es-campeon/",
+     "pub": "2026-11-28T06:36+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Cómo está la clasificación rumbo al Mundial de Clubes 2029: Estudiantes de La Plata sellará su boleto si gana la Libertadores",
+     "url": "https://www.infobae.com/deportes/2026/11/28/como-esta-la-clasificacion-rumbo-al-mundial-de-clubes-2029-estudiantes-de-la-plata-sellara-su-boleto-si-gana-la-libertadores/",
+     "pub": "2026-11-28T06:35+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Inter",
+   "medios": 11,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football Italia",
+    "Google News ES",
+    "Guardian",
+    "Infobae",
+    "Kicker",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Google News ES",
+     "titulo": "Inter Miami vs Columbus Crew con Leo Messi hoy en vivo: canales, streaming y horarios de la MLS Cup Playoffs para España, México, Latinoamérica y USA",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWFCNWJBZDF1Q0JiMG1ZaERUVHB6UmpUbkVDOG1IRnYwbXNDTVVZbHlxN2ZOSEt4dFo4dXd3ZHZTdWpKLS1vNzZWVUpPcmR0dlZ5X094d0lBYl81NHI1MU1SRGdsRnhFem9jUUEwRnREYzVXN2pwYkFTN05IZ0RjeDU2M1M0UXFEem96TTZzUVI3Y1NwRUxrd1NiRVI1WFMzbE0zNjlLX1BxVXhqblNwbWF5dzBmMmRmU2hNMHBYOF84S0VKc0ZMNVpQOXlrMkI3ak5hb05UQUFkaGxrcWl2d1dB?oc=5",
+     "pub": "2026-11-27T15:08+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Galliani warns Malagò: ‘Juventus, Inter and Milan have changed their stance on FIGC president’",
+     "url": "https://football-italia.net/galliani-warns-malago-juventus-inter-and-milan/",
+     "pub": "2026-11-27T16:40+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Official: Inter provide Bastoni injury update as recovery time revealed",
+     "url": "https://football-italia.net/official-inter-bastoni-injury-update-recovery/",
+     "pub": "2026-11-27T13:56+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El Inter Miami de Lionel Messi deberá ganar ante Columbus Crew para evitar la eliminación en la MLS: hora, TV y formaciones",
+     "url": "https://www.infobae.com/deportes/2026/11/27/el-inter-miami-de-lionel-messi-debera-ganar-ante-columbus-crew-para-evitar-la-eliminacion-en-la-mls-hora-tv-y-formaciones/",
+     "pub": "2026-11-27T13:24+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
+     "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
+     "pub": "2026-11-28T03:53+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Spotlight on Jones as Inter await impact from ex-Liverpool midfielder",
+     "url": "https://sports.yahoo.com/soccer/articles/spotlight-jones-inter-await-impact-130700432.html",
+     "pub": "2026-11-28T13:07+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Inter de Mián vs Genoa de Serie A 2026/2027: horario y dónde ver hoy por TV y online el partido de la liga italiana a través de DAZN",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX0ZVSlZ4VzVLNWFvN2tDWWpCeWhoMjc4S0NjczM2Y1BfWG5Ka3dXcVhYTkNweERqSGQxdlJTUEl0ZldBazlob1oxVGItX05PdUdaOU1pUjN1a3drallMOExxNlVNMTRacHJYVERoSHgtYjN4QXlucjluWXRxLW53QWtqS1B2SjRfcVN5emViU0UyNkxrQlpHeFZlZ3FxS2hoTUxaT0Rnd2lyRW8wbHNGNDQ3YjBsZnNFM0Y2Y3VlamNBTkNBeS1uaGdLaVRnSjlVQ1c0TkUyRFRUbXcyQ2pabFEzLUxNQU1RQWZGQ1RRaF9SaDlt?oc=5",
+     "pub": "2026-11-28T13:22+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Serie A: Inter vs. Genoa – Probable line-ups, where to watch on TV",
+     "url": "https://football-italia.net/serie-a-inter-genoa-probable-line-ups-watch-tv/",
+     "pub": "2026-11-28T09:06+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Report: Juventus and Inter on alert as Donnarumma could leave Manchester City",
+     "url": "https://football-italia.net/juventus-inter-donnarumma-manchester-city/",
+     "pub": "2026-11-27T21:58+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Le tenant du titre tombe déjà : Lionel Messi et l'Inter Miami éliminés dès le premier tour des play-offs de MLS",
+     "url": "https://www.lequipe.fr/Football/Actualites/Le-tenant-du-titre-tombe-deja-lionel-messi-et-l-inter-miami-elimines-des-le-premier-tour-des-play-offs-de-mls/1746842#at_medium=RSS_feeds",
+     "pub": "2026-11-28T07:18+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "MLS : Lionel Messi et l’Inter Miami éliminés dès le premier tour des play-offs !",
+     "url": "https://www.footmercato.net/a8655421662956380267-mls-lionel-messi-et-linter-miami-elimines-des-le-premier-tour-des-play-offs",
+     "pub": "2026-11-28T07:29+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Kily González descartó que la eliminación de Inter Miami sea un fracaso y anticipó cambios: “Vamos a traer a varios jugadores”",
+     "url": "https://www.infobae.com/deportes/2026/11/28/kily-gonzalez-descarto-que-la-eliminacion-de-inter-miami-sea-un-fracaso-y-anticipo-cambios-vamos-a-traer-a-varios-jugadores/",
+     "pub": "2026-11-28T14:27+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Villa",
+   "medios": 11,
+   "lista_medios": [
+    "BBC",
+    "FourFourTwo",
+    "Google News AR",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Infobae",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-28T15:46+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Emery praises Garnacho attitude after Villa selection snub",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwp9d4eg4n2xo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T17:42+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Aston Villa quiz: Name every player to score 10+ Premier League goals",
+     "url": "https://www.planetfootball.com/quizzes/aston-villa-every-player-score-10-premier-league-goals",
+     "pub": "2026-11-28T15:39+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Ipswich Town vs Aston Villa: Live streams and TV info",
+     "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-aston-villa-premier-league-2026-27",
+     "pub": "2026-11-28T14:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Aston Villa Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-starting-xi-vs-125000418.html",
+     "pub": "2026-11-28T12:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League LIVE: Leeds v Coventry, Man Utd v Brentford, Ipswich v Villa",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bTlnR3VuYndtTGtJeld6T1RUTWRvZVUwbWV0VUtjQ2U4Ulk2dUQwMFFsWHVHNXFpYUcxX21DUFdvNUhxWmNpR0pvVFE2SzJyZGhxSHoweXNsX1NiSHBtYTdQTDA0YWR3blhB?oc=5",
+     "pub": "2026-11-28T13:51+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "STAR FOOTBALL PREVIEW Sat: Ipswich v Aston Villa",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDU3ZnJ2bk53YTRhQjlFSjFfRnp5eldvNEVkTENaWmJPZ2JxdmZGSUxRU0JHRFdLVDJ5R2dJelZYNFowVTFMMS16RkxFWWVZR08zRFZtQzN0OFdFNkdRdnlkS2tFWURJZzRqZURhOFVqZDFRSTlEZ1ducGZHSWxOWXJ2dmtEOVU?oc=5",
+     "pub": "2026-11-28T10:29+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Ipswich Town – Aston Villa el partido de fútbol de Jornada 12 de la Premier League, en directo",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXYxVVNQZFQ2RndlcXZnazZ0NTRBNUUxWGhrM2VubXQweGgzOWQ0VzFBc01ERU1TRmh3Z2lhZDhwQXdkdGRoRWo2bGtSdDdRMjJ4c2dQak94SVRtUy1KMHFVNHhDa0pHMm9wbE4xQXk2R2d5UzR5aExZV1ZXUTBrLUkxdDBvbG4xMFdiUEswc2NfSjNIRC1xbExDZ28xQU1tbVhaSTlGQ0x4YjFLX2U4b3RMQnlRSkVaWGFGOUlJSdIBxAFBVV95cUxNRUl4Skw0a0x3bUUxaUJpRHM2UVh6RVNUQTFKOGtWRkNqUU1KZGFzZUFTRWVUelNkMDVXOFBIZ2twN0pMSFFqOTFpa082bHBVUGVaZUtNTWUxc0JuWXlkdzVjVzU3N3ZtTHJyMVJ2LXlJOG9xWWZXRVhaaHlfM1QtQjF4VC1JbHlvTWdYSHR3SU1CWUQxVmdvSno0Sk5xYmRaNzl4REdEY2gwWDlvSnItS05VZEw1TUdpbmNTZElIcXczbWRu?oc=5",
+     "pub": "2026-11-28T14:30+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La frase del DT de Aston Villa que aumentó los rumores sobre una posible salida de Alejandro Garnacho",
+     "url": "https://www.infobae.com/deportes/2026/11/28/la-frase-del-dt-de-aston-villa-que-aumento-los-rumores-sobre-una-posible-salida-de-alejandro-garnacho/",
+     "pub": "2026-11-28T00:30+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Ipswich and Villa extend winless runs with draw",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T20:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
+     "pub": "2026-11-28T19:37+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Ipswich twice fight back in exciting draw with Villa",
+     "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+     "pub": "2026-11-28T19:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Aston Villa Want To Terminate Loan For Chelsea Winger",
+     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-want-terminate-loan-205000340.html",
+     "pub": "2026-11-28T20:50+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Man",
    "medios": 10,
    "lista_medios": [
@@ -500,12 +1155,6 @@
      "titulo": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cknv47dee54zo?at_medium=RSS&at_campaign=rss",
      "pub": "2026-11-27T14:37+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Man City owners should be forced to sell, say clubs",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwp809d7yp4go?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T06:38+00:00"
     },
     {
      "medio": "Sky Sports",
@@ -560,97 +1209,12 @@
      "titulo": "Man United launch new matchday mental health and suicide prevention hub at OId Trafford for Brentford clash",
      "url": "https://www.dailymail.com/sport/football/article-16326385/Man-United-launch-new-matchday-mental-health-suicide-prevention-hub-OId-Trafford.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
      "pub": "2026-11-27T13:02+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Bayern",
-   "medios": 10,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "FourFourTwo",
-    "Kicker",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "What happens now for Bayern Munich and Musiala?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T15:03+00:00"
     },
     {
-     "medio": "talkSPORT",
-     "titulo": "Liverpool could enter bidding war with Bayern Munich for 17-year-old German playmaker",
-     "url": "https://talksport.com/football/4733809/wael-mohya-liverpool-bayern-munich-transfer/",
-     "pub": "2026-11-27T08:58+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Bayern Munich take the lead in the race to sign Barcelona attacking target",
-     "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-lead-race-sign-163500291.html",
-     "pub": "2026-11-27T16:35+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Jamal Musiala suffers hamstring injury amid difficult spell for Bayern Munich star",
-     "url": "https://sports.yahoo.com/soccer/articles/jamal-musiala-suffers-hamstring-injury-153908486.html",
-     "pub": "2026-11-27T15:39+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Bayern confirma el parte médico de Musiala, \"baja hasta nuevo aviso\"",
-     "url": "https://www.mundodeportivo.com/futbol/bundesliga/20261127/1004256298/bayern-confirma-parte-medico-musiala-baja-nuevo-aviso.html",
-     "pub": ""
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "HSV und Bayern im Duell der Extreme: Die Laufleistung der 18 Bundesligisten",
-     "url": "https://www.kicker.de/hsv-und-bayern-im-duell-der-extreme-die-laufleistung-der-18-bundesligisten-1275414/slideshow#omrss",
-     "pub": "2026-11-27T16:30+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Mourinho nennt Bayern als warnendes Beispiel: \"Sie haben Kane verloren\"",
-     "url": "https://www.kicker.de/mourinho-nennt-bayern-als-warnendes-beispiel-sie-haben-kane-verloren-1275663/video#omrss",
-     "pub": "2026-11-27T14:05+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Ancelotti, un succès face au Bayern qui porte sa griffe",
-     "url": "https://www.lequipe.fr/Football/Article/Comment-la-victoire-face-au-bayern-pourrait-marquer-un-tournant-dans-l-histoire-lilloise-de-davide-ancelotti/1746467#at_medium=RSS_feeds",
-     "pub": "2026-11-27T11:51+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Michael Olise de nouveau forfait pour le déplacement du Bayern Munich à Hambourg en Bundesliga",
-     "url": "https://www.lequipe.fr/Football/Actualites/Michael-olise-de-nouveau-forfait-pour-le-deplacement-du-bayern-munich-a-hambourg-en-bundesliga/1746548#at_medium=RSS_feeds",
-     "pub": "2026-11-27T09:43+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : Jamal Musiala encore blessé et absent jusqu’à la fin de l’année !",
-     "url": "https://www.footmercato.net/a6932883032541884775-bayern-munich-jamal-musiala-encore-blesse-et-absent-jusqua-la-fin-de-lannee",
-     "pub": "2026-11-27T14:36+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern : Michael Olise encore forfait !",
-     "url": "https://www.footmercato.net/a8316400860107999839-bayern-michael-olise-encore-forfait",
-     "pub": "2026-11-27T10:17+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : la direction répond au coup de gueule de Joshua Kimmich",
-     "url": "https://www.footmercato.net/a3778330457143404826-bayern-munich-la-direction-repond-au-coup-de-gueule-de-joshua-kimmich",
-     "pub": "2026-11-27T09:45+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Arsenal's tifo for crunch clash with Man City will NOT mention Premier League guilty verdict as insiders lift lid on plans for new design ahead of Emirates contest",
+     "url": "https://www.dailymail.com/sport/football/article-16324183/Inside-Arsenals-tifo-culture-Emirates-banner-years-PSG-semi-final-fell-flat-led-fans-taking-control-prepare-unveil-new-design-Sundays-showdown-Man-City.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T15:13+00:00"
     }
    ]
   },
@@ -746,97 +1310,6 @@
    ]
   },
   {
-   "tema": "Leeds",
-   "medios": 10,
-   "lista_medios": [
-    "Daily Mail",
-    "Football Italia",
-    "FourFourTwo",
-    "Google News EN",
-    "Google News ES",
-    "Guardian",
-    "Mundo Deportivo",
-    "Planet Football",
-    "Sky Sports",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
-     "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-     "pub": "2026-11-27T09:57+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "How Leeds United turned into Champions League contenders: Insiders reveal the ways 'manager's dream' Ethan Ampadu drives standards on and off the pitch, a hidden tougher side to Daniel Farke - and the club's January transfer window strategy",
-     "url": "https://www.dailymail.com/sport/football/article-16324917/leeds-united-champions-league-ampadu-farke.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T15:46+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "The 8 Leeds United players out on loan in 2026-27 & how they’ve been faring",
-     "url": "https://www.planetfootball.com/leeds-united/leeds-loanees-2026-27-faring-progress-update",
-     "pub": "2026-11-27T09:11+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Saturday Football Cheat Sheet: Best bets from the big games featuring United, Leeds, Real Madrid and more",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaGwzT0k4c2dwTGRzY19IdzYwdDBsSlp0Uk0yVy1JRjBPV1hLNGM2aWJpOExjS2kzS0hjb3VORHJrUGZTR3RVbjZLaURlN1pSZDFRSE1sdFFVTnFCUGRTLXRSX3B5YklwSExMSW1KQWFQMHRnVE9xSkh6bUVqYUZuMFRCOFpmT3loMmd3dDJYdjRkRGlLWHlhUTd0SU1zaGRGVVh2U2RKNHhOWGE2cUNadDV1cDVVek03Q3FfZUpfdlJJYmpFVVZ1OTJMZ0VvY0RKd1BMWUZfYzVUVGpqeXlIMndsQjh2SHpnazFYTHAtRmszQ2lvSXFIbHRVRzDSAYQCQVVfeXFMTzdoc21oMklYQlFpeFZ5eEpoM2FKWHZPcGVLNUg3QkpqSHN4QkM5WnBMVm1PVDRlTE0yWjgxT25oNGI1anpDU1hZY1BuSENmS0JIMFRySEh3OGFUdGV4cmhHdmk0LUdnSy1yVUNaOS1vSTIyREdBTnN4ZVlhdTg1YzRDTjhsMlNreVVxY2VlMmV6aDZhNUFzVnVaM0pWMDlKR3gxZlI1Zzdkci0zaEtrWjNQb2dqZ1NMMWVTYk5TMUFoM0pCRDVnRmFzTENMZnZpR3hNYmxiUHhvS19DMzlBZHhfOU9rakoyVlpaSVZKUHJxQUpvRnhISmNKd2p1RmlmNUlaRnA?oc=5",
-     "pub": "2026-11-27T14:44+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch – live",
-     "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
-     "pub": "2026-11-28T15:32+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Calvert-Lewin nods Leeds ahead vs Coventry LIVE!",
-     "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/live/559560",
-     "pub": "2026-11-28T13:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Ally’s Acca boost: Get 9/1 on Leeds, Brentford, Rangers and Aberdeen to win",
-     "url": "https://talksport.com/football/4735787/allys-acca-boost-leeds-brentford-rangers-aberdeen/",
-     "pub": "2026-11-27T17:04+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Man United vs Brentford - Premier League LIVE: Callum Wilson fires Bees TWO goals in front as hosts are punished for missing string of early chances - plus latest from Leeds vs Coventry",
-     "url": "https://www.dailymail.com/sport/football/article-16324541/man-united-brentford-premier-league-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T15:40+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Farm that became a football factory: Club where Man United, Liverpool, Man City, Leeds and Ireland legends started out is back in national Cup final... and hoping it's the first of many more glory days",
-     "url": "https://www.dailymail.com/sport/football/article-16327277/Farm-football-factory-Club-Man-United-Liverpool-Man-City-Leeds-Ireland-legends-started-national-Cup-final-hoping-glory-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T21:26+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How to watch Leeds United vs Coventry City: FREE streams",
-     "url": "https://www.fourfourtwo.com/competition/leeds-united-vs-coventry-premier-league-2026-27-free",
-     "pub": "2026-11-28T12:15+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Jayden Bogle on the clarity that Leeds United boss Daniel Farke has helped him achieve",
-     "url": "https://www.fourfourtwo.com/person/player/chris-wilder-made-me-more-aggressive-but-daniel-farke-helps-you-see-the-game-from-a-calmer-point-of-view-jayden-bogle-on-how-his-leeds-united-boss-is-helping-him-evolve",
-     "pub": "2026-11-28T11:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Premier League LIVE: Leeds v Coventry, Man Utd v Brentford, Ipswich v Villa",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bTlnR3VuYndtTGtJeld6T1RUTWRvZVUwbWV0VUtjQ2U4Ulk2dUQwMFFsWHVHNXFpYUcxX21DUFdvNUhxWmNpR0pvVFE2SzJyZGhxSHoweXNsX1NiSHBtYTdQTDA0YWR3blhB?oc=5",
-     "pub": "2026-11-28T13:51+00:00"
-    }
-   ]
-  },
-  {
    "tema": "Bruno",
    "medios": 10,
    "lista_medios": [
@@ -884,12 +1357,6 @@
      "pub": "2026-11-27T11:49+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Man Utd identify Bruno Fernandes replacement after captain makes contract stance clear",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-fernandes-replacement-37921330",
-     "pub": "2026-11-27T10:28+00:00"
-    },
-    {
      "medio": "Google News EN",
      "titulo": "Bruno Fernandes: Man Utd activate captain's 12-month option to extend contract which now ends in 2028",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZERGcTN6YXZzRFR2dUFZQU04Z0VHY3g0Q3FGcHdCdXhBdTlKNGxZcjdmMGxDdmsxVlZaN0xXc3Ntcy1JMmNmdDRHcmlTenZHMFVXR2hvdUZQYUdqRkJoU3Y4eGtSOXhQVnpZMTRONXNFT3RhMVJxeFZ2S28zUUZzMlFjWk9oTlA5d1ZNMlZyM3FaeHNDSUtPX1hyQ1I1V1RDOUExenlSMHZyWnMxNi1NeW43eGdGWGQtbFg3SjNDakxVekdlYnIzMFdNNnVON3FvWFVaTVdJR2VWaTdaSDE5ekZR?oc=5",
@@ -924,97 +1391,12 @@
      "titulo": "<![CDATA[ Manchester United aciona cláusula e amplia contrato de Bruno Fernandes por mais uma época ]]>",
      "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/manchester-united-aciona-clausula-e-amplia-contrato-de-bruno-fernandes-por-mais-uma-epoca",
      "pub": "2026-11-27T14:37+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Madrid",
-   "medios": 10,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football Italia",
-    "Google News EN",
-    "Google News ES",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Planet Football",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "'He will be at Real Madrid within 18 months: Gary Neville makes bold Erling Haaland prediction as pundit claims 'the mood has changed at Man City' after charges verdict",
-     "url": "https://www.dailymail.com/sport/football/article-16326389/Real-Madrid-18-months-Gary-Neville-Erling-Haaland-prediction-Man-City.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T15:51+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Real Madrid: Comparing Jude Bellingham to Zinedine Zidane after 100 La Liga games",
-     "url": "https://www.planetfootball.com/real-madrid/bellingham-zidane-100-la-liga-games-real-madrid-compared",
-     "pub": "2026-11-27T13:11+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Real Madrid quiz: Name all seven British players since 1990",
-     "url": "https://www.planetfootball.com/quizzes/real-madrid-every-british-player-since-1990",
-     "pub": "2026-11-27T08:56+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Former Real Madrid striker opens up on the expectations at the club: ‘It’s not easy’",
-     "url": "https://sports.yahoo.com/soccer/articles/former-real-madrid-striker-opens-155500475.html",
+     "medio": "ge.globo",
+     "titulo": "Em meio à crise, Manchester United estende contrato com Bruno Fernandes até 2028",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/11/27/em-meio-a-crise-manchester-united-estende-contrato-com-bruno-fernandes-ate-2028.ghtml",
      "pub": "2026-11-27T15:55+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Brahim Diaz sends heartfelt message after Real Madrid renewal: ‘Stories that deserve to continue living’",
-     "url": "https://sports.yahoo.com/soccer/articles/brahim-diaz-sends-heartfelt-message-151300755.html",
-     "pub": "2026-11-27T15:13+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Saturday Football Cheat Sheet: Best bets from the big games featuring United, Leeds, Real Madrid and more",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaGwzT0k4c2dwTGRzY19IdzYwdDBsSlp0Uk0yVy1JRjBPV1hLNGM2aWJpOExjS2kzS0hjb3VORHJrUGZTR3RVbjZLaURlN1pSZDFRSE1sdFFVTnFCUGRTLXRSX3B5YklwSExMSW1KQWFQMHRnVE9xSkh6bUVqYUZuMFRCOFpmT3loMmd3dDJYdjRkRGlLWHlhUTd0SU1zaGRGVVh2U2RKNHhOWGE2cUNadDV1cDVVek03Q3FfZUpfdlJJYmpFVVZ1OTJMZ0VvY0RKd1BMWUZfYzVUVGpqeXlIMndsQjh2SHpnazFYTHAtRmszQ2lvSXFIbHRVRzDSAYQCQVVfeXFMTzdoc21oMklYQlFpeFZ5eEpoM2FKWHZPcGVLNUg3QkpqSHN4QkM5WnBMVm1PVDRlTE0yWjgxT25oNGI1anpDU1hZY1BuSENmS0JIMFRySEh3OGFUdGV4cmhHdmk0LUdnSy1yVUNaOS1vSTIyREdBTnN4ZVlhdTg1YzRDTjhsMlNreVVxY2VlMmV6aDZhNUFzVnVaM0pWMDlKR3gxZlI1Zzdkci0zaEtrWjNQb2dqZ1NMMWVTYk5TMUFoM0pCRDVnRmFzTENMZnZpR3hNYmxiUHhvS19DMzlBZHhfOU9rakoyVlpaSVZKUHJxQUpvRnhISmNKd2p1RmlmNUlaRnA?oc=5",
-     "pub": "2026-11-27T14:44+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "“Mi paso del Atleti al Madrid fue complicado, pero era mi sueño”",
-     "url": "https://as.com/futbol/femenino/mi-paso-del-atleti-al-madrid-fue-complicado-pero-era-mi-sueno-f202611-n/",
-     "pub": "2026-11-27T08:48+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Real Madrid se despide de Márquez: \"Uno de los más grandes deportistas españoles de la historia\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256279/real-madrid-despide-marquez-grandes-deportistas-espanoles-historia.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Ya se conoce el árbitro del Real Madrid - Alavés",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256274/conoce-arbitro-real-madrid-alaves.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Real Madrid anuncia la renovación de Brahim",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256233/real-madrid-anuncia-renovacion-brahim.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Ya está disponible el Boletín RFFM 212 con el repaso semanal de la actividad federativa y a la actualidad del fútbol y fútbol sala de Madrid",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV3BiMjFvN3dwamhIeDU2S0RpVmpmNzNwRTlXeEs2amlpU0gzVkhNbnNMTzVGMGoyUEhqYjV0S01uS3BERjBjOXZTS3RmRjd2ZXp2LWZ3ZXJIcUR3N2RWcWpWdGNvZC1HdkFDcEFNVjA3Ti1mWndaYmc5ZlBmazg4MkpFSXd2Z3VvRVhVcHZuelZmYzE3TEZlOXBKS05RYTNhZDlIYWxueVJaRXA4ZTBxVWQxdTZDN0JEWm5tTS12UkpKQWN5d25tX1NQOXhFb2oxQzRiOGdOcHJyTUJjdUJHdFZfYVFwRWpWYjRNYm9DckRjWFI1TTB2a0xsSWhWUQ?oc=5",
-     "pub": "2026-11-27T16:29+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Nico Paz’s stance on potential Man Utd move and Real Madrid return revealed",
-     "url": "https://football-italia.net/nico-paz-stance-real-madrid-return-man-utd/",
-     "pub": "2026-11-27T12:12+00:00"
     }
    ]
   },
@@ -1126,28 +1508,10 @@
    "primera_vez": "2026-11-27T16:55+00:00",
    "titulares": [
     {
-     "medio": "talkSPORT",
-     "titulo": "Liverpool could enter bidding war with Bayern Munich for 17-year-old German playmaker",
-     "url": "https://talksport.com/football/4733809/wael-mohya-liverpool-bayern-munich-transfer/",
-     "pub": "2026-11-27T08:58+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso hits back at former Liverpool team-mate Jamie Carragher's scathing criticism of his Chelsea centre-backs Levi Colwill and Wesley Fofana",
-     "url": "https://www.dailymail.com/sport/football/article-16326111/Xabi-Alonso-hits-former-Liverpool-team-mate-Jamie-Carraghers-scathing-criticism-Chelsea-centre-backs-Levi-Colwill-Wesley-Fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T08:35+00:00"
-    },
-    {
      "medio": "Mirror",
      "titulo": "Andoni Iraola shares triple Liverpool injury update as he sweats on stars for Everton clash",
      "url": "https://www.mirror.co.uk/sport/football/news/liverpool-injury-update-everton-iraola-37923362",
      "pub": "2026-11-27T15:48+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Liverpool have already made a huge change - and two players in starting XI prove it",
-     "url": "https://www.mirror.co.uk/sport/football/news/liverpool-already-made-huge-change-37920303",
-     "pub": "2026-11-27T07:00+00:00"
     },
     {
      "medio": "FourFourTwo",
@@ -1196,96 +1560,24 @@
      "titulo": "Farm that became a football factory: Club where Man United, Liverpool, Man City, Leeds and Ireland legends started out is back in national Cup final... and hoping it's the first of many more glory days",
      "url": "https://www.dailymail.com/sport/football/article-16327277/Farm-football-factory-Club-Man-United-Liverpool-Man-City-Leeds-Ireland-legends-started-national-Cup-final-hoping-glory-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
      "pub": "2026-11-27T21:26+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Alonso",
-   "medios": 9,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News EN",
-    "L'Equipe",
-    "Mirror",
-    "Planet Football",
-    "Telegraph",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso hits back at former Liverpool team-mate Jamie Carragher's scathing criticism of his Chelsea centre-backs Levi Colwill and Wesley Fofana",
-     "url": "https://www.dailymail.com/sport/football/article-16326111/Xabi-Alonso-hits-former-Liverpool-team-mate-Jamie-Carraghers-scathing-criticism-Chelsea-centre-backs-Levi-Colwill-Wesley-Fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T08:35+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Xabi Alonso in disagreement with Jamie Carragher after comments on two Chelsea stars",
-     "url": "https://www.mirror.co.uk/sport/football/news/alonso-carragher-chelsea-colwill-fofana-37920812",
-     "pub": "2026-11-27T07:07+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Chelsea must stick together in 'difficult moment' - Alonso",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T22:45+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Wesley Fofana ‘lost his head’ after being booed by own fans as pressure heaps on Xabi Alonso",
-     "url": "https://talksport.com/football/4735945/chelsea-fans-boo-wesley-fofana-nottingham-forest/",
-     "pub": "2026-11-27T22:26+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Cruel Xabi Alonso threw poor Wesley Fofana to the lions by starting him: Chelsea boss was as much at fault as his liability of a defender - and he is risking losing the fans with his baffling decisions, writes KIERAN GILL",
-     "url": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T11:21+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso is CONFUSING his Chelsea stars: Blues boss must take his share of the blame as chaos threatens to engulf the club again after deserved defeat by Nottingham Forest, writes IAN LADYMAN",
-     "url": "https://www.dailymail.com/sport/football/article-16324531/nottingham-forest-chelsea-premier-league-morgan-gibbs-white-brace.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T23:17+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso tells angry Chelsea fans to back Wesley Fofana after they told him to 'f*** off' during desperate defeat by Nottingham Forest",
-     "url": "https://www.dailymail.com/sport/football/article-16327997/chelsea-xabi-alonso-wesley-fofana-chants.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T23:33+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Nottingham Forest vs Chelsea - Premier League: RECAP as Blues are beaten AGAIN to heap misery on Alonso",
-     "url": "https://www.dailymail.com/sport/football/article-16324527/Nottingham-Forest-vs-Chelsea-Premier-League-Live-scores-team-news-updates-Blues-look-return-winning-ways-ease-pressure-fire-Xabi-Alonso.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T23:24+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Xabi Alonso sends clear message to Chelsea fans after Wesley Fofana boos",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-xabi-alonso-wesley-fofana-37924619",
-     "pub": "2026-11-28T09:00+00:00"
-    },
-    {
-     "medio": "Telegraph",
-     "titulo": "Alonso crisis deepens as chaotic Chelsea lose and fans taunt own player",
-     "url": "https://www.telegraph.co.uk/football/2026/11/27/nottingham-forest-chelsea-team-news-build-up-premier-league/",
-     "pub": "2026-11-27T23:13+00:00"
+     "titulo": "Steven Gerrard credits two people with Florian Wirtz's Liverpool turnaround - 'No doubt about it'",
+     "url": "https://www.mirror.co.uk/sport/football/news/florian-wirtz-steven-gerrard-liverpool-37925263",
+     "pub": "2026-11-28T14:31+00:00"
     },
     {
      "medio": "Planet Football",
-     "titulo": "Does Xabi Alonso have a worse Chelsea record than Liam Rosenior?",
-     "url": "https://www.planetfootball.com/chelsea/xabi-alonso-chelsea-record-compared-liam-rosenior",
-     "pub": "2026-11-28T13:56+00:00"
+     "titulo": "The 9 Liverpool players out on loan in 2026-27 & how they’ve been faring",
+     "url": "https://www.planetfootball.com/liverpool/liverpool-players-loan-2026-27-progress-update",
+     "pub": "2026-11-28T11:07+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "'Stick together' - Alonso backs Fofana after hostile Chelsea reception",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTFVhRGtxeW1QNTlQOUZ5LUNlazlFenhaTHZhaUNYT2h3LWVHWTI0dmxsV185ZW4ybUwyQVlveERqQ0tmaXRCbW9xcVJJOGhnTVRSMlJpWlg1M2FjVHJ1MFNIdDg2RGlYTXZpTkZDR1hTSUIyWUpBN3N1MlZPZnlzQlV2UWdNd2MyeUhBVjBWMFBXUEo1ckMwbzk4TEtyei15YUxSMFZmbzBybGprWU53RzR4cG4tUzEtV3JVRHJ5T1htSmVzbk10SU1NWjdrZF82YzFNU3dsMGRQeGx2ZktybVdFbzFxY3puRWhaVS1CbWhkUQ?oc=5",
-     "pub": "2026-11-28T14:33+00:00"
+     "medio": "Yahoo",
+     "titulo": "Liverpool in contract talks with world-class star",
+     "url": "https://sports.yahoo.com/sports-business/articles/liverpool-contract-talks-world-class-145000186.html",
+     "pub": "2026-11-28T14:50+00:00"
     }
    ]
   },
@@ -1380,37 +1672,437 @@
    ]
   },
   {
-   "tema": "Villa",
-   "medios": 8,
+   "tema": "Palmeiras",
+   "medios": 9,
    "lista_medios": [
-    "BBC",
-    "FourFourTwo",
-    "Google News EN",
+    "AS",
+    "Foot Mercato",
+    "Google News AR",
     "Google News ES",
     "Infobae",
-    "Mirror",
-    "Planet Football",
-    "Yahoo"
+    "Ole",
+    "Record",
+    "Yahoo",
+    "ge.globo"
    ],
    "primera_vez": "2026-11-27T16:55+00:00",
    "titulares": [
     {
-     "medio": "Mirror",
-     "titulo": "Aston Villa make decision on Alejandro Garnacho as Unai Emery completes huge U-turn",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/alejandro-garnacho-villa-transfer-january-37921102",
-     "pub": "2026-11-27T09:33+00:00"
+     "medio": "Ole",
+     "titulo": "Las virtudes de Estudiantes y el aviso de Palmeiras antes de la final: \"Sabe jugar bajo presión\"",
+     "url": "https://www.ole.com.ar/futbol-internacional/libertadores/virtudes-estudiantes-aviso-palmeiras-final_0_KvMDxrrxe5.html",
+     "pub": "2026-11-27T15:45+00:00"
     },
     {
-     "medio": "BBC",
-     "titulo": "Emery praises Garnacho attitude after Villa selection snub",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwp9d4eg4n2xo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T17:42+00:00"
+     "medio": "ge.globo",
+     "titulo": "Abel tenta blindar Palmeiras de pressão antes de final: \"Pelo propósito traçado em janeiro\"",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/27/abel-tenta-blindar-palmeiras-de-pressao-antes-de-final-pelo-proposito-tracado-em-janeiro.ghtml",
+     "pub": "2026-11-27T15:53+00:00"
     },
+    {
+     "medio": "ge.globo",
+     "titulo": "Sensação no sub-13 tira São Paulo e Palmeiras e faz final do Paulista contra o Corinthians",
+     "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/11/27/time-sub-13-do-interior-tira-sao-paulo-e-palmeiras-e-vai-a-final-do-paulista-contra-o-corinthians.ghtml",
+     "pub": "2026-11-27T15:30+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Abel Ferreira diz que não treinará outra equipe da América do Sul depois do Palmeiras: \"Já chega\"",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/27/abel-ferreira-diz-que-nao-treinara-outra-equipe-da-america-do-sul-depois-do-palmeiras-ja-chega.ghtml",
+     "pub": "2026-11-27T15:27+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Kiricocho! Entenda superstição criada no Estudiantes e usada até pelo Palmeiras na Libertadores",
+     "url": "https://ge.globo.com/rs/futebol/libertadores/noticia/2026/11/27/kiricocho-entenda-supersticao-criada-no-estudiantes-e-usada-ate-pelo-palmeiras-na-libertadores.ghtml",
+     "pub": "2026-11-27T14:03+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "João Paulo Sampaio detalha revolução no Palmeiras e critica a base no Brasil: \"Perdemos a rua\"",
+     "url": "https://ge.globo.com/abre-aspas/noticia/2026/11/27/joao-paulo-sampaio-detalha-revolucao-no-palmeiras-e-critica-a-base-no-brasil-perdemos-a-rua.ghtml",
+     "pub": "2026-11-27T13:55+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Fluminense e Cruzeiro travam duelo de aspirantes a desafiar domínio de Flamengo e Palmeiras",
+     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/11/27/fluminense-e-cruzeiro-travam-duelo-de-aspirantes-a-desafiar-dominio-de-flamengo-e-palmeiras.ghtml",
+     "pub": "2026-11-27T11:00+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Palmeiras troca domínio com Abel por sufoco inédito e tira lições para a final da Libertadores",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/27/palmeiras-troca-dominio-com-abel-por-sufoco-inedito-e-tira-licoes-para-a-final-da-libertadores.ghtml",
+     "pub": "2026-11-27T11:00+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y posibles formaciones",
+     "url": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
+     "pub": "2026-11-28T15:30+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La increíble historia de los jugadores de Estudiantes que terminaron presos y después fueron campeones de la Libertadores frente a Palmeiras",
+     "url": "https://www.infobae.com/deportes/2026/11/28/la-increible-historia-de-los-jugadores-de-estudiantes-que-terminaron-presos-y-despues-fueron-campeones-de-la-libertadores-frente-a-palmeiras/",
+     "pub": "2026-11-28T06:34+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La respuesta de Carrillo a una ex figura de River que aseguró que Palmeiras le va a ganar la Copa Libertadores a Estudiantes",
+     "url": "https://www.infobae.com/deportes/2026/11/28/la-respuesta-de-carrillo-a-una-ex-figura-de-river-que-aseguro-que-palmeiras-le-va-a-ganar-la-copa-libertadores-a-estudiantes/",
+     "pub": "2026-11-28T00:52+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "Quién es la tía Leila, la polémica presidenta del Palmeiras y más poderosa del fútbol sudamericano",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY09Ib3Z1SXBXVW9PQ0tEVndvcnhwMzQwNUtPMDVmNVdtbDJrek9CbHRBT0didW5wc0lSLUdjUmV4TFBtaEF2TEhFckxpR2JpY3ZDLVZzd0p4SmZrdjhlNWljbDRKcURPRU1pWmxwdWgyNE9YZk14SVJZYkxRSTdqbWlQWEo2RC1VeWRBRE1VLW5RZ1BadEFQYU51MzgzdnM2UXQxZFdhejlHZGFjakNuSVBTRVBnUzVIMDRYdGVCZHFuYk5hR3hObnJ4ZXRJa2VfYVBWTl9fVmpzbVMzcF9sWFA2bDNpNmszTzVFalNvbHJSWUZKekUtTWExdE0wUS1EZHJEcw?oc=5",
+     "pub": "2026-11-28T11:16+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Alonso",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Google News EN",
+    "L'Equipe",
+    "Mirror",
+    "Planet Football",
+    "Telegraph",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-11-28T15:46+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Chelsea must stick together in 'difficult moment' - Alonso",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T22:45+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Wesley Fofana ‘lost his head’ after being booed by own fans as pressure heaps on Xabi Alonso",
+     "url": "https://talksport.com/football/4735945/chelsea-fans-boo-wesley-fofana-nottingham-forest/",
+     "pub": "2026-11-27T22:26+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Cruel Xabi Alonso threw poor Wesley Fofana to the lions by starting him: Chelsea boss was as much at fault as his liability of a defender - and he is risking losing the fans with his baffling decisions, writes KIERAN GILL",
+     "url": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T11:21+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Xabi Alonso is CONFUSING his Chelsea stars: Blues boss must take his share of the blame as chaos threatens to engulf the club again after deserved defeat by Nottingham Forest, writes IAN LADYMAN",
+     "url": "https://www.dailymail.com/sport/football/article-16324531/nottingham-forest-chelsea-premier-league-morgan-gibbs-white-brace.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T23:17+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Xabi Alonso tells angry Chelsea fans to back Wesley Fofana after they told him to 'f*** off' during desperate defeat by Nottingham Forest",
+     "url": "https://www.dailymail.com/sport/football/article-16327997/chelsea-xabi-alonso-wesley-fofana-chants.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T23:33+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Nottingham Forest vs Chelsea - Premier League: RECAP as Blues are beaten AGAIN to heap misery on Alonso",
+     "url": "https://www.dailymail.com/sport/football/article-16324527/Nottingham-Forest-vs-Chelsea-Premier-League-Live-scores-team-news-updates-Blues-look-return-winning-ways-ease-pressure-fire-Xabi-Alonso.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T23:24+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Xabi Alonso sends clear message to Chelsea fans after Wesley Fofana boos",
+     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-xabi-alonso-wesley-fofana-37924619",
+     "pub": "2026-11-28T09:00+00:00"
+    },
+    {
+     "medio": "Telegraph",
+     "titulo": "Alonso crisis deepens as chaotic Chelsea lose and fans taunt own player",
+     "url": "https://www.telegraph.co.uk/football/2026/11/27/nottingham-forest-chelsea-team-news-build-up-premier-league/",
+     "pub": "2026-11-27T23:13+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Does Xabi Alonso have a worse Chelsea record than Liam Rosenior?",
+     "url": "https://www.planetfootball.com/chelsea/xabi-alonso-chelsea-record-compared-liam-rosenior",
+     "pub": "2026-11-28T13:56+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "'Stick together' - Alonso backs Fofana after hostile Chelsea reception",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTFVhRGtxeW1QNTlQOUZ5LUNlazlFenhaTHZhaUNYT2h3LWVHWTI0dmxsV185ZW4ybUwyQVlveERqQ0tmaXRCbW9xcVJJOGhnTVRSMlJpWlg1M2FjVHJ1MFNIdDg2RGlYTXZpTkZDR1hTSUIyWUpBN3N1MlZPZnlzQlV2UWdNd2MyeUhBVjBWMFBXUEo1ckMwbzk4TEtyei15YUxSMFZmbzBybGprWU53RzR4cG4tUzEtV3JVRHJ5T1htSmVzbk10SU1NWjdrZF82YzFNU3dsMGRQeGx2ZktybVdFbzFxY3puRWhaVS1CbWhkUQ?oc=5",
+     "pub": "2026-11-28T14:33+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Chelsea must beat Crystal Palace, but are the players behind under-fire boss Xabi Alonso, asks Paul Merson",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbHlvWnA3WXIzcUV0dWJOZXVWVG9HVUx1WHFMd1VuUlFoUkVzclhucmwyUW1oU2V1T19YUlFKaVBEa2FXZkh5NlN6V3BwM1c5eklfLVpyWXJ3UzRNMjFTY2hBcTBVSUx5QTB6UGtoUlpBQWIwRkpjTjF0bHRyeDl2V3dRUDZwaWhLUlBlUFhzVThqa1F4dFhBX2VzMnhRSDNEMWFfX25qN0FBcTd1enp1OGxFWFFadFFsZ1VBR2dhbTVXa0hCekZ2RG5OS1lHalVwWENNWDNGU3VQQjVERWJpVkJjSlVGOUJi?oc=5",
+     "pub": "2026-11-28T14:23+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Alonso prend la défense de Fofana",
+     "url": "https://www.lequipe.fr/Football/Video/Premier-league-chelsea-xabi-alonso-prend-la-defense-de-wesley-fofana-hue-par-les-supporters-de-chelsea/20246504#at_medium=RSS_feeds",
+     "pub": "2026-11-28T08:47+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Aston",
+   "medios": 9,
+   "lista_medios": [
+    "Daily Mail",
+    "FourFourTwo",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Infobae",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-28T15:46+00:00",
+   "titulares": [
     {
      "medio": "Planet Football",
      "titulo": "Aston Villa quiz: Name every player to score 10+ Premier League goals",
      "url": "https://www.planetfootball.com/quizzes/aston-villa-every-player-score-10-premier-league-goals",
      "pub": "2026-11-28T15:39+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Ipswich Town vs Aston Villa: Live streams and TV info",
+     "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-aston-villa-premier-league-2026-27",
+     "pub": "2026-11-28T14:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Aston Villa Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-starting-xi-vs-125000418.html",
+     "pub": "2026-11-28T12:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "STAR FOOTBALL PREVIEW Sat: Ipswich v Aston Villa",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDU3ZnJ2bk53YTRhQjlFSjFfRnp5eldvNEVkTENaWmJPZ2JxdmZGSUxRU0JHRFdLVDJ5R2dJelZYNFowVTFMMS16RkxFWWVZR08zRFZtQzN0OFdFNkdRdnlkS2tFWURJZzRqZURhOFVqZDFRSTlEZ1ducGZHSWxOWXJ2dmtEOVU?oc=5",
+     "pub": "2026-11-28T10:29+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Ipswich Town – Aston Villa el partido de fútbol de Jornada 12 de la Premier League, en directo",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXYxVVNQZFQ2RndlcXZnazZ0NTRBNUUxWGhrM2VubXQweGgzOWQ0VzFBc01ERU1TRmh3Z2lhZDhwQXdkdGRoRWo2bGtSdDdRMjJ4c2dQak94SVRtUy1KMHFVNHhDa0pHMm9wbE4xQXk2R2d5UzR5aExZV1ZXUTBrLUkxdDBvbG4xMFdiUEswc2NfSjNIRC1xbExDZ28xQU1tbVhaSTlGQ0x4YjFLX2U4b3RMQnlRSkVaWGFGOUlJSdIBxAFBVV95cUxNRUl4Skw0a0x3bUUxaUJpRHM2UVh6RVNUQTFKOGtWRkNqUU1KZGFzZUFTRWVUelNkMDVXOFBIZ2twN0pMSFFqOTFpa082bHBVUGVaZUtNTWUxc0JuWXlkdzVjVzU3N3ZtTHJyMVJ2LXlJOG9xWWZXRVhaaHlfM1QtQjF4VC1JbHlvTWdYSHR3SU1CWUQxVmdvSno0Sk5xYmRaNzl4REdEY2gwWDlvSnItS05VZEw1TUdpbmNTZElIcXczbWRu?oc=5",
+     "pub": "2026-11-28T14:30+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La frase del DT de Aston Villa que aumentó los rumores sobre una posible salida de Alejandro Garnacho",
+     "url": "https://www.infobae.com/deportes/2026/11/28/la-frase-del-dt-de-aston-villa-que-aumento-los-rumores-sobre-una-posible-salida-de-alejandro-garnacho/",
+     "pub": "2026-11-28T00:30+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
+     "pub": "2026-11-28T19:37+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Johan Manzambi is Aston Villa's bright spark but they need to find their ruthless streak after letting Ipswich off the hook in 2-2 draw, writes James Sharpe",
+     "url": "https://www.dailymail.com/sport/football/article-16324553/aston-villa-ipswich-johan-manzambi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T20:34+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Aston Villa Want To Terminate Loan For Chelsea Winger",
+     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-want-terminate-loan-205000340.html",
+     "pub": "2026-11-28T20:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League highlights: Ipswich Town 2-2 Aston Villa",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55TUdMN053dGt1UjNrZVlvUVo1MXRkSHVoOU4xYTh3Sjk0blBIRm5NMjAzcUhsdm5ZZjRPMWd1MEwyb3FTSkFqeXV6Ri1QY0xibC1BUHUxTGhuS3kyYXg1eWQ3TzJ4Nkl4?oc=5",
+     "pub": "2026-11-28T20:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League: Ipswich Town 2-2 Aston Villa - Gary O'Neil post match interview",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96VXNwbTlEekhvNXczajZHV29Hc1dBbWlxamZ4T01sWDFMSWxib1J1eC1nbERiVEpDTlpnVjZjaDRRNjZSLUtFcXpNbUEtMkxBZjRoMkc4SkQzcmJrU3V5STZ3UTQySks3?oc=5",
+     "pub": "2026-11-28T20:29+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Ipswich 2-2 Aston Villa highlights & rate the players",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSC1KMktKYUJ5T0NvMU5od01Vc011UjBOWGQ3MVJOXzlyZWdOcjRUXzdEdW1EeDZVR1FVdEZfWXNmWWQ2WVI5R2VaSXJlZDdyclhQeU5DVThKSGlkS3N6aVFKeThFNjJzbUNtWW9NMFJqM2s3NThTTWljZXZXODA4WkZkbUVkWk8xdEFUYzN6QTNacVhha2xWQ0ZlNjNaQXRJQW0tVVBTZEQxMlB3cnloMDFpTE1pcHlvT0FvZGw4OXdHSDJMbkE3MlM4RmhUZzRhMmdoSTlTd1M?oc=5",
+     "pub": "2026-11-28T18:32+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Trafford",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "FourFourTwo",
+    "Google News EN",
+    "Infobae",
+    "Ole",
+    "Sky Sports"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "Man United launch new matchday mental health and suicide prevention hub at OId Trafford for Brentford clash",
+     "url": "https://www.dailymail.com/sport/football/article-16326385/Man-United-launch-new-matchday-mental-health-suicide-prevention-hub-OId-Trafford.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-27T13:02+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "'Nothing will change at Manchester United until owners leave' Lianne Sanderson on the Glazers at Old Trafford",
+     "url": "https://www.fourfourtwo.com/team/nothing-will-change-at-manchester-united-until-owners-leave-lianne-sanderson-on-the-glazers-at-old-trafford",
+     "pub": "2026-11-27T16:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Manchester Utd vs Brentford: Team news from Old Trafford",
+     "url": "https://www.skysports.com/watch/video/13617506/manchester-utd-vs-brentford-team-news-from-old-trafford",
+     "pub": "2026-11-28T14:12+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Manchester United vs, Brentford, por la Premier League, hoy EN VIVO: Pochettino cae 1-0 en su debut en Old Trafford",
+     "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/manchester-united-vs-brentford-fecha-12-premier-league-hoy-vivo-ver-tv-formaciones-resultado-video-goles-mauricio-pochettino-lisando-martinez_0_ZzexoOoiSS.html",
+     "pub": "2026-11-28T14:04+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T19:39+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Desperate Man United are thumped 4-0 by Brentford at Old Trafford: Mauricio Pochettino's welcome party ends in disaster and it's delusional to think they can't go down, writes CHRIS WHEELER",
+     "url": "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T20:28+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League: Manchester United 0-4 Brentford - Keith Andrews calls win at Old Trafford 'surreal'",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMXh2QVRsaG13VmNzWmJ6VFR1M0lxMDVrRkNERDFJSkpZODVfc0R1U3Ztc2VQb2pSVTNZdGZJVkxGcmxGSDhKZ29RU2c2TlFCa3dENnpfN0VWOWhIaGFNc1J6MmlzVnhl?oc=5",
+     "pub": "2026-11-28T17:49+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Old Trafford estalla contra el United",
+     "url": "https://as.com/futbol/internacional/old-trafford-estalla-contra-el-united-f202611-n/",
+     "pub": "2026-11-28T17:17+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Otro cachetazo para el Manchester United de Pochettino: fue goleado 4-0 en Old Trafford y sigue en zona de descenso de la Premier League",
+     "url": "https://www.infobae.com/deportes/2026/11/28/otro-cachetazo-para-el-manchester-united-de-pochettino-fue-goleado-4-0-en-old-trafford-y-sigue-en-zona-de-descenso-de-la-premier-league/",
+     "pub": "2026-11-28T17:39+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Old",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "FourFourTwo",
+    "Google News EN",
+    "Infobae",
+    "Ole",
+    "Sky Sports"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "FourFourTwo",
+     "titulo": "'Nothing will change at Manchester United until owners leave' Lianne Sanderson on the Glazers at Old Trafford",
+     "url": "https://www.fourfourtwo.com/team/nothing-will-change-at-manchester-united-until-owners-leave-lianne-sanderson-on-the-glazers-at-old-trafford",
+     "pub": "2026-11-27T16:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Manchester Utd vs Brentford: Team news from Old Trafford",
+     "url": "https://www.skysports.com/watch/video/13617506/manchester-utd-vs-brentford-team-news-from-old-trafford",
+     "pub": "2026-11-28T14:12+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Manchester United vs, Brentford, por la Premier League, hoy EN VIVO: Pochettino cae 1-0 en su debut en Old Trafford",
+     "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/manchester-united-vs-brentford-fecha-12-premier-league-hoy-vivo-ver-tv-formaciones-resultado-video-goles-mauricio-pochettino-lisando-martinez_0_ZzexoOoiSS.html",
+     "pub": "2026-11-28T14:04+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T19:39+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Desperate Man United are thumped 4-0 by Brentford at Old Trafford: Mauricio Pochettino's welcome party ends in disaster and it's delusional to think they can't go down, writes CHRIS WHEELER",
+     "url": "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T20:28+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League: Manchester United 0-4 Brentford - Keith Andrews calls win at Old Trafford 'surreal'",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMXh2QVRsaG13VmNzWmJ6VFR1M0lxMDVrRkNERDFJSkpZODVfc0R1U3Ztc2VQb2pSVTNZdGZJVkxGcmxGSDhKZ29RU2c2TlFCa3dENnpfN0VWOWhIaGFNc1J6MmlzVnhl?oc=5",
+     "pub": "2026-11-28T17:49+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Old Trafford estalla contra el United",
+     "url": "https://as.com/futbol/internacional/old-trafford-estalla-contra-el-united-f202611-n/",
+     "pub": "2026-11-28T17:17+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Otro cachetazo para el Manchester United de Pochettino: fue goleado 4-0 en Old Trafford y sigue en zona de descenso de la Premier League",
+     "url": "https://www.infobae.com/deportes/2026/11/28/otro-cachetazo-para-el-manchester-united-de-pochettino-fue-goleado-4-0-en-old-trafford-y-sigue-en-zona-de-descenso-de-la-premier-league/",
+     "pub": "2026-11-28T17:39+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Ipswich",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "FourFourTwo",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Yahoo",
+     "titulo": "Ipswich Town smash club transfer record to sign forward Ademiluyi",
+     "url": "https://sports.yahoo.com/womens-college-basketball/articles/ipswich-town-smash-club-transfer-164200041.html",
+     "pub": "2026-11-27T16:42+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Ipswich Women sign Ademiluyi for record fee",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IdkE4R3B5TzlOdHR2czU5d1FCdm1qLVRKdTMzUnZzcklROFE2Y0M3dHQ1dWM0OWFQOG1CcGV1R2NONmpjVEg5YWZGTHF6QnU0c1NDS1JfR050OVk5TVUwODFxdEd2MFVQa3lZ?oc=5",
+     "pub": "2026-11-27T12:02+00:00"
     },
     {
      "medio": "FourFourTwo",
@@ -1443,10 +2135,271 @@
      "pub": "2026-11-28T14:30+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "La frase del DT de Aston Villa que aumentó los rumores sobre una posible salida de Alejandro Garnacho",
-     "url": "https://www.infobae.com/deportes/2026/11/28/la-frase-del-dt-de-aston-villa-que-aumento-los-rumores-sobre-una-posible-salida-de-alejandro-garnacho/",
-     "pub": "2026-11-28T00:30+00:00"
+     "medio": "BBC",
+     "titulo": "Ipswich and Villa extend winless runs with draw",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-28T20:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
+     "pub": "2026-11-28T19:37+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Ipswich twice fight back in exciting draw with Villa",
+     "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+     "pub": "2026-11-28T19:30+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Johan Manzambi is Aston Villa's bright spark but they need to find their ruthless streak after letting Ipswich off the hook in 2-2 draw, writes James Sharpe",
+     "url": "https://www.dailymail.com/sport/football/article-16324553/aston-villa-ipswich-johan-manzambi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-11-28T20:34+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League highlights: Ipswich Town 2-2 Aston Villa",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55TUdMN053dGt1UjNrZVlvUVo1MXRkSHVoOU4xYTh3Sjk0blBIRm5NMjAzcUhsdm5ZZjRPMWd1MEwyb3FTSkFqeXV6Ri1QY0xibC1BUHUxTGhuS3kyYXg1eWQ3TzJ4Nkl4?oc=5",
+     "pub": "2026-11-28T20:00+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Alavés",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "Foot Mercato",
+    "Google News ES",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Ole",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Ya se conoce el árbitro del Real Madrid - Alavés",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261127/1004256274/conoce-arbitro-real-madrid-alaves.html",
+     "pub": ""
+    },
+    {
+     "medio": "AS",
+     "titulo": "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
+     "url": "https://as.com/futbol/primera/real-madrid-alaves-hoy-en-directo-laliga-ea-sports-en-vivo-ultima-hora-en-el-bernabeu-f202611-d/",
+     "pub": "2026-11-28T15:30+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Real Madrid vs Alavés: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY29oZk1hM0NHTk9GRHByLWNfd0lTMWFaaHN2SG9MUFdvVnBjSm1vbTdfZXQ2TlZBQW9vZEw0ekRPd09ISVBQNVQyNE5XQnZLdHhTMDFVVVJFQjVQYU13LWxpT2RWOXVfWmZrMGdEX25QajlkaUdvUjVQVGVjajhlTjljdHQxNmhpOG1BWXZkS3V2aXNqcERRa29DT1VBMUpHbEVORXBOck4zTXppc2VaQmwxWXUxOUlXcHZBbGtvQmhnUlZLMVU3QjFqUE1LanQ3VlBjbnlIazFiQ0ZH?oc=5",
+     "pub": "2026-11-28T13:47+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "¿Quién es César Soto Grado? Árbitro del Real Madrid vs Alavés de la jornada 14 de LALIGA",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0R4QmItN2V6NEEzZE9OMFEwWHZVZ0Q0Y3ByMExxTFpabU9uUkd3N25INUI1VXZoMnlMVm9FV3ptUWdoSlhqNkMyaTBOcUJJOUlMdzItYnN6WGpSR2RMSEZZdEZueUlzLTVhdlBOMzNrWlhLekhRUkpVMXZWcU1JLWNxRFJjM0pST2dNSm5RR3ExYlBTNnFNcjRhZlg3aDRPTnFGQVpQY3ZDbDc4NTlYZmhqVzhCaVN4VnhrWGZlX1BpNUt1clJxMF9JNDQ5RU40c3c?oc=5",
+     "pub": "2026-11-28T13:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "😱 Real Madrid fall at the Bernabéu: Alavés win 2-1! Bellingham, dive and 🟥",
+     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-fall-bernab-u-221900109.html",
+     "pub": "2026-11-28T22:19+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Resumen y goles del Real Madrid vs. Alavés, jornada 14 de LaLiga EA Sports",
+     "url": "https://as.com/futbol/videos/resumen-y-goles-del-real-madrid-vs-alaves-jornada-14-de-laliga-ea-sports-f202611-v/",
+     "pub": "2026-11-28T22:22+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Polémica, análisis y reacciones del Real Madrid 1 - 2 Alavés de LaLiga EA Sports",
+     "url": "https://as.com/futbol/polemica-analisis-y-reacciones-del-real-madrid-alaves-de-laliga-ea-sports-f202611-d/",
+     "pub": "2026-11-28T22:13+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El 1x1 del Real Madrid ante el Alavés",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256796/1x1-real-madrid-alaves.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Madrid se la pega contra el muro del Alavés",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256810/madrid-pega-muro-alaves-pone-racha.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Este es el once del Madrid ante el Alavés",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256741/once-madrid-alaves.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Ibrahima Konaté, Aurélien Tchouaméni, Brahim Diaz et Kylian Mbappé titulaires avec le Real pour la réception d'Alavés",
+     "url": "https://www.lequipe.fr/Football/Actualites/Ibrahima-konate-aurelien-tchouameni-brahim-diaz-et-kylian-mbappe-titulaires-avec-le-real-pour-la-reception-d-alaves/1747016#at_medium=RSS_feeds",
+     "pub": "2026-11-28T19:13+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Liga : le Real Madrid chute contre Alavés et laisse sa place de dauphin à l’Atlético",
+     "url": "https://www.footmercato.net/a691577400840626463-liga-le-real-madrid-chute-contre-alaves-et-laisse-sa-place-de-dauphin-a-latletico",
+     "pub": "2026-11-28T21:59+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Nico",
+   "medios": 8,
+   "lista_medios": [
+    "Foot Mercato",
+    "Football Italia",
+    "Google News ES",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Ole",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Football Italia",
+     "titulo": "Nico Paz’s stance on potential Man Utd move and Real Madrid return revealed",
+     "url": "https://football-italia.net/nico-paz-stance-real-madrid-return-man-utd/",
+     "pub": "2026-11-27T12:12+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Côme : Nico Paz a posé ses conditions pour revenir au Real Madrid !",
+     "url": "https://www.footmercato.net/a762644023338464960-come-nico-paz-a-pose-ses-conditions-pour-revenir-au-real-madrid",
+     "pub": "2026-11-27T16:03+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Posible problema para Argentinos Juniors: ¿Nico Diez puede dejar de ser el entrenador?",
+     "url": "https://www.ole.com.ar/argentinos/posible-problema-nico-dejar-entrenador-argentinos-juniors_0_T8Hj5UuOVH.html",
+     "pub": "2026-11-27T16:12+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Fabregas: ‘Nico Paz a wonderful cocktail, Como players want Man City and Juventus’",
+     "url": "https://sports.yahoo.com/soccer/articles/fabregas-nico-paz-wonderful-cocktail-145100015.html",
+     "pub": "2026-11-28T14:51+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Report: Arsenal in contact with Nico Paz sparking transfer battle with Man United",
+     "url": "https://football-italia.net/arsenal-contact-nico-paz-battle-man-united/",
+     "pub": "2026-11-28T10:37+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Le Real Madrid se retrouve dans l’impasse pour Nico Paz",
+     "url": "https://www.footmercato.net/a995740618117878540-le-real-madrid-se-retrouve-dans-limpasse-pour-nico-paz",
+     "pub": "2026-11-28T09:04+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Cesc, rendido a Nico Paz: \"No es mérito mío\"",
+     "url": "https://www.mundodeportivo.com/futbol/serie-a/20261128/1004256730/cesc.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Nico Williams brilla ante el Málaga y responde al interés del PSG y Arsenal: \"Estoy centrado en hacer partidos como el de hoy\"",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTklJN0VfeENIYURFbHMwQzhqeV95eVFyV0hGMURaeHFmWVFMWkZ6MWk0WDJnbWFwMXZKVXBSZ2NQQnlHbHBmLVdhN2RZMk4teXBGZndKTmhSS1NwQWpETGhVMDlDMTdMQV9vNUFBdk5pZzVVVWZCLXlFOVN2X251SnM4VlBjRVZJMEd6V0VvVlFTTHQzN3dwSlM0eXg1TnJwWlNTZUdhcnpSMklzel9ramg1bw?oc=5",
+     "pub": "2026-11-28T17:53+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Fabregas : «Nico Paz est un mélange de physique et de talent»",
+     "url": "https://www.lequipe.fr/Football/Video/Serie-a-come-cesc-fabregas-sous-le-charme-de-nico-paz-c-est-un-melange-de-physique-et-de-talent/20246551#at_medium=RSS_feeds",
+     "pub": "2026-11-28T18:17+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Arsenal junta-se à luta por Nico Paz e pode estragar planos de Manchester United... e Real Madrid ]]>",
+     "url": "https://www.record.pt/internacional/paises/inglaterra/arsenal/detalhe/arsenal-junta-se-a-luta-por-nico-paz-e-pode-estragar-planos-de-manchester-united-e-real-madrid",
+     "pub": "2026-11-28T21:19+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Paz",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "Football Italia",
+    "Google News EN",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-11-27T16:55+00:00",
+   "titulares": [
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Côme : Nico Paz a posé ses conditions pour revenir au Real Madrid !",
+     "url": "https://www.footmercato.net/a762644023338464960-come-nico-paz-a-pose-ses-conditions-pour-revenir-au-real-madrid",
+     "pub": "2026-11-27T16:03+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Champions League to be a factor in Paz move - Saturday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-11-27T21:19+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Fabregas: ‘Nico Paz a wonderful cocktail, Como players want Man City and Juventus’",
+     "url": "https://sports.yahoo.com/soccer/articles/fabregas-nico-paz-wonderful-cocktail-145100015.html",
+     "pub": "2026-11-28T14:51+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Report: Arsenal in contact with Nico Paz sparking transfer battle with Man United",
+     "url": "https://football-italia.net/arsenal-contact-nico-paz-battle-man-united/",
+     "pub": "2026-11-28T10:37+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Le Real Madrid se retrouve dans l’impasse pour Nico Paz",
+     "url": "https://www.footmercato.net/a995740618117878540-le-real-madrid-se-retrouve-dans-limpasse-pour-nico-paz",
+     "pub": "2026-11-28T09:04+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Football gossip: Estevao, Bassey, Garnacho, Hutchinson, Fermin, Paz, Herrera, Endrick",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VNk5TbUhOeDQ5dTJBR1V5UzE0S2hlUy1ZR0ZOTXVqRE92WHVwaGR6aldfUUZRY1RNLUs0WFd1QXMyQUI3cHVvSTdTandwRkpRQVZTdHlGUFBucjBobVlmZkRIM2t0V0FE?oc=5",
+     "pub": "2026-11-28T21:26+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Cesc, rendido a Nico Paz: \"No es mérito mío\"",
+     "url": "https://www.mundodeportivo.com/futbol/serie-a/20261128/1004256730/cesc.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Fabregas : «Nico Paz est un mélange de physique et de talent»",
+     "url": "https://www.lequipe.fr/Football/Video/Serie-a-come-cesc-fabregas-sous-le-charme-de-nico-paz-c-est-un-melange-de-physique-et-de-talent/20246551#at_medium=RSS_feeds",
+     "pub": "2026-11-28T18:17+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Arsenal junta-se à luta por Nico Paz e pode estragar planos de Manchester United... e Real Madrid ]]>",
+     "url": "https://www.record.pt/internacional/paises/inglaterra/arsenal/detalhe/arsenal-junta-se-a-luta-por-nico-paz-e-pode-estragar-planos-de-manchester-united-e-real-madrid",
+     "pub": "2026-11-28T21:19+00:00"
     }
    ]
   },
@@ -1495,24 +2448,6 @@
      "pub": "2026-11-27T11:49+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Man Utd identify Bruno Fernandes replacement after captain makes contract stance clear",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-fernandes-replacement-37921330",
-     "pub": "2026-11-27T10:28+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Paul Pogba urges Man Utd to copy Arsenal as he gives Mauricio Pochettino verdict",
-     "url": "https://www.mirror.co.uk/sport/football/news/paul-pogba-man-utd-pochettino-37920840",
-     "pub": "2026-11-27T07:33+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino suffers fresh Man Utd transfer blow after outlining January priority",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/pochettino-manchester-united-calvert-lewin-37920551",
-     "pub": "2026-11-27T06:00+00:00"
-    },
-    {
      "medio": "Google News EN",
      "titulo": "Bruno Fernandes: Man Utd activate captain's 12-month option to extend contract which now ends in 2028",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZERGcTN6YXZzRFR2dUFZQU04Z0VHY3g0Q3FGcHdCdXhBdTlKNGxZcjdmMGxDdmsxVlZaN0xXc3Ntcy1JMmNmdDRHcmlTenZHMFVXR2hvdUZQYUdqRkJoU3Y4eGtSOXhQVnpZMTRONXNFT3RhMVJxeFZ2S28zUUZzMlFjWk9oTlA5d1ZNMlZyM3FaeHNDSUtPX1hyQ1I1V1RDOUExenlSMHZyWnMxNi1NeW43eGdGWGQtbFg3SjNDakxVekdlYnIzMFdNNnVON3FvWFVaTVdJR2VWaTdaSDE5ekZR?oc=5",
@@ -1535,164 +2470,24 @@
      "titulo": "Manchester Utd vs Brentford: Team news from Old Trafford",
      "url": "https://www.skysports.com/watch/video/13617506/manchester-utd-vs-brentford-team-news-from-old-trafford",
      "pub": "2026-11-28T14:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Munich",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "FourFourTwo",
-    "L'Equipe",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "What happens now for Bayern Munich and Musiala?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T15:03+00:00"
     },
     {
-     "medio": "talkSPORT",
-     "titulo": "Liverpool could enter bidding war with Bayern Munich for 17-year-old German playmaker",
-     "url": "https://talksport.com/football/4733809/wael-mohya-liverpool-bayern-munich-transfer/",
-     "pub": "2026-11-27T08:58+00:00"
+     "medio": "Mirror",
+     "titulo": "'Jason Wilcox phoned me to initiate Man Utd transfer talks - I couldn't believe his demands'",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-wilcox-37924751",
+     "pub": "2026-11-28T10:44+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Bayern Munich take the lead in the race to sign Barcelona attacking target",
-     "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-lead-race-sign-163500291.html",
-     "pub": "2026-11-27T16:35+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Jamal Musiala suffers hamstring injury amid difficult spell for Bayern Munich star",
-     "url": "https://sports.yahoo.com/soccer/articles/jamal-musiala-suffers-hamstring-injury-153908486.html",
-     "pub": "2026-11-27T15:39+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Michael Olise de nouveau forfait pour le déplacement du Bayern Munich à Hambourg en Bundesliga",
-     "url": "https://www.lequipe.fr/Football/Actualites/Michael-olise-de-nouveau-forfait-pour-le-deplacement-du-bayern-munich-a-hambourg-en-bundesliga/1746548#at_medium=RSS_feeds",
-     "pub": "2026-11-27T09:43+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : Jamal Musiala encore blessé et absent jusqu’à la fin de l’année !",
-     "url": "https://www.footmercato.net/a6932883032541884775-bayern-munich-jamal-musiala-encore-blesse-et-absent-jusqua-la-fin-de-lannee",
-     "pub": "2026-11-27T14:36+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : la direction répond au coup de gueule de Joshua Kimmich",
-     "url": "https://www.footmercato.net/a3778330457143404826-bayern-munich-la-direction-repond-au-coup-de-gueule-de-joshua-kimmich",
-     "pub": "2026-11-27T09:45+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Bayern Munich are at war with themselves over 'unacceptable' treatment of Jamal Musiala, writes CRAIG HOPE - now the £20m-a-year star faces a bitter fight for his future after seizure and injury hell",
-     "url": "https://www.dailymail.com/sport/football/article-16325031/bayern-munich-jamal-musiala-future.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T07:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "You owe an apology to every player you’ve ever booed for leaving - thanks to Bayern Munich",
-     "url": "https://www.fourfourtwo.com/person/player/you-owe-an-apology-to-every-player-youve-ever-booed-for-leaving-thanks-to-bayern-munich",
-     "pub": "2026-11-28T10:00+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "« Une tragédie humaine » : le Bayern Munich est dépassé par les proportions de l’affaire Musiala",
-     "url": "https://www.footmercato.net/a2664985194240963223-une-tragedie-humaine-le-bayern-munich-est-sous-le-choc-des-proportions-prises-par-le-cas-musiala",
-     "pub": "2026-11-28T15:16+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : Christoph Freund répond à Joshua Kimmich",
-     "url": "https://www.footmercato.net/a3713158850544250264-bayern-munich-christoph-freund-repond-a-joshua-kimmich",
-     "pub": "2026-11-28T09:19+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : Christoph Freund donne des nouvelles de Manuel Neuer après son affaire d’adultère",
-     "url": "https://www.footmercato.net/a9123419528430342380-bayern-munich-christoph-freund-donne-des-nouvelles-de-manuel-neuer-apres-son-affaire-dadultere",
+     "medio": "Mirror",
+     "titulo": "Man Utd boss's drastic action after Brentford match left stars gasping for breath",
+     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-brentford-premier-league-37924148",
      "pub": "2026-11-28T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Haaland",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "FourFourTwo",
-    "Mirror",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Is it time to sell Haaland? - FPL gameweek 12 dilemmas",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjvg2w35rn63o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T06:58+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "'He will be at Real Madrid within 18 months: Gary Neville makes bold Erling Haaland prediction as pundit claims 'the mood has changed at Man City' after charges verdict",
-     "url": "https://www.dailymail.com/sport/football/article-16326389/Real-Madrid-18-months-Gary-Neville-Erling-Haaland-prediction-Man-City.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T15:51+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Jamie Carragher thinks Erling Haaland could leave Man City very soon on one condition",
-     "url": "https://www.mirror.co.uk/sport/football/news/jamie-carragher-thinks-erling-haaland-37921489",
-     "pub": "2026-11-27T10:47+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Reject Erling Haaland, embrace modernity: FPL captaincy cheat sheet for Gameweek 12 revealed",
-     "url": "https://www.fourfourtwo.com/competition/reject-erling-haaland-embrace-modernity-fpl-captaincy-cheat-sheet-for-gameweek-12-revealed",
-     "pub": "2026-11-27T09:17+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Cissè’s goal rate beats Mbappé and Haaland: how Milan’s breakout star compares",
-     "url": "https://sports.yahoo.com/soccer/articles/ciss-goal-rate-beats-mbapp-155900152.html",
-     "pub": "2026-11-27T15:59+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Real Madrid : Gary Neville annonce une future arrivée d’Erling Haaland",
-     "url": "https://www.footmercato.net/a4620945594346515682-real-madrid-gary-neville-annonce-une-future-arrivee-derling-haaland",
-     "pub": "2026-11-27T11:19+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Erling Haaland 'absolutely certain' to leave Man City as Enzo Maresca admits he's 'upset'",
-     "url": "https://www.mirror.co.uk/sport/football/news/erling-haaland-absolutely-certain-leave-37924060",
-     "pub": "2026-11-27T18:43+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Les secrets de la nouvelle arme fatale du PSG, Maresca prend la parole sur l’attitude d’Erling Haaland",
-     "url": "https://www.footmercato.net/a5864910435208414076-les-secrets-de-la-nouvelle-arme-fatale-du-psg-maresca-prend-la-parole-sur-lattitude-derling-haaland",
-     "pub": "2026-11-28T10:10+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Gabriel x Haaland: veja números do duelo que movimenta a rivalidade entre Arsenal e Manchester City",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/11/28/gabriel-x-haaland-veja-numeros-do-duelo-que-movimenta-a-rivalidade-entre-arsenal-e-manchester-city.ghtml",
-     "pub": "2026-11-28T08:09+00:00"
+     "titulo": "13 players could miss Man Utd vs Brentford as Mauricio Pochettino confirms major doubt",
+     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-brentford-injury-update-37923733",
+     "pub": "2026-11-28T07:00+00:00"
     }
    ]
   },
@@ -1773,732 +2568,90 @@
    ]
   },
   {
-   "tema": "Xabi",
+   "tema": "Championship",
    "medios": 7,
    "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "FourFourTwo",
     "Google News EN",
-    "Mirror",
-    "Planet Football",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso hits back at former Liverpool team-mate Jamie Carragher's scathing criticism of his Chelsea centre-backs Levi Colwill and Wesley Fofana",
-     "url": "https://www.dailymail.com/sport/football/article-16326111/Xabi-Alonso-hits-former-Liverpool-team-mate-Jamie-Carraghers-scathing-criticism-Chelsea-centre-backs-Levi-Colwill-Wesley-Fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T08:35+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Xabi Alonso in disagreement with Jamie Carragher after comments on two Chelsea stars",
-     "url": "https://www.mirror.co.uk/sport/football/news/alonso-carragher-chelsea-colwill-fofana-37920812",
-     "pub": "2026-11-27T07:07+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Wesley Fofana ‘lost his head’ after being booed by own fans as pressure heaps on Xabi Alonso",
-     "url": "https://talksport.com/football/4735945/chelsea-fans-boo-wesley-fofana-nottingham-forest/",
-     "pub": "2026-11-27T22:26+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Cruel Xabi Alonso threw poor Wesley Fofana to the lions by starting him: Chelsea boss was as much at fault as his liability of a defender - and he is risking losing the fans with his baffling decisions, writes KIERAN GILL",
-     "url": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T11:21+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso is CONFUSING his Chelsea stars: Blues boss must take his share of the blame as chaos threatens to engulf the club again after deserved defeat by Nottingham Forest, writes IAN LADYMAN",
-     "url": "https://www.dailymail.com/sport/football/article-16324531/nottingham-forest-chelsea-premier-league-morgan-gibbs-white-brace.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T23:17+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso tells angry Chelsea fans to back Wesley Fofana after they told him to 'f*** off' during desperate defeat by Nottingham Forest",
-     "url": "https://www.dailymail.com/sport/football/article-16327997/chelsea-xabi-alonso-wesley-fofana-chants.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T23:33+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Xabi Alonso sends clear message to Chelsea fans after Wesley Fofana boos",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-xabi-alonso-wesley-fofana-37924619",
-     "pub": "2026-11-28T09:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Toxic Chelsea's woes continue as Nottingham Forest add to Xabi Alonso's misery",
-     "url": "https://www.mirror.co.uk/sport/football/match-reports/nottingham-forest-chelsea-premier-league-37924253",
-     "pub": "2026-11-27T21:57+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Does Xabi Alonso have a worse Chelsea record than Liam Rosenior?",
-     "url": "https://www.planetfootball.com/chelsea/xabi-alonso-chelsea-record-compared-liam-rosenior",
-     "pub": "2026-11-28T13:56+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "What exactly are Xabi Alonso's Chelsea trying to be?",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/what-exactly-are-xabi-alonsos-chelsea-trying-to-be",
-     "pub": "2026-11-28T07:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Chelsea must beat Crystal Palace, but are the players behind under-fire boss Xabi Alonso, asks Paul Merson",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbHlvWnA3WXIzcUV0dWJOZXVWVG9HVUx1WHFMd1VuUlFoUkVzclhucmwyUW1oU2V1T19YUlFKaVBEa2FXZkh5NlN6V3BwM1c5eklfLVpyWXJ3UzRNMjFTY2hBcTBVSUx5QTB6UGtoUlpBQWIwRkpjTjF0bHRyeDl2V3dRUDZwaWhLUlBlUFhzVThqa1F4dFhBX2VzMnhRSDNEMWFfX25qN0FBcTd1enp1OGxFWFFadFFsZ1VBR2dhbTVXa0hCekZ2RG5OS1lHalVwWENNWDNGU3VQQjVERWJpVkJjSlVGOUJi?oc=5",
-     "pub": "2026-11-28T14:23+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea : Xabi Alonso vole au secours de Wesley Fofana",
-     "url": "https://www.footmercato.net/a8531361870638077704-chelsea-xabi-alonso-vole-au-secours-de-wesley-fofana",
-     "pub": "2026-11-28T10:22+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Fofana",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News EN",
-    "L'Equipe",
-    "Mirror",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso hits back at former Liverpool team-mate Jamie Carragher's scathing criticism of his Chelsea centre-backs Levi Colwill and Wesley Fofana",
-     "url": "https://www.dailymail.com/sport/football/article-16326111/Xabi-Alonso-hits-former-Liverpool-team-mate-Jamie-Carraghers-scathing-criticism-Chelsea-centre-backs-Levi-Colwill-Wesley-Fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T08:35+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T21:31+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Wesley Fofana takes drastic action after Chelsea abuse at Nottingham Forest",
-     "url": "https://talksport.com/football/4736190/wesley-fofana-chelsea-nottingham-forest/",
-     "pub": "2026-11-28T14:52+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Wesley Fofana ‘lost his head’ after being booed by own fans as pressure heaps on Xabi Alonso",
-     "url": "https://talksport.com/football/4735945/chelsea-fans-boo-wesley-fofana-nottingham-forest/",
-     "pub": "2026-11-27T22:26+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Cruel Xabi Alonso threw poor Wesley Fofana to the lions by starting him: Chelsea boss was as much at fault as his liability of a defender - and he is risking losing the fans with his baffling decisions, writes KIERAN GILL",
-     "url": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T11:21+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso tells angry Chelsea fans to back Wesley Fofana after they told him to 'f*** off' during desperate defeat by Nottingham Forest",
-     "url": "https://www.dailymail.com/sport/football/article-16327997/chelsea-xabi-alonso-wesley-fofana-chants.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-27T23:33+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Wesley Fofana takes immediate action on social media hours after Chelsea supporters booed him",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-social-media-37925245",
-     "pub": "2026-11-28T14:17+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Xabi Alonso sends clear message to Chelsea fans after Wesley Fofana boos",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-xabi-alonso-wesley-fofana-37924619",
-     "pub": "2026-11-28T09:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Chelsea fans turn on Wesley Fofana with brutal chant after interview controversy",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-chant-interview-37924346",
-     "pub": "2026-11-27T21:09+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "'Stick together' - Alonso backs Fofana after hostile Chelsea reception",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTFVhRGtxeW1QNTlQOUZ5LUNlazlFenhaTHZhaUNYT2h3LWVHWTI0dmxsV185ZW4ybUwyQVlveERqQ0tmaXRCbW9xcVJJOGhnTVRSMlJpWlg1M2FjVHJ1MFNIdDg2RGlYTXZpTkZDR1hTSUIyWUpBN3N1MlZPZnlzQlV2UWdNd2MyeUhBVjBWMFBXUEo1ckMwbzk4TEtyei15YUxSMFZmbzBybGprWU53RzR4cG4tUzEtV3JVRHJ5T1htSmVzbk10SU1NWjdrZF82YzFNU3dsMGRQeGx2ZktybVdFbzFxY3puRWhaVS1CbWhkUQ?oc=5",
-     "pub": "2026-11-28T14:33+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Alonso prend la défense de Fofana",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-chelsea-xabi-alonso-prend-la-defense-de-wesley-fofana-hue-par-les-supporters-de-chelsea/20246504#at_medium=RSS_feeds",
-     "pub": "2026-11-28T08:47+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea : Xabi Alonso vole au secours de Wesley Fofana",
-     "url": "https://www.footmercato.net/a8531361870638077704-chelsea-xabi-alonso-vole-au-secours-de-wesley-fofana",
-     "pub": "2026-11-28T10:22+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Aston",
-   "medios": 7,
-   "lista_medios": [
-    "FourFourTwo",
-    "Google News EN",
-    "Google News ES",
-    "Infobae",
-    "Mirror",
-    "Planet Football",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "Aston Villa make decision on Alejandro Garnacho as Unai Emery completes huge U-turn",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/alejandro-garnacho-villa-transfer-january-37921102",
-     "pub": "2026-11-27T09:33+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Aston Villa quiz: Name every player to score 10+ Premier League goals",
-     "url": "https://www.planetfootball.com/quizzes/aston-villa-every-player-score-10-premier-league-goals",
-     "pub": "2026-11-28T15:39+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Ipswich Town vs Aston Villa: Live streams and TV info",
-     "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-aston-villa-premier-league-2026-27",
-     "pub": "2026-11-28T14:30+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Aston Villa Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-starting-xi-vs-125000418.html",
-     "pub": "2026-11-28T12:50+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "STAR FOOTBALL PREVIEW Sat: Ipswich v Aston Villa",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDU3ZnJ2bk53YTRhQjlFSjFfRnp5eldvNEVkTENaWmJPZ2JxdmZGSUxRU0JHRFdLVDJ5R2dJelZYNFowVTFMMS16RkxFWWVZR08zRFZtQzN0OFdFNkdRdnlkS2tFWURJZzRqZURhOFVqZDFRSTlEZ1ducGZHSWxOWXJ2dmtEOVU?oc=5",
-     "pub": "2026-11-28T10:29+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Ipswich Town – Aston Villa el partido de fútbol de Jornada 12 de la Premier League, en directo",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXYxVVNQZFQ2RndlcXZnazZ0NTRBNUUxWGhrM2VubXQweGgzOWQ0VzFBc01ERU1TRmh3Z2lhZDhwQXdkdGRoRWo2bGtSdDdRMjJ4c2dQak94SVRtUy1KMHFVNHhDa0pHMm9wbE4xQXk2R2d5UzR5aExZV1ZXUTBrLUkxdDBvbG4xMFdiUEswc2NfSjNIRC1xbExDZ28xQU1tbVhaSTlGQ0x4YjFLX2U4b3RMQnlRSkVaWGFGOUlJSdIBxAFBVV95cUxNRUl4Skw0a0x3bUUxaUJpRHM2UVh6RVNUQTFKOGtWRkNqUU1KZGFzZUFTRWVUelNkMDVXOFBIZ2twN0pMSFFqOTFpa082bHBVUGVaZUtNTWUxc0JuWXlkdzVjVzU3N3ZtTHJyMVJ2LXlJOG9xWWZXRVhaaHlfM1QtQjF4VC1JbHlvTWdYSHR3SU1CWUQxVmdvSno0Sk5xYmRaNzl4REdEY2gwWDlvSnItS05VZEw1TUdpbmNTZElIcXczbWRu?oc=5",
-     "pub": "2026-11-28T14:30+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La frase del DT de Aston Villa que aumentó los rumores sobre una posible salida de Alejandro Garnacho",
-     "url": "https://www.infobae.com/deportes/2026/11/28/la-frase-del-dt-de-aston-villa-que-aumento-los-rumores-sobre-una-posible-salida-de-alejandro-garnacho/",
-     "pub": "2026-11-28T00:30+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Libertadores",
-   "medios": 7,
-   "lista_medios": [
-    "Google News AR",
-    "Infobae",
-    "L'Equipe",
-    "Ole",
-    "Planet Football",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Planet Football",
-     "titulo": "Copa Libertadores 2026 final: The 7 former Premier League players in action",
-     "url": "https://www.planetfootball.com/lists-and-rankings/former-premier-league-players-2026-copa-libertadores-final",
-     "pub": "2026-11-27T16:00+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "Abel Ferreira: qué dijo sobre dirigir en Argentina y \"me acostumbré a ver siempre a Boca y a River en la Libertadores\"",
-     "url": "https://www.ole.com.ar/futbol-internacional/america/abel-ferreira-libertadores-palmeiras-estudiantes-boca-river-argentina_0_jG9UQ1T6Qb.html",
-     "pub": "2026-11-27T15:42+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Integró la banda de cumbia La Champions Liga, pensó en el retiro y jugará la final de la Copa Libertadores con Estudiantes",
-     "url": "https://www.infobae.com/deportes/2026/11/27/integro-la-banda-de-cumbia-la-champions-liga-penso-en-el-retiro-y-jugara-la-final-de-la-copa-libertadores-con-estudiantes/",
-     "pub": "2026-11-27T06:29+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "G-7 ou G-8? Veja cenários para o Vasco manter sonho de classificação à Libertadores",
-     "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/27/g-7-ou-g-8-veja-cenarios-para-o-vasco-manter-sonho-de-classificacao-a-libertadores.ghtml",
-     "pub": "2026-11-27T14:37+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Kiricocho! Entenda superstição criada no Estudiantes e usada até pelo Palmeiras na Libertadores",
-     "url": "https://ge.globo.com/rs/futebol/libertadores/noticia/2026/11/27/kiricocho-entenda-supersticao-criada-no-estudiantes-e-usada-ate-pelo-palmeiras-na-libertadores.ghtml",
-     "pub": "2026-11-27T14:03+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Fluminense pode garantir vaga na fase de grupos da Libertadores contra o Cruzeiro; veja cenários",
-     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/11/27/fluminense-pode-garantir-vaga-na-fase-de-grupos-da-libertadores-contra-o-cruzeiro-veja-cenarios.ghtml",
-     "pub": "2026-11-27T14:00+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Palmeiras troca domínio com Abel por sufoco inédito e tira lições para a final da Libertadores",
-     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/27/palmeiras-troca-dominio-com-abel-por-sufoco-inedito-e-tira-licoes-para-a-final-da-libertadores.ghtml",
-     "pub": "2026-11-27T11:00+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "A escola do Estudiantes: como o clube finalista da Libertadores transforma tradição em formação",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/27/a-escola-do-estudiantes-como-o-clube-finalista-da-libertadores-transforma-tradicao-em-formacao.ghtml",
-     "pub": "2026-11-27T08:00+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Sonho de títulos, Libertadores e seca de vitórias: Atlético-MG vai do céu ao inferno em novembro",
-     "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/11/27/sonho-de-titulos-libertadores-e-seca-de-vitorias-atletico-mg-vai-do-ceu-ao-inferno-em-novembro.ghtml",
-     "pub": "2026-11-27T07:00+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Bastidores do tri: as histórias pouco lembradas dos títulos do Palmeiras na Libertadores",
-     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/27/bastidores-do-tri-as-historias-pouco-lembradas-dos-titulos-do-palmeiras-na-libertadores.ghtml",
-     "pub": "2026-11-27T07:00+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Brasileirão: da Libertadores ao rebaixamento, veja o que a 37ª rodada pode definir",
-     "url": "https://ge.globo.com/sp/tem-esporte/futebol/brasileirao-serie-a/noticia/2026/11/27/brasileirao-da-libertadores-ao-rebaixamento-veja-o-que-a-37a-rodada-pode-definir.ghtml",
-     "pub": "2026-11-27T07:00+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Planet Football Weekend Quiz: Relegated champions, Copa Libertadores, Managers as team-mates & more…",
-     "url": "https://www.planetfootball.com/quizzes/football-quiz-weekend-relegated-champions-libertadores",
-     "pub": "2026-11-28T07:56+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Inter",
-   "medios": 7,
-   "lista_medios": [
-    "Foot Mercato",
-    "Football Italia",
-    "Google News ES",
     "Guardian",
     "Infobae",
-    "L'Equipe",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Google News ES",
-     "titulo": "Inter Miami vs Columbus Crew con Leo Messi hoy en vivo: canales, streaming y horarios de la MLS Cup Playoffs para España, México, Latinoamérica y USA",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWFCNWJBZDF1Q0JiMG1ZaERUVHB6UmpUbkVDOG1IRnYwbXNDTVVZbHlxN2ZOSEt4dFo4dXd3ZHZTdWpKLS1vNzZWVUpPcmR0dlZ5X094d0lBYl81NHI1MU1SRGdsRnhFem9jUUEwRnREYzVXN2pwYkFTN05IZ0RjeDU2M1M0UXFEem96TTZzUVI3Y1NwRUxrd1NiRVI1WFMzbE0zNjlLX1BxVXhqblNwbWF5dzBmMmRmU2hNMHBYOF84S0VKc0ZMNVpQOXlrMkI3ak5hb05UQUFkaGxrcWl2d1dB?oc=5",
-     "pub": "2026-11-27T15:08+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Galliani warns Malagò: ‘Juventus, Inter and Milan have changed their stance on FIGC president’",
-     "url": "https://football-italia.net/galliani-warns-malago-juventus-inter-and-milan/",
-     "pub": "2026-11-27T16:40+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Official: Inter provide Bastoni injury update as recovery time revealed",
-     "url": "https://football-italia.net/official-inter-bastoni-injury-update-recovery/",
-     "pub": "2026-11-27T13:56+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "El Inter Miami de Lionel Messi deberá ganar ante Columbus Crew para evitar la eliminación en la MLS: hora, TV y formaciones",
-     "url": "https://www.infobae.com/deportes/2026/11/27/el-inter-miami-de-lionel-messi-debera-ganar-ante-columbus-crew-para-evitar-la-eliminacion-en-la-mls-hora-tv-y-formaciones/",
-     "pub": "2026-11-27T13:24+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
-     "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
-     "pub": "2026-11-28T03:53+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Spotlight on Jones as Inter await impact from ex-Liverpool midfielder",
-     "url": "https://sports.yahoo.com/soccer/articles/spotlight-jones-inter-await-impact-130700432.html",
-     "pub": "2026-11-28T13:07+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Inter de Mián vs Genoa de Serie A 2026/2027: horario y dónde ver hoy por TV y online el partido de la liga italiana a través de DAZN",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX0ZVSlZ4VzVLNWFvN2tDWWpCeWhoMjc4S0NjczM2Y1BfWG5Ka3dXcVhYTkNweERqSGQxdlJTUEl0ZldBazlob1oxVGItX05PdUdaOU1pUjN1a3drallMOExxNlVNMTRacHJYVERoSHgtYjN4QXlucjluWXRxLW53QWtqS1B2SjRfcVN5emViU0UyNkxrQlpHeFZlZ3FxS2hoTUxaT0Rnd2lyRW8wbHNGNDQ3YjBsZnNFM0Y2Y3VlamNBTkNBeS1uaGdLaVRnSjlVQ1c0TkUyRFRUbXcyQ2pabFEzLUxNQU1RQWZGQ1RRaF9SaDlt?oc=5",
-     "pub": "2026-11-28T13:22+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Serie A: Inter vs. Genoa – Probable line-ups, where to watch on TV",
-     "url": "https://football-italia.net/serie-a-inter-genoa-probable-line-ups-watch-tv/",
-     "pub": "2026-11-28T09:06+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Report: Juventus and Inter on alert as Donnarumma could leave Manchester City",
-     "url": "https://football-italia.net/juventus-inter-donnarumma-manchester-city/",
-     "pub": "2026-11-27T21:58+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Le tenant du titre tombe déjà : Lionel Messi et l'Inter Miami éliminés dès le premier tour des play-offs de MLS",
-     "url": "https://www.lequipe.fr/Football/Actualites/Le-tenant-du-titre-tombe-deja-lionel-messi-et-l-inter-miami-elimines-des-le-premier-tour-des-play-offs-de-mls/1746842#at_medium=RSS_feeds",
-     "pub": "2026-11-28T07:18+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "MLS : Lionel Messi et l’Inter Miami éliminés dès le premier tour des play-offs !",
-     "url": "https://www.footmercato.net/a8655421662956380267-mls-lionel-messi-et-linter-miami-elimines-des-le-premier-tour-des-play-offs",
-     "pub": "2026-11-28T07:29+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Kily González descartó que la eliminación de Inter Miami sea un fracaso y anticipó cambios: “Vamos a traer a varios jugadores”",
-     "url": "https://www.infobae.com/deportes/2026/11/28/kily-gonzalez-descarto-que-la-eliminacion-de-inter-miami-sea-un-fracaso-y-anticipo-cambios-vamos-a-traer-a-varios-jugadores/",
-     "pub": "2026-11-28T14:27+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Coventry",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "FourFourTwo",
-    "Google News EN",
-    "Google News ES",
-    "Guardian",
-    "Mundo Deportivo",
-    "Sky Sports"
-   ],
-   "primera_vez": "2026-11-28T15:46+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch – live",
-     "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
-     "pub": "2026-11-28T15:32+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Calvert-Lewin nods Leeds ahead vs Coventry LIVE!",
-     "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/live/559560",
-     "pub": "2026-11-28T13:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Man United vs Brentford - Premier League LIVE: Callum Wilson fires Bees TWO goals in front as hosts are punished for missing string of early chances - plus latest from Leeds vs Coventry",
-     "url": "https://www.dailymail.com/sport/football/article-16324541/man-united-brentford-premier-league-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T15:40+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How to watch Leeds United vs Coventry City: FREE streams",
-     "url": "https://www.fourfourtwo.com/competition/leeds-united-vs-coventry-premier-league-2026-27-free",
-     "pub": "2026-11-28T12:15+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Premier League LIVE: Leeds v Coventry, Man Utd v Brentford, Ipswich v Villa",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bTlnR3VuYndtTGtJeld6T1RUTWRvZVUwbWV0VUtjQ2U4Ulk2dUQwMFFsWHVHNXFpYUcxX21DUFdvNUhxWmNpR0pvVFE2SzJyZGhxSHoweXNsX1NiSHBtYTdQTDA0YWR3blhB?oc=5",
-     "pub": "2026-11-28T13:51+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Sky blues showdown! How to follow Leeds United vs Coventry",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHlDWEVHcjk3YzJ1bzltN0hxS0pPUWhPTFR5Y2lDYWZxeE9hcW80RUR4R2UtNjgxV0ZoZUlnd1RMYkpybmJmOW5aQTNOc1BzNml5cTl4ak9vS3VPWTVQclFvT21rRXI2U3YxVy1jZjBDeUFWSnpqN1AxNWhvYl9jR1VSTzYxMTlKLWhrZ0lfMHJhWjVjeGcxeQ?oc=5",
-     "pub": "2026-11-28T10:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Leeds vs Coventry LIVE! Premier League match updates, news and score",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjJsM0NYNEw4LWU0Z0h3SWZKRTVPVDE2VUxtYjBhdUpQYW9SSkI1b0tPZFl6VF9sMkhsQ1JsUy1kYU9NcURJRDAtbF9xVkJrNVpEbnV6MzZiMnhSYXdoX1V3VXBpWmxMQm9IbVFGVGoxcVRuSVY0cjNjd3lXcmNRNWdZMlpjTjU1SW5RT2Rjc0s1Tkk2dGV5R1pzZEU3SjU3ODBLdXY4ZDJUUlRLT2piVENEeGF0SThBR0JJQQ?oc=5",
-     "pub": "2026-11-28T15:44+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Leeds United - Coventry City, en directo | Premier League",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261128/1004254556/leeds-united-coventry-city-directo-premier-league.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Leeds United – Coventry City el partido de fútbol de Jornada 12 de la Premier League, en directo",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVMxN0hndkNidDctVW0yQUxmQzB5UVNsZllUcDVtYXJUTHRELV9KNVNFTU83WGxGVHVJM3IwV0ptaldZb1Vkdi10Zm5OcFZZUTNzS2VLMWNVdEtISlBKRVdCb2tqeEw5Ul9MSVBRQTZISWZQdk1MNG5XVnNmVjZYZ1hkM0hHdExXblF6SHd4SnVma3ppb01SWGNTeUxzMURHV01MR0NyelZWSGxqVFBFcEFyRWpuNWhQdHhWR1hrN01WQdIBxwFBVV95cUxNMkxkRm1CNG1fWU5HOWF6X3pfREZJUkkzR2tyUHhYSnlYeG1YbFZpMUtQYjd2Y3N4WHN4M3p2NmV4cXNfeHhuWVVZdDVSODc1Rm9KUWJxQnBSMUlzT1N6ZjA0b091VnlhU0FRQTZhN0h2dHpYLXVEVHM2X2FwenptZS1vdDkwRkJKQW1iZUR0dG1WQnpWVXJHaGF6cGpQbWVlNzVEOTFYMjZIdUhEN21XRlhBSlVSTm55Uk1la0NPSFlEY1B1N0Y0?oc=5",
-     "pub": "2026-11-28T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Iraola",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "Andoni Iraola shares triple Liverpool injury update as he sweats on stars for Everton clash",
-     "url": "https://www.mirror.co.uk/sport/football/news/liverpool-injury-update-everton-iraola-37923362",
-     "pub": "2026-11-27T15:48+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Fabrizio Romano: Liverpool ‘already discussing’ next steps under Andoni Iraola",
-     "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-already-discussing-145000362.html",
-     "pub": "2026-11-27T14:50+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Work in progress but Liverpool find belief again with Iraola",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-28T12:36+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
-     "url": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
-     "pub": "2026-11-28T08:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "How Andoni Iraola made Liverpool's fans - and players - fall in love with him: 'There's a connection building. He gets the club'",
-     "url": "https://www.dailymail.com/sport/football/article-16324915/Andoni-Iraola-Liverpool.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T02:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Andoni Iraola: Liverpool a work in progress but improving as Everton derby looms",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jS1hvYmpyMUZzQnZUdl9tbGxoVXNJMnVCXzNHYnhUdG5hdnVZZ2NNYWhQc0YzbzlLMEY4Ykxldlg5b0FzcUR1NXJLdUhOcUw2NTFGa2syTkhMVUJQSVJDR1VmTWdyY2FUczNF?oc=5",
-     "pub": "2026-11-28T12:36+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Luis",
-   "medios": 6,
-   "lista_medios": [
-    "AS",
-    "Foot Mercato",
-    "Google News AR",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "AS",
-     "titulo": "Luis Enrique siembra dudas sobre el mercado del PSG",
-     "url": "https://as.com/futbol/luis-enrique-siembra-dudas-sobre-el-mercado-del-psg-f202611-n/",
-     "pub": "2026-11-27T12:28+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Nuno Mendes, otra baja para Luis Enrique",
-     "url": "https://www.mundodeportivo.com/futbol/20261127/1004256261/nuno-mendes-baja-luis-enrique.html",
-     "pub": ""
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "L'entraîneur du PSG Luis Enrique avant la venue de Lorient au Parc : « Je suis fier de beaucoup de choses »",
-     "url": "https://www.lequipe.fr/Football/Actualites/L-entraineur-du-psg-luis-enrique-avant-la-venue-de-lorient-au-parc-je-suis-fier-de-beaucoup-de-choses/1746603#at_medium=RSS_feeds",
-     "pub": "2026-11-27T13:08+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Patrick Videira réagit à la comparaison de Daniel Riolo entre lui et Luis Enrique",
-     "url": "https://www.footmercato.net/a6910399050138364273-patrick-videira-reagit-a-la-comparaison-de-daniel-riolo-avec-luis-enrique",
-     "pub": "2026-11-27T16:23+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "PSG : la réponse cinglante de Luis Enrique sur la rumeur Julián Quiñones",
-     "url": "https://www.footmercato.net/a5040003013244316011-psg-la-reponse-cinglante-de-luis-enrique-sur-la-rumeur-julian-quinones",
-     "pub": "2026-11-27T16:01+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "PSG : la confidence de Vitinha à Luis Enrique",
-     "url": "https://www.footmercato.net/a1804805128691546560-psg-la-confidence-de-vitinha-a-luis-enrique",
-     "pub": "2026-11-27T15:00+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "PSG : la petite pique de Luis Enrique aux journalistes",
-     "url": "https://www.footmercato.net/a4929886658653313973-psg-la-petite-pique-de-luis-enrique-aux-journalistes",
-     "pub": "2026-11-27T13:47+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "PSG : Luis Enrique sait comment faire sans Doué et Kvaratskhelia",
-     "url": "https://www.footmercato.net/a8712478692176063546-psg-luis-enrique-sait-comment-faire-sans-doue-et-kvaratskhelia",
-     "pub": "2026-11-27T12:48+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "“Nobody asks me about it…” – Luis Enrique gets cheeky with journalists over “best team” stat",
-     "url": "https://sports.yahoo.com/soccer/articles/nobody-asks-luis-enrique-gets-142400399.html",
-     "pub": "2026-11-28T14:24+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Haise remercié, Luis Enrique est le seul entraîneur rescapé de la saison dernière",
-     "url": "https://www.lequipe.fr/Football/Actualites/Avec-le-limogeage-de-franck-haise-luis-enrique-devient-le-seul-entraineur-de-ligue-1-a-avoir-garde-son-poste-depuis-la-saison-derniere/1746803#at_medium=RSS_feeds",
-     "pub": "2026-11-28T11:18+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Monaco : Filipe Luis s’inquiète pour Paris Brunner",
-     "url": "https://www.footmercato.net/a1219113002216137687-monaco-filipe-luis-sinquiete-pour-paris-brunner",
-     "pub": "2026-11-28T15:13+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "PSG : Luis Enrique, le dernier survivant d’une valse des entraîneurs complètement folle",
-     "url": "https://www.footmercato.net/a7091545642327016037-psg-luis-enrique-le-dernier-survivant-dune-valse-des-entraineurs-completement-folle",
-     "pub": "2026-11-28T09:37+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Slegers",
-   "medios": 5,
-   "lista_medios": [
-    "BBC",
-    "Guardian",
-    "L'Equipe",
+    "Planet Football",
     "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-11-27T16:55+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Arsenal head coach Slegers leaves by mutual consent",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T16:14+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Renée Slegers leaves job as Arsenal Women’s coach after dismal run of results",
-     "url": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach",
-     "pub": "2026-11-27T15:11+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Slegers sacked by Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13592850/renee-slegers-sacked-by-arsenal-only-18-months-after-winning-champions-league-following-poor-start-to-wsl-season",
-     "pub": "2026-11-27T15:00+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Where did it go wrong for Slegers at Arsenal?",
-     "url": "https://www.skysports.com/football/news/12040/13615727/renee-slegers-has-left-arsenal-by-mutual-consent-how-her-tenure-went-from-hero-to-zero-in-such-a-short-space-of-time",
-     "pub": "2026-11-27T15:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Arsenal announce departure of head coach Slegers",
-     "url": "https://sports.yahoo.com/womens-college-basketball/articles/arsenal-announce-departure-head-coach-160800830.html",
-     "pub": "2026-11-27T16:08+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Renee Slegers leaves Arsenal after disappointing start to WSL season",
-     "url": "https://sports.yahoo.com/womens-college-basketball/articles/renee-slegers-leaves-arsenal-disappointing-155813915.html",
-     "pub": "2026-11-27T15:58+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Renee Slegers leaves Arsenal",
-     "url": "https://sports.yahoo.com/womens-college-basketball/articles/renee-slegers-leaves-arsenal-151900451.html",
-     "pub": "2026-11-27T15:19+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "L'équipe féminine d'Arsenal se sépare de sa coach Renée Slegers",
-     "url": "https://www.lequipe.fr/Football/Actualites/L-equipe-feminine-d-arsenal-se-separe-de-sa-coach-renee-slegers/1746682#at_medium=RSS_feeds",
-     "pub": "2026-11-27T16:30+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Spygate",
-   "medios": 5,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Guardian",
-    "Mirror",
+    "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-11-27T16:55+00:00",
    "titulares": [
     {
-     "medio": "BBC",
-     "titulo": "'Massive for both' - Saints and Boro revisit Spygate rivalry",
-     "url": "https://www.bbc.co.uk/sport/football/articles/ckp809ledgpdo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-11-27T10:11+00:00"
+     "medio": "Guardian",
+     "titulo": "Nations Championship finale, Merseyside derby and Qatar GP – follow with us",
+     "url": "https://www.theguardian.com/sport/2026/nov/27/nations-championship-finale-merseyside-derby-and-qatar-gp-follow-with-us",
+     "pub": "2026-11-27T16:29+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Tonda Eckert wants Spygate to be forgotten - but Southampton aren't helping him",
-     "url": "https://www.mirror.co.uk/sport/football/tonda-eckert-southampton-spygate-middlesbrough-37922433",
-     "pub": "2026-11-27T13:31+00:00"
+     "medio": "Infobae",
+     "titulo": "Los Pumas confirmaron seis cambios para enfrentar a Escocia en el duelo por el séptimo puesto del Nations Championship",
+     "url": "https://www.infobae.com/deportes/2026/11/27/los-pumas-confirmaron-seis-cambios-para-enfrentar-a-escocia-en-el-duelo-por-el-septimo-puesto-del-nations-championship/",
+     "pub": "2026-11-27T14:55+00:00"
     },
     {
      "medio": "Guardian",
-     "titulo": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
-     "url": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
-     "pub": "2026-11-27T22:11+00:00"
+     "titulo": "Championship roundup: Norwich’s Clement sent off in bad-tempered Preston draw",
+     "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+     "pub": "2026-11-28T15:02+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Wales rout Japan to round off Nations Championship",
+     "url": "https://www.skysports.com/rugby-union/wales-vs-japan/report/111702",
+     "pub": "2026-11-28T15:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "England vs New Zealand LIVE! Nations Championship rematch at Twickenham",
+     "url": "https://www.skysports.com/rugby-union/live-blog/12040/13617317/england-vs-new-zealand-live-nations-championship-updates-latest-scores-team-news-commentary-from-allianz-stadium-twickenham",
+     "pub": "2026-11-27T19:22+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Northern Ireland’s McKibbin in contention at Australian PGA Championship",
+     "url": "https://www.skysports.com/watch/video/13617454/australian-pga-championship-day-three-highlights",
+     "pub": "2026-11-28T12:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "UK Championship snooker draw and results",
+     "url": "https://www.skysports.com/snooker/news/12040/13617423/uk-championship-snooker-2026-draw-and-results-ronnie-osullivan-mark-allen-judd-trump-and-mark-williams-among-players-at-york-barbican",
+     "pub": "2026-11-28T09:00+00:00"
     },
     {
      "medio": "talkSPORT",
-     "titulo": "Southampton star sparks instant scuffle after taunting Middlesbrough fans with Spygate celebration",
-     "url": "https://talksport.com/football/4735954/finn-azaz-celebration-southampton-middlesbrough-spygate/",
-     "pub": "2026-11-27T21:50+00:00"
+     "titulo": "Championship match delayed in bizarre scenes after last-minute referee injury",
+     "url": "https://talksport.com/football/4736267/championship-match-delayed-referee-injury/",
+     "pub": "2026-11-28T15:31+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Remarkable moment ashamed Southampton boss Tonda Eckert removes a box of tissues from his press conference: Manager left furious at his own club for lack of 'class' in bitter win over Spygate rivals Middlesbrough",
-     "url": "https://www.dailymail.com/sport/football/article-16324521/southampton-middlesbrough-brawl-tonda-eckert-spygate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-11-28T12:09+00:00"
+     "medio": "Google News EN",
+     "titulo": "Preston 1-1 Norwich City | Championship Highlights",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZTlJYmlUWlRYcTVBTktNWHd0NXlSQmFIcGI2VnlhUGlqeE92NHBmOGJTUDFUd1cxbUFyYXR4Zm93cDc0Zkd1RkFfVXlEaFJSTGt4Q0NldVo5ZWxkY05rek5ISHY3V3hoazlmQWdoTzFsNUdIRFRWcm9zTXF6UGVhRzIyVnRndXJPV2VNczEyLWN6MGVJSFc1d0hMR1F0dTA?oc=5",
+     "pub": "2026-11-28T14:50+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Spygate drama takes fresh twist as furious Middlesbrough boss slams 'disrespectful' Finn Azaz",
-     "url": "https://www.mirror.co.uk/sport/football/news/middlesbrough-southampton-spygate-finn-azaz-37924696",
-     "pub": "2026-11-28T10:10+00:00"
+     "medio": "Sky Sports",
+     "titulo": "All Blacks dismantle England in Nations Championship",
+     "url": "https://www.skysports.com/rugby-union/england-vs-new-zealand/report/111703",
+     "pub": "2026-11-28T19:15+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Man Utd’s 2027-28 Championship predicted XI if they’re relegated this season",
+     "url": "https://www.planetfootball.com/manchester-united/man-utd-2027-28-championship-predicted-xi-relegated",
+     "pub": "2026-11-28T16:48+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Championship too close to call, Royals flush - Aaron McLean's EFL takeaways",
+     "url": "https://sports.yahoo.com/general/articles/championship-too-close-call-royals-204437440.html",
+     "pub": "2026-11-28T20:44+00:00"
     }
    ]
   }

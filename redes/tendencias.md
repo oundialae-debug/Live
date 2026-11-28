@@ -1,45 +1,44 @@
-# Tendencias de fútbol (2026-11-28 15:46 UTC, Google Trends)
+# Tendencias de fútbol (2026-11-28 22:33 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | lisandro martínez | 200+ | Manchester United vs, Brentford, por la Premier League, hoy EN VIVO: Pochettino busca su primer triu |
-| UK | manchester united f.c. games | 200+ | 'Disgrace' decisions, divots and howlers - Man Utd chaos against Sporting |
-| UK | eastleigh vs fc halifax town | 200+ | Eastleigh vs Halifax Town: National League stats & head-to-head |
-| UK | leeds score | 1000+ | Leeds United vs Coventry City: Premier League preview, team news, stats & head-to-head |
-| Spain | west ham vs stoke city | 100+ | West Ham United v Stoke City: Championship stats & head-to-head |
-| Spain | posiciones de betis contra rayo vallecano | 5000+ | Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head |
-| Spain | köln – elversberg | 100+ | Liveticker | 1. FC Köln - SV Elversberg 0:0 | 11. Spieltag | Bundesliga 2026/27 |
-| Spain | hamburg vs bayern | 100+ | Blog: Bayern press conference before the match at HSV |
-| Italy | classifica di betis - rayo vallecano | 200+ | Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head |
-| Italy | bayern monaco | 200+ | Il caso Musiala spacca il Bayern, Kimmich: 'L'uomo viene prima del club' |
-| Italy | al-hazem f.c. vs al-nassr standings | 200+ | Al-Hazem FC vs. Al-Nassr FC - Final Score - November 28, 2026 |
-| Italy | david | 200+ | Juventus is ready to swap Jonathan David for Alexander Sorloth |
-| Germany | kimmich rote karte | 1000+ | Bundesliga - Hamburger SV vs. FC Bayern München heute live im Ticker: Rothosen empfangen Rekordmeist |
-| Germany | joshua kimmich | 10000+ | Vorschau: Hamburger SV - FC Bayern, Bundesliga |
-| France | manchester united - brentford | 100+ | Suivez Manchester United - Brentford En direct - Premier League - 12e journée |
-| France | angers – lens | 1000+ | En Ligue 1 comme en Ligue des champions, c'est le même refrain : les buts encaissés en début de matc |
-| France | classement real betis balompié – rayo vallecano de madrid | 500+ | Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head |
-| USA | paw patrol | 500+ | Extra PAW Patrol Live! show added in Liverpool due to huge demand |
-| USA | mark ingram | 500+ | Mark Ingram's incredible journey from Heisman winner to the College Football Hall of Fame |
-| Argentina | posiciones de betis contra rayo vallecano | 200+ | Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head |
-| Argentina | bayern munich | 200+ | Predicted lineups for HSV vs Bayern Munich today in 2026-27 Bundesliga on November 28 |
-| Argentina | bayern | 500+ | Bundesliga im Liveticker: Hamburger SV trifft auf FC Bayern München - Alle Highlights! |
-| Argentina | posiciones de al-hazm contra al-nassr | 2000+ | Video: historic record as Al-Nassr write their name in gold in the Roshn Saudi League |
-| Argentina | leeds - coventry city | 1000+ | Leeds vs Coventry LIVE! Premier League match updates, news and score |
-| Argentina | manchester united - brentford | 10000+ | Premier League: Wilson doubles Brentford lead at Man Utd, Leeds face Coventry |
-| Brazil | estevao | 5000+ | Igor Jesus anota gol absurdo, Forest aumenta 'crise' no Chelsea e respira na luta contra a degola no |
-| Brazil | israel adesanya | 100+ | 'Ripped the Band-Aid off': Israel Adesanya opens up on bitter CKB breakup |
-| Brazil | confederação brasileira de futebol | 200+ | Final da Copa do Brasil Sub-20 2026: Palmeiras e Atlético-MG decidem o título em jogo único |
-| Brazil | united x | 200+ | Assistir a Manchester United x Brentford |
-| Brazil | classificações de betis x rayo vallecano | 2000+ | Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head |
-| Portugal | al-hazem f.c. vs al-nassr standings | 100+ | Al-Hazem FC vs. Al-Nassr FC - Final Score - November 28, 2026 |
-| Portugal | man utd vs brentford | 1000+ | Premier League: Fernandes starts as Man Utd host Brentford, Leeds face Coventry |
-| Portugal | manchester united - brentford | 5000+ | Man Utd trigger Fernandes' one-year contract extension |
-| Mexico | malaga vs | 100+ | 🚨 Málaga-Athletic, a punto: hay ONCES confirmados en La Rosaleda |
-| Mexico | bayern de múnich | 100+ | Cuándo juegan Hamburgo vs Bayern por fecha 11 de Bundesliga: equipo, fecha, hora y TV en vivo |
-| Mexico | seleccion mexicana femenil | 500+ | Selección Mexicana Femenil: por su boleto al Mundial vs. Haití |
-| Mexico | posiciones de betis contra rayo vallecano | 2000+ | Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head |
-| Mexico | bayern munich | 500+ | Blog: Bayern press conference before the match at HSV |
-| Mexico | manchester united vs | 100+ | Cuándo juegan Manchester United vs Brentford por Premier League: equipo, fecha, hora y TV en vivo |
+| UK | match of the day | 1000+ | Champions League LIVE: Sporting vs Man Utd & Club Brugge vs Liverpool score & updates from seven oth |
+| UK | xabi alonso | 2000+ | Nottingham Forest 3-2 Chelsea: Morgan Gibbs-White scores twice in Forest win |
+| Spain | resultados primera | 200+ | Primera RFEF hoy, en directo: resultados y partidos de la jornada 14, grupos 1 y 2, en vivo |
+| Spain | la liga | 20000+ | Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end |
+| Spain | marca | 10000+ | PSG 2 - Lorient 0: resumen, resultado y goles del partido |
+| Spain | kylian mbappé | 1000+ | Licensable picture: Real Madrid v Deportivo Alaves - La Liga |
+| Spain | clasificacion liga | 1000+ | Momentos Priceless de la jornada 5 de la Champions League |
+| Spain | posiciones de inter milan contra genoa | 200+ | Inter Milan vs Genoa: Italian Serie A stats & head-to-head |
+| Italy | classifica di real madrid - alavés | 5000+ | Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end |
+| Italy | walter zenga | 100+ | Zenga non ha dubbi: "Inter dominante, ma l'MVP è stato Provedel" |
+| Italy | inter milan vs genoa cfc standings | 500+ | Inter Milan vs Genoa: Italian Serie A stats & head-to-head |
+| Italy | liga spagnola | 200+ | Espanyol-Getafe: Pronostico e Quote Liga – 30/11/2026 |
+| Italy | formazioni real madrid - alavés | 200+ | Real Madrid-Alavés 0-0 LIVE: diretta scritta e aggiornamenti in tempo reale della partita. Cronaca,  |
+| Germany | fc southampton | 500+ | Southampton 2-0 Middlesbrough: Finn Azaz taunts Boro fans after scoring |
+| Germany | real madrid vs deportivo alavés standings | 5000+ | Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end |
+| Germany | real madrid - alavés puan durumları | 200+ |  |
+| France | achraf hakimi | 200+ | Cris de singe et saluts nazis lors de PSG-AS Rome : le club n’a pas (encore ?) pu confirmer les fait |
+| France | la liga | 5000+ | Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end |
+| France | psg vs fc lorient standings | 500+ | PSG 2-0 Lorient (Nov 28, 2026) Game Analysis |
+| France | sabrina roubache | 500+ | L'invitée de Bonjour Marseille du vendredi 27 novembre 2026 - Sabrina Roubache |
+| USA | kansas vs oklahoma st | 2000+ | Oklahoma State football vs Kansas live updates: Start time, TV channel for Week 13 game |
+| USA | unt football | 500+ | North Texas Gameday: UNT sorting through tough QB situation heading into regular-season finale |
+| USA | big ten football standings | 2000+ | Big Ten Championship Game scenarios: Iowa's win over Nebraska eliminates Ohio State, USC; Indiana pa |
+| Argentina | posiciones de psg contra fc lorient | 1000+ | PSG 2-0 Lorient (Nov 28, 2026) Game Analysis |
+| Argentina | posiciones de inter milan contra genoa | 1000+ | Inter Milan vs Genoa: Italian Serie A stats & head-to-head |
+| Argentina | la liga | 1000+ | Toni Martínez: gives Alaves an unlikely lead against Real Madrid |
+| Brazil | vinicius júnior | 500+ | Mourinho diz que elenco fez Vini Jr. evoluir na temporada: "É a base dele" |
+| Brazil | copa do mundo fifa sub-17 | 200+ | Brasil sub-17 se enfrenta a Mozambique en dieciseisavos del Mundial |
+| Portugal | classificações de real madrid x alavés | 2000+ | Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end |
+| Portugal | classificações de psg x fc lorient | 1000+ | PSG 2-0 Lorient (Nov 28, 2026) Game Analysis |
+| Portugal | alaves | 200+ | VÍDEO: Alavés trava Real Madrid no Bernabéu com Toni Martínez a marcar |
+| Portugal | ligue 1 | 200+ | PSG 2-0 Lorient, Ligue 1 : Coup de sifflet final |
+| Portugal | réal madrid | 1000+ | Brahim Diaz prolonge jusqu'en 2031 avec le Real Madrid |
+| Mexico | partidos de la liga | 100+ | ¿2, 3, 5 y 8? |
+| Mexico | concacaf w championship | 100+ | Canada and Panama set for W Championship Quarterfinals showdown |
+| Mexico | la liga | 10000+ | La Liga Jawwy arde: Al-Nassr persigue a Al-Ittihad y 3 puntos amenazan el liderato |
+| Mexico | posiciones de inter milan contra genoa | 2000+ | Inter Milan vs Genoa: Italian Serie A stats & head-to-head |
+| Mexico | kylian mbappé | 1000+ | Mbappé, segundo jugador más joven de la historia en meter 75 goles en Champions |
