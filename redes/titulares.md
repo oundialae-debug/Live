@@ -1,4 +1,4 @@
-# Titulares de fútbol (2026-11-28 22:34 UTC, últimas 36 h)
+# Titulares de fútbol (2026-11-29 15:49 UTC, últimas 36 h)
 
 Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 25 de 34 medios; fuentes en `redes/fuentes.md`.
 
@@ -6,344 +6,344 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 25 de 34 me
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Madrid | 13 | AS, Foot Mercato, Google News AR, Google News ES, Kicker, L'Equipe, Mundo Deport | Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw |
-| Pochettino | 12 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Infobae, Kicker, L'Equipe, Mirror, S | A defence fit for relegation - no Man Utd honeymoon for Pochettino |
-| Chelsea | 11 | BBC, Daily Mail, FourFourTwo, Guardian, Infobae, Mirror, Planet Football, Telegr | Chelsea eye Estevao swap with Barca - Sunday's gossip |
-| Villa | 10 | BBC, FourFourTwo, Google News AR, Google News EN, Guardian, Infobae, Mundo Depor | Ipswich and Villa extend winless runs with draw |
-| Manchester | 10 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Infobae, L'Equi | Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson |
-| Man | 9 | BBC, Daily Mail, Football Italia, FourFourTwo, Mirror, Planet Football, Sky Spor | A defence fit for relegation - no Man Utd honeymoon for Pochettino |
-| Brentford | 9 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, L'Equipe, Mirror, ge | Pochettino's Man Utd in crisis after Brentford battering |
-| Inter | 9 | Daily Mail, Foot Mercato, Football Italia, Guardian, Infobae, Kicker, Mundo Depo | Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike |
-| Bayern | 9 | AS, Daily Mail, Foot Mercato, FourFourTwo, L'Equipe, Sky Sports, Yahoo, ge.globo | Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw |
-| Alavés | 9 | AS, Foot Mercato, Google News ES, L'Equipe, Mundo Deportivo, Ole, Record, Yahoo, | 😱 Real Madrid fall at the Bernabéu: Alavés win 2-1! Bellingham, dive and 🟥 |
-| Palmeiras | 9 | AS, Foot Mercato, Google News AR, Google News ES, Infobae, Ole, Record, Yahoo, g | 🚨 Palmeiras see off Estudiantes to claim Copa Libertadores crown |
-| Libertadores | 9 | AS, Foot Mercato, Google News AR, Google News ES, Infobae, Ole, Record, Yahoo, g | 🚨 Palmeiras see off Estudiantes to claim Copa Libertadores crown |
-| Leeds | 8 | BBC, Daily Mail, FourFourTwo, Google News EN, Guardian, Planet Football, Yahoo,  | Longstaff scores twice as Leeds stay in hunt for Europe |
-| Aston | 8 | Daily Mail, FourFourTwo, Google News EN, Guardian, Infobae, Mundo Deportivo, Pla | Davis earns Ipswich vital point as they recover twice to draw with Aston Villa |
-| Arsenal | 8 | Foot Mercato, FourFourTwo, Google News ES, Guardian, Mirror, Record, Yahoo, talk | City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson |
-| Old | 7 | AS, BBC, Daily Mail, FourFourTwo, Google News EN, Infobae, ge.globo | Brentford aim for 'special things' after ending 89-year Old Trafford wait |
-| Trafford | 7 | AS, BBC, Daily Mail, FourFourTwo, Google News EN, Infobae, ge.globo | Brentford aim for 'special things' after ending 89-year Old Trafford wait |
-| Forest | 7 | BBC, FourFourTwo, Guardian, Infobae, Mirror, ge.globo, talkSPORT | Gibbs-White scores twice as Forest beat struggling Chelsea |
-| Utd | 6 | BBC, FourFourTwo, Google News EN, Mirror, Sky Sports, Yahoo | A defence fit for relegation - no Man Utd honeymoon for Pochettino |
-| Ipswich | 6 | BBC, Daily Mail, FourFourTwo, Google News EN, Guardian, Sky Sports | Ipswich and Villa extend winless runs with draw |
-| Liverpool | 6 | BBC, FourFourTwo, Mirror, Planet Football, Yahoo, talkSPORT | Work in progress but Liverpool find belief again with Iraola |
-| Alonso | 6 | BBC, Daily Mail, Mirror, Planet Football, Telegraph, talkSPORT | Chelsea must stick together in 'difficult moment' - Alonso |
-| Championship | 6 | Google News EN, Guardian, Planet Football, Sky Sports, Yahoo, talkSPORT | Championship roundup: West Ham end winless run but lose Bowen to injury |
-| Kimmich | 6 | Daily Mail, Foot Mercato, Google News EN, Guardian, Sky Sports, Yahoo | European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week |
-| Mauricio | 6 | Daily Mail, Foot Mercato, FourFourTwo, Infobae, Mirror, talkSPORT | Mauricio Pochettino&#8217;s Man United in total disgrace as horror Premier League record smashed on home debut |
+| Liverpool | 16 | AS, BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equi | Who had a game to forget? - player ratings for Everton v Liverpool |
+| Everton | 15 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe,  | Who had a game to forget? - player ratings for Everton v Liverpool |
+| Arsenal | 12 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Kicker, Mi | Arsenal v Man City: The title showdown that probably doesn't matter |
+| Manchester | 10 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Infobae, L'Equi | Arsenal v Manchester City: Premier League – live |
+| Man | 9 | BBC, Daily Mail, FourFourTwo, Google News EN, Mirror, Planet Football, Sky Sport | Pochettino's Man Utd in crisis after Brentford battering |
+| Madrid | 9 | AS, Foot Mercato, Google News EN, Google News ES, Guardian, L'Equipe, Mundo Depo | Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés |
+| Bellingham | 8 | AS, BBC, Daily Mail, Foot Mercato, Google News EN, Guardian, Yahoo, talkSPORT | '100% sure there was contact' - Bellingham denies diving |
+| Sunderland | 8 | Daily Mail, FourFourTwo, Google News AR, Google News EN, Guardian, Mundo Deporti | Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live |
+| Brentford | 7 | BBC, Daily Mail, FourFourTwo, Guardian, Mirror, Yahoo, talkSPORT | Pochettino's Man Utd in crisis after Brentford battering |
+| Police | 7 | BBC, Daily Mail, Google News EN, Guardian, Mirror, Yahoo, talkSPORT | Police at Man Utd training ground over fan protest |
+| Jude | 7 | Daily Mail, Foot Mercato, Google News EN, Guardian, Planet Football, Yahoo, talk | Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés |
+| Hull | 7 | Daily Mail, FourFourTwo, Google News ES, L'Equipe, Mundo Deportivo, Planet Footb | Hull three up and cruising at rock-bottom Crystal Palace LIVE! |
+| Crystal | 7 | FourFourTwo, Google News EN, Google News ES, L'Equipe, Mundo Deportivo, Record,  | Hull three up and cruising at rock-bottom Crystal Palace LIVE! |
+| Mourinho | 7 | Daily Mail, Foot Mercato, L'Equipe, Mundo Deportivo, Yahoo, ge.globo, talkSPORT | Jose Mourinho gives brutally honest Jude Bellingham red card verdict |
+| Libertadores | 7 | Foot Mercato, Google News AR, Google News ES, Infobae, Ole, Yahoo, ge.globo | Abel after another Libertadores: I did more for Brazil than it did for me |
+| Tottenham | 6 | FourFourTwo, Google News AR, Google News EN, Guardian, Mundo Deportivo, talkSPOR | Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live |
+| Newcastle | 6 | FourFourTwo, Google News EN, Guardian, Mirror, Mundo Deportivo, Sky Sports | Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live |
+| Merseyside | 6 | Daily Mail, Google News EN, Guardian, Planet Football, Telegraph, Yahoo | Everton battle back to draw with Liverpool in frantic Merseyside derby |
+| Raya | 6 | Daily Mail, Google News EN, Mirror, Mundo Deportivo, Sky Sports, talkSPORT | Raya starts but Rice out for Arsenal against Man City LIVE! |
+| Palace | 6 | FourFourTwo, Google News EN, Google News ES, L'Equipe, Mundo Deportivo, Sky Spor | Hull three up and cruising at rock-bottom Crystal Palace LIVE! |
+| Deportivo | 6 | AS, Google News AR, Google News ES, L'Equipe, Yahoo, ge.globo | Confirmed: Barcelona starting lineup against Deportivo &#8211; key defender returns |
+| Barcelona | 6 | AS, Google News AR, Google News ES, Kicker, Yahoo, ge.globo | Confirmed: Barcelona starting lineup against Deportivo &#8211; key defender returns |
+| England | 5 | BBC, FourFourTwo, Google News EN, Guardian, Sky Sports | Dewsbury-Hall is Everton's jewel - but will he ever play for England? |
+| Pochettino | 5 | BBC, Daily Mail, Infobae, Mirror, talkSPORT | A defence fit for relegation - no Man Utd honeymoon for Pochettino |
+| Leeds | 5 | BBC, Daily Mail, FourFourTwo, Guardian, Planet Football | What Farke is doing right at Leeds United |
 
 ## Titulares por medio
 
-**BBC** (23)
-- Match of the Day
-- A defence fit for relegation - no Man Utd honeymoon for Pochettino
+**BBC** (32)
+- Dewsbury-Hall is Everton's jewel - but will he ever play for England?
 - Pochettino's Man Utd in crisis after Brentford battering
-- Longstaff scores twice as Leeds stay in hunt for Europe
-- Ipswich and Villa extend winless runs with draw
-- From jeers to European dreams - how Farke transformed Leeds
-- Brentford aim for 'special things' after ending 89-year Old Trafford wait
-- Chelsea eye Estevao swap with Barca - Sunday's gossip
+- Who had a game to forget? - player ratings for Everton v Liverpool
+- Arsenal v Man City: The title showdown that probably doesn't matter
+- '100% sure there was contact' - Bellingham denies diving
+- A defence fit for relegation - no Man Utd honeymoon for Pochettino
+- Police at Man Utd training ground over fan protest
+- Why counter-attacks will be crucial for Man City against Arsenal - Pulis
+- Bristol Rovers part company with boss Evans
 - Whose Man Utd days look numbered? Player ratings v Brentford
-- La Liga condemns racist abuse of Williams brothers
-- Lens striker Sima scores five goals in 38 minutes
-- Difficult to be positive after Brentford loss - Pochettino
+- Who am I? Plus today's other quizzes
+- Will Wilkinson's story lead to a sixth World Cup?
 
-**Guardian** (18)
-- Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson
-- Sean Longstaff double fires Leeds past overwhelmed Coventry
-- Davis earns Ipswich vital point as they recover twice to draw with Aston Villa
-- City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson
-- Championship roundup: West Ham end winless run but lose Bowen to injury
+**Guardian** (17)
+- Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live
+- Arsenal v Manchester City: Premier League – live
+- Everton battle back to draw with Liverpool in frantic Merseyside derby
+- Police called to Manchester United’s training ground after fan protest
+- Swansea soar to take south Wales derby spoils and leave Cardiff flagging
+- Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw
+- Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés
 - European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week
+- Davis earns Ipswich vital point as they recover twice to draw with Aston Villa
+- Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson
 - Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’
-- Ashley Cole holds talks with Bristol Rovers for first management job in England
-- Basque to the future: Andoni Iraola fired up for first Merseyside derby
 - The Renéessance is over but Arsenal’s chaotic cycle will go on without further change | Suzanne Wrack
-- Why have things started to go wrong for Manchester City under Enzo Maresca?
-- Nations Championship finale, Merseyside derby and Qatar GP – follow with us
 
-**Sky Sports** (19)
-- Frustrated Antonelli left unhappy with Mercedes decision
-- Rangers 2-1 Falkirk
-- Ferrari lament 'worst qualifying' of season
-- Motherwell seal comfortable win over Hibernian to climb out of bottom two
-- Ipswich twice fight back in exciting draw with Villa
-- Camara given Qatar GP three-place grid drop for impeding Bortoleto
-- Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw
-- Dundee United 2-7 St Johnstone
-- Motherwell 3-0 Hibernian
-- Aberdeen 2-0 Dundee
-- St Mirren 1-4 Kilmarnock
-- Pochettino admits Man Utd job is tougher than he expected
+**Sky Sports** (20)
+- 'Mature' Brook goes from scandal to smiles in Sydney
+- Poor Scotland beaten by Argentina in Nations Championship at Twickenham
+- Raya starts but Rice out for Arsenal against Man City LIVE!
+- Qatar GP: Russell heads Antonelli on front row with Mercedes rivals in behind LIVE!
+- Hull three up and cruising at rock-bottom Crystal Palace LIVE!
+- Liverpool held by Everton in lively derby as Szoboszlai scores stunner
+- Targeting Benavidez? WBC open to Usyk cruiserweight title petition
+- Crocombe delivers England series win as Marsh ton in vain for Australia
+- Marsh's 'piano playing' comes in losing cause as Australia beaten again
+- France vs South Africa final LIVE! After Scotland suffer defeat to Argentina
+- Swansea thrash Cardiff in South Wales derby
+- Maddison scores directly from corner to double Spurs' lead at 10-man Sunderland LIVE!
 
-**talkSPORT** (39)
+**talkSPORT** (32)
+- Premier League club could listen to offers for £34million man and ex-Arsenal star
+- Premier League is &#8216;ultimate dream&#8217; for Liverpool loving goalkeeper labelled next Jan Oblak
+- Police called to Manchester United supporters&#8217; protest at Carrington
+- Former Stoke star could make stunning move to replace Harry Kane
+- Arsenal receive major David Raya injury boost ahead of crunch Manchester City clash
+- Manchester United enquiry confirmed with Mauricio Pochettino set to use contacts
+- Jose Mourinho gives brutally honest Jude Bellingham red card verdict
+- Man City made unforgivable Erling Haaland decision when replacing Pep Guardiola
+- talkSPORT tips – Best football bets and expert advice for Sunday 29 November
+- Ex-Premier League striker Nile Ranger joins eighth tier club in third transfer of 2026
 - Jason Cundy tips Chelsea for bottom half finish as Xabi Alonso decision questioned
 - Middlesbrough chairman Steve Gibson in altercation with Southampton fan after Spygate clash
-- Everton vs Liverpool super boost: NOW 6/4 on BTTS & both teams 1+ card with talkSPORT BET
-- Man United told they must spend £300m to avoid relegation and signing Real Madrid star could save them
-- Man United are nowhere near good enough to stay up &#8211; the players are hiding on the pitch
-- Harry Kane injury sparks Bayern nightmare as Vincent Kompany left with one fit forward
-- Jason Cundy mocked by cheeky Amazon delivery driver after Chelsea result
-- Mauricio Pochettino&#8217;s Man United in total disgrace as horror Premier League record smashed on home debut
-- Championship match delayed in bizarre scenes after last-minute referee injury
-- Wesley Fofana takes drastic action after Chelsea abuse at Nottingham Forest
-- Ashley Cole in talks with relegation-threatened EFL club as manager left on the brink
-- Jamie Vardy told he was not needed for Burnley clash as manager clarifies &#8216;day off&#8217; reports
 
 **Daily Mail** (35)
-- Middlesbrough chairman Steve Gibson accused of 'grabbing Southampton fan by the throat' after being abused in Spygate grudge match
-- Johan Manzambi is Aston Villa's bright spark but they need to find their ruthless streak after letting Ipswich off the hook in 2-2 draw, wri
-- Desperate Man United are thumped 4-0 by Brentford at Old Trafford: Mauricio Pochettino's welcome party ends in disaster and it's delusional 
-- Dominic Calvert-Lewin is spearheading Leeds' pursuit of European football as star marks new contract by scoring again in 3-0 win over Covent
+- Arsenal vs Man City - Premier League LIVE: Declan Rice missing from Gunners squad while David Raya is fit to start - plus latest from 2.05pm
+- Manchester United 0-4 Brentford PLAYER RATINGS: Who was all over the place? Which players scored just 3/10? And how did Mauricio Pochettino 
+- Man United's training ground in lockdown: Police keep guard at Carrington over fan protest after dismal 4-0 defeat by Brentford - as officer
+- Jude Bellingham is shown a red card for DIVING in Real Madrid's first home defeat of the season - as furious Jose Mourinho accuses referee o
+- Arsenal vs Man City combined XI: FIVE of Enzo Maresca's under-performing stars make the cut as title rivals gear up for crunch clash at the 
+- Fresh footage shows humiliated Man United stars' awkward reaction to Mauricio Pochettino forcing them into 'lap of dishonour' in front of fu
 - Mauricio Pochettino warns Man United stars cannot rely on the 'badge' and 'history' to bail them out of relegation fight - insisting 'the wh
-- Joshua Kimmich in tears after sending off for pulling opponent's hair - just days after blasting Bayern Munich's 'unacceptable' treatment of
-- Bizarre moment a pitch invader on a SCOOTER stops a football match - as security chase after him
-- Inside Stoke City's turnaround under Mark Robins: How they cleansed 'toxic' dressing room, the medical guru who stopped their injury crisis,
-- Bayern Munich are at war with themselves over 'unacceptable' treatment of Jamal Musiala, writes CRAIG HOPE - now the £20m-a-year star faces 
-- How Andoni Iraola made Liverpool's fans - and players - fall in love with him: 'There's a connection building. He gets the club'
-- Mauricio Pochettino denies claims he is 'TOO NICE' to manage Man United - after Jamie Redknapp accused him of going soft with bracelets, hig
-- I wish we could be winning games more comfortably but I really love my team's attitude, declares McInnes
+- Johan Manzambi is Aston Villa's bright spark but they need to find their ruthless streak after letting Ipswich off the hook in 2-2 draw, wri
+- Middlesbrough chairman Steve Gibson accused of 'grabbing Southampton fan by the throat' after being abused in Spygate grudge match
+- Desperate Man United are thumped 4-0 by Brentford at Old Trafford: Mauricio Pochettino's welcome party ends in disaster and it's delusional 
+- Ashley Cole holds talks with Bristol Rovers about managerial role as pressure grows on current boss Steve Evans amid dismal run
+- Arsenal vs Man City - Premier League LIVE: Declan Rice missing from Gunners squad while David Raya is fit to start - plus latest from 2.05pm
 
 **Mirror** (25)
-- No one besides Man City believes they can win Premier League title - Arsenal could end illusion
-- Reason Jamie Vardy skipped Burnley game to watch Leicester as manager speaks out
-- Man Utd's horror start compared to three teams relegated last term sets off alarm bells
-- Mauricio Pochettino responds to Man Utd fans as players booed for actions after Brentford loss
-- Man Utd player ratings as two stars handed 3/10 in miserable Brentford thrashing
-- Man Utd hit new low as Mauricio Pochettino's tactical gamble fails in Brentford thrashing
-- Steven Gerrard credits two people with Florian Wirtz's Liverpool turnaround - 'No doubt about it'
-- Wesley Fofana takes immediate action on social media hours after Chelsea supporters booed him
-- Project Lionesses: The blueprint for transforming British football with 2035 World Cup
-- 'Jason Wilcox phoned me to initiate Man Utd transfer talks - I couldn't believe his demands'
-- Spygate drama takes fresh twist as furious Middlesbrough boss slams 'disrespectful' Finn Azaz
-- Xabi Alonso sends clear message to Chelsea fans after Wesley Fofana boos
+- Ashley Cole lined up for first EFL job as League Two strugglers sack boss
+- Police descend on Man Utd training ground after 'balaclava-clad protesters' show up
+- Everton's impressive comeback denies Liverpool as Toffees prove David Moyes wrong
+- Middlesbrough chairman 'in altercation' with Southampton fan as Spygate tensions boil over
+- How to watch Fulham vs Bournemouth - TV channel, live stream, kick-off time
+- Arsenal line-up hint dropped for Man City clash as David Raya shares early update
+- Jack Grealish returns as Everton star put 'discipline issue' behind him for Liverpool clash
+- Mauricio Pochettino concedes Man Utd job 'tougher than expected' after only three games
+- How to watch Everton vs Liverpool – TV channel, live stream, kick-off time
+- Arsenal can exploit alarming issue Erling Haaland raised to knock Man City out of the title race
+- 7 players could miss Liverpool vs Everton after Andoni Iraola gives 'difficult' update
+- 4 players could miss Arsenal vs Man City as Mikel Arteta makes honest admission
 
 **Telegraph** (2)
+- Points shared after thrilling Merseyside derby
 - Pochettino’s first home game turns into a slaughter
-- Alonso crisis deepens as chaotic Chelsea lose and fans taunt own player
 
 **90min** (0)
 
 **Planet Football** (10)
+- Jude Bellingham’s red card was a rare VAR victory – the solution to a problem it created
+- The shocking Premier League table since Jason Wilcox got to work at Man Utd
+- Can you name the top 20 scorers in the history of the Merseyside derby?
+- Can you name every player to be sent off in a PL Merseyside derby?
+- Why Hull giving up a corner to avoid a Rory Delap throw was peak Barclays
+- Where Are They Now? Arsenal’s XI that beat Man City in April 2012
+- Sportword: Play daily football word game on Planet Sport
 - What would the Premier League table look like if Man City get kicked out?
 - The unbelievable Premier League table since Daniel Farke changed Leeds formation last year
 - Players with most goals in a calendar year in football history as Kane misses out
-- Man Utd’s 2027-28 Championship predicted XI if they’re relegated this season
-- Every Chelsea manager under BlueCo ranked by PPG: Alonso 4th…
-- Aston Villa quiz: Name every player to score 10+ Premier League goals
-- Does Xabi Alonso have a worse Chelsea record than Liam Rosenior?
-- The last goodbye: When Nicky Butt tried turning into David Beckham
-- Premier League quiz: Top 10 goalscorers beginning with K
-- The 9 Liverpool players out on loan in 2026-27 & how they’ve been faring
 
-**FourFourTwo** (22)
-- John Arne Riise opens up on leaving Liverpool at 27 years old
-- Watch Ipswich Town vs Aston Villa: Live streams and TV info
-- Vito Mannone on the different sides of 'strange' Arsene Wenger
-- How to watch Leeds United vs Coventry City: FREE streams
-- How to watch Man Utd vs Brentford: Live stream info
-- Watch Fulham vs Bournemouth: Live streams and TV channels
-- Jayden Bogle on the clarity that Leeds United boss Daniel Farke has helped him achieve
-- You owe an apology to every player you’ve ever booed for leaving - thanks to Bayern Munich
-- From Gunnersaurus to a giant cucumber: FourFourTwo ranks the 30 greatest football mascots in the world
-- ‘Wrexham are our rivals, so that’s not the club I want to talk about, but Bournemouth, Brentford and Brighton have been unbelievable success
-- FourFourTwo's Weekend Crossword 81: Ones, Twos and Threes
-- What exactly are Xabi Alonso's Chelsea trying to be?
+**FourFourTwo** (24)
+- Watch Arsenal vs Manchester City: FREE streams and TV info
+- Stan Collymore on the impressive longevity of Sir Alex Ferguson
+- How to watch Crystal Palace vs Hull City: Live streams
+- Watch Brighton vs Newcastle United for FREE: Live streams
+- Watch Sunderland vs Tottenham Hotspur: Live streams
+- Graeme Souness on the backlash he faced after signing a Catholic player for Rangers
+- How to watch Feyenoord vs Ajax: Live stream details and TV channels for De Klassieker
+- How to watch Swansea City vs Cardiff City: Live stream details and TV channels for South Wales derby
+- “Bobby was more than a manager to me, he was a father figure. I knew I was safe with him” Gary Lineker, Paul Gascoigne and England legends o
+- Watch Everton vs Liverpool: FREE streams and TV channels
+- Enzo Maresca's comments have done him no favours as Manchester City identity crisis nears Arsenal nadir
+- Pre-Match Poser no.55: Can you answer this elite-level football quiz question?
 
 **Yahoo** (40)
-- 🚨 Breaking: Athletic condemn racism towards Williams brothers in Málaga
-- Jeffrey resigns as Portadown boss after winless run
-- 😱 Real Madrid fall at the Bernabéu: Alavés win 2-1! Bellingham, dive and 🟥
-- 🚨 Palmeiras see off Estudiantes to claim Copa Libertadores crown
-- (Video): PSG&#8217;s Precision Passing Sets Up Mayulu&#8217;s Goal Against Lorient
-- Palmeiras beat Estudiantes to win Copa Libertadores
-- Lautaro Martinez: ‘I had a serious injury, Inter must prove strength every day’
-- Official | Union Berlin part company with head coach Mauro Lustrinelli, managing director Horst Heldt to depart as well
-- 🏆 Palmeiras title means G-5, secures Flu&#39;s spot and helps several clubs
-- Bellingham sent off for diving as Real Madrid beaten by Alaves
-- Høgh To Be Dropped? | Predicted 4-2-3-1 Celtic Lineup To Face Hearts
-- Miron Muslic has &#8216;no thoughts&#8217; on Borussia Dortmund derby after 8-1 Paderborn debacle
+- 🎥 Sparks fly again! Ajax and Feyenoord serve up a fiery Klassieker
+- Liverpool left with one regret after spurning derby opportunity in Everton stalemate
+- Eintracht Frankfurt&#8217;s Ansgar Knauff finds new gear as speedy and effective right-back
+- Pisacane warning on Amorim ‘mind games’ ahead of Cagliari vs. Milan
+- Rayan Cherki Absent From Manchester City Matchday Squad for Arsenal Clash
+- &#39;100% sure there was contact&#39; - Bellingham denies diving
+- Manchester City and Arsenal have confirmed their starting lineups for today&#8217;s blockbuster clash
+- Real Madrid legend reacts to controversial refereeing in Alaves defeat
+- 🚨 BREAKING: Arsenal and Man City name XIs for huge PL clash
+- Confirmed Line-Ups: Arsenal vs Manchester City (Premier League)
+- Branthwaite Gets 7, Barry With 5.5 | Everton Players Rated In Hard-Fought Draw Vs Liverpool
+- Why Douglas Luiz&#8217; Juventus future could be uncertain in January
 
 **Google News EN** (40)
-- Naderi: That Was My Craziest Ever Game
-- Sky Bet League Two: Post-match stat pack
-- Lincoln 0-0 Wolves: Managerless Imps end run of five straight defeats to claim valuable point
-- Thistle jump on fan train to Scottish Cup win after bus drama
-- McInnes: We Deserved The Win
-- Leeds United: How Daniel Farke's side got fans dreaming of Europe
-- European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week
-- Match Report: Rangers 2-1 Falkirk
-- Scores & Fixtures - Football
-- Gallery: Gers Fight Back For Falkirk Win
-- Premier League: Manchester United 0-4 Brentford - Keith Andrews calls win at Old Trafford 'surreal'
-- Wrexham news: Sky still the limit for Red Dragons - Steve Parkin
+- Everton 1-1 Liverpool: How the players rated
+- Everton 1-1 Liverpool | Premier League highlights
+- Watch Stick to Football Special: Ronaldo
+- Football Manager 27 Journeyman Diary – French Cup Eighth Round
+- Sky Bet Championship: Convincing derby day victory for Swans
+- Bristol Rovers: Steve Evans parts company with League Two club after Tranmere defeat
+- Jude Bellingham: Real Madrid midfielder denies diving after being sent off v Alaves
+- Everton vs Liverpool LIVE! Premier League match updates, news and score
+- Premier League: Everton 1-1 Liverpool - Andoni Iraola interview
+- Sunderland vs Spurs: Kinsky denies Ahoka effort just before half time
+- Dewsbury-Hall is Everton's jewel - but will he ever play for England?
+- Who am I? Guess Premier League star No 132
 
 **AS** (25)
-- Batacazo imprevisto
-- Un Palmeiras histórico
-- El Atleti sabe sufrir, el Elche, no rendirse
-- Real Madrid 1-2 Alavés: resumen, goles y resultado
-- Old Trafford estalla contra el United
-- Resumen y goles del Real Madrid vs. Alavés, jornada 14 de LaLiga EA Sports
-- Polémica, análisis y reacciones del Real Madrid 1 - 2 Alavés de LaLiga EA Sports
-- El Athletic arrasa y sobrevive a la rebelión final del Málaga
-- De Frutos da aire al Rayo
-- Dembélé está de vuelta
-- La ThuLa ha vuelto
-- El Bayern se desangra
+- Deportivo - Barcelona hoy, en directo: LaLiga EA Sports en vivo, última hora en Riazor
+- El VAR evita otra derrota del Valencia en Mestalla
+- Granada 3 - Ceuta 1: resumen, goles y resultado
+- Mallorca - Castellón, en directo: LaLiga Hypermotion, en vivo hoy
+- Varapalo para el Liverpool
+- Fulham-Bournemouth, en directo: Premier League, hoy en vivo
+- Es único y eterno: lo primero que le dijo Márquez al Rey Felipe al recibir su llamada
+- El Madrid se cae del alambre
+- ¿Fue o no penalti a Bellingham?
+- Cisma con Vinicius
+- Jornada electoral, bombazo deportivo
+- El fútbol, ante el suicidio: de la vergüenza a cuidar la salud mental
 
 **Mundo Deportivo** (40)
-- Así fue la acción por la que Bellingham fue expulsado tras intervenir el VAR
-- El 1x1 del Real Madrid ante el Alavés
-- El Madrid se la pega contra el muro del Alavés
-- 3-1: El Valladolid, con polémica, hunde al Sanse tras un gran inicio
-- 4-0: Lautaro vuelve al once y el Inter se desata
-- Dembélé marca y el PSG es más líder
-- ¡Ángel Pérez marca el 0-2 en el 60' y pone al Madrid contra las cuerdas!
-- Mourinho, sujetado por sus asistentes y jugadores del Real Madrid
-- Julián Álvarez recupera la sonrisa: "Me siento muy bien a todos los niveles"
-- Insultos racistas a Iñaki Williams en La Rosaleda
-- Simeone: “Julián volvió a hacer un partido extraordinario, hizo un golazo”
-- Anselmi: “Los errores ante rivales de esta magnitud se pagan”
+- Hoffenheim - Augsburg, en directo | Bundesliga
+- Lamine adelanta al Barça con un golazo y Olmo de cómplice
+- 1-1: El Valencia sigue sin ganar en Mestalla
+- 3-1: Cuarto triunfo seguido en casa del Granada y octava derrota consecutiva del Ceuta
+- La crucial decisión de Arteta sobre David Raya
+- Neuer confirma sus planes de retirada al final de temporada
+- Toulouse - Rennes, en directo | Ligue 1
+- Flick: "Tenemos que minimizar los errores"
+- El calvario de Signe Bruun: “Por momentos dudaba si volvería a jugar al fútbol”
+- El Besiktas-Hapoel de Georgia sigue coleando y ahora convocan al embajador turco
+- Cecilia Marcos: “Acabar el año con un debut y además metiendo gol es increíble”
+- Mallorca - Castellón, en directo
 
 **Google News ES** (40)
-- Fútbol: España - Chile, en directo (f)
-- España enamora a León: las campeonas del mundo golean a Chile en un Reino de León abarrotado
-- León vibra con la Selección Femenina de Fútbol, que se impone a la de Chile
-- "Partido de alta intensidad"
-- ‘Fútbol Calle 2.0’ promueve la inclusión y la convivencia a través del fútbol en Barcelona y Mataró
-- La Copa del Mundo de fútbol congrega a la afición de Castellón
-- La España más renovada cumple con los pronósticos y golea a Chile
-- Roma – Monza el partido de fútbol de Jornada 13 de la Serie A, en directo
-- Real Sociedad – Sevilla el partido de fútbol de Jornada 14 de LaLiga EA Sports, en directo
-- RC Deportivo – FC Barcelona el partido de fútbol de Jornada 14 de LaLiga EA Sports, en directo
-- Valencia – Osasuna el partido de fútbol de Jornada 14 de LaLiga EA Sports, en directo
-- Lecce – Atalanta el partido de fútbol de Jornada 13 de la Serie A, en directo
+- El Ayuntamiento licita la instalación del césped del campo de fútbol Malva-rosa
+- Celta de Vigo vs Villarreal: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27
+- Para olvidar
+- PRIMERA DIVISIÓN FUTSAL. ARRIVA AD ALCORCÓN FSF - ALDELIS INTERSALA 10 ZARAGOZA. 28-11-2026
+- El CD Tenerife B vence a domicilio al Salerm Puente Genil FC
+- Qué partidos de fútbol se juegan hoy domingo 29 de noviembre, día de las elecciones generales en España
+- El fútbol vuelve a sonreír al Granada
+- Mucho más que fútbol: así ha sido la experiencia del AD Ceuta Genuine en Cádiz
+- La Copa del Mundo de fútbol conquista el Castillo de Santa Bárbara
+- València licita por casi 181.900 euros la instalación del césped del campo de fútbol Malva-rosa
+- Aprender a perder para saber ganar: la enésima reforma del fútbol chino
+- Canal del Deportivo - Barcelona | Horario y dónde ver hoy por TV el partido de LaLiga EA Sports: Primera División de fútbol
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
-- De Rossi: ‘Inter deserved victory, but Genoa can do better than this’
-- Lautaro Martinez: ‘I had a serious injury, Inter must prove strength every day’
-- Serie A | Inter 4-0 Genoa: Thuram double for comfortable victory
-- Malagò row with Players and Coaches association: ‘They didn’t want Mancini for Italy’
-- Lazio continue best ever start and heading for at least Serie A top 2
-- Gattuso ‘curious’ to see how Lazio handle fans after boycott suspended
-- Serie A Liveblog: Inter-Genoa, Torino-Lazio and Frosinone-Parma
-- De Rossi: ‘Ostigard in hospital a couple more days, we thought it was less serious’
-- Chivu explains Inter decisions, as changes forced against Genoa
-- Serie A | Torino 1-2 Lazio: Aquile refuse to stop flying
-- Serie A official line-ups: Inter vs. Genoa
-- Vanoli: ‘I am the right man in the right place’ to rescue Fiorentina
+- Pisacane warning on Amorim ‘mind games’ ahead of Cagliari vs. Milan
+- Fiorentina ready to support Vanoli after latest 1-0 defeat
+- Thuram celebration for GTA VI and Inter injury crisis
+- Serie A Liveblog: Como-Juventus, Roma-Monza, Sassuolo-Napoli
+- Lautaro Martinez names his biggest football hero and reveals surprising hobby
+- Allegri: ‘Napoli have never won two in a row, will find solutions without De Bruyne’
+- Milan team news: Latest Modric, Ramos and Pavlovic updates ahead of Cagliari
+- Serie A | Udinese 1-0 Fiorentina: Finally a first home win
+- Serie A line-ups: Sassuolo vs. Napoli
+- Why De Gea was forced off in first half of Udinese vs. Fiorentina
+- Zambrotta: ‘Como favourites against Juventus, Italian players not used to difficult games’
+- Capello: ‘Inter are back, Lazio are a team, football in Italy beginning to change’
 
 **Kicker** (20)
-- Thuram doppelt zur Stelle: Inter dreht noch vor der Pause auf
-- Bayern-Bezwinger Lille verliert bei Aufsteiger Le Mans
-- Pochettino: "Niemand will, dass die Situation so bleibt"
-- Nach zehn Siegen in Folge: Real verliert gegen Alaves
-- Real Madrid - Alaves: Gelb-Rote Karte für Bellingham in der 88. Minute
-- Le Havre - Straßburg: Tor zum 1:3 durch Nakamura in der 90. Minute
-- Le Havre - Straßburg: Tor zum 0:3 durch El Mourabet in der 88. Minute
-- Das sind die Bundesliga-Trainer der Saison 2026/27
-- Wagner lobt Bülter: "Hoffe, dass das Knotenlöser sind"
-- Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer
-- Paris SG - Lorient: Gelbe Karte für Ndjantou in der 84. Minute
-- Paris SG - Lorient: Gelbe Karte für Ndjantou in der 84. Minute
+- A Coruna - Barcelona: Tor zum 1:2 durch Dani Olmo in der 20. Minute
+- LIVE! Verbessert die TSG ihre Heimbilanz gegen den FCA weiter?
+- LIVE! Topspiel in London: Zieht Arsenal mit Havertz gegen City davon?
+- A Coruna - Barcelona: Tor zum 1:1 durch Aubameyang in der 9. Minute
+- Nach 1:8-Debakel der Profis: Auch Schalkes U 23 erleidet gegen Paderborn II Schiffbruch
+- A Coruna - Barcelona: Tor zum 0:1 durch Lamine Yamal in der 2. Minute
+- Duell der Doppelpacker: Bayern-Amateure verspielen 2:0-Führung gegen Wacker
+- "Alarmierende" Ansage von Zingler an Union-Team nach Lustrinelli-Aus
+- Parallelen zum Hinspiel: Platzverweis kostet Ulm den Sieg gegen die Stuttgarter Kickers
+- Auxerre - MAR: Elfmeter in der 48. Minute
+- Auxerre - MAR: Tor in der 48. Minute
+- Auxerre - Marseille: Rote Karte für Tuanzebe in der 45.+2 Minute
 
 **L'Equipe** (40)
-- Vainqueur de Lorient, le PSG prend le large en tête de la Ligue 1
-- Askou, l'entraîneur qui prend le plus de risques en Ligue 1
-- Tony Kurbos, Jean-François Beltramini, Carlos Eduardo :  avant Abdallah Sima, ils ont aussi marqué cinq buts (ou plus) en Ligue 1
-- Al-Hilal s'en sort contre Al-Ettifaq
-- Le président Veron à la conquête d'un nouveau titre
-- Pochettino : «Ce résultat est très douloureux»
-- Hugues : «Ettori était indéracinable»
-- Les statistiques historiques pour situer le quintuplé fou d'Abdallah Sima avec Lens à Angers
-- Comment Sanson a remis le son
-- Trop fort pour Villefranche Beaujolais, l'AS Saint-Étienne rallie les 32es de finale de la Coupe de France
-- Auteur de 6 buts à Nîmes en 1984, Tony Kurbos a gardé son record, menacé par le quintuplé d'Abdallah Sima
-- Videira : «Je les pique énormément, je leur dis les choses»
+- Ferreira arrosé par ses joueurs en pleine conférence de presse
+- Le président du LOSC Olivier Létang mécontent des récentes performances de son équipe en Ligue 1 : « Il est nécessaire que certains se révei
+- Le Mans sur sa lancée
+- Il était le dernier joueur à avoir inscrit un quintuplé en Ligue 1 avant Abdallah Sima : mais au fait, à quoi avait ressemblé la saison de C
+- Fin de série pour Liverpool, freiné par Everton dans le derby de la Mersey en Premier League
+- Une composition marseillaise sans surprise pour son déplacement à Auxerre
+- Suivez la fin du 8e tour en direct
+- Wahi, ce n'est plus le même joueur
+- Des comportements racistes susceptibles d'avoir été commis lors de PSG-AS Rome pas confirmés
+- Didier Digard a eu une pensée pour Bryan Bergougnoux après la victoire de Lens à Angers
+- Maladresse ou malédiction ? Avec un troisième échec consécutif dans l'exercice face au PSG, le FC Lorient semble maudit sur penalty
+- José Mourinho s'en prend à l'arbitrage après la défaite du Real Madrid en Liga : « Cet arbitre aime montrer son pouvoir, c'est un phénomène 
 
 **Foot Mercato** (40)
-- Copa Libertadores : Palmeiras sacré pour la 4e fois contre Estudiantes
-- Lorient : Alexandre Dujeux a des regrets après la défaite face au PSG
-- PSG : Luis Enrique souligne la difficulté de la victoire
-- Liga : le Real Madrid chute contre Alavés et laisse sa place de dauphin à l’Atlético
-- Ligue 1 : le PSG dompte Lorient, Le Mans s’offre le LOSC, Strasbourg enfonce Le Havre
-- Serie A : l’Inter Milan d’un excellent Marcus Thuram déroule contre le Genoa
-- PSG : la réaction d’Ousmane Dembélé après son but
-- PSG : le festival de Mika Godts pour servir Ousmane Dembélé
-- Real Madrid : le gros coup de sang de José Mourinho en plein match !
-- Tottenham : Luca Williams-Barnett, le "Lamine Yamal" de Roberto De Zerbi qui cartonne
-- La FFF suspend le président de la Ligue d’Île-de-France
-- Real Madrid : l’énorme erreur de Dean Huijsen qui profite à Alavés
+- Auxerre : le carton rouge après une grossière erreur de Tuanzebe face à l’OM
+- Arsenal - Manchester City : les compositions officielles
+- Argentine : Lautaro Martínez se déclare candidat pour hériter du numéro 10 de Messi
+- Maroc : le FC Barcelone veut piocher à l’Académie Mohammed VI
+- Bayern Munich : le légendaire Manuel Neuer annonce sa retraite pour la fin de saison
+- La Corogne - Barcelone : les compositions officielles
+- Bayern Munich : le vétéran Eric-Maxim Choupo-Moting candidate pour remplacer Harry Kane !
+- Vitor Roque règle ses comptes avec le Barça
+- Premier League : Liverpool laisse filer des points précieux dans le derby face à Everton
+- Real Madrid : la mise au point de Jude Bellingham après son expulsion pour simulation
+- « On se parlera quand tu parleras polonais » : Obraniak raconte l’accueil glacial que lui avait réservé Lewandowski
+- Auxerre - OM : les compositions officielles
 
 **Record** (20)
-- <![CDATA[ V. Guimarães-E. Amadora, 1-1 (2.ª parte) ]]>
-- <![CDATA[ A crónica do Ac. Viseu-Alverca, 1-2: setas do Ribatejo no peito dos Viriatos ]]>
-- <![CDATA[ Estreou-se a marcar pelo Sp. Braga: Milosevic ganha confiança ]]>
-- <![CDATA[ Benfica faz jus ao estatuto de bicampeão nacional e goleia Eléctrico ]]>
-- <![CDATA[ Clássico rasgadinho ]]>
-- <![CDATA[ Histórico: Abel Ferreira conquista terceira Libertadores no comando do Palmeiras ]]>
-- <![CDATA[ Real Madrid perde jogo polémico com o Alavés e pode ver Barcelona fugir na frente ]]>
-- <![CDATA[ Benfica goleia Gijón HC no arranque da Liga dos Campeões feminina ]]>
-- <![CDATA[ Inter goleia Génova e mantém-se na perseguição à líder Lazio ]]>
-- <![CDATA[ A crónica do Arouca-Rio Ave, 0-0: a receita certa sem o essencial ]]>
-- <![CDATA[ PSG domina rumo à 9.ª vitória consecutiva na Ligue 1 e alarga vantagem na liderança ]]>
-- <![CDATA[ José Mourinho ficou furioso após ver amarelo e teve de ser acalmado pela própria equipa ]]>
+- <![CDATA[ Arsenal-Manchester City, em direto ]]>
+- <![CDATA[ Filipe Coelho quer quebrar ciclo negativo ante o Sp. Braga: «Vamos à procura dos primeiros pontos em casa» ]]>
+- <![CDATA[ Deportivo-Barcelona, em direto ]]>
+- <![CDATA[ Raul Fernandez conquista GP de Valencia e Aprilia vence título de Construtores ]]>
+- <![CDATA[ Estágio do Sporting voltou a ficar marcado por distúrbios com pirotecnia durante a madrugada ]]>
+- <![CDATA[ Franclim Carvalho: «Temos de mudar o ‘chip’ e arrepiar caminho» ]]>
+- <![CDATA[ Calendário do Torreense obriga a maior rotatividade em Coimbra ]]>
+- <![CDATA[ Fulham-Bournemouth, em direto ]]>
+- <![CDATA[ Qual a razão para as lesões musculares dos jogadores do Benfica? A resposta de Marco Silva ]]>
+- <![CDATA[ Marco Silva admite inconsistência do Benfica: «As equipas começam a conhecer-nos...» ]]>
+- <![CDATA[ Marco Silva e o clássico: «Não é estar a torcer por A ou B, mas vou ver o jogo» ]]>
+- <![CDATA[ Juventude de Pedrouços denuncia "graves atos de racismo" no jogo com o Âncora Gulpilhares ]]>
 
 **Ole** (10)
-- Video: el llanto desconsolado de los jugadores de Estudiantes tras la final perdida con Palmeiras
-- No pudo ser para Estudiantes: Palmeiras ganó por la mínima y es el campeón de la Copa Libertadores 2026
-- Tras la derrota, cómo quedó Estudiantes en el ranking de cara al Mundial de Clubes 2029
-- El uno x uno de la derrota de Estudiantes en la final de la Libertadores
-- Sorpresa enorme en España: con dos argentinos, el Alavés le ganó al Real Madrid en el Bernabéu
-- Argentina vs. Brasil: así quedó el historial de títulos en la Copa Libertadores
-- ¿Cuándo se juega la Recopa Sudamericana 2027 entre Boca y Palmeiras?
-- Con Palmeiras: todos los campeones de la Libertadores en la historia, los títulos año por año
-- Con un titular menos y dos cambios de nombres, los convocados de Boca para recibir al Lobo
-- Jugó en Gimnasia y Talleres y le hizo el gol a Estudiantes en la final de la Libertadores
+- El repudio de la Unión de Árbitros a la denuncia contra Luis Lobo Medina
+- Las claves del partido bisagra que Boca afronta contra Gimnasia en la Bombonera
+- Video: el lindo gesto que tuvieron los jugadores de Boca con el hincha que fue en moto a Barranquilla
+- Rosario Central vs. Barracas Central, hoy EN VIVO por el Torneo Clausura: posibles formaciones, horario y por dónde ver
+- Boca vs. Gimnasia , hoy EN VIVO por el Torneo Clausura: posibles formaciones, horario y por dónde ver
+- Martínez Quarta y una contundente promesa al hincha de River en medio de su sensible presente futbolístico: "Vamos a salir campeones"
+- Argentina ya tiene rival y localía en el debut de la Copa Davis 2027
+- Verón rompió el silencio tras perder la final de la Libertadores: "No me gusta ser romántico en la derrota"
+- Con un try agónico, Los Pumas 7’s bajaron a Francia y van por el oro en el seven de Dubai
+- En un partido entretenido, el Liverpool de Mac Allister empató en el clásico ante el Everton
 
 **Infobae** (40)
-- Los casi 40 millones de dólares que embolsó Palmeiras por ganar la Copa Libertadores: cuánto dinero acumuló Estudiantes de La Plata
-- Palmeiras venció a Estudiantes de La Plata y se consagró campeón de la Copa Libertadores por cuarta vez en su historia
-- River Plate buscará pisar fuerte ante Instituto en Córdoba para meterse en las semifinales del Clausura: hora, TV y posibles formaciones
-- Así quedó la tabla de títulos de la Copa Libertadores tras la coronación de Palmeiras: Brasil superó a Argentina en el listado histórico
-- Boca Juniors y Palmeiras definirán otro título internacional: cuándo se jugará la Recopa Sudamericana y cuántos millones embolsará el campeó
-- Franco Colapinto no tuvo una buena clasificación y largará 14° el Gran Premio de Qatar de Fórmula 1
-- La violenta pelea en la NBA G League que terminó con dos jugadores expulsados y la intervención de la seguridad privada
-- “El auto no va”: el análisis más crudo de Franco Colapinto tras una decepcionante clasificación en el Gran Premio de Qatar de Fórmula 1
-- El blooper con la cámara aérea y una Copa Libertadores inflable que demoró el inicio de la final Estudiantes-Palmeiras
-- Los 10 mejores nocauts del legendario Roberto “Mano de Piedra” Durán
-- El devastador incendio en una propiedad de la leyenda de la NBA Chris Bosh valuada en más de 4 millones de dólares
-- Otro cachetazo para el Manchester United de Pochettino: fue goleado 4-0 en Old Trafford y sigue en zona de descenso de la Premier League
+- Franco Colapinto larga desde el puesto 14 el Gran Premio de Qatar de la Fórmula 1: todo lo que hay que saber
+- Los Pumas vencieron 34-26 a Escocia en su último partido por el Nations Championship
+- Boca Juniors jugará con Gimnasia La Plata por los cuartos de final del Torneo Clausura: hora, TV y formaciones
+- La frase del presidente de la FIA a dos pilotos sobre el conflicto en Medio Oriente que dio de qué hablar en la Fórmula 1:“Inaceptable”
+- El drama que vivió una figura del MotoGP antes de la largada: su moto se prendió fuego y terminó con una quemadura en su pierna
+- El video de la impactante actuación de una atleta que surfeó en el “mar más aterrador” del mundo con olas de 20 metros: “Tenía mucho miedo”
+- Se definió el rival de Argentina en el debut de los Qualifiers 2027 de la Copa Davis: dónde se jugará la serie
+- Rosario Central buscará avanzar a las semifinales del Torneo Clausura ante Barracas: hora, TV y formaciones
+- El brutal nocaut “de un solo golpe” candidato al mejor del año en el boxeo: su rival quedó parado varios segundos hasta derrumbarse
+- El gesto de furia de Franco Colapinto contra un piloto de Fórmula 1 tras su gran maniobra para evitar un choque en Qatar
+- La respuesta de Guillermo Barros Schelotto sobre su continuidad en Vélez tras la eliminación en el Torneo Clausura
+- Diego Maradona en la Copa Davis: los cruces con los rivales de Argentina y su recordada presencia en la final de 2016
 
 **Google News AR** (40)
-- Arranca la Copa Libertadores de Fútbol Playa y Argentino de Rosario enfrenta a Bullers, de Chile
-- Ver EN VIVO Fútbol libre de riesgo: dónde seguir Estudiantes vs. Palmeiras
-- Platense se enfrentará a Boca Juniors en una final: El recuerdo de aquella de 1988
-- Los partidos de hoy sábado 28 de noviembre: horario y dónde ver
-- Quilmes se consagró bicampeón del fútbol marplatense
-- Palmeiras tetracampeón de América: un título que relega al fútbol argentino
-- Fútbol libre de riesgo, EN VIVO: dónde ver Estudiantes vs. Palmeiras, por TV y ONLINE
-- Fútbol del Oeste: El Torneo Oficial tiene sus semifinalistas
-- La segunda de Social
-- Quilmes bicampeón: historia pura para el fútbol marplatense
-- Fútbol libre de riesgos: cómo ver en vivo Estudiantes vs. Palmeiras
-- Diez clubes del fútbol paraguayo deberán cambiar de nombre: los motivos detrás de una decisión histórica
+- Curso de árbitros previo a la CONMEBOL Libertadores Fútbol Playa 2026
+- Qué canal transmite Argentina vs. Alemania en el fútbol femenino: hora, TV y cómo verlo en vivo
+- En Comodoro abren las inscripciones para el torneo de verano de fútbol
+- Comunicado de la UADA
+- Video: feroz pelea durante un partido de fútbol amateur
+- Vojvoda logró el milagro y ascendió con Fortaleza: "Esta es la pasión del fútbol, no es dinero"
+- Apuestas, el negocio millonario que atraviesa al fútbol
+- El escandaloso audio y las reacciones en el mundo fútbol
+- Agenda para las Semifinales
+- Muslera se retira del fútbol: "Me voy súper feliz"
+- Atlético también es fútbol femenino: Sub 17, campeonas y ascenso a la "A" (VIDEO)
+- Se definieron los campeones del fútbol de veteranos en Jardín América
 
 **ge.globo** (40)
-- Leila Pereira cumpre promessa e dança funk com título da Libertadores conquistado pelo Palmeiras
-- Palmeiras celebra tetra da Libertadores e provoca o Flamengo: "Desfrutando"
-- Flamengo chega a Curitiba sob gritos de "decacampeão" na última viagem de 2026
-- Imprensa argentina e portuguesa se rendem ao Palmeiras e a Abel em título da Libertadores
-- Real Madrid perde para o Alavés em casa e cai para terceiro lugar no Espanhol
-- É tetra! Assista ao vivo à festa do Palmeiras campeão da Libertadores
-- Escolhas de Abel mostram-se decisivas para o tetra do Verdão
-- Atuações do Palmeiras: Sosa é a novidade da final e vira o herói do título; dê suas notas
-- Abel Ferreira e Gustavo Gómez ampliam recorde como maiores campeões da história do Palmeiras
-- Com o título do Palmeiras, Brasileirão terá mais uma vaga para a Libertadores 2027
-- Herói do tetra do Palmeiras na Libertadores, Sosa foi surpresa de Abel na escalação
-- Palmeiras vai ao Intercontinental e garante vaga na Copa do Mundo de Clubes de 2029; veja classificados
+- Deportivo La Coruña x Barcelona - Campeonato Espanhol 2026/27 - Ao vivo - globoesporte.com
+- Leila revela mensagem de Abel após título do Palmeiras: "Lembrei de tudo o que passamos juntos"
+- Ana Maria Braga celebra título do Palmeiras com relato emocionante: "Alegria no coração"
+- Spinelli volta a ser relacionado depois de um mês, mas não deve permanecer no Vasco
+- Palmeiras é destaque em jornal do Uruguai após tetra da Libertadores: "Um grande do continente"
+- Leila exalta legado no Palmeiras, rebate críticos e brinca sobre funk: "Não senti molejo"
+- Lateral faz gol contra, e Liverpool só empata com o Everton
+- Torcedor rubro-negro trocou voo da final da Libertadores por Coritiba x Flamengo: "Primeiro jogo do deca"
+- Júnior Santos evita detalhar momento do Botafogo, mas promete: "Não vamos cair"
+- Mais um título pelo Palmeiras faz Abel Ferreira ganhar destaque na imprensa portuguesa
+- Presidente da Fifa parabeniza Palmeiras por título da Libertadores: "Nos vemos no Mundial"
+- Abel pede mais folgas a Leila para curtir novo carro que comprou em Portugal: "Acho que mereço"
 
 Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Football365 (HTTPError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)
