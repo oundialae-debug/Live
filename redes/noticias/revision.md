@@ -1233,3 +1233,21 @@
 - Mundo Deportivo: El Bayern confirma el parte médico de Musiala, "baja hasta nuevo aviso"
 - Kicker: HSV und Bayern im Duell der Extreme: Die Laufleistung der 18 Bundesligisten
 
+## 29/11 16:50 · Derby ends in stalemate · revisar
+- Motivo: ninguna foto pasó la comprobación de caras / zona segura
+- Temas: Liverpool, Everton
+- BBC: Work in progress but Liverpool find belief again with Iraola
+- Mirror: Steven Gerrard credits two people with Florian Wirtz's Liverpool turnaround - 'No doubt about it'
+- Planet Football: The 9 Liverpool players out on loan in 2026-27 & how they’ve been faring
+- Yahoo: Liverpool in contract talks with world-class star
+- Yahoo: Liverpool are in the race to sign French youngster
+
+## 29/11 16:50 · Arsenal host title rivals · revisar
+- Motivo: datos que no salen en los titulares: Gunners
+- Temas: Arsenal
+- Mirror: Arsene Wenger has backed one of Jack Wilshere and Aaron Ramsey to be Arsenal boss
+- Yahoo: Mikel Arteta provides William Saliba update ahead of Arsenal vs Man City
+- Google News EN: Arsenal vs Manchester City: Premier League – teams, prediction, lineups
+- Google News ES: Arsenal – Manchester City el partido de fútbol de Jornada 12 de la Premier League, en directo
+- Football Italia: Report: Arsenal in contact with Nico Paz sparking transfer battle with Man United
+

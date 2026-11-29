@@ -282,3 +282,6 @@
 {"t": "2026-11-28T22:35+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "brahim-diaz-renewal", "motivo": "importancia 6 < 7"}
 {"t": "2026-11-28T22:35+00:00", "estado": "descartar", "temas": ["Leeds"], "clave": "leeds-coventry-preview", "motivo": "importancia 5 < 7"}
 {"t": "2026-11-28T22:35+00:00", "estado": "descartar", "temas": ["Libertadores"], "clave": "libertadores-2026-premier-stars", "motivo": "importancia 5 < 7"}
+{"t": "2026-11-29T15:50+00:00", "estado": "revisar", "temas": ["Liverpool", "Everton"], "clave": "merseyside-derby-draw", "motivo": "ninguna foto pasó la comprobación de caras / zona segura"}
+{"t": "2026-11-29T15:50+00:00", "estado": "revisar", "temas": ["Arsenal"], "clave": "arsenal-man-city-clash", "motivo": "datos que no salen en los titulares: Gunners"}
+{"t": "2026-11-29T15:50+00:00", "estado": "descartar", "temas": ["Brentford"], "clave": "brentford-stun-man-utd", "motivo": "importancia 6 < 7"}
