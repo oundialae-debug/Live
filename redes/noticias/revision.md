@@ -1251,3 +1251,21 @@
 - Google News ES: Arsenal – Manchester City el partido de fútbol de Jornada 12 de la Premier League, en directo
 - Football Italia: Report: Arsenal in contact with Nico Paz sparking transfer battle with Man United
 
+## 30/11 20:40 · Man United under police guard · revisar
+- Motivo: palabra sensible en los titulares: Police
+- Temas: Man
+- BBC: Police at Man Utd training ground over fan protest
+- Sky Sports: Raya starts but Rice out for Arsenal against Man City LIVE!
+- talkSPORT: Man City made unforgivable Erling Haaland decision when replacing Pep Guardiola
+- Daily Mail: Arsenal vs Man City - Premier League LIVE: Declan Rice missing from Gunners squad while David Raya is fit to start - plus latest from 2.05pm kick-offs with Spurs leading at Sunderland
+- Daily Mail: Man United's training ground in lockdown: Police keep guard at Carrington over fan protest after dismal 4-0 defeat by Brentford - as officers with dog handlers patrol outside
+
+## 30/11 20:40 · Pochettino warns United · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Pochettino
+- talkSPORT: Manchester United enquiry confirmed with Mauricio Pochettino set to use contacts
+- Daily Mail: This season from hell is no longer just a quirk and Man United are in a genuine fight for Premier League survival, writes CHRIS WHEELER. Here are the four fixes Mauricio Pochettino must make to avert a full-blown crisis
+- Mirror: Mauricio Pochettino concedes Man Utd job 'tougher than expected' after only three games
+- Guardian: Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form
+- Sky Sports: Pochettino: We need to stop being toxic at Man Utd
+
