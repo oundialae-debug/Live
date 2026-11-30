@@ -1,48 +1,41 @@
-# Tendencias de fútbol (2026-11-29 15:48 UTC, Google Trends)
+# Tendencias de fútbol (2026-11-30 19:39 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | barca | 1000+ | Barcelona's Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña |
-| UK | arsenal f.c. games | 100+ | Odegaard on City game: "We want to go for it" |
-| UK | pierre-emerick aubameyang | 500+ | Ex-Arsenal star Pierre-Emerick Aubameyang involved in car accident on the way to Deportivo training |
-| UK | declan rice | 2000+ | Arsenal news: David Raya awaits medical clearance to face Man City in Premier League |
-| Spain | leo roman | 200+ | El Dépor lidera los errores que acaban en gol justo antes de recibir a un Barça feroz |
-| Spain | dani olmo | 200+ | La reválida de Dani Olmo |
-| Spain | neuer | 200+ | Manuel Neuer plant Karriereende zum Saisonende |
-| Spain | barca | 2000+ | Barcelona's Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña |
-| Italy | pierre-emerick aubameyang | 200+ | Ex-Arsenal star Pierre-Emerick Aubameyang involved in crash with car overturned |
-| Italy | del piero | 200+ | Juventus, Del Piero: "Crescita della squadra si vede da atteggiamento" |
-| Italy | neuer | 200+ | FC Bayern: Hamann würde Neuer nicht mehr ins Tor stellen |
-| Germany | karl-heinz rummenigge | 2000+ | "Fehlt Kontakt zur Mannschaft": Thon kritisiert FC-Bayern-Bosse |
-| Germany | aubameyang | 200+ | Fußball: Aubameyang crasht mit Luxus-Ferrari! Auto überschlägt sich |
-| Germany | pierre-emerick aubameyang | 500+ | Ex-Arsenal star Pierre-Emerick Aubameyang involved in crash with car overturned |
-| France | fcb | 200+ | Mercato Barça : Deco ouvre la porte en janvier, un Blaugrana intouchable |
-| France | toulouse – rennes | 5000+ | Toulouse - Rennes, Ligue 1, match en direct le 29/11/2026 |
-| France | aubameyang | 1000+ | Flick Confirms Lamine Yamal, Rodri and Christensen Return Ahead of Deportivo Clash |
-| France | fc nantes | 2000+ | 📸 H-2 avant le coup d'envoi (16h) |
-| France | fcsm | 500+ | SR Saint-Dié Kellermann-FCSM, c'est ce dimanche à 14h |
-| USA | fenerbahçe vs erzurumspor | 500+ | Fenerbahce vs Erzurumspor Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026 |
-| USA | pierre-emerick aubameyang | 2000+ | Ex-Arsenal star Pierre-Emerick Aubameyang involved in car accident on the way to Deportivo training |
-| USA | declan rice | 1000+ | Arteta on whether Raya or Saka will be fit to face Man City |
-| USA | marc casadó | 200+ | El reencuentro de Marc Casadó con el Barcelona en Riazor |
-| Argentina | barca | 200+ | Vitor Roque vale un milione al Barça grazie alla Libertadores |
-| Argentina | selección de futbol sub-17 de méxico | 100+ | Mundial Sub 17: Argentina se medirá ante México en 16avos de final |
-| Argentina | deportivo - barcelona | 50000+ | Barcelona: alineaciones vs Deportivo en la J14 de LaLiga |
-| Brazil | barcelona | 10000+ | Pronóstico Deportivo vs Barcelona: probabilidades, estadísticas, bajas y predicción IA |
-| Brazil | lamine yamal | 500+ | Huge boost for Hansi Flick! Barcelona welcome back three stars for Deportivo trip |
-| Brazil | marc casadó | 200+ | Flick no se esconde: "Cuando firmas el contrato con el Barça ya sabes lo que te espera, pero tengo l |
-| Brazil | pierre-emerick aubameyang | 2000+ | Ex-Barcelona sai ileso após acidente com Ferrari às vésperas de reencontro: 'Foi um pouco assustador |
-| Portugal | sunderland vs spurs | 100+ | Sunderland vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head |
-| Portugal | la coruña - barcelona | 5000+ | Pronóstico Deportivo vs Barcelona: probabilidades, estadísticas, bajas y predicción IA |
-| Portugal | fulham - bournemouth | 500+ | Fulham vs Bournemouth: Premier League preview, team news, stats & head-to-head |
-| Portugal | sara sampaio | 200+ | Espectadora especial no PSG: Sara Sampaio deslumbra no Parque dos Príncipes |
-| Portugal | classificações de everton x liverpool | 200+ | Jogos em Direto - Everton vs Liverpool |
-| Portugal | sunderland - spurs | 500+ | Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made |
-| Mexico | barca | 500+ | Barcelona's Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña |
-| Mexico | marc casadó | 200+ | Lamine Yamal y Rodri vuelven, pero Barcelona tiene 5 bajas vs Deportivo |
-| Mexico | arsenal - manchester city | 200+ | Arsenal v Man City: The title showdown that probably doesn't matter |
-| Mexico | pierre emerick aubameyang | 500+ | Ex-Arsenal star Pierre-Emerick Aubameyang involved in crash with car overturned |
-| Mexico | posiciones de valencia c. f. contra osasuna | 1000+ | Valencia vs Osasuna: Spanish La Liga stats & head-to-head |
-| Mexico | friburgo vs leipzig | 200+ | Licensable picture: Bundesliga - SC Freiburg v RB Leipzig |
+| UK | espanyol vs getafe | 200+ | Espanyol vs Getafe: Spanish La Liga stats & head-to-head |
+| UK | cagliari vs milan | 1000+ | Cagliari vs AC Milan: Italian Serie A stats & head-to-head |
+| Spain | cagliari - milan | 500+ | Milan, Moreira cambia fascia? Le mosse di Amorim il Cagliari |
+| Spain | rcd espanyol - getafe | 5000+ | Espanyol - Getafe, en directo: LaLiga EA Sports hoy, en vivo |
+| Spain | real oviedo - celta b | 5000+ | Oviedo - Celta Fortuna en directo |
+| Spain | paco martinez soria | 200+ | Detenido en Colombia Paco Martínez Soria, que se fugó mientras se le juzgaba por matar a un médico d |
+| Italy | cagliari vs milan | 200+ | Cagliari vs. AC Milan, Serie A Enilive 2026/2027: the official line-ups |
+| Italy | giorgia meloni | 200+ | Meloni sul voto in Spagna: “Forse non era quel modello che spesso ci hanno detto dall’opposizione” |
+| Italy | gianni rivera | 100+ | Dalla Partita del secolo al Var, Rivera si racconta a Casa Verona: «Giocavo al calcio per piacere» |
+| Italy | cagliari - milan | 20000+ | Milan, Moreira cambia fascia? Le mosse di Amorim il Cagliari |
+| Italy | catanzaro - avellino | 5000+ | Catanzaro-Avellino, il posticipo di Serie BKT GRATIS su DAZN: le ultime e le probabili formazioni |
+| Germany | espanyol – getafe | 200+ | Espanyol vs Getafe: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27 a través de |
+| Germany | cagliari – milan | 500+ | Amorim, che chance a Cagliari: vincendo si avvicina a due Milan 'storici' |
+| Germany | monaco | 200+ | Olympique Lyonnais vs Monaco: French Ligue 1 stats & head-to-head |
+| Germany | dorothee bär | 200+ | „Anfangs hieß es, wir sind größenwahnsinnig“: CSU Schwaben steckt Kurs für die Zukunft ab |
+| France | benfica – famalicão | 1000+ | Benfica-Famalicão: siga aqui o jogo na Luz |
+| France | cagliari – ac milan | 1000+ | Serie A preview: Cagliari vs. AC Milan – Team news, opposition insight, stats and prediction |
+| France | espanyol – getafe | 1000+ | Volver a disfrutar en el RCDE Stadium |
+| France | la tamponnaise | 200+ | 8e tour de la coupe de France: Tampon-Angoulême en replay - Coupe de France de football |
+| France | coupe de france | 20000+ | 32es de finale : les groupes pour le tirage |
+| France | reipertswiller | 1000+ | Oberlauterbach tire le Racing Club de Strasbourg, Reipertswiller contre Lens ! Le tirage incroyable  |
+| USA | rcd espanyol - getafe | 500+ | Volver a disfrutar en el RCDE Stadium |
+| USA | espanyol vs getafe | 500+ | Espanyol vs Getafe: Spanish La Liga stats & head-to-head |
+| USA | cagliari - milan | 500+ | Milan, Moreira cambia fascia? Le mosse di Amorim il Cagliari |
+| USA | cagliari vs milan | 2000+ | Cagliari vs AC Milan: Italian Serie A stats & head-to-head |
+| Argentina | cagliari - milan | 2000+ | Cagliari-Milan: Formazioni ufficiali e Cronaca in diretta |
+| Argentina | rcd espanyol - getafe | 200+ | Espanyol vs Getafe, en vivo, por La Liga de España: minuto a minuto y qué canal pasa el partido por  |
+| Argentina | beşiktaş - galatasaray | 2000+ | 🔴 CANLI | Beşiktaş Galatasaray (Süper Lig derbi maçı) |
+| Brazil | espanyol x getafe | 500+ | Volver a disfrutar en el RCDE Stadium |
+| Brazil | cagliari x milan | 2000+ | Cagliari x Milan: onde assistir, escalações e arbitragem |
+| Portugal | cagliari - milan | 500+ | Cagliari-Milan: Formazioni ufficiali e Cronaca in diretta |
+| Mexico | rcd espanyol - getafe | 2000+ | Espanyol - Getafe, en directo: LaLiga EA Sports hoy, en vivo |
+| Mexico | real oviedo - celta b | 200+ | Oviedo - Celta Fortuna, en directo: LaLiga Hypermotion, hoy en vivo |
+| Mexico | cagliari - milan | 2000+ | Cagliari-Milan, le formazioni ufficiali: Pisacane punta su Maldini, Amorim si affida a Rabiot |
+| Mexico | cagliari vs milan | 500+ | GdS: Why Amorim will rely on Moreira to maintain ‘Champions League pace’ vs. Cagliari |
