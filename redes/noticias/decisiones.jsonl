@@ -289,3 +289,6 @@
 {"t": "2026-11-30T19:40+00:00", "estado": "revisar", "temas": ["Pochettino"], "clave": "pochettino-man-utd-critique", "motivo": "sin foto buena con cara visible"}
 {"t": "2026-11-30T19:40+00:00", "estado": "descartar", "temas": ["Barcelona"], "clave": "barcelona-deportivo-win", "motivo": "importancia 6 < 7"}
 {"t": "2026-11-30T19:40+00:00", "estado": "descartar", "temas": ["Crystal", "Palace", "Hull"], "clave": "hull-vs-crystal-palace", "motivo": "importancia 5 < 7"}
+{"t": "2026-12-01T09:33+00:00", "estado": "descartar", "temas": ["Milan"], "clave": "milan-van-dijk-race", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-01T09:33+00:00", "estado": "descartar", "temas": ["Milan"], "clave": "milan-cagliari-result", "motivo": "importancia 5 < 7"}
+{"t": "2026-12-01T09:33+00:00", "estado": "descartar", "temas": ["Milan"], "clave": "milan-ceo-appointment", "motivo": "importancia 4 < 7"}
