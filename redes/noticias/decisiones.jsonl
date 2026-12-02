@@ -294,3 +294,7 @@
 {"t": "2026-12-01T09:33+00:00", "estado": "descartar", "temas": ["Milan"], "clave": "milan-ceo-appointment", "motivo": "importancia 4 < 7"}
 {"t": "2026-12-02T08:12+00:00", "estado": "descartar", "temas": ["Manchester"], "clave": "var-saves-city", "motivo": "calidad 6 < 7"}
 {"t": "2026-12-02T08:13+00:00", "estado": "publicado", "temas": ["Neymar"], "clave": "neymar-psg-exit-fallout", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-02_0912_neymar-psg-exit-fallout.mp4"}
+{"t": "2026-12-02T08:13+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arteta-claims-var-owed", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-02T08:13+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "real-madrid-var-controversy", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-02T08:13+00:00", "estado": "revisar", "temas": ["Liverpool"], "clave": "liverpool-injury-mental-health", "motivo": "categoría sensible: injury"}
+{"t": "2026-12-02T08:13+00:00", "estado": "descartar", "temas": ["Coventry"], "clave": "coventry-double-ipswich", "motivo": "importancia 5 < 7"}

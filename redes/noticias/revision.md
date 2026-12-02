@@ -1269,3 +1269,12 @@
 - Guardian: Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form
 - Sky Sports: Pochettino: We need to stop being toxic at Man Utd
 
+## 02/12 09:13 · Liverpool Injury List Grows · revisar
+- Motivo: categoría sensible: injury
+- Temas: Liverpool
+- Planet Football: Can you name Man Utd’s XI from the 2-1 win v Liverpool at Anfield, 2002?
+- Yahoo: Liverpool injury latest: Gakpo, Gravenberch, Ekitike and more
+- Google News ES: Keita , la estrella de "clase mundial" que se opacó lejos de Liverpool, frena para "recuperar su equilibrio mental"
+- L'Equipe: Liverpool crée « Forever 20 », un Championnat de jeunes en hommage à Diogo Jota et André Silva
+- L'Equipe: L'ancien joueur de Liverpool Naby Keïta met sa carrière en pause pour prendre soin de sa santé mentale
+
