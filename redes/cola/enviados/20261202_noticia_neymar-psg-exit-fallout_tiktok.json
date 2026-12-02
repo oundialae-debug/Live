@@ -9,5 +9,8 @@
  "musica": "hh01",
  "variante": "seg=5.0;arranque=s0;hook=pregunta;musica=hh01;formato=auto_noticia;hora=09",
  "notas": "noticia automática (IA + reglas): Google News ES: Neymar Jr: 500 goles y una carrera de éxito; BBC: Neymar 'never wanted to leave' PSG after Mbappe fallout",
- "titulo": "Neymar reveals why he left PSG and Barcelona fell through"
+ "titulo": "Neymar reveals why he left PSG and Barcelona fell through",
+ "estado": "enviado",
+ "buffer_id": "6b0fd336f9cba2d54a8a788e",
+ "dueAt": "2026-12-02T08:16:41+00:00"
 }
