@@ -1278,3 +1278,12 @@
 - L'Equipe: Liverpool crée « Forever 20 », un Championnat de jeunes en hommage à Diogo Jota et André Silva
 - L'Equipe: L'ancien joueur de Liverpool Naby Keïta met sa carrière en pause pour prendre soin de sa santé mentale
 
+## 03/12 11:35 · United in crisis · revisar
+- Motivo: palabra sensible en los titulares: bombshell
+- Temas: Manchester, Pochettino, Man
+- Yahoo: De Jong calf injury leaves Barcelona short in midfield for Atlético and Manchester City
+- Yahoo: The spotlight will be on the first-choice Manchester City keeper as the chosen one returns
+- Yahoo: Manchester City vs Leeds United: Should Enzo Maresca tinker with his starting lineup that delivered?
+- Yahoo: A Manchester City star looks to have finally turned the corner – That opens up more options for Enzo Maresca
+- Yahoo: Five affordable strikers Manchester United could target in January
+
