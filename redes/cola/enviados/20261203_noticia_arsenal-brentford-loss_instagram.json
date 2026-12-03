@@ -1,5 +1,5 @@
 {
- "red": "tiktok",
+ "red": "instagram",
  "hora": "2026-12-03T11:38:39+01:00",
  "tipo": "noticia",
  "partido": "Arsenal stunned by Brentford",
@@ -9,5 +9,7 @@
  "musica": "mtrap",
  "variante": "seg=5.0;arranque=s0;hook=pregunta;musica=mtrap;formato=auto_noticia;hora=11",
  "notas": "noticia automática (IA + reglas): BBC: Staying in London for 53 days - how Arsenal schedule compares to rivals; Daily Mail: Bruno Guimaraes is 'fooling' Arsenal fans into thinking he's better than he is with displays of passion, claim",
- "titulo": "Arsenal stunned by Brentford late leveller – can they bounce back?"
+ "estado": "enviado",
+ "buffer_id": "6b11461ad954e760aeaeee61",
+ "dueAt": "2026-12-03T10:39:10+00:00"
 }
