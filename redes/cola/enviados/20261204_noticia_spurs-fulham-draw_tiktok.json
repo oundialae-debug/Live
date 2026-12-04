@@ -9,5 +9,8 @@
  "musica": "hh02",
  "variante": "seg=5.0;arranque=s1;hook=pregunta;musica=hh02;formato=auto_noticia;hora=17",
  "notas": "noticia automática (IA + reglas): L'Equipe: Comment De Zerbi a transformé la défense de Tottenham; Guardian: Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
- "titulo": "Tottenham vs Fulham 1‑1: Bergvall equaliser highlights"
+ "titulo": "Tottenham vs Fulham 1‑1: Bergvall equaliser highlights",
+ "estado": "enviado",
+ "buffer_id": "6b12e874955a075d98abdf76",
+ "dueAt": "2026-12-04T16:24:07+00:00"
 }

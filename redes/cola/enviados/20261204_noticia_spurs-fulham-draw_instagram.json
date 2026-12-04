@@ -8,5 +8,8 @@
  "recordatorio": false,
  "musica": "hh02",
  "variante": "seg=5.0;arranque=s1;hook=pregunta;musica=hh02;formato=auto_noticia;hora=17",
- "notas": "noticia automática (IA + reglas): L'Equipe: Comment De Zerbi a transformé la défense de Tottenham; Guardian: Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham"
+ "notas": "noticia automática (IA + reglas): L'Equipe: Comment De Zerbi a transformé la défense de Tottenham; Guardian: Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
+ "estado": "enviado",
+ "buffer_id": "6b12e8731417299ecc0658fc",
+ "dueAt": "2026-12-04T16:24:07+00:00"
 }
