@@ -1,337 +1,349 @@
-# Titulares de fútbol (2026-12-04 07:22 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-04 16:19 UTC, últimas 36 h)
 
-Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 24 de 34 medios; fuentes en `redes/fuentes.md`.
+Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 25 de 34 medios; fuentes en `redes/fuentes.md`.
 
 ## Temas que salen en más medios (la noticia del día está arriba)
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Fulham | 12 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe,  | Bergvall rescues a point for Spurs against Fulham |
-| Tottenham | 11 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe, Mirro | Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham |
-| Arsenal | 10 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Mirror, Pl | Change of striker but same story as lack of killer instinct hurts Arsenal |
-| Madrid | 9 | BBC, Foot Mercato, Google News ES, Infobae, L'Equipe, Mirror, Mundo Deportivo, Y | Endrick asks to leave Real Madrid  - Friday's gossip |
-| Man | 9 | BBC, Daily Mail, Football Italia, Google News EN, Mirror, Planet Football, Sky S | Are Man Utd genuinely one of the worst three teams in the league? |
-| Manchester | 9 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Infobae, Planet | Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed |
-| Sunderland | 8 | BBC, Daily Mail, Foot Mercato, Google News EN, Guardian, Mirror, Sky Sports, Yah | Liverpool opener included mistake, Pro Ref tells Sunderland |
-| Ref | 8 | BBC, Daily Mail, Google News EN, Guardian, Mirror, Sky Sports, Yahoo, talkSPORT | Liverpool opener included mistake, Pro Ref tells Sunderland |
-| Liverpool | 8 | BBC, Daily Mail, Google News EN, Guardian, Mirror, Sky Sports, Yahoo, talkSPORT | Liverpool opener included mistake, Pro Ref tells Sunderland |
-| Endrick | 8 | BBC, Foot Mercato, Football Italia, Google News EN, L'Equipe, Mirror, Record, Ya | Endrick asks to leave Real Madrid  - Friday's gossip |
-| Pro | 7 | BBC, Google News EN, Guardian, Mirror, Sky Sports, Yahoo, talkSPORT | Liverpool opener included mistake, Pro Ref tells Sunderland |
-| Spurs | 6 | BBC, Daily Mail, Google News EN, Sky Sports, Telegraph, Yahoo | Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix |
-| Alonso | 6 | BBC, Daily Mail, Guardian, Telegraph, Yahoo, talkSPORT | 'It's what we needed' - Alonso praises Chelsea spirit after victory |
-| Chelsea | 6 | BBC, Daily Mail, Football Italia, Telegraph, Yahoo, talkSPORT | 'It's what we needed' - Alonso praises Chelsea spirit after victory |
-| FIFA | 6 | Google News AR, Google News ES, Infobae, L'Equipe, Mundo Deportivo, Ole | "La FIFA no ha querido entrar a negociar con nosotros" |
-| Yamal | 5 | BBC, Foot Mercato, Google News ES, L'Equipe, Planet Football | Lamine Yamal out for a month with hamstring injury |
-| Utd | 5 | BBC, Football Italia, Google News EN, Mirror, Sky Sports | Are Man Utd genuinely one of the worst three teams in the league? |
-| Pochettino | 5 | BBC, Daily Mail, Guardian, Mirror, talkSPORT | 'We have to keep believing' - Pochettino urges Man Utd to 'stay strong' |
-| Barcelona | 5 | BBC, FourFourTwo, Google News ES, Infobae, Yahoo | Yamal stars as Barcelona beat Atletico to stay six points clear |
-| Newcastle | 5 | Daily Mail, FourFourTwo, Google News EN, Yahoo, talkSPORT | Angry Manchester United chief handed P45 by fan immediately after Newcastle defeat |
-| Italia | 5 | AS, Football Italia, Infobae, Ole, Yahoo | Coppa Italia | Juventus 2-1 Sassuolo: Kolo Muani does just enough |
-| Maddison | 4 | BBC, Google News EN, Sky Sports, Yahoo | Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix |
-| Zerbi | 4 | BBC, Mirror, Sky Sports, Yahoo | Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix |
-| Bergvall | 4 | BBC, Daily Mail, Google News EN, Yahoo | Bergvall rescues a point for Spurs against Fulham |
-| Lamine | 4 | BBC, Foot Mercato, Google News ES, L'Equipe | Lamine Yamal out for a month with hamstring injury |
+| Pochettino | 13 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe,  | Fernandes needs to show calmness and manners with officials - Pochettino |
+| Madrid | 12 | AS, BBC, Foot Mercato, Football Italia, Google News ES, Infobae, L'Equipe, Mirro | Endrick asks to leave Real Madrid  - Friday's gossip |
+| Liverpool | 10 | BBC, Google News EN, Guardian, L'Equipe, Mirror, Mundo Deportivo, Planet Footbal | Liverpool opener included mistake, Pro Ref tells Sunderland |
+| Manchester | 10 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Infobae, L'Equi | Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video |
+| Arsenal | 8 | Daily Mail, Football Italia, FourFourTwo, Mirror, Planet Football, Telegraph, Ya | Where to watch Tottenham vs Arsenal with Arteta excited for ‘most beautiful game’ of the season |
+| Mauricio | 8 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, L'Equipe, Mirror, Yahoo,  | Mauricio Pochettino should step down if Man United lose to Coventry, this is Igor Tudor all over again |
+| Xabi | 7 | Daily Mail, Google News EN, Guardian, Mundo Deportivo, Yahoo, ge.globo, talkSPOR | Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video |
+| Alonso | 7 | Daily Mail, Google News EN, Guardian, Mundo Deportivo, Yahoo, ge.globo, talkSPOR | Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video |
+| Man | 7 | Daily Mail, Google News EN, Mirror, Planet Football, Sky Sports, Yahoo, talkSPOR | Brentford latest: Thiago  in 'really good place' to return for Man City visit |
+| England | 6 | BBC, FourFourTwo, Google News EN, Guardian, Sky Sports, Yahoo | England unthinkable without 150-cap Bronze |
+| Maresca | 6 | Daily Mail, Foot Mercato, Guardian, Infobae, L'Equipe, Mirror | Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out |
+| Tottenham | 6 | Daily Mail, FourFourTwo, Guardian, Mirror, Planet Football, talkSPORT | Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham |
+| Fernandes | 5 | BBC, Daily Mail, L'Equipe, Mirror, Yahoo | Fernandes needs to show calmness and manners with officials - Pochettino |
+| Ref | 5 | BBC, Daily Mail, Guardian, Mirror, talkSPORT | Liverpool opener included mistake, Pro Ref tells Sunderland |
+| Sunderland | 5 | BBC, Daily Mail, Mirror, Planet Football, talkSPORT | Liverpool opener included mistake, Pro Ref tells Sunderland |
+| Fulham | 5 | BBC, Daily Mail, FourFourTwo, Guardian, Mirror | Bergvall rescues a point for Spurs against Fulham |
+| Endrick | 5 | AS, BBC, Foot Mercato, Football Italia, Mirror | Endrick asks to leave Real Madrid  - Friday's gossip |
+| Brentford | 5 | Google News EN, Sky Sports, Telegraph, Yahoo, talkSPORT | Brentford latest: Thiago  in 'really good place' to return for Man City visit |
+| Chelsea | 5 | Daily Mail, FourFourTwo, Google News EN, Yahoo, talkSPORT | Who is the referee for Newcastle v Sunderland? Chelsea huddle official to oversee Tyne–Wear derby |
+| Enzo | 5 | Daily Mail, Foot Mercato, Infobae, L'Equipe, Mirror | Enzo Maresca demands referees publish VAR audio of Arsenal handball farce as Man City boss reveals he has NOT  |
+| Hall | 5 | Foot Mercato, FourFourTwo, Mirror, Planet Football, Yahoo | Liverpool youngster Luke Chambers signs new deal as Lewis Hall transfer truth emerges |
+| Rey | 5 | AS, Google News AR, Google News ES, Mundo Deportivo, Yahoo | Real Zaragoza captain sends warning to Barcelona ahead of Copa del Rey clash: &#8216;Have what it takes to fig |
+| Tenerife | 5 | AS, Google News AR, Google News ES, L'Equipe, Mundo Deportivo | El sorteo vuelve a cruzar a Andorra y Tenerife tras la tragedia de Jesús de Miguel |
+| Medina | 5 | Foot Mercato, Kicker, L'Equipe, Mundo Deportivo, Ole | Sanción ejemplar a Facundo Medina |
+| Jorge | 5 | Foot Mercato, Google News AR, Infobae, Record, ge.globo | L’Algérie a fait une offre à Jorge Sampaoli ! |
 
 ## Titulares por medio
 
-**BBC** (38)
-- Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix
-- The quickest FA Cup goal that will never be watched back
-- Who has made Troy's Premier League team of the week?
-- Bergvall rescues a point for Spurs against Fulham
-- A bad month for VAR - but has it actually got worse?
-- Liverpool opener included mistake, Pro Ref tells Sunderland
+**BBC** (32)
+- Fernandes needs to show calmness and manners with officials - Pochettino
+- England unthinkable without 150-cap Bronze
+- 'No plans' to loan out teenager Dowman - Arteta
+- The quickest FA Cup goal that will never be watched again
+- O'Neill wants January signings to boost 'physically lightweight' Celtic
+- Two WSL players apologise for racist language
 - Who is talking rubbish? Sutton's predictions v Count Binface
-- Who am I? Plus today's other quizzes
-- Kilmarnock sack manager McCann - reaction, analysis & have your say
-- Lamine Yamal out for a month with hamstring injury
-- £65 for seven matches - Women's World Cup praised for not pricing out fans
-- How Genk goalkeepers became envy of Europe
+- The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run
+- Time to bring in Bournemouth players? FPL gameweek 14 dilemmas
+- Leicester 'still need healing' after struggles - Martin
+- What to expect in three-way Scottish title race this weekend
+- How Brighton-style data helped Swans hire new boss
 
-**Guardian** (20)
+**Guardian** (15)
+- Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live
+- How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap
+- Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out
+- Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool
 - Premier League: 10 things to look out for this weekend
+- Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero
 - Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham
 - Senior Fifa executive raised concerns about Gianni Infantino tax arrangement
-- Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed
-- ‘Mauricio has a huge personality’: former players on excelling under Pochettino
-- Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash
 - Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players
-- Football Daily | Jog on, bonito: Brazilian relegation battle grinds to a halt as giants felled
 - Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden
-- Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland
-- Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta
-- Brian Madjo’s classy touch earns comeback win for Aston Villa against Everton
+- Sexist ‘banter’ and contempt towards women still rife in Australian football
+- MLS announces new season format: our view on single-table, divisions and playoffs
 
-**Sky Sports** (20)
-- Garrett injured as Rams suffer playoffs setback with loss to Chiefs
-- Van Veen ready to harness 'different expectations' at Worlds after run to final
-- McKenna: I am the best middleweight in the world!
-- Papers: Trio of Man Utd stars heading for Old Trafford exit in January
-- Spurs miss Maddison in draw with Fulham
-- Spurs 1-1 Fulham highlights & rate the players
-- PL Predictions: How will your team fare this weekend?
-- Clever Muniz finish gives Fulham opener at Spurs!
-- New RFL CEO Nolan on London, gradings and potential NRL partnership
-- Pro Ref admits mistake in Liverpool opener vs Sunderland
-- Chelli: I deserved world title shot more than Hutchinson or Buatsi!
-- England tour of South Africa: Venues, dates and squads
+**Sky Sports** (19)
+- No Drama This End for jubilant Nicholls at Sandown
+- Everton latest: No fresh injury concerns as Tarkowski serves final game of ban
+- McKenna vs Aleksejevs LIVE! Martin bites Sirenko in heavyweight defeat
+- Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action
+- Brentford latest: Thiago  in 'really good place' to return for Man City visit
+- Ipswich latest: Palacios out 'for a few weeks' with Furlong doubtful for Leeds
+- Forest latest: Milenkovic set to return but McAtee likely to miss rest of year
+- Liverpool latest: Nyoni signs new long-term contract
+- Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up
+- Scot Prem: O'Neill discusses January transfer plans as Osmand blow revealed
+- Trott to leave Lions role to become Bangladesh coach - with first series vs England
+- Imperial Saint backed to scoop Becher Chase honours
 
-**talkSPORT** (30)
-- talkSPORT tips – Best football bets and expert advice for Friday 4 December
-- Chelsea vs Liverpool LIVE commentary: Joao Pedro could return but Reds hit with double injury blow
-- Damien Duff made pivotal decision that inspired Brentford equaliser against Arsenal
-- Manchester United have less than 50 per cent survival chance: history puts them in unfathomable trouble
-- Premier League duo dealt blow as Europa League club lead race for wantaway Real Madrid star
-- Tottenham told to cancel loan deal and replace it with &#8216;pay-as-you-play&#8217; Dele Alli contract
-- Frank Lampard fires warning to exiled Coventry player over &#8216;standards&#8217;
-- Predict 6: Win £50k this weekend in talkSPORT&#8217;s free to play Premier League predictor game
-- Ex-Man United player in tears live on television as shock relegation deals &#8216;worst moment of my career&#8217;
-- Ally meets Graeme Souness: Former teammates discuss and reminisce on talkSPORT&#8217;s YouTube channel
-- Man United co-owner splashes out on £52m Florida mansion amid relegation fears
-- Rory Jennings unveiled as new signing for talkSPORT’s creator network
+**talkSPORT** (38)
+- Euro 2028 qualifying draw date, start time, format and confirmed pots
+- Where to watch Tottenham vs Arsenal with Arteta excited for ‘most beautiful game’ of the season
+- Robbie Keane emerges as top contender for new job seven months after resigning
+- Studs Up acca odds boosts: Cundy, Jennings and Scott-Douglas pick their Premier League accas
+- Man United quietly axe another director after Jason Wilcox exit
+- Bournemouth vs Hull boosted bet builder tips with talkSPORT BET
+- Who is the referee for Newcastle v Sunderland? Chelsea huddle official to oversee Tyne–Wear derby
+- Where to watch Newcastle v Sunderland as Toon hope to end 15-year derby drought
+- Mauricio Pochettino should step down if Man United lose to Coventry, this is Igor Tudor all over again
+- Ryan Reynolds and Rob Mac forced to reconsider Wrexham plans after double blow
+- FA Cup third round draw date, start time, confirmed ball numbers and coverage
+- Chelsea should apologise to Danny Welbeck and sanction perfect Premier League transfer in January
 
 **Daily Mail** (39)
+- 'The WORST I can remember': Alan Shearer delivers brutal Man United verdict and warns Bruno Fernandes 'petulance' is the 'last thing' the Re
+- Football's language barrier: The 'disrespectful' stars who refuse to learn the lingo, the pranks played on foreign imports and the player ru
+- Enzo Maresca demands referees publish VAR audio of Arsenal handball farce as Man City boss reveals he has NOT received an apology for contro
+- Save our stadium! Man United fans to stage protest against plans to knock down Old Trafford and build £2bn 'Wembley of the North'- and say 8
+- Man United's night of unravelling: Luke Shaw blames team-mates for ignoring orders, Mauricio Pochettino boots water bottles and furious Brun
 - Senior Government officials preparing for Man City to LOSE fight against guilty verdict as they work on a response - with appeal to be heard
 - Mauricio Pochettino has gone from charismatic to confused in just two weeks at Man United: These are the signs he is already feeling the str
-- Reality bites for Spurs as Roberto De Zerbi's risky changes fail and unwanted record continues in Fulham draw that shows problems are not ye
 - Howard Webb admits ANOTHER major ref gaffe: Assistant made mistake in build-up to Liverpool's first goal in Sunderland win - as damning imag
-- Former Man United star Alex Telles breaks down in tears in live interview after being RELEGATED with three-time Brazilian champions
 - Newcastle 2-1 Manchester United PLAYER RATINGS: Whose selection was baffling? Which United star's body language is as bad as his performance
-- Man United's night of unravelling: Luke Shaw blames team-mates for ignoring orders, Mauricio Pochettino boots water bottles and furious Brun
 - Revealed: Man United face staggering '£350m loss of revenue' if relegated from the Premier League
 - Man United's January plans after sacking Jason Wilcox: The two transfer chiefs set for more power, club's wishlist and three players ready f
 - Ref chiefs FINALLY admit to Man City - VAR got it wrong: Viktor Gyokeres' last-gasp handball should have gone to review for possible penalty
-- The Rehabilitation of Wayne Rooney: What's behind his transformation from overweight, 'suicidal' and passed out on a pool table to thriving 
-- Liverpool Confidential: The truth about Rio Ngumoha's links to Bayern Munich, Hugo Ekitike's injury return plan and Reds snap up Senegal won
 
 **Mirror** (25)
+- 'Keep building': Coventry defender Bobby Thomas backs Sky Blues to move in right direction
+- Trey Nyoni: How £1m Liverpool midfielder may have saved Andoni Iraola £100m in transfer market
+- Real Madrid 'amused' by Man Utd transfer interest in £67m star Nico Paz
+- Alan Shearer says Bruno Fernandes could get Man Utd RELEGATED in brutal jibe
+- Norwich City superfan spends £100,000 filling whole room with shirt collection
+- 'I'm not surprised' – Enzo Maresca confirms Man City exodus fears with punishment imminent
+- Andoni Iraola responds after Pro Ref admit 'mistake' in controversial Liverpool goal
+- Roberto De Zerbi issues demand to Premier League as Tottenham fume at disallowed goal
 - Man Utd news: David Beckham gets takeover green light as Red Devils stars monitored
 - Prospect of Premier League debut for hometown club driving Josh Eccles' motivation to return from injury
 - Pro Ref admits to 'mistake' before controversial Liverpool call in Sunderland game
 - Damning Tottenham stat speaks volumes as Roberto De Zerbi has to settle for point vs Fulham
-- Man Utd star 'livid' under Mauricio Pochettino as his first dressing room problem emerges
-- Man City 'expected to lose' 115 charges appeal as government plan for sanctions
-- Arsenal and Man Utd put on red alert as Real Madrid star Endrick asks for transfer
-- Jurgen Klopp finding signed Man Utd contract and Omar Berrada getting P45 are twin moments
-- David Beckham gets Man Utd takeover encouragement as Mauricio Pochettino message sent
-- Man Utd star Noussair Mazraoui eyeing January transfer after 'secret meeting' held
-- How to watch Tottenham vs Fulham – TV channel, live stream and kick-off time
-- Liverpool youngster Luke Chambers signs new deal as Lewis Hall transfer truth emerges
 
-**Telegraph** (4)
+**Telegraph** (2)
 - Spurs retain unwanted record as revival stalls
 - Goal-shy Arsenal four games without a win after wasteful display at Brentford
-- Man Utd’s relegation fears mount after worst start for 96 years
-- Estevao caps 132 seconds of madness to spare Alonso from Chelsea fury
 
 **90min** (0)
 
 **Planet Football** (10)
-- Sportword: Play daily football word game on Planet Sport
-- Championship’s highest-paid players: Can you name the top 20?
-- Premier League table of VAR errors 2026-27: Man City and Arsenal surprisingly even…
-- Tottenham quiz: Every player with 10+ Premier League assists
-- Fulham: Name their top 15 Premier League appearance makers
-- Premier League quiz: Top 5 goalscorers beginning with O
-- The top 10 goalscorers worldwide in 2026: Harry Kane 3rd but outscored by forgotten England man
-- European Golden Shoe 2026-27: Raphinha leads Mbappe in a wild, eclectic early top 10
-- The crazy Premier League table since Sir Alex Ferguson retired from Manchester United
-- The top 10 goalscorers in Europe in 2026-27: Raphinha, Mbappe, Yamal…
+- Dream Liverpool XI to challenge for the title with two big January signings
+- West Ham quiz: Name every Argentinian to have played for the club
+- Where Are They Now? Newcastle’s last XI to beat Sunderland in the Premier League
+- Tottenham quiz: Every player to score in North London derby since 2000
+- Arsenal quiz: Every player to score in North London derby since 2000
+- Premier League’s December 2006 Goal of the Month contenders RANKED
+- Premier League quiz: Top 10 goalscorers beginning with P
+- Premier League Hall of Fame: Name all 26 players currently included
+- Premier League quiz: Name every 2026-27 club’s shirt sponsor
+- What would the Premier League table look like if Man City get kicked out?
 
-**FourFourTwo** (16)
+**FourFourTwo** (25)
+- Experienced Manchester United defender in talks to become first Mauricio Pochettino sale: report
+- “A couple of people said ‘Why didn’t you stop the interview?’" Kelly Somers reveals what Harry Kane said after his squeaky World Cup intervi
+- Why Mauricio Pochettino’s constant rotation is causing Manchester United defensive disasters: FourFourTwo's tactics corner
+- ‘You will not find one person in the world who thinks it is not deserved’ Arsene Wenger leads tributes as Arsenal and Chelsea icon Cesc Fabr
+- Struggling Manchester City star Gianluigi Donnarumma in controversial exit move, with 'dream signing' eyed: report
+- Seven MUST-HAVE players for the ultimate FPL Gameweek 14 Free Hit
+- Is Oli McBurnie available this weekend? Fantasy Premier League update
+- Manchester City to LOSE appeal, with strict punishment coming, according to government officials: report
+- Friday Football Quiz, episode 144: Can you get 20 correct answers?
 - Eberechi Eze is running out of road at Arsenal with his England residency now on borrowed time
 - Quickfire Quiz 260: Can you answer 10 questions in 90 seconds?
 - “Even after England won the Euros, there are still only about five or six players that people fully recognise” Former Lionesses urge footbal
-- Watch Tottenham Hotspur vs Fulham for FREE: Live streams
-- Is Lionel Messi's influence actually derailing Inter Miami's progress?
-- Arsenal given pathway to complete Eli Junior Kroupi deal: report
-- Is time running out for Emma Hayes’ USWNT ahead of the 2027 Women’s World Cup?
-- 'Something going on' with Manchester United pair Bryan Mbeumo and Matheus Cunha, says Gary Neville
-- Manchester United begin talks for another midfielder - but there's a catch: report
-- 'It's not complicated: the fans are going to buy into what we are doing' Newcastle United star Harvey Barnes on the Magpies' miraculous turn
-- “Mum actually dropped me!” Kelly Somers on her formative Wembley memory
-- PSG boss Luis Enrique preparing for shock Barcelona return: report
 
 **Yahoo** (40)
-- Villarreal defender names Real Madrid youngster tougher to face than Mbappe and Vinicius: &#8216;I felt a cramp coming&#8217;
-- Barcelona set for heavy rotation against Celta Vigo as Flick prepares for Manchester City showdown
-- The quickest FA Cup goal that will never be watched back
-- Jeremy Doku Calls for Consistency as Manchester City Finally Return to Winning Ways Against Leeds United
-- ☀️ Malen doubt, Inter&#39;s Argentine swoop, Zirkzee-Napoli: morning news
-- Kone continues to draw Premier League interest
-- What can FA Cup progression mean financially for Newport?
-- Erling Haaland makes more history as Manchester City end winless run
-- The Estevao moment that showed belief in Xabi Alonso – and could spark a Chelsea turnaround
-- Bradley Barcola finally arrives to mask Liverpool’s obvious problem
-- Liverpool-Peñarol: fair draw, all to play for at the Campeón del Siglo
-- CBF reveals Brasileirão-2026 best XI, top player, breakout star and +
+- Real Madrid summer signing unhappy with lack of minutes under Mourinho &#8211; report
+- Arsenal duo called up for December England youth break
+- &#39;No plans&#39; to loan out teenager Dowman - Arteta
+- THE WEEKEND&#39;S SCHEDULE: TWO CLASHES WITH ATALANTA
+- Cesc Fabregas, Sol Campbell inducted into Premier League Hall of Fame
+- No easy games in &#39;crazy&#39; Championship - Hellberg
+- Cleverley showed &#39;too much emotion&#39; against Bromley
+- Enligsh club leading the race to sign Arsenal star on loan in January
+- Liverpool set to make decision on €50m star in January
+- Real Zaragoza captain sends warning to Barcelona ahead of Copa del Rey clash: &#8216;Have what it takes to fight them&#8217;
+- O&#39;Neill out to boost &#39;physically lightweight&#39; Celtic
+- Altrincham sign forward McBride
 
 **Google News EN** (40)
-- Five in Five: Football quiz No 110
-- Football Update #10
-- SAFC legend backs Foundation of Light’s walking football
-- From ABBA to Drake: The soundtrack of Brentford Football Club
-- Flacks Group acquire majority share in Gateshead Football Club Limited
-- CRAZY Top Bins Challenge at Man City Training Ground!, Pro Football Academy
-- Football gossip: Endrick, Heaven, Zirkzee, Martinez, Scott, Hall, Porro, Gravenberch
-- Spurs 1-1 Fulham | Premier League highlights
-- Sexist ‘banter’ and contempt towards women still rife in Australian football
-- Return of an icon! Why adidas' adiPure reboot is absolute football heritage
-- Manchester United transfer news: Arsenal ready to rival Man Utd for Como star Nico Paz with United also keen on teenager Louis Page - Paper 
-- Premier League predictions: Chris Sutton v Count Binface - & AI
+- Arrest following assault and homophobic abuse at officers at football game
+- Fantasy Football Scout: Gameweek 14 hints, tips and advice
+- Fixture Update: Ross County (A)
+- Parents of UK table football champion fear for his safety after ‘harrowing’ ICE arrest
+- How to Watch and Follow the EFL this weekend
+- Back of the net: Government teams up with football stadiums and music festivals to end throwaway packaging in war on waste
+- Rangers: Derek McInnes on unbeaten run and young squad
+- Football, motorsport and gaming come together in a new challenge organised in collaboration with Hyundai
+- STAR FOOTBALL PREVIEW Sat: Chelsea v Liverpool
+- FPL 2026/27: Chelsea Gameweek 14 | News | Official Site
+- Gareth Southgate brilliantly breaks down Man Utd midfield issues in The Football Dugout
+- Scottish Cup Fourth Round Match Information
 
 **AS** (27)
-- Sorteo de Copa del Rey 2026-27, dieciseisavos de final: equipos, normas, formato, condicionantes y cómo funciona
-- La Copa deja heridos
-- El vuelo bajo de Quique como periquito
-- Tunkara, en modo Kroos
-- 33 años esperando el debut de Andrés Vallecillo con el Racing en Primera División
-- Los argumentos del Atlético para el toque de atención a Simeone
-- El gesto de Flick antes de saludar a Simeone por el que madridistas y colchoneros piden sanción: perdió los papeles
+- Al Real Ávila le cae el Gordo
+- Oficial: Valverde, hasta 2031
+- Los planes de Marruecos para 2030: mucho más que la final
+- Sampdoria, un grande en apuros
+- Endrick se lo piensa
 - Enfado monumental del Atlético con Simeone
-- Harvey Elliott luce en La Victoria
-- Festival copero del Zaragoza
-- Dos goles de Juani libran al Málaga del Virus Copa
-- La Juve sonríe en la Coppa Italia
+- La imperdible reacción de los jugadores del Ávila cuando le toca el Madrid en Copa: momentazo brutal
+- Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...
+- Louzán lamenta la renuncia de San Sebastián: “Cada uno es responsable de sus actos”
+- La familia de Lopera espera al Betis
+- Ya lo adelantó AS
+- La rebelión de Vinicius
 
 **Mundo Deportivo** (40)
-- Nadie del Athletic quiere perderse la cita con el Madrid
-- Guillermo Amor: "El Barça de Flick puede ganar la Liga durante varios años"
-- "La FIFA no ha querido entrar a negociar con nosotros"
-- El día que Mourinho consoló a Terzic
-- El jefe de los árbitros de la AFA, bajo investigación
-- El jugador silencioso
-- Hartos de las mandarinas de Llull y de tanto perder
-- Duelo de alto voltaje en la Ciudad Deportiva
-- Así se ha convertido Gerard Martín en el alumno más aventajado de Flick
-- Sanciones, partidos aplazados y más fútbol territorial
-- Arda Güler, el líder silencioso del Madrid
-- La nueva piel defensiva
+- "Quiero seguir en el Atlético muchos años, ojalá el club piense lo mismo"
+- El alcalde de Ávila avisa al Real Madrid: "Pasaremos a la siguiente ronda"
+- Kang-in responde al revuelo por las palabras de Simeone: "Yo no pienso así"
+- El Sabadell recupera a sus dos pilares del centro del campo
+- Un Real Zaragoza valiente, solidario y versátil que intentará tumbar al Barça
+- Alonso-Iraola, del Antiguoko a un Chelsea-Liverpool con muchas cuentas pendientes
+- Pochettino, a la quinta va la vencida
+- Flick da un toque a Bisiwu
+- El entrenador del 'pacto de Porto Alegre' se va
+- “Me hubiese gustado Xabi Alonso, pero Iraola ha sido la decisión correcta”
+- Matarazzo: "Es muy importante mantener la calma"
+- El Real Ávila, rival del Real Madrid en dieciseisavos
 
 **Google News ES** (40)
-- Cuartos de Final del Mundial Sub 17 de fútbol 2026: Equipos calificados a 4tos, cuándo son y horarios
-- Condenado tras lesionar a dos jugadores de fútbol sala
-- On: robots, tiendas y fútbol para crecer más allá del ‘running’
-- Partidos de hoy de fútbol: horario y dónde ver por TV
-- El Real Madrid conocerá hoy a su rival en los dieciseisavos de la Copa del Rey
-- Conmoción en el fútbol: muere una expromesa del Lecce de 23 años jugando al tenis
-- III Changa de Nadal en Arbo | Torneo Navideño de Fútbol
-- Brasilia, capital del fútbol
-- El fútbol no cabe en ninguna pizarra
-- La Fundación de la RFAF celebró su II Gala Social del Fútbol Andaluz
-- Paso de gigante del fútbol sala para ser olímpico: el COI lo incluye entre los candidatos a Brisbane 2032
-- Lamine Yamal, una estrella del fútbol con una familia de influencers: Inés García, Sheila Ebana y otros nombres propios del fenómeno en rede
+- Cuarta edición del Torneo Ciudad del Fútbol
+- La diputada provincial Inmaculada Muñoz en la II Gala Social del Fútbol Andaluz
+- Fútbol, motor y gaming se unen en un nuevo desafío junto a Hyundai
+- Cómo ver España vs Venezuela: horario y dónde ver en vivo el partido amistoso de la Selección Femenina en España
+- Regala RS Fan
+- Resultados de Villarreal vs FC Barcelona, historial de enfrentamientos (H2H) | Fútbol
+- Doble penalti en fútbol sala: la regla de la sexta falta
+- Argamasilla de Alba celebrará el IV Torneo Benéfico de Fútbol 7 a favor de la Asociación Española Contra el Cáncer
+- El 27 de diciembre tendrá lugar la segunda edición del Torneo de Navidad de Fútbol Sala dedicado a David Luque Torres
+- Ceuta recibe un reconocimiento especial en la II Gala Social del Fútbol Andaluz
+- Nuevo impulso al deporte con el inicio de las obras de un innovador campo de fútbol 11
+- Convocatoria Selecció sub16 fútbol, 9 de diciembre
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
-- Milik makes Juventus comeback for first time since April 6
-- Spalletti: ‘Juventus could defend better, would love three McKennies’
-- D’Aversa: ‘Sassuolo regret at defeat to Juventus, waiting for Turati tests’
-- Coppa Italia | Juventus 2-1 Sassuolo: Kolo Muani does just enough
-- Legendary Carlos Tevez invites Juventus friends for testimonial on Dec 20
-- Sassuolo goalkeeper Turati taken to hospital after frightening Juventus collision
-- Juventus fans lash out angrily at Spalletti and squad during Coppa Italia tie
-- Lucca asks for help with ‘Napoli curse’ after failure to find net
-- Coppa Italia R16 Liveblog: Juventus vs. Sassuolo
-- Spalletti: ‘Juventus jersey wrapped around heart to build towards success’
-- Moreira gets to meet Costacurta after embarrassing live TV incident
-- Coppa Italia R16 line-ups: Juventus vs. Sassuolo
+- Latest reports claim Milan willing to pay €80m for Real Madrid’s Endrick
+- Inter hit by Bisseck blow ahead of Frosinone clash
+- Arsenal, Juventus and Inter on alert over Varela’s Monza clause
+- When will Yildiz return for Juventus? The latest on his fitness
+- Official: Lazio’s Gattuso named Serie A Coach of the Month again
+- Napoli sweat on De Bruyne ahead of Lecce clash
+- Frosinone behind only Hull and Brest in Europe’s overachievers list
+- Napoli join Juventus in race for Aston Villa’s Abraham
+- Kaká denies Endrick phone call as Milan chase Real Madrid striker
+- Arsenal to scout Como’s Nico Paz and Monza’s Varela
+- Milan’s Gila: ‘Lautaro and Kane are the best I’ve seen in the box’
+- São Paulo eye shock January move for Napoli’s Neres
 
 **Kicker** (20)
-- Traumhafter Dropkick: Ajax feiert Torfestival
-- Vier Minuten, die in die Bundesliga-Geschichte eingingen
-- Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?
-- Fährmann über Revierderby: "Kann die ganze Schalker Saison retten"
-- "Mehr Spannung und Rivalitäten": MLS stellt neuen Wettbewerbs- und Playoff-Modus vor
-- "Weiser kann einer der besten Spieler in der Bundesliga sein"
-- Der FCN braucht mehr Gier bei den Standards - "sonst wird's schwer"
-- Gasperini schwärmt von Malen: "Macht jedem Gegner das Leben schwer"
-- FC Bayern will Union-Juwel Güther verpflichten
-- "Nicht die erste Benachteiligung": Bochum wendet sich wegen Jablonski an DFB
-- Urbig zu Neuer-Vergleichen: "Will meine eigene Identität entwickeln"
-- Die Wiederbelebung der Grundtugenden: Was Deutschland gegen Peru besser machen will
+- Leidenschaft statt Wutrede: Wie Muslic den Blick aufs Derby richtet
+- Demichelis mit klaren Worten: "Habe Medina niemals geschützt!"
+- Muslic auf Kuschelkurs: "Lasse meine Führungsspieler nicht fallen"
+- Albers Tor kommt zu spät: U 23 verliert letztes Länderspiel des Jahres
+- Die nächste Absagewelle in der Regionalliga droht
+- "Guter Nährboden für Stürmer": Burkardt und Ebnoutalib setzen eine Frankfurter Tradition fort
+- Hütter lobt Koch: "Hat die Mannschaft absolut im Griff"
+- Gegen Paderborn erneut im Kader: FC Bayern bindet 16-jährigen Podar-Stiube
+- Als Matriciani im Revierderby zu "Goatriciani" wurde
+- Warum Guirassy trotz kleiner Ladehemmung unverzichtbar ist
+- Wagner: "Kann mit so einem Spiel lange nicht leben"
+- Sechsmal die Bayern-Torhymne: Leitls besonderer Kabinen-Kniff
 
 **L'Equipe** (40)
-- « Une star qui ne mène pas une vie de star » : discret en dehors mais brillant sur le terrain, Adrien Rabiot fait l'unanimité à l'AC Milan
-- À quelle heure et sur quelle chaîne voir Toulouse-PSG en Ligue 1 ?
-- Martinelli et Watkins portent Al-Hilal
-- Le Nantes de Grégory Poirier veut maintenant regarder vers le haut en Ligue 2 : « On a réglé plein de choses »
-- « Un joueur capable de donner une autre dimension au collectif » : dans l'axe ou à droite, comment Ousmane Dembélé transforme le jeu du PSG
-- Quel entraîneur choisir pour succéder à Franck Haise ? L'heure de trancher pour Loïc Désiré, le directeur sportif du Stade Rennais
-- « Mon super-héros depuis que je suis tout petit » : Cristian Casseres, le fils a dépassé son modèle de père
-- Podcast « Big 5 » - Que se passe-t-il vraiment avec Jamal Musiala au Bayern Munich ?
-- « C'est assez incompréhensible »  : pourquoi le Nantais Loan Merrifield, qui brille à la Coupe du monde U17 avec la France, n'a toujours pas
-- La MLS annonce une « nouvelle ère » avec un changement total de son format
-- Le président de l'OM Stéphane Richard évoque « des comportements inacceptables des supporters de Sofia » et condamne « les saluts nazis et l
-- beIN-Disney+, la grande finale
+- Plus d'un mois après la mort de Jesus de Miguel, le FC Andorre et Tenerife se retrouveront en seizièmes de finale de la Coupe du Roi
+- Ayyoub Bouaddi élu joueur du mois de novembre par les supporters de Manchester City
+- Mauricio Pochettino défend Bruno Fernandes, critiqué pour son comportement envers les arbitres : « C'est tout à fait normal d'être frustré »
+- Rabiot, l'étoile discrète qui a conquis le Milan
+- Pour le derby à Rennes, le Stade Brestois va récupérer Brendan Chardonnet mais perdre Mamady Diambou
+- Nantes regarde vers le haut
+- Privé de nombreux défenseurs, Vitor Matos, l'entraîneur de Strasbourg, va devoir s'adapter contre Lorient
+- Disney+ en lice pour la L1, un gros coup pour percer ?
+- Thomasson et Cresswell de retour avec Rennes contre Brest, Samba, Camara et Merlin absents
+- Comment l'avocat d'Infantino a convaincu la FIFA de payer ses impôts américains
+- Les 5 conseils de Frank Schneider, l'arbitre de « Loups Garous »
+- Le travail de Marie-Antoinette Katoto avec les Bleues est « insuffisant » selon Laurent Bonadei
 
 **Foot Mercato** (40)
-- Real Madrid : quand Mbappé donne un ordre à Vinicius et Güler
-- Un gros club européen tente le coup Sergio Ramos
-- La sortie déjantée de Daniel Riolo sur Nico Paz
-- Monaco : la réponse de Filipe Luis sur le mercato
-- Le gouvernement anglais craint le pire pour Manchester City
-- OM : « Une saison épouvantable » ? Stéphane Richard remet les pendules à l’heure !
-- OM : Stéphane Richard dénonce les comportements « inacceptables » des supporters du Levski Sofia
-- Arsenal : la colère de Mikel Arteta contre ses joueurs
-- Manchester United : David Beckham tire la sonnette d’alarme
-- Coupe d’Italie : Randal Kolo Muani qualifie la Juventus en 1/4 de finale
-- Premier League : Tottenham et Fulham se neutralisent dans le derby londonien
-- Santos : le père de Neymar annonce la couleur pour la prolongation de son fils
+- Wilfried Nancy retrouve un club
+- Le vestiaire du LOSC sort du silence après l’énorme coup de gueule d’Olivier Létang
+- PSG : Senny Mayulu dévoile où il se voit jouer dans trois ans…
+- OM : Amine Gouiri attend son duel avec Elye Wahi
+- Droits TV Ligue 1 : il n’y aura pas de second tour
+- Manchester United : Mauricio Pochettino tape du poing sur la table
+- Lille, Ethan Mbappé : « Bruno Genesio m’a dit : 'au milieu, tu oublies’ »
+- La dernière innovation surprenante du PSG pour ses déplacements en L1
+- Nice : comment Jonathan Clauss est redevenu le meilleur joueur français à son poste cette saison
+- Le RC Lens rejoint le syndicat des clubs UEC, en opposition à l’EFC, présidé par Al-Khelaïfi
+- Real Madrid : une recrue féminine impliquée dans un scandale raciste
+- Bayer : 6 matchs de suspension pour Facundo Medina !
 
 **Record** (20)
-- <![CDATA[ Milan de Amorim dá tudo por Endrick e até já coloca a camisola 10 em cima da mesa ]]>
-- <![CDATA[ «Ter uma questão com o Bernardo Silva não é fácil»: Peixe enaltece um talento que o ensinou a treinar melhor ]]>
-- <![CDATA[ António Silva com desafio superado: Jovem central em grande no Bournemouth ]]>
-- <![CDATA[ «A formação em Portugal está doente»: Entrevista exclusiva de Emílio Peixe  ]]>
-- <![CDATA[ Pepê atravessa deserto de golos ]]>
-- <![CDATA[ Relvado da Choupana preocupa Benfica ]]>
-- <![CDATA[ Aursnes espreita titularidade: capitão bate à porta do onze ]]>
-- <![CDATA[ Gestão deve beneficiar Eduardo Quaresma: central na calha para voltar ao onze diante do Marítimo ]]>
-- <![CDATA[ André Villas-Boas vê o bloqueio do Benfica à centralização como "fruto da necessidade de afirmação política" ]]>
-- <![CDATA[ Pedro Amaral à porta do centenário no Rio Ave ]]>
-- <![CDATA[ Paulinho procura protagonismo no Académico Viseu ]]>
-- <![CDATA[ Vasco Botelho da Costa deseja evitar pior sequência ]]>
+- <![CDATA[ Pavlidis eleito Melhor Jogador de outubro e novembro ]]>
+- <![CDATA[ Sobrinho do Rei de Espanha associado ao Sporting ]]>
+- <![CDATA[ André Villas-Boas homenageou João Pinto e fez anúncio a envolver a camisola 2 ]]>
+- <![CDATA[ Da receção ao remate: o golaço de Cristianinho nos sub-17 do Al Nassr ]]>
+- <![CDATA[ Jennifer Hudson surpreende ao cantar durante conferência de imprensa no Vaticano ]]>
+- <![CDATA[ Vítor Severino: «A pior classificação do Sp. Braga nos últimos 12 anos foi a melhor da história do Arouca» ]]>
+- <![CDATA[ Pergunte o que quiser sobre mais uma jornada da Liga Record: participe no fórum! ]]>
+- <![CDATA[ Petit pronto para fazer frente ao FC Porto: «Estamos preparados para dar uma boa resposta» ]]>
+- <![CDATA[ Pochettino pronto para mais um jogo "obrigatório de vencer": «Estamos muito perto de merecer a sorte» ]]>
+- <![CDATA[ Franclim Carvalho e a receção ao Arouca: «A situação pontual não condiz com o nosso valor» ]]>
+- <![CDATA[ Agente da PSP detido por morder namorada na fila do Dragão antes do FC Porto-Sporting ]]>
+- <![CDATA[ Jorge Silas de saída do comando técnico do AVS SAD ]]>
 
 **Ole** (10)
-- Los cinco argentinos que siguen en busca de la MLS Cup
-- EN VIVO: Franco Colapinto, a qué hora y por dónde ver las prácticas libres 1 y 2 de la Fórmula 1 en Abu Dhabi
-- Quinteros y Vélez: puede haber segundo capítulo
-- Fuertes declaraciones de Matheu tras la derrota de la Reserva de Independiente
-- El único argentino en el equipo ideal del Brasileirao
-- El ex Boca que le agradeció a Juan Román Riquelme
-- Comenzaron las críticas para Mastantuono en Italia: del "demasiado predecible" al "bajón en el nivel"
-- El tradicional deporte argentino en Riad
-- El curioso caso del Brasileirao los 18 descensos de los grandes en el Siglo XXI
-- Mundial 2030: la FIFA quedó impresionada con el gigante de Marruecos que quiere quedarse con la final
+- De la cláusula de 15 millones al descenso en Brasil: el incierto futuro de Cristian Medina en Botafogo
+- Del pasillo de espaldas al pasillo para Boca, la decisión de Rosario Central para la semifinal
+- Oficial: Santiago Beltrán renovó su contrato con River
+- Gary Medel y la delicada situación de sus hijos: "La mamá desapareció" y "me hago cargo de ellos al 100%"
+- Pochettino puso paños fríos ante un posible descenso con el United y pidió tiempo
+- Se sorteó el Mundial de vóley 2027: los rivales de Argentina y dónde puede aparecer Brasil en el camino
+- Alarmante informe del descanso de los jugadores: Mac Allister le dio más de tres vueltas al mundo en la temporada 25/26
+- Un amor que lleva en la piel: la historia de Lautaro Blanco con Rosario Central
+- ¿Llega Guillermo Barros Schelotto a arrancar la pretemporada de Racing?
+- Con cocina incluida: así es el particular micro que presentó el Paris Saint Germain para los partidos de visitante
 
 **Infobae** (40)
+- Doble problema para Jorge Almirón en Rosario Central en la previa a la semifinal del Clausura contra Boca Juniors
+- El trabajo extra que tendrá Franco Colapinto en Alpine tras el GP de Abu Dhabi: los detalles de su última salida a pista y el posible regres
+- Franco Colapinto se refirió a su punto débil tras las primeras prácticas en Abu Dhabi: “Hay que enfocarse en eso que también es importante”
+- Franco Colapinto tuvo un primer sin complicaciones en una jornada auspiciosa para Alpine en el Gran Premio de Abu Dhabi de Fórmula 1
+- El análisis sobre Maradona que hizo el periodista amigo de Cristiano Ronaldo y desató un acalorado debate: “No le faltes el respeto al fútbo
+- Los detalles de la misteriosa excursión de Marcelo Bielsa por Italia: los cuatro partidos que vio, el viaje en “Vaporetto” y la postura ante
 - Jugó un Mundial con Argentina, fue dirigido por Maradona, se retiró joven y se recibió de médico a los 51 años: “Estuve mal y resurgí”
 - Así fue la carrera más rápida en la historia del TC: 89 autos, 1.500 kilómetros, tres días y una dramática definición
 - Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva
 - Escándalo en Manchester City por el “me gusta” de una de sus estrellas contra Enzo Maresca: la durísima frase del técnico
 - La escandalosa declaración que avivó la polémica del divorcio entre Svitolina y Monfils: “La verdad saldrá a la luz”
 - Colapinto y Gasly recordaron por primera vez su choque en el GP de Azerbaiyán de F1: la reacción del francés que sorprendió a Franco
-- La MLS aplicará un revolucionario cambio en el formato de sus torneos: cómo afectará en el Inter Miami de Messi
-- La Semana del Tenis vuelve a reunir a las principales figuras del deporte argentino: todas las novedades de la segunda edición
-- Se pone en marcha la Ronda Base del Interclubes Profesional AAT 2026: todos los cruces, horarios y sedes
-- Conmoción en el fútbol europeo por la muerte de una promesa de 23 años: se desplomó mientras jugaba al tenis con sus amigos
-- La tajante decisión que tomó Nico Paz ante el interés de dos gigantes de la Premier League
-- Revelaron un video inédito del último entrenamiento de Maradona con la selección argentina: “Estaba hecho un misil”
 
 **Google News AR** (40)
-- La otra cara, volátil, del fútbol brasileño
-- Cuartos de Final del Mundial Sub 17 de fútbol 2026: Equipos calificados a 4tos, cuándo son y horarios
-- Finalizó el Torneo Interfacultades de Fútbol 7 de la UNT
-- Conmoción en el fútbol italiano: murió un jugador a los 23 años mientras disputaba un partido de tenis
-- Concordia fue sede de un Campus Social y Deportivo de Fútbol con la participación de Carlos Mac Allister
-- Fútbol Nuevejuliense: viernes, sábado y domingo
-- Otro golpe al fútbol correntino: Huracán de Goya fue eliminado del TRFA 2026
-- Investigan por presunto lavado al jefe de los árbitros argentinos
-- Aumentaron las entradas para la final del fútbol local: la general costará $15.000
-- Conmoción en el fútbol europeo por la muerte de una promesa de 23 años: se desplomó mientras jugaba al tenis con sus amigos
-- Santa Rosa: «La intendente está más preocupada por jugar al fútbol que por los productores que perdimos todo».
-- Fútbol de la Federación. El Sub 17 de Blanco y Negro fue eliminado por penales
+- El Fútbol Interbarrial se prepara para definir a los campeones de la temporada 2026
+- CONMEBOL Libertadores Fútbol Playa 2026: controles antidopaje fuera de competencia a los equipos semifinalistas
+- Tres premios en los Alumni - Racing Club
+- La Copa Enganche abre la inscripción para su primer torneo de fútbol femenino
+- Quique Wolff cuestionó la organización del fútbol argentino: “No tiene estabilidad”
+- Todo sobre la Final
+- Santiago Beltrán renovó su contrato profesional
+- Jesús Méndez, de trabajar en viñedos a volver al fútbol: la cambiante historia del único jugador que une a los cuatro semifinalistas del Cla
+- Tras su salida del fútbol de San Lorenzo, Martín Saric apuntó contra Culotta y su CD: “Nunca tuvimos voz ni voto en la toma de decisiones”
+- Jorge Jofré fue elegido entre los dirigentes destacados del fútbol argentino
+- PREMIOS PARADEPORTES 2026 / DÍA 2: VOTACIÓN DE TENIS, BOCCIA, BASQUET, NATACIÓN, FÚTBOL 7 PC, CICLISMO, KARATE Y POWERCHAIR FOOTBALL
+- El fútbol tenis tendrá su torneo en el Parque Las Acollaradas
 
-Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Football365 (HTTPError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), ge.globo (ParseError), r/soccer (top día) (HTTPError)
+**ge.globo** (40)
+- Contratações do Atlético-MG para 2027: veja quem chega, quem fica e quem vai embora
+- Contratações do Cruzeiro para 2027: veja quem chega, quem fica e quem vai embora
+- Time da 4ª divisão da Espanha comemora jogo contra o Real Madrid na Copa do Rei; confira
+- Atacante do Atlético-MG desce do profissional para sub-20 em final da Copa do Brasil
+- Kaio Jorge vai sair? Veja o que sabemos sobre o futuro do atacante do Cruzeiro
+- Tiquinho Soares pede desculpas aos torcedores do Botafogo por rebaixamento: "Sentimento horrível"
+- Goleiro do Fluminense é convocado às pressas para a disputa do Mundial Sub-17
+- Museu do Maracanã terá experiências imersivas e deve ser inaugurado em junho de 2027
+- Carrillo fica fora de treino do Corinthians e não deve renovar; Yuri é desfalque novamente
+- Samuel Lino sobra, e Seleção do Cartola 2026 tem trio do Flamengo e quarteto do Palmeiras
+- Maracanã inicia troca do gramado para 2027; veja fotos
+- Contratações do Corinthians para 2027: veja quem chega, quem fica e quem vai embora
+
+Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Football365 (HTTPError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)

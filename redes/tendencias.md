@@ -1,13 +1,17 @@
-# Tendencias de fútbol (2026-12-04 07:22 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-04 16:19 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| Germany | florian plettenberg | 100+ | Bayern-Angebot für Liverpool-Juwel Rio Ngumoha enthüllt |
-| Argentina | liga mx | 100+ | Liga MX: Futbol de Estufa rumbo al Clausura 2027 |
-| Brazil | zendaya | 100+ | Jade Picon exibe abdômen trincado na première mundial de 'Duna: Parte 3' |
-| Brazil | liga mx | 200+ | Comienza el segundo tiempo! Ryados y Chivas buscan la ventaja en la ida |
-| Portugal | manchester united football club | 200+ | Manchester United and the grim night the relegation threat became real - The Athletic |
-| Portugal | joão palhinha | 500+ | João Palhinha com o coração dividido |
-| Mexico | andre jardine | 500+ | Este es el nombre que será el nuevo presidente en Tigres |
+| UK | david ornstein | 100+ | Club statement - Jason Wilcox |
+| Spain | japón sub-17 - colombia sub-17 | 200+ | Alineación posible de Colombia ante Japón en octavos de final del Mundial Sub-17 |
+| France | facundo medina | 200+ | Six matches de suspension pour Medina après son embrouille avec Gruda |
+| USA | japan u-17 vs colombia u-17 | 500+ | Eight African sides set for Under-17 World Cup knockout stage |
+| USA | big 12 championship | 200+ | No. 2 Utah football vs No. 9 Texas Tech: Big 12 Championship preview, score prediction |
+| Brazil | danilo | 2000+ | Palmeiras retoma interesse por Danilo, do Botafogo, e coloca Bruno Gomes, do Inter, na mira para 202 |
+| Portugal | al-ahli saudi - al faisaly | 200+ | Vídeo - 14ª JORNADA - Golo! Al-Ahli [2] - 0 Al-Faisaly FC 24' |
+| Portugal | tevez | 100+ | El plan para que Messi jugara junto a Ronaldo se ha desmoronado. |
+| Mexico | liga de arabia | 200+ | Una nueva pesadilla amenaza al Al Nassr ante el Al Qadsiah: Quiñones presenta un registro aterrador |
+| Mexico | al nassr vs al qadsiah | 200+ | Predicted lineups for Al Nassr vs Al Qadsiah today in 2026-27 Saudi Pro League on December 4 |
+| Mexico | bologna vs roma | 200+ | Bologna-Roma, Palladino: "Gasperini is like Sacchi and Guardiola. People will still talk about how h |
