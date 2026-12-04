@@ -302,3 +302,5 @@
 {"t": "2026-12-03T10:35+00:00", "estado": "publicado", "temas": ["Arsenal"], "clave": "arsenal-brentford-loss", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-03_1135_arsenal-brentford-loss.mp4"}
 {"t": "2026-12-03T10:35+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "real-madrid-real-sociedad-preview", "motivo": "calidad 6 < 7"}
 {"t": "2026-12-03T10:35+00:00", "estado": "descartar", "temas": ["Manchester"], "clave": "man-city-keeper-return", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-04T16:20+00:00", "estado": "revisar", "temas": ["Liverpool", "Sunderland"], "clave": "liverpool-sunderland-win", "motivo": "datos que no salen en los titulares: Returning"}
+{"t": "2026-12-04T16:20+00:00", "estado": "publicado", "temas": ["Tottenham", "Fulham"], "clave": "spurs-fulham-draw", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-04_1720_spurs-fulham-draw.mp4"}
