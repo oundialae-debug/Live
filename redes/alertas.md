@@ -1,30 +1,20 @@
-# Alertas de noticias (2026-12-03 10:34 UTC)
+# Alertas de noticias (2026-12-04 07:22 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Arsenal** (13 medios): Change of striker but same story as lack of killer instinct hurts Arsenal
-- **Madrid** (13 medios): Real Madrid thrash Real Sociedad to keep pressure on Barcelona
-- **Manchester** (13 medios): Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed
-- **Pochettino** (12 medios): Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game
-- **Chelsea** (12 medios): Heartbreak for Palace as Chelsea end losing streak in dramatic fashion
-- **Yamal** (11 medios): Yamal stars as Barcelona beat Atletico to stay six points clear
-- **Man** (10 medios): Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game
-- **Newcastle** (10 medios): Man Utd woes continue with defeat at Newcastle
-- **Liverpool** (9 medios): Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener
-- **Brentford** (9 medios): Arsenal drop points at Brentford after late Ouattara strike
-- **Villa** (9 medios): Teenager Madjo scores winner as Villa come from behind to beat Everton
-- **Lamine** (9 medios): European football: Lamine Yamal leads Barcelona to crucial win over Atlético
-- **Alonso** (8 medios): Estevao's escape act drags Chelsea's Alonso back from crisis point
-- **Sunderland** (7 medios): Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener
-- **Palace** (7 medios): Heartbreak for Palace as Chelsea end losing streak in dramatic fashion
-- **Leeds** (7 medios): Man City end winless run with victory over Leeds
-- **Hull** (7 medios): McBurnie scores again as Hull come from behind to draw with Forest
-- **Haaland** (7 medios): Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City
-- **Barcelona** (7 medios): Yamal stars as Barcelona beat Atletico to stay six points clear
-- **Mauricio** (7 medios): Mauricio Pochettino makes startling Man United admission after Luke Shaw bombshell
+- **Fulham** (12 medios): Bergvall rescues a point for Spurs against Fulham
+- **Tottenham** (11 medios): Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham
+- **Madrid** (9 medios): Endrick asks to leave Real Madrid  - Friday's gossip
+- **Man** (9 medios): Are Man Utd genuinely one of the worst three teams in the league?
+- **Manchester** (9 medios): Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed
+- **Sunderland** (8 medios): Liverpool opener included mistake, Pro Ref tells Sunderland
+- **Ref** (8 medios): Liverpool opener included mistake, Pro Ref tells Sunderland
+- **Liverpool** (8 medios): Liverpool opener included mistake, Pro Ref tells Sunderland
+- **Endrick** (8 medios): Endrick asks to leave Real Madrid  - Friday's gossip
+- **Pro** (7 medios): Liverpool opener included mistake, Pro Ref tells Sunderland
 
 ## Grandes ya cubiertas
 
-- (ninguna)
+- Arsenal (10): Change of striker but same story as lack of killer instinct hurts Arsenal
