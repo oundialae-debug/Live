@@ -1287,3 +1287,30 @@
 - Yahoo: A Manchester City star looks to have finally turned the corner – That opens up more options for Enzo Maresca
 - Yahoo: Five affordable strikers Manchester United could target in January
 
+## 04/12 17:20 · Barcola scores late winner · revisar
+- Motivo: datos que no salen en los titulares: Returning
+- Temas: Liverpool, Sunderland
+- Daily Mail: Bradley Barcola's 95th-minute winner for Liverpool in victory over Sunderland was worth its weight in gold and should be the moment to spark his Anfield career into life after £123m move, writes LEWIS STEELE
+- Yahoo: Why Liverpool ‘dodged a bullet’ on Xabi Alonso – but it can still work for Chelsea
+- Yahoo: Liverpool star returns from injury in huge boost
+- BBC: Liverpool opener included mistake, Pro Ref tells Sunderland
+- Sky Sports: Pro Ref admits mistake in Liverpool opener vs Sunderland
+
+## 04/12 17:20 · Yamal dazzles Atletico · revisar
+- Motivo: palabra sensible en los titulares: denuncia
+- Temas: Madrid
+- Planet Football: Di Maria? Navas?! The ex-Real Madrid stars somehow still playing in 2026
+- Yahoo: Report: Endrick tells Real Madrid he wants Milan move
+- Yahoo: Video: Diego Simeone in complete disbelief as Lamine Yamal dribbles past multiple Atletico Madrid players
+- Yahoo: Real Sociedad manager explains his side’s collapse against Real Madrid: ‘We didn’t do enough in attack’
+- Yahoo: Atletico Madrid star Marcos Llorente acknowledges Barcelona’s superiority after Camp Nou loss: ‘They deserved the win’
+
+## 04/12 17:20 · Guler ends free‑kick drought · revisar
+- Motivo: palabra sensible en los titulares: denuncia
+- Temas: Madrid
+- Planet Football: Di Maria? Navas?! The ex-Real Madrid stars somehow still playing in 2026
+- Yahoo: Report: Endrick tells Real Madrid he wants Milan move
+- Yahoo: Video: Diego Simeone in complete disbelief as Lamine Yamal dribbles past multiple Atletico Madrid players
+- Yahoo: Real Sociedad manager explains his side’s collapse against Real Madrid: ‘We didn’t do enough in attack’
+- Yahoo: Atletico Madrid star Marcos Llorente acknowledges Barcelona’s superiority after Camp Nou loss: ‘They deserved the win’
+
