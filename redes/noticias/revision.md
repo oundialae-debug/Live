@@ -1314,3 +1314,21 @@
 - Yahoo: Real Sociedad manager explains his side’s collapse against Real Madrid: ‘We didn’t do enough in attack’
 - Yahoo: Atletico Madrid star Marcos Llorente acknowledges Barcelona’s superiority after Camp Nou loss: ‘They deserved the win’
 
+## 05/12 16:53 · Man Utd vs Coventry delayed · revisar
+- Motivo: palabra sensible en los titulares: government
+- Temas: Manchester, Pochettino, Coventry, Man
+- Yahoo: Barcelona set for heavy rotation against Celta Vigo as Flick prepares for Manchester City showdown
+- Yahoo: Jeremy Doku Calls for Consistency as Manchester City Finally Return to Winning Ways Against Leeds United
+- Yahoo: Erling Haaland makes more history as Manchester City end winless run
+- FourFourTwo: Experienced Manchester United defender in talks to become first Mauricio Pochettino sale: report
+- FourFourTwo: Why Mauricio Pochettino’s constant rotation is causing Manchester United defensive disasters: FourFourTwo's tactics corner
+
+## 05/12 16:54 · City end winless run · revisar
+- Motivo: palabra sensible en los titulares: government
+- Temas: Manchester
+- Yahoo: Barcelona set for heavy rotation against Celta Vigo as Flick prepares for Manchester City showdown
+- Yahoo: Jeremy Doku Calls for Consistency as Manchester City Finally Return to Winning Ways Against Leeds United
+- Yahoo: Erling Haaland makes more history as Manchester City end winless run
+- FourFourTwo: Experienced Manchester United defender in talks to become first Mauricio Pochettino sale: report
+- FourFourTwo: Why Mauricio Pochettino’s constant rotation is causing Manchester United defensive disasters: FourFourTwo's tactics corner
+
