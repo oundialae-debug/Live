@@ -1,23 +1,24 @@
-# Alertas de noticias (2026-12-05 15:53 UTC)
+# Alertas de noticias (2026-12-06 15:55 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Chelsea** (18 medios): Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings
-- **Liverpool** (17 medios): Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings
-- **Coventry** (15 medios): Manchester United’s Premier League match against Coventry delayed by protest
-- **Manchester** (15 medios): Manchester United’s Premier League match against Coventry delayed by protest
-- **Man** (10 medios): Fans will start to trust me when Man Utd win games - Pochettino
-- **Madrid** (10 medios): Real Madrid 'amused' by Man Utd transfer interest in £67m star Nico Paz
-- **Barcola** (8 medios): Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings
-- **Pochettino** (8 medios): Fans will start to trust me when Man Utd win games - Pochettino
-- **Sunderland** (8 medios): Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait
-- **Como** (8 medios): ⭐ Varela-star: scores against Como! 12 in 13, only him and Montella 📊
-- **Alonso** (7 medios): Chelsea's 'most complete' performance of season - Alonso
-- **Utd** (7 medios): Fans will start to trust me when Man Utd win games - Pochettino
-- **Xabi** (7 medios): Chelsea's centre back crisis laid bare: Xabi Alonso weighs up how to use Moises Caicedo for Liverpool clash as
+- **Liverpool** (13 medios): Chelsea impress in victory over 10-man Liverpool
+- **Manchester** (12 medios): Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment
+- **Man** (11 medios): Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?
+- **Arsenal** (11 medios): Tottenham v Arsenal: Premier League – live
+- **Madrid** (9 medios): Report: The reason behind Real Madrid megastar not starting against Athletic Club
+- **Athletic** (8 medios): Watch Dover Athletic vs Leicester City for FREE: Live Streams
+- **Glazer** (7 medios): Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?
+- **Euro** (7 medios): Why Euro 2028 draw is so complicated - and what it means for the co-hosts
+- **Coventry** (7 medios): Did protest delay help Man Utd 'play angry' against Coventry?
+- **Pochettino** (7 medios): Man Utd claim first win under Pochettino against Coventry
+- **Everton** (7 medios): Newcastle vs Sunderland - Premier League: Trai Hume's penalty gives visitors the lead with hosts down to 10 me
 
 ## Grandes ya cubiertas
 
-- Arsenal (8): De Zerbi is forging steel and style to offer Spurs hope before Arsenal test
+- Chelsea (11): Chelsea impress in victory over 10-man Liverpool
+- Tottenham (9): Tottenham v Arsenal: Premier League – live
+- Sunderland (8): Newcastle v Sunderland: Premier League – live
+- Newcastle (7): Newcastle v Sunderland: Premier League – live
