@@ -8,5 +8,8 @@
  "recordatorio": false,
  "musica": "hh07",
  "variante": "seg=5.0;arranque=s0;hook=pregunta;musica=hh07;formato=auto_noticia;hora=16",
- "notas": "noticia automática (IA + reglas): Guardian: De Zerbi is forging steel and style to offer Spurs hope before Arsenal test; Google News ES: Tottenham – Arsenal el partido de fútbol de Jornada 14 de la Premier League, en directo"
+ "notas": "noticia automática (IA + reglas): Guardian: De Zerbi is forging steel and style to offer Spurs hope before Arsenal test; Google News ES: Tottenham – Arsenal el partido de fútbol de Jornada 14 de la Premier League, en directo",
+ "estado": "enviado",
+ "buffer_id": "6b1585c31c3199c0f2a9c48d",
+ "dueAt": "2026-12-06T15:59:50+00:00"
 }
