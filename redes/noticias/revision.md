@@ -1332,3 +1332,12 @@
 - FourFourTwo: Experienced Manchester United defender in talks to become first Mauricio Pochettino sale: report
 - FourFourTwo: Why Mauricio Pochettino’s constant rotation is causing Manchester United defensive disasters: FourFourTwo's tactics corner
 
+## 06/12 16:56 · Calvert‑Lewin fires Leeds past Ipswich · revisar
+- Motivo: datos que no salen en los titulares: 3, European
+- Temas: Leeds
+- Sky Sports: Calvert-Lewin smashes Leeds ahead vs Ipswich LIVE!
+- FourFourTwo: Can I watch Leeds United vs Ipswich Town on TV?
+- Google News EN: Leeds vs Ipswich LIVE! Premier League match updates, news and score
+- Mundo Deportivo: Leeds United - Ipswich Town, en directo | Premier League
+- BBC: Calvert-Lewin double sees Leeds overcome Ipswich
+

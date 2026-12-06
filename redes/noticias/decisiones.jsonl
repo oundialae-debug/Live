@@ -310,3 +310,6 @@
 {"t": "2026-12-05T15:54+00:00", "estado": "publicado", "temas": ["Chelsea", "Xabi"], "clave": "chelsea-xabi-turnaround", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-05_1653_chelsea-xabi-turnaround.mp4"}
 {"t": "2026-12-05T15:54+00:00", "estado": "revisar", "temas": ["Manchester"], "clave": "man-city-bounce-back", "motivo": "palabra sensible en los titulares: government"}
 {"t": "2026-12-06T15:56+00:00", "estado": "publicado", "temas": ["Arsenal"], "clave": "arsenal-tottenham-preview", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-06_1656_arsenal-tottenham-preview.mp4"}
+{"t": "2026-12-06T15:56+00:00", "estado": "revisar", "temas": ["Leeds"], "clave": "calvert-lewin-ipswich", "motivo": "datos que no salen en los titulares: 3, European"}
+{"t": "2026-12-06T15:56+00:00", "estado": "descartar", "temas": ["Newcastle"], "clave": "dedic-red-card", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-06T15:56+00:00", "estado": "descartar", "temas": ["Athletic"], "clave": "athletic-mourinho-preview", "motivo": "importancia 6 < 7"}
