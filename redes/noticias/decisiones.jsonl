@@ -313,3 +313,4 @@
 {"t": "2026-12-06T15:56+00:00", "estado": "revisar", "temas": ["Leeds"], "clave": "calvert-lewin-ipswich", "motivo": "datos que no salen en los titulares: 3, European"}
 {"t": "2026-12-06T15:56+00:00", "estado": "descartar", "temas": ["Newcastle"], "clave": "dedic-red-card", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-06T15:56+00:00", "estado": "descartar", "temas": ["Athletic"], "clave": "athletic-mourinho-preview", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-08T19:44+00:00", "estado": "publicado", "temas": ["Barcelona"], "clave": "barca-city-superstars-out", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-08_2043_barca-city-superstars-out.mp4"}
