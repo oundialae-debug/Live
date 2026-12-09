@@ -1,5 +1,5 @@
 {
- "red": "tiktok",
+ "red": "instagram",
  "hora": "2026-12-08T20:46:57+01:00",
  "tipo": "noticia",
  "partido": "Barca vs City: Superstars Miss Out",
@@ -9,5 +9,5 @@
  "musica": "techno",
  "variante": "seg=5.0;arranque=s0;hook=pregunta;musica=techno;formato=auto_noticia;hora=20",
  "notas": "noticia automática (IA + reglas): talkSPORT: Barcelona vs Manchester City LIVE commentary: Barca superstars ruled out of Champions League blockbuster; Planet Football: Which Barcelona legends scored 100 club goals quicker than Raphinh",
- "titulo": "Champions League preview: Barca vs City without their stars"
+ "estado": "caducado"
 }
