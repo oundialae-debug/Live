@@ -1,25 +1,28 @@
-# Alertas de noticias (2026-12-08 19:42 UTC)
+# Alertas de noticias (2026-12-09 21:34 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Barcelona** (17 medios): Haaland wants to join Barcelona - Tuesday's gossip
-- **Manchester** (14 medios): Manchester City say their defence is irrefutable - this is their argument
-- **Leipzig** (13 medios): Man Utd fan group rules out protest before Leipzig game
-- **Villa** (13 medios): Speed merchant Mbaye only getting started at Villa
-- **Liverpool** (13 medios): Bezos consortium wins approval to buy Liverpool stake
-- **Aston** (12 medios): Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live
-- **Man** (11 medios): Man Utd fan group rules out protest before Leipzig game
-- **Messi** (10 medios): Messi considering future 'year by year'
-- **Arteta** (10 medios): Mikel Arteta told to snub Vinicius Junior transfer for £60m star that feels more Arsenal
-- **Madrid** (9 medios): Declan Rice signs £350,000-a-week deal to stay at Arsenal until 2031... as Mikel Arteta calls on fans to gener
-- **Rice** (8 medios): Arsenal midfielder Rice commits to new long-term contract
-- **Mikel** (8 medios): Mikel Arteta told to snub Vinicius Junior transfer for £60m star that feels more Arsenal
-- **Chelsea** (7 medios): Man Utd drawn away to Chelsea in FA Cup third round
-- **Enzo** (7 medios): Enzo Maresca ‘fully trusts’ Manchester City hierarchy despite rule breach publication
-- **Mourinho** (7 medios): How Bellingham has improved under Mourinho explained
+- **Arsenal** (19 medios): Arsenal equaliser v Man City among VAR errors - Premier League panel
+- **Madrid** (19 medios): Arsenal v Real Madrid: Champions League – live
+- **Eriksen** (13 medios): Eriksen retires months after second collapse on pitch
+- **Clement** (11 medios): Norwich City boss Clement diagnosed with cancer
+- **Liverpool** (11 medios): Liverpool v Porto: Champions League – live
+- **Man** (10 medios): Concern or defiance? Man City fans' verdict on the club they love
+- **Manchester** (9 medios): Manchester City say their defence is irrefutable - this is their argument
+- **Christian** (9 medios): Christian Eriksen announces retirement from football: ‘Now is the right time to stop’
+- **Norwich** (8 medios): Norwich City boss Clement diagnosed with cancer
+- **Philippe** (8 medios): Norwich head coach Philippe Clement diagnosed with pancreatic cancer
+- **Barcelona** (8 medios): Raphinha sinks Manchester City after Haaland makes impression at Barcelona
+- **Chelsea** (8 medios): Xabi Alonso has an ideal Chelsea XI in plain sight for Man City clash, and it doesn’t feature Cole Palmer
+- **Betis** (8 medios): Champions League: Betis and Como draw, Shakhtar win in Bratislava
+- **Martinez** (7 medios): Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'
+- **Utd** (7 medios): No protests, but no win - Man Utd take precautions after fan unrest
+- **Pochettino** (7 medios): De Ligt praises Pochettino impact but admits new manager is ‘not a magician’
+- **Aston** (7 medios): Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain
+- **Leipzig** (7 medios): PSG the late villains, Barça best City and Man Utd hold off Leipzig
 
 ## Grandes ya cubiertas
 
-- Arsenal (13): Arsenal midfielder Rice commits to new long-term contract
+- (ninguna)
