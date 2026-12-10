@@ -1341,3 +1341,12 @@
 - Mundo Deportivo: Leeds United - Ipswich Town, en directo | Premier League
 - BBC: Calvert-Lewin double sees Leeds overcome Ipswich
 
+## 10/12 11:43 · Liverpool battle Porto · revisar
+- Motivo: datos que no salen en los titulares: Portuguese
+- Temas: Liverpool, Porto
+- Guardian: Liverpool v Porto: Champions League – live
+- Guardian: ‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup
+- Sky Sports: Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase
+- Sky Sports: Wirtz finds breakthrough for Liverpool against Porto LIVE!
+- talkSPORT: Man City rivals demand huge 115 charges payout, Liverpool power shift after Jeff Bezos deal, Premier League clubs scout Brazilian duo
+
