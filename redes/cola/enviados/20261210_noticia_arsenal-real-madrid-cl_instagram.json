@@ -1,5 +1,5 @@
 {
- "red": "tiktok",
+ "red": "instagram",
  "hora": "2026-12-10T11:46:50+01:00",
  "tipo": "noticia",
  "partido": "Arsenal vs Real Madrid showdown",
@@ -9,5 +9,5 @@
  "musica": "hh10",
  "variante": "seg=5.0;arranque=s0;hook=pregunta;musica=hh10;formato=auto_noticia;hora=11",
  "notas": "noticia automática (IA + reglas): Guardian: Arsenal v Real Madrid: Champions League – live; Sky Sports: Real Madrid inches from a FIFTH against Arsenal LIVE!",
- "titulo": "Arsenal vs Real Madrid: title chase, bus crash & Mourinho’s mind games"
+ "estado": "caducado"
 }
