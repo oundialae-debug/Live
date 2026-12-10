@@ -1,764 +1,231 @@
 {
- "generado": "2026-12-09T21:34+00:00",
+ "generado": "2026-12-10T10:42+00:00",
  "temas": [
   {
-   "tema": "Arsenal",
-   "medios": 19,
+   "tema": "Madrid",
+   "medios": 21,
    "lista_medios": [
     "AS",
     "BBC",
     "Daily Mail",
     "Foot Mercato",
-    "Football Italia",
     "Football365",
     "FourFourTwo",
     "Google News EN",
+    "Google News ES",
     "Guardian",
     "Infobae",
     "Kicker",
     "L'Equipe",
     "Mirror",
+    "Mundo Deportivo",
     "Ole",
     "Planet Football",
+    "Record",
     "Sky Sports",
     "Yahoo",
     "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
      "medio": "Guardian",
-     "titulo": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
-     "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-     "pub": "2026-12-08T10:25+00:00"
+     "titulo": "Arsenal v Real Madrid: Champions League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
+     "pub": "2026-12-09T21:24+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Real Madrid inches from a FIFTH against Arsenal LIVE!",
+     "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696",
+     "pub": "2026-12-09T18:00+00:00"
     },
     {
      "medio": "talkSPORT",
-     "titulo": "Mikel Arteta told to snub Vinicius Junior transfer for £60m star that feels more Arsenal",
-     "url": "https://talksport.com/football/4754266/arsenal-antonio-nusa-rb-leipzig-vinicius-jr-transfer/",
-     "pub": "2026-12-08T14:36+00:00"
+     "titulo": "Arsenal vs Real Madrid LIVE commentary as out-of-form Gunners face Bellingham and co",
+     "url": "https://talksport.com/football/4752662/arsenal-real-madrid-live-commentary-teams-champions-league/",
+     "pub": "2026-12-09T09:36+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Real Madrid bus crashes into London hotel wall ahead of Arsenal clash",
+     "url": "https://talksport.com/football/4756130/real-madrid-bus-crash-london-hotel-wall-arsenal/",
+     "pub": "2026-12-08T23:08+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Declan Rice signs £350,000-a-week deal to stay at Arsenal until 2031... as Mikel Arteta calls on fans to generate another epic Emirates atmosphere against Real Madrid after midfielder's free-kick double",
-     "url": "https://www.dailymail.com/sport/football/article-16353535/Declan-Rice-signs-350-000-week-deal-stay-Arsenal-2031-Mikel-Arteta-calls-fans-generate-epic-Emirates-atmosphere-against-Real-Madrid-midfielders-free-kick-double.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:12+00:00"
+     "titulo": "Arsenal vs Real Madrid - Champions League: Post denies visitors a FIFTH goal in thriller, Liverpool lead Porto",
+     "url": "https://www.dailymail.com/sport/football/article-16356771/Arsenal-vs-Real-Madrid-Champions-League-Liverpool-vs-Porto-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T21:30+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Arsenal can save £35m on Antonio Nusa by signing 'Master of Chaos' with bargain release clause",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-transfer-news-ezzalzouli-nusa-37957128",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Declan Rice signs new bumper Arsenal deal as midfielder becomes club's joint top earner",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-declan-rice-contract-salary-37955162",
-     "pub": "2026-12-08T10:00+00:00"
+     "titulo": "How to watch Arsenal vs Real Madrid - TV channel, live stream and kick-off time",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-real-madrid-stream-tv-37955490",
+     "pub": "2026-12-09T17:00+00:00"
     },
     {
      "medio": "Planet Football",
-     "titulo": "Arsenal: Viktor Gyokeres & 4 more players who should leave the club in January",
-     "url": "https://www.planetfootball.com/arsenal/arsenal-players-should-leave-january-2027-transfers",
-     "pub": "2026-12-08T16:00+00:00"
+     "titulo": "Real Madrid quiz: Every player to score 5+ Champions League goals",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-player-score-5-champions-league-goals-real-madrid",
+     "pub": "2026-12-09T13:58+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Arsenal vs. Real Madrid: Everybody to have played for both clubs",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-player-to-play-for-both-arsenal-real-madrid",
+     "pub": "2026-12-09T11:54+00:00"
     },
     {
      "medio": "FourFourTwo",
-     "titulo": "Declan Rice usurps Bukayo Saka after latest Arsenal development",
-     "url": "https://www.fourfourtwo.com/person/player/declan-rice-usurps-bukayo-saka-after-latest-arsenal-development",
-     "pub": "2026-12-08T15:45+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Arsenal given pathway to sign South American wonderkid: report",
-     "url": "https://www.fourfourtwo.com/transfer/arsenal-given-pathway-to-sign-south-american-wonderkid-report",
-     "pub": "2026-12-08T10:44+00:00"
+     "titulo": "Watch Arsenal vs Real Madrid: FREE Streams and TV Channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-real-madrid-champions-league-2026-27-free",
+     "pub": "2026-12-09T15:00+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Arsenal told to sign Nusa over Vinicius as Romano claims January transfer to happen on one condition",
-     "url": "https://www.football365.com/news/arsenal-told-sign-nusa-vinicius-romano-claims-january-transfer-happen-one-condition",
-     "pub": "2026-12-08T19:25+00:00"
+     "titulo": "Mourinho insists Arteta ‘lucky’ to avoid Arsenal sack as Real Madrid boss engages in mind games",
+     "url": "https://www.football365.com/news/mourinho-arteta-lucky-arsenal-real-madrid-pressure-ucl-clash",
+     "pub": "2026-12-09T17:45+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Paul Scholes issues brutal verdict on Arsenal leading star and Mikel Arteta – ‘it’s f***ing boring’",
-     "url": "https://www.football365.com/news/paul-scholes-issues-brutal-verdict-arsenal-leading-star-arteta-its-fing-boring",
-     "pub": "2026-12-08T14:50+00:00"
+     "titulo": "Four-strong Man Utd shopping list to rescue season includes Real Madrid, Forest stars",
+     "url": "https://www.football365.com/news/man-utd-january-transfer-wish-list-antonio-rudiger-real-madrid-morgan-gibbs-white",
+     "pub": "2026-12-09T13:04+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Arsenal vs Real Madrid: Fabregas makes stunning Champions League prediction",
-     "url": "https://www.football365.com/news/arsenal-real-madrid-fabregas-champions-league-prediction",
-     "pub": "2026-12-08T14:27+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal ‘urged’ to sign Erling Haaland as ‘rigged’ FA Cup draw questioned by very serious people",
-     "url": "https://www.football365.com/news/arsenal-urged-erling-haaland-transfer-fa-cup-draw-questioned-mediawatch",
-     "pub": "2026-12-08T12:21+00:00"
+     "titulo": "Liverpool ready to sell Szoboszlai to Real Madrid in shock January deal on one condition",
+     "url": "https://www.football365.com/news/liverpool-ready-to-sell-szoboszlai-to-real-madrid-in-shock-january-deal-on-one-condition",
+     "pub": "2026-12-09T09:39+00:00"
     }
    ]
   },
   {
-   "tema": "Madrid",
-   "medios": 19,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Google News EN",
-    "Google News ES",
-    "Guardian",
-    "Infobae",
-    "L'Equipe",
-    "Mirror",
-    "Mundo Deportivo",
-    "Ole",
-    "Planet Football",
-    "Record",
-    "Sky Sports",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Declan Rice signs £350,000-a-week deal to stay at Arsenal until 2031... as Mikel Arteta calls on fans to generate another epic Emirates atmosphere against Real Madrid after midfielder's free-kick double",
-     "url": "https://www.dailymail.com/sport/football/article-16353535/Declan-Rice-signs-350-000-week-deal-stay-Arsenal-2031-Mikel-Arteta-calls-fans-generate-epic-Emirates-atmosphere-against-Real-Madrid-midfielders-free-kick-double.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:12+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal vs Real Madrid: Fabregas makes stunning Champions League prediction",
-     "url": "https://www.football365.com/news/arsenal-real-madrid-fabregas-champions-league-prediction",
-     "pub": "2026-12-08T14:27+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Mourinho talks Mbappe, Vinicius, Bernardo, Camavinga, Arteta ahead of Arsenal vs Real Madrid",
-     "url": "https://sports.yahoo.com/soccer/articles/mourinho-talks-mbappe-vinicius-bernardo-192000596.html",
-     "pub": "2026-12-08T19:20+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Cucurella talks Vinicius, Diomande, referees, set-pieces ahead of Arsenal vs Real Madrid",
-     "url": "https://sports.yahoo.com/soccer/articles/cucurella-talks-vinicius-diomande-referees-184500664.html",
-     "pub": "2026-12-08T18:45+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Konsa hails Bellingham ahead of Arsenal vs Real Madrid: ‘One of the best midfielders in the world’",
-     "url": "https://sports.yahoo.com/soccer/articles/konsa-hails-bellingham-ahead-arsenal-174400365.html",
-     "pub": "2026-12-08T17:44+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "European football news and transfers: Barcelona, Real Madrid, PSG, Bayern Munich latest and more",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY1Z2bEVib3I5Skd5TUdnQkR4TnhlYjZ0UDI1QWFqMmxGd3M5WENFa1FaRmVjR01JRmpOeG1BRWxRSDBPNU41YTYtMEl6ZFlLeUxPWUx0Q05lVGM5MV9ScVpyRjFJVFA0TGw2NHRtRl9qLUZwWUpvdThaallfb0h2NUFpd2VxYjkzclNEUm1pYTdaeG1iV0Vkb1Q5d3dlX0FMSFRJelkzQU5MQmpBNGhpM1VDQTlmT2V4V29XeGE3d29Qd2lLaEdfZm1NVXhGR1BLZmk4VURndnRUUzh5MnRV?oc=5",
-     "pub": "2026-12-08T16:32+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Wanner: \"Ante el Atlético hay que jugar como contra el Real Madrid, pero los 90 minutos\"",
-     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260618/wanner-atletico-hay-jugar-real-madrid-90-minutos.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Esta es la convocatoria del Real Madrid para viajar a Londres: dos 'fichajes' de última hora",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260582/convocatoria-real-madrid-viajar-londres-dos-fichajes-ultima-hora.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Arteta: \"Nunca he vivido una atmósfera como ante el Real Madrid\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260581/arteta-nunca-he-vivido-atmosfera-real-madrid.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Real Madrid vs Madrid CFF: horario y dónde ver hoy por TV y online Liga F 2026/27 a través de DAZN",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQU1MN0IzaXdkT2RuZDlMd0VwdUMyVGppMjBwN01PdDliT0ZzNFpET0loWmR2TUFqZGhEcFRHMURGTHhySVBHT1M4eDZadkU3Ql9DOGlkU3oyT0wxczFkS3BfVF83Q1JMMS1OeTVzMFVtTlZNanB0NjVMUUt0Y1dGbC1OejVVb29LNVp3QksySWdzeWExUHpjbXo4VEVwZlhzNGt0OTY5N2RmamhDd2lHNGxoTzJXbDE2NnNaX25kbUhlcVZKYkhQSDRsUEt1VDdY?oc=5",
-     "pub": "2026-12-08T11:20+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Valdemorillo estrena su renovado campo de fútbol en una gran jornada deportiva presidida por el titular de la Real Federación de Fútbol de Madrid",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXp6UlE0R0JTdFk0X3V1aHIxS2oya0dlOHdUcmk2bnZoMzhPRjZpR1p3NUJwSlI0VGpmeEdkMmJSMW9rQTJVQzhCbnZYdmh4dTVKaTJlcmVhTnJHZUVJeEg3WWdNMTB3LWtWRy12ZVQwaS1WdmxKVURoemIyRFBqa0Y4TEcycW1QbUFYOHhjYnppUzgyZmFJZVN2cHp5TF9ZekZqR3FjQ3AxRmQtZ2tlNzhWaVVKNXlxMjlZTDAwLVNscFNvdVc4LUpkMHpWRzZoR01nVVhiVFZaQWd3bDFqM2Z5TmJsZnc2Wk9NbVJFQmYwZVU?oc=5",
-     "pub": "2026-12-08T12:49+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Real Madrid : le groupe contre Arsenal avec Mbappé et Konaté",
-     "url": "https://www.footmercato.net/a7035321034950332871-real-madrid-le-groupe-contre-arsenal-avec-mbappe-et-konate",
-     "pub": "2026-12-08T14:22+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Manchester",
-   "medios": 15,
+   "tema": "Arsenal",
+   "medios": 20,
    "lista_medios": [
     "AS",
     "BBC",
     "Daily Mail",
     "Foot Mercato",
-    "Football Italia",
+    "Football365",
     "FourFourTwo",
-    "Google News AR",
     "Google News EN",
-    "Google News ES",
     "Guardian",
     "Infobae",
-    "Ole",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Manchester City say their defence is irrefutable - this is their argument",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-08T16:11+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-     "pub": "2026-12-08T19:23+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Barcelona v Manchester City: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
-     "pub": "2026-12-08T19:16+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Manchester United vs RB Leipzig - Champions League: Pochettino's men change pre-match routine after protests, plus latest from Barcelona vs City",
-     "url": "https://www.dailymail.com/sport/football/article-16354263/Manchester-United-vs-RB-Leipzig-Barcelona-vs-Man-City-Aston-Villa-vs-PSG-Champions-League-Live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:36+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Manchester United vs RB Leipzig: Live Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-rb-leipzig-champions-league-2026-27",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Barcelona vs Manchester City for FREE: Live Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-barcelona-vs-manchester-city-champions-league-2026-27-free",
-     "pub": "2026-12-08T15:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Manchester United offered easy fix by England striker ‘approach’: report",
-     "url": "https://www.fourfourtwo.com/person/player/manchester-united-offered-easy-fix-by-england-striker-approach-report",
-     "pub": "2026-12-08T13:25+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Mauricio Pochettino's seven players to ‘save’ Manchester United’s season revealed: report",
-     "url": "https://www.fourfourtwo.com/team/mauricio-pochettinos-seven-players-to-save-manchester-uniteds-season-revealed-report",
-     "pub": "2026-12-08T13:24+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester City & Barcelona have confirmed their lineups ahead of tonight’s mouth-watering tie",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-barcelona-confirmed-lineups-185000581.html",
-     "pub": "2026-12-08T18:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Confirmed: Barcelona starting lineup against Manchester City – Martin in, Gavi out",
-     "url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-starting-lineup-against-185000667.html",
-     "pub": "2026-12-08T18:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Confirmed Line-Ups: Barcelona vs Manchester City (UEFA Champions League)",
-     "url": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-barcelona-vs-184500422.html",
-     "pub": "2026-12-08T18:45+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona winger looking to settle old score against Manchester City",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-winger-looking-settle-old-180500265.html",
-     "pub": "2026-12-08T18:05+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Barcelona",
-   "medios": 15,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Football365",
-    "FourFourTwo",
-    "Google News AR",
-    "Google News EN",
-    "Google News ES",
-    "Guardian",
-    "Infobae",
-    "Mirror",
-    "Ole",
-    "Planet Football",
-    "Sky Sports",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Barcelona v Manchester City: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
-     "pub": "2026-12-08T19:16+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Haaland captains Man City as Rodri starts for Barcelona LIVE!",
-     "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/live/577689",
-     "pub": "2026-12-08T18:30+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Manchester United vs RB Leipzig - Champions League: Pochettino's men change pre-match routine after protests, plus latest from Barcelona vs City",
-     "url": "https://www.dailymail.com/sport/football/article-16354263/Manchester-United-vs-RB-Leipzig-Barcelona-vs-Man-City-Aston-Villa-vs-PSG-Champions-League-Live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:36+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Raphinha: Six big teams Barcelona star has outscored on his own in 2026-27",
-     "url": "https://www.planetfootball.com/barcelona/barcelona-raphinha-goalscoring-record-form-outscoring-clubs-europe",
-     "pub": "2026-12-08T10:44+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Barcelona vs. Man City: Name everybody to have played for both clubs",
-     "url": "https://www.planetfootball.com/quizzes/barcelona-man-city-everybody-played-both-clubs",
-     "pub": "2026-12-08T10:32+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Barcelona vs Manchester City for FREE: Live Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-barcelona-vs-manchester-city-champions-league-2026-27-free",
-     "pub": "2026-12-08T15:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Erling Haaland: Shock Premier League destination mooted with Barcelona move doubted",
-     "url": "https://www.football365.com/news/erling-haaland-man-city-premier-league-leeds-barcelona-doubt-stelling",
-     "pub": "2026-12-08T12:13+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Where will Erling Haaland be playing next season? Surely Barcelona…",
-     "url": "https://www.football365.com/news/ranking-erling-haaland-next-club-options",
-     "pub": "2026-12-08T11:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester City & Barcelona have confirmed their lineups ahead of tonight’s mouth-watering tie",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-barcelona-confirmed-lineups-185000581.html",
-     "pub": "2026-12-08T18:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Confirmed: Barcelona starting lineup against Manchester City – Martin in, Gavi out",
-     "url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-starting-lineup-against-185000667.html",
-     "pub": "2026-12-08T18:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Confirmed Line-Ups: Barcelona vs Manchester City (UEFA Champions League)",
-     "url": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-barcelona-vs-184500422.html",
-     "pub": "2026-12-08T18:45+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona set a date for open training session after Christmas break",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-set-date-open-training-182700042.html",
-     "pub": "2026-12-08T18:27+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Leipzig",
-   "medios": 14,
-   "lista_medios": [
-    "AS",
-    "BBC",
-    "Daily Mail",
-    "Football365",
-    "FourFourTwo",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "Ole",
-    "Planet Football",
-    "Record",
-    "Sky Sports",
-    "Telegraph",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Man Utd fan group rules out protest before Leipzig game",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-08T16:59+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-     "pub": "2026-12-08T19:23+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Zirkzee and Heaven start for Man Utd vs RB Leipzig LIVE!",
-     "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Manchester United vs RB Leipzig - Champions League: Pochettino's men change pre-match routine after protests, plus latest from Barcelona vs City",
-     "url": "https://www.dailymail.com/sport/football/article-16354263/Manchester-United-vs-RB-Leipzig-Barcelona-vs-Man-City-Aston-Villa-vs-PSG-Champions-League-Live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:36+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd forced into change hours before RB Leipzig clash after Carrington protest vow",
-     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-protest-coventry-leipzig-37957761",
-     "pub": "2026-12-08T17:59+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd fan group release protest statement after school closed ahead of RB Leipzig clash",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-leipzig-37956427",
-     "pub": "2026-12-08T13:52+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Man Utd quiz: Name the XI that thrashed RB Leipzig 5-0 in 2020",
-     "url": "https://www.planetfootball.com/quizzes/man-utd-xi-thrashed-rb-leipzig-2020",
-     "pub": "2026-12-08T11:56+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Manchester United vs RB Leipzig: Live Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-rb-leipzig-champions-league-2026-27",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd protest group respond as school shuts amid fears of incident before RB Leipzig game",
-     "url": "https://www.football365.com/news/man-utd-protest-group-respond-school-shuts-fears-incident-rb-leipzig-game",
-     "pub": "2026-12-08T16:30+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Manchester United - Leipzig, en directo: Champions League, en vivo hoy",
-     "url": "https://as.com/futbol/champions/manchester-united-leipzig-en-directo-champions-league-en-vivo-hoy-f202612-d/",
-     "pub": "2026-12-08T19:40+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Man. United-RB Leipzig, em direto ]]>",
-     "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/man-united-rb-leipzig-em-direto",
-     "pub": "2026-12-08T18:52+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "Manchester United vs. RB Leipzig, por la Champions League, hoy EN VIVO: formaciones y cómo ver",
-     "url": "https://www.ole.com.ar/futbol-internacional/champions/manchester-united-vs-b-leipzig-fecha-6-fase-liga-champions-league-hoy-vivo-hora-ver-tv-formacioes-video-resultado-goles-pochettino-demichelis_0_NPkaXYOXaf.html",
-     "pub": "2026-12-08T18:59+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Aston",
-   "medios": 14,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Guardian",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Planet Football",
-    "Record",
-    "Sky Sports",
-    "Telegraph",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-     "pub": "2026-12-08T19:23+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Aston Villa vs PSG team news as Mbaye starts LIVE!",
-     "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688",
-     "pub": "2026-12-08T18:30+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Aston Villa briefing: The unseen boardroom benefit to clashes with PSG, the out-of-sorts key man giving Unai Emery a headache and why Ibrahim Mbaye shouldn't be worried about lack of starts",
-     "url": "https://www.dailymail.com/sport/football/article-16351905/aston-villa-psg-sawiris-mbaye-emery.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T10:18+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Iconic Games: Name the Aston Villa XI that beat PSG 3-2 in 2025",
-     "url": "https://www.planetfootball.com/quizzes/aston-villa-psg-champions-league-2025-iconic-games",
-     "pub": "2026-12-08T11:54+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Aston Villa vs PSG: Live Streams and TV Channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-psg-champions-league-2026-27",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
-     "url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
-     "pub": "2026-12-08T18:39+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Aston Villa hunting two Brazilian wingers as agents confirm transfer talks",
-     "url": "https://www.football365.com/news/aston-villa-two-brazilian-wingers-riquelme-alisson",
-     "pub": "2026-12-08T11:06+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "🚨 Aston Villa vs PSG: confirmed line-ups, Marquinhos on the bench",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-vs-psg-confirmed-185800787.html",
-     "pub": "2026-12-08T18:58+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Aston Villa - PSG, en directo: Champions League, en vivo hoy",
-     "url": "https://as.com/futbol/champions/aston-villa-psg-en-directo-champions-league-en-vivo-hoy-f202612-d/",
-     "pub": "2026-12-08T19:40+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Aston Villa - PSG, en directo | Sigue el partido de la Champions League, en vivo",
-     "url": "https://www.mundodeportivo.com/futbol/champions-league/20261208/1004260666/aston-villa-psg-directo-sigue-partido-champions-league-vivo.html",
-     "pub": ""
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Aston Villa - PSG : les compositions officielles",
-     "url": "https://www.footmercato.net/a3863275561598040858-aston-villa-psg-les-compositions-officielles",
-     "pub": "2026-12-08T18:49+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Youth League : le PSG arrache un nul spectaculaire à Aston Villa",
-     "url": "https://www.footmercato.net/a6657433919664644557-youth-league-le-psg-arrache-un-nul-spectaculaire-a-aston-villa",
-     "pub": "2026-12-08T15:57+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Villa",
-   "medios": 14,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Guardian",
     "Kicker",
     "L'Equipe",
+    "Mirror",
     "Mundo Deportivo",
+    "Ole",
     "Planet Football",
+    "Record",
     "Sky Sports",
-    "Telegraph",
     "Yahoo",
-    "ge.globo"
+    "ge.globo",
+    "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
+     "medio": "BBC",
+     "titulo": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T10:22+00:00"
+    },
+    {
      "medio": "Guardian",
-     "titulo": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-     "pub": "2026-12-08T19:23+00:00"
+     "titulo": "Arsenal v Real Madrid: Champions League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
+     "pub": "2026-12-09T21:24+00:00"
     },
     {
      "medio": "Sky Sports",
-     "titulo": "Aston Villa vs PSG team news as Mbaye starts LIVE!",
-     "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688",
-     "pub": "2026-12-08T18:30+00:00"
+     "titulo": "Real Madrid inches from a FIFTH against Arsenal LIVE!",
+     "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696",
+     "pub": "2026-12-09T18:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Kylian Mbappe bullies Arsenal defence with masterclass as Gunners suffer unwanted history",
+     "url": "https://talksport.com/football/4758512/kylian-mbappe-real-madrid-arsenal-unwanted-history/",
+     "pub": "2026-12-09T20:46+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Premier League panel reveal double error in controversial Arsenal draw with Man City",
+     "url": "https://talksport.com/football/4756346/premier-league-panel-arsenal-man-city-goal-error/",
+     "pub": "2026-12-09T10:38+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Arsenal vs Real Madrid LIVE commentary as out-of-form Gunners face Bellingham and co",
+     "url": "https://talksport.com/football/4752662/arsenal-real-madrid-live-commentary-teams-champions-league/",
+     "pub": "2026-12-09T09:36+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Real Madrid bus crashes into London hotel wall ahead of Arsenal clash",
+     "url": "https://talksport.com/football/4756130/real-madrid-bus-crash-london-hotel-wall-arsenal/",
+     "pub": "2026-12-08T23:08+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Aston Villa briefing: The unseen boardroom benefit to clashes with PSG, the out-of-sorts key man giving Unai Emery a headache and why Ibrahim Mbaye shouldn't be worried about lack of starts",
-     "url": "https://www.dailymail.com/sport/football/article-16351905/aston-villa-psg-sawiris-mbaye-emery.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T10:18+00:00"
+     "titulo": "Arsenal vs Real Madrid - Champions League: Post denies visitors a FIFTH goal in thriller, Liverpool lead Porto",
+     "url": "https://www.dailymail.com/sport/football/article-16356771/Arsenal-vs-Real-Madrid-Champions-League-Liverpool-vs-Porto-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T21:30+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Iconic Games: Name the Aston Villa XI that beat PSG 3-2 in 2025",
-     "url": "https://www.planetfootball.com/quizzes/aston-villa-psg-champions-league-2025-iconic-games",
-     "pub": "2026-12-08T11:54+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Mikel Arteta's belief on £75m Bruno Guimaraes was mistaken: Here's why Declan Rice has been left working harder than before - and the star some inside Arsenal thought was a better option",
+     "url": "https://www.dailymail.com/sport/football/article-16354111/Bruno-Guimaraes-Arsenal-Newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T14:09+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Aston Villa vs PSG: Live Streams and TV Channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-psg-champions-league-2026-27",
-     "pub": "2026-12-08T17:00+00:00"
+     "medio": "Mirror",
+     "titulo": "Huge amount Arsenal, Man Utd and Liverpool 'will demand' in Man City charges compensation",
+     "url": "https://www.mirror.co.uk/sport/football/news/huge-amount-arsenal-man-utd-37961909",
+     "pub": "2026-12-09T21:17+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
-     "url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
-     "pub": "2026-12-08T18:39+00:00"
+     "medio": "Mirror",
+     "titulo": "Mikel Arteta claims Arsenal transfer is 'working' despite internal disagreement",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-mikel-arteta-bruno-guimaraes-37961720",
+     "pub": "2026-12-09T19:44+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Aston Villa hunting two Brazilian wingers as agents confirm transfer talks",
-     "url": "https://www.football365.com/news/aston-villa-two-brazilian-wingers-riquelme-alisson",
-     "pub": "2026-12-08T11:06+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "🚨 Aston Villa vs PSG: confirmed line-ups, Marquinhos on the bench",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-vs-psg-confirmed-185800787.html",
-     "pub": "2026-12-08T18:58+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Aston Villa - PSG, en directo: Champions League, en vivo hoy",
-     "url": "https://as.com/futbol/champions/aston-villa-psg-en-directo-champions-league-en-vivo-hoy-f202612-d/",
-     "pub": "2026-12-08T19:40+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Aston Villa - PSG, en directo | Sigue el partido de la Champions League, en vivo",
-     "url": "https://www.mundodeportivo.com/futbol/champions-league/20261208/1004260666/aston-villa-psg-directo-sigue-partido-champions-league-vivo.html",
-     "pub": ""
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "LIVE! Demichelis rotiert zurück - Goretzka startet bei Villa - Auch Adeyemi beginnt",
-     "url": "https://www.kicker.de/live-demichelis-rotiert-zurueck-goretzka-startet-bei-villa-auch-adeyemi-beginnt-1278839/artikel#omrss",
-     "pub": "2026-12-08T19:05+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Aston Villa - PSG : les compositions officielles",
-     "url": "https://www.footmercato.net/a3863275561598040858-aston-villa-psg-les-compositions-officielles",
-     "pub": "2026-12-08T18:49+00:00"
+     "medio": "Mirror",
+     "titulo": "How to watch Arsenal vs Real Madrid - TV channel, live stream and kick-off time",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-real-madrid-stream-tv-37955490",
+     "pub": "2026-12-09T17:00+00:00"
     }
    ]
   },
   {
    "tema": "Liverpool",
-   "medios": 14,
+   "medios": 15,
    "lista_medios": [
     "AS",
+    "BBC",
     "Daily Mail",
     "Football365",
     "FourFourTwo",
     "Google News EN",
-    "Google News ES",
     "Guardian",
     "Kicker",
     "Mirror",
-    "Planet Football",
+    "Record",
     "Sky Sports",
+    "Telegraph",
     "Yahoo",
     "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
-    {
-     "medio": "Planet Football",
-     "titulo": "All 20 Premier League owners’ net worth ranked as Jeff Bezos buys Liverpool stake",
-     "url": "https://www.planetfootball.com/premier-league/premier-league-owners-net-worth-ranked",
-     "pub": "2026-12-08T11:30+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Jeff Bezos' Liverpool takeover gathers pace, with timeline revealed: report",
-     "url": "https://www.fourfourtwo.com/team/jeff-bezos-liverpool-takeover-gathers-pace-with-timeline-revealed-report",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool reach decisions on Alisson, Mamardashvili as Napoli put on red alert",
-     "url": "https://www.football365.com/news/liverpool-transfer-news-reach-decisions-alisson-mamardashvili-napoli-red-alert",
-     "pub": "2026-12-08T14:50+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool eye £33m striker with killer instinct as Juventus suffer transfer blow",
-     "url": "https://www.football365.com/news/liverpool-transfer-news-gustavo-varela-striker-target-killer-instinct-juventus-blow",
-     "pub": "2026-12-08T12:31+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool vs Porto prediction: Reds to outscore visitors in bounceback win",
-     "url": "https://www.football365.com/match-preview/liverpool-vs-porto-prediction-reds-to-outscore-visitors-in-bounceback-win",
-     "pub": "2026-12-08T12:24+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool eye baffling keeper deal to replace Mamardashvili as €40m star linked",
-     "url": "https://www.football365.com/news/liverpool-keeper-target-lucas-chevalier-replace-mamardashvili-baffling-deal",
-     "pub": "2026-12-08T09:45+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Former Liverpool defender announces retirement",
-     "url": "https://sports.yahoo.com/soccer/articles/former-liverpool-defender-announces-retirement-192000162.html",
-     "pub": "2026-12-08T19:20+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Alisson Becker has reiterated his desire to remain at Liverpool beyond the end of the season.",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHJIcGZid0ZYNlhKN2VnTW55YXlrSWJuZ0FCWUoxVENEeTQ5S294WHNzTVFxUy1BcTFuTk54bGRYanhndmkyY2Q1SktycVRrcFk2d2JTVUtHaEpKZFZfbS1OSHpkU2c5Qld0dVF4N1NkbEZsTkF2Q1RNbHoyZzdDOEVXY3VMb3duZ20wazEweHNJajNNOHM0dG1QRVFTVzgxMmRQdnNodGpBcnJUTXBaNlFaUQ?oc=5",
-     "pub": "2026-12-08T15:36+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Liverpool, PSG y LaLiga: la apuesta de Haier por el fútbol de los número 1",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHl3akZEbkpxTmVwNGxKeUlUMWgtTGRpTkZzS2s2ZUlnaU03YmVmOHhDbDZzcHpkNm9obWpEblhEVVVYdzIyalY0QldtZmZNYS1saTVCMzVDZ3I1T3VoakxWRkZpTjJsQ1RBUWRqcDhROGhhaWhSVTh2R2xJRDNpYmd6a2hmV1c1QUNGcHI2cVFrc3F4TGNaWFNGY9IBmwFBVV95cUxOS0Z3dkc4a3pSYUhlRzF0TVRlX3ViUThhekZDWjF2MW1IQmR5YnhPN2lrMkpWTlVNb3lJMnJfWXY2amZRTWZ3WGVTY3RSbjFnS0VTbUZ0WkVORWNYeGIxaDlOR1RUS2RFbC1MdXFZT2VoMGdoM0VOZUNuN3AwR2pzQnFMZTROdEJGbGVDX0ZfVVJndU51WWYxbGV2Zw?oc=5",
-     "pub": "2026-12-08T10:54+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Liverpool x Porto na Champions League: onde assistir ao vivo e horário",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/liverpool-x-porto-na-champions-league-onde-assistir-ao-vivo-e-horario.ghtml",
-     "pub": "2026-12-08T17:59+00:00"
-    },
     {
      "medio": "Guardian",
      "titulo": "Liverpool v Porto: Champions League – live",
@@ -770,100 +237,66 @@
      "titulo": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
      "pub": "2026-12-09T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Man",
-   "medios": 13,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Football Italia",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "Planet Football",
-    "Record",
-    "Sky Sports",
-    "Telegraph",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Man Utd fan group rules out protest before Leipzig game",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-08T16:59+00:00"
     },
     {
      "medio": "Sky Sports",
-     "titulo": "Haaland captains Man City as Rodri starts for Barcelona LIVE!",
-     "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/live/577689",
-     "pub": "2026-12-08T18:30+00:00"
+     "titulo": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+     "url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+     "pub": "2026-12-09T16:50+00:00"
     },
     {
      "medio": "Sky Sports",
-     "titulo": "How Man City plan to appeal verdicts",
-     "url": "https://www.skysports.com/football/news/12040/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
-     "pub": "2026-12-08T17:11+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "The emails that first revealed how Man City planned to falsify their accounts",
-     "url": "https://www.skysports.com/football/news/12040/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Zirkzee and Heaven start for Man Utd vs RB Leipzig LIVE!",
-     "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
-     "pub": "2026-12-08T17:00+00:00"
+     "titulo": "Wirtz finds breakthrough for Liverpool against Porto LIVE!",
+     "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
+     "pub": "2026-12-09T17:05+00:00"
     },
     {
      "medio": "talkSPORT",
-     "titulo": "Ex-Premier League club chief predicts exactly when Glazers will sell Man United",
-     "url": "https://talksport.com/football/4755570/glazers-man-united-sale-prediction/",
-     "pub": "2026-12-08T17:31+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Man United avoid UEFA forfeit that could have cost them £2m",
-     "url": "https://talksport.com/football/4755678/man-united-uefa-champions-league-rb-leipzig/",
-     "pub": "2026-12-08T17:02+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Man United told relegation is price worth paying in exchange for one thing",
-     "url": "https://talksport.com/football/4754345/man-united-relegation-championship-owners-glazers-ratcliffe/",
-     "pub": "2026-12-08T13:17+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Man United fan group send Carrington protest update amid fears of more disruption",
-     "url": "https://talksport.com/football/4754480/man-united-fan-group-carrington-protest-update-leipzig/",
-     "pub": "2026-12-08T12:04+00:00"
+     "titulo": "Man City rivals demand huge 115 charges payout, Liverpool power shift after Jeff Bezos deal, Premier League clubs scout Brazilian duo",
+     "url": "https://talksport.com/football/4757299/man-city-rivals-demand-payout-liverpool-shift/",
+     "pub": "2026-12-09T16:15+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Points deductions for NINE years, lifetime bans for senior figures and a walk of shame down to League TWO: Our experts have their say on Man City's fate after 958-page bomshell report",
-     "url": "https://www.dailymail.com/sport/football/article-16353693/What-happen-Man-City-958-page-bombshell-report-club-chiefs-liars-writers-verdict-punishment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T18:01+00:00"
+     "titulo": "Arsenal vs Real Madrid - Champions League: Post denies visitors a FIFTH goal in thriller, Liverpool lead Porto",
+     "url": "https://www.dailymail.com/sport/football/article-16356771/Arsenal-vs-Real-Madrid-Champions-League-Liverpool-vs-Porto-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T21:30+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "My night with Eric Cantona: 'Man United will lose their soul if they leave Old Trafford - and I should have kicked that Palace fan harder'",
-     "url": "https://www.dailymail.com/sport/football/article-16353479/eric-cantona-manchester-united-old-trafford-soul-palace-fan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T16:44+00:00"
+     "medio": "Mirror",
+     "titulo": "Huge amount Arsenal, Man Utd and Liverpool 'will demand' in Man City charges compensation",
+     "url": "https://www.mirror.co.uk/sport/football/news/huge-amount-arsenal-man-utd-37961909",
+     "pub": "2026-12-09T21:17+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Disgraced former Man City footballer Robinho moved to semi-open prison in Brazil to serve rape conviction - with ex-footballer seeing sentence reduced for reading FIVE books",
-     "url": "https://www.dailymail.com/sport/football/article-16353397/robinho-brazil-semi-open-prison-transfer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T15:25+00:00"
+     "medio": "FourFourTwo",
+     "titulo": "Watch Liverpool vs Porto: FREE Streams and TV Channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-porto-champions-league-2026-27-free",
+     "pub": "2026-12-09T17:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool: Romano reveals ‘big change’ in Reds star’s future as he makes decision on exit",
+     "url": "https://www.football365.com/news/liverpool-romano-big-change-alisson-exit-decision",
+     "pub": "2026-12-09T13:48+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd already doomed but Arsenal, Liverpool on track: revisiting every PL team’s season-long target",
+     "url": "https://www.football365.com/news/man-utd-doomed-arsenal-liverpool-on-track-premier-league-season-targets",
+     "pub": "2026-12-09T13:37+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Gerrard tells Iraola to break up Liverpool duo after ‘game too far’ with 19y/o to benefit",
+     "url": "https://www.football365.com/news/steven-gerrard-alexis-mac-allister-dominik-szoboszlai",
+     "pub": "2026-12-09T12:08+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool choose top priority January signing as most likely next transfer for one main reason",
+     "url": "https://www.football365.com/news/liverpool-choose-top-priority-january-signing-most-likely-next-transfer-one-reason",
+     "pub": "2026-12-09T09:46+00:00"
     }
    ]
   },
@@ -962,167 +395,119 @@
    ]
   },
   {
-   "tema": "Messi",
-   "medios": 10,
+   "tema": "Porto",
+   "medios": 13,
    "lista_medios": [
     "BBC",
-    "Foot Mercato",
-    "Google News AR",
-    "Google News ES",
+    "Daily Mail",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
     "Guardian",
-    "Infobae",
-    "Mundo Deportivo",
-    "Ole",
-    "Planet Football",
+    "Kicker",
+    "Mirror",
+    "Record",
+    "Sky Sports",
+    "Telegraph",
+    "Yahoo",
     "ge.globo"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
      "medio": "Guardian",
-     "titulo": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-     "url": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-     "pub": "2026-12-08T11:50+00:00"
+     "titulo": "Liverpool v Porto: Champions League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
+     "pub": "2026-12-09T21:24+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "The 15 highest-paid players in world football: Ronaldo, Messi, Rice…",
-     "url": "https://www.planetfootball.com/stats-tables/highest-paid-players-world-football-salah-ranking",
-     "pub": "2026-12-08T11:48+00:00"
+     "medio": "Sky Sports",
+     "titulo": "Wirtz finds breakthrough for Liverpool against Porto LIVE!",
+     "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
+     "pub": "2026-12-09T17:05+00:00"
     },
     {
-     "medio": "Mundo Deportivo",
-     "titulo": "Messi da una lección al hablar de los árbitros y elogia a la Masia",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260657/messi-da-leccion-hablar-arbitros-elogia-masia.html",
-     "pub": ""
+     "medio": "Daily Mail",
+     "titulo": "Arsenal vs Real Madrid - Champions League: Post denies visitors a FIFTH goal in thriller, Liverpool lead Porto",
+     "url": "https://www.dailymail.com/sport/football/article-16356771/Arsenal-vs-Real-Madrid-Champions-League-Liverpool-vs-Porto-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T21:30+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "¡De icono del fútbol a muñeco Ken! Lionel Messi protagoniza una sorprendente colaboración con Barbie",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObC1TalBGc1NCUjJEazFqdFVONEJXYUlVSmtNc01DcGVWM09tWnBGblk4dG9neGs3dTVrSFBBRFZ0SjRTekRTb3cxOG5Bb0FndUMzTDdnMndJWUVzSUs5dVJYam56a3QwX2U5UW1pckR6Q0J3WkFfQVZvNUtUdGhneUxJTVBEV2RaMUFkcU1sX05ZREczSnlKc1FUY1ladXByelNlMjdIM3BVeUN1SDd6TFVuNkpLMXM0a3F5WEtqbmhPSXhtS3daQTI2YXR1U3pCVFpnTkNVM2JSWDVmdElyWEdzRE12Zw?oc=5",
-     "pub": "2026-12-08T17:06+00:00"
+     "medio": "FourFourTwo",
+     "titulo": "Watch Liverpool vs Porto: FREE Streams and TV Channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-porto-champions-league-2026-27-free",
+     "pub": "2026-12-09T17:00+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Lionel Messi va avoir droit à sa propre poupée Barbie",
-     "url": "https://www.footmercato.net/a872600810579707127-lionel-messi-va-avoir-droit-a-sa-propre-poupee-barbie",
-     "pub": "2026-12-08T14:33+00:00"
+     "medio": "Record",
+     "titulo": "<![CDATA[ Liverpool-FC Porto, 1-0 (2.ª parte) ]]>",
+     "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/20261209-141119-liverpool-fc-porto-em-direto",
+     "pub": "2026-12-09T21:04+00:00"
     },
     {
-     "medio": "Ole",
-     "titulo": "El Balón de Oro difundió la lista de los diez futbolistas que no votaron a Messi: a quiénes eligió Cristiano Ronaldo",
-     "url": "https://www.ole.com.ar/messi/lionelmessi-balondeoro-cristianoronaldo-francefootball-robertlewandowski-bastianschweinsteiger-diegogodin-robinvanpersie-jamesrodriguez-radamelfalcao-wesleysneijder-manuelneuer-fifaballondor-fifaworldplayer_0_yHxpydTBHX.html",
-     "pub": "2026-12-08T19:04+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Lanzaron al mercado un muñeco inspirado en Lionel Messi: la reacción del jugador al verlo y cuánto cuesta",
-     "url": "https://www.infobae.com/deportes/2026/12/08/lanzaron-al-mercado-un-muneco-inspirado-en-lionel-messi-la-reaccion-del-jugador-al-verlo-y-cuanto-cuesta/",
-     "pub": "2026-12-08T18:04+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Messi: \"Fue algo que fue mucho más allá que el fútbol\"",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWUc1M1N4VkRoRjdvc0pSQjE3WHctQnRsZGUydW9vclY4Zl83algzNkhWeGEwVFJicWVteHNiNHg0U2pJLTQtMmszRXRWVlZGMlVybU51eFFUZVRoM3E0cXBvX2RvZTdNUWJSZTRfNkVka2x6eWk3Nnh5bXVQdW9GbnlRc1ZjZ1hnTHk0UjNHaFhNWG1qU1FqSGJCdE9VR2JiUXBEZmlIcTRoR3dkVmdvVjdlVUVkRTNrZkRveEFjV3NwOG1HNE1INXY5N2dXSUxJQ3hN?oc=5",
-     "pub": "2026-12-08T17:44+00:00"
+     "medio": "Record",
+     "titulo": "<![CDATA[ O arrepiante momento do 'You'll Never Walk Alone' antes do Liverpool-FC Porto ]]>",
+     "url": "https://www.record.pt/multimedia/videos/detalhe/o-arrepiante-momento-do-you-ll-never-walk-alone-antes-do-liverpool-fc-porto",
+     "pub": "2026-12-09T20:04+00:00"
     },
     {
      "medio": "ge.globo",
-     "titulo": "Messi vira boneco de coleção especial da Barbie; veja fotos e vídeo",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/messi-vira-boneco-de-colecao-especial-da-barbie-veja-fotos-e-video.ghtml",
-     "pub": "2026-12-08T18:28+00:00"
+     "titulo": "Liverpool x Porto - Liga dos Campeões 2026/2027 - Ao vivo - globoesporte.com",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/jogo/09-12-2026/Liverpool-porto-portugal.ghtml",
+     "pub": "2026-12-09T21:31+00:00"
     },
     {
      "medio": "BBC",
-     "titulo": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-     "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-09T16:03+00:00"
+     "titulo": "Liverpool stunned as Porto fight back to win at Anfield",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T22:26+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "La revelación de una leyenda del fútbol sobre su vínculo con Messi: el “ritual” antes de cada partido de Argentina en el Mundial",
-     "url": "https://www.infobae.com/deportes/2026/12/09/la-revelacion-de-una-leyenda-del-futbol-sobre-su-vinculo-con-messi-el-ritual-antes-de-cada-partido-de-argentina-en-el-mundial/",
-     "pub": "2026-12-09T20:15+00:00"
+     "medio": "BBC",
+     "titulo": "What went wrong for Liverpool late on against Porto?",
+     "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T23:42+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "Messi tuvo una aparición especial en la promoción de la serie de Harry Potter: la emoción de Anto Roccuzzo y el fanatismo familiar por la mítica saga",
-     "url": "https://www.infobae.com/deportes/2026/12/09/lionel-messi-tuvo-una-aparicion-especial-en-la-promocion-de-la-nueva-serie-de-harry-potter-el-fanatismo-familiar-por-la-mitica-saga/",
-     "pub": "2026-12-09T16:36+00:00"
+     "medio": "Guardian",
+     "titulo": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
+     "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
+     "pub": "2026-12-09T22:07+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Liverpool stunned at Anfield as Porto complete late comeback win",
+     "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+     "pub": "2026-12-09T22:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Liverpool and Andoni Iraola still have plenty to prove as dismal run of form continues with worrying defeat by Porto - and it can't just be left to Florian Wirtz to get them out of this funk, writes LEWIS STEELE",
+     "url": "https://www.dailymail.com/sport/football/article-16356781/Liverpools-ordinary-worrying-defeat-Porto-leaves-work-avoid-Champions-League-play-round-Florian-Wirtzs-team-needs-step-writes-LEWIS-STEELE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T23:44+00:00"
     }
    ]
   },
   {
-   "tema": "Arteta",
-   "medios": 10,
+   "tema": "Mourinho",
+   "medios": 13,
    "lista_medios": [
+    "AS",
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football365",
     "Google News EN",
-    "Google News ES",
-    "Mirror",
+    "Kicker",
+    "L'Equipe",
     "Mundo Deportivo",
     "Sky Sports",
     "Yahoo",
+    "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Mikel Arteta told to snub Vinicius Junior transfer for £60m star that feels more Arsenal",
-     "url": "https://talksport.com/football/4754266/arsenal-antonio-nusa-rb-leipzig-vinicius-jr-transfer/",
-     "pub": "2026-12-08T14:36+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Declan Rice signs £350,000-a-week deal to stay at Arsenal until 2031... as Mikel Arteta calls on fans to generate another epic Emirates atmosphere against Real Madrid after midfielder's free-kick double",
-     "url": "https://www.dailymail.com/sport/football/article-16353535/Declan-Rice-signs-350-000-week-deal-stay-Arsenal-2031-Mikel-Arteta-calls-fans-generate-epic-Emirates-atmosphere-against-Real-Madrid-midfielders-free-kick-double.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:12+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Paul Scholes issues brutal verdict on Arsenal leading star and Mikel Arteta – ‘it’s f***ing boring’",
-     "url": "https://www.football365.com/news/paul-scholes-issues-brutal-verdict-arsenal-leading-star-arteta-its-fing-boring",
-     "pub": "2026-12-08T14:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Mourinho talks Mbappe, Vinicius, Bernardo, Camavinga, Arteta ahead of Arsenal vs Real Madrid",
-     "url": "https://sports.yahoo.com/soccer/articles/mourinho-talks-mbappe-vinicius-bernardo-192000596.html",
-     "pub": "2026-12-08T19:20+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Arsenal latest: Mikel Arteta delighted to confirm new contract for Declan Rice",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDBFZFo0NTdNRi1YNWpoTzIwSUpTLTdMRUhGX0NYRG1QTlJ4NmJKcHpSdnV5S1ZfVERRU2c3U2Q1QU1uczdpTWE2b2I5Qk85dmhZQk1BRFI4RHpUMlRTQm5kUFRmSk1GWHRybjN5eU41bWIzVkYyTkhoRFRlMTBmS0xSX3NTNWpXbWNyMm82bFdIYV9ySTJmaFlYQjVyYVhKRTlQZ1ZnUFZNY2N6d3NkcU0xQjJYTGpncjAtQ19nV1ZsaGJ4VGc?oc=5",
-     "pub": "2026-12-08T14:02+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Mourinho, el profeta de Arteta",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260530/mourinho-profeta-arteta.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Arteta: \"Nunca he vivido una atmósfera como ante el Real Madrid\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260581/arteta-nunca-he-vivido-atmosfera-real-madrid.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Mikel Arteta se rinde por completo a José Mourinho y le coloca entre los más grandes: \"Es uno de los mejores de la historia de este deporte\"",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcy1rRk9ReFNpX3paWnhsSktyeS11OXk1bjVHLVNZSS1DZnIwdGNpQjMtOGdvWXc4RHFZOVhJS0g5S241UWEta1hGUFpKZm9ZU1Z3VzZ1czhYNzVpSjhvNWlfOVJEYlNiZ0J2MkNkMmxrekllYmNjcnRoMkF4Q0JCYWxodHM3RWxTLTMxLTZTanBjYWhwWV8yXzA1ZDBGckVFVTU2dVZ4NkU4eDVYSmdWSXNuSWJ4bkl2WGszRU44ZUxhc3N3bGhEYzl1eG1UQS1jbmVVeVpwYzJTRGpGQmx4ejU1VE9SaGRVVkRiNmdEaVpLWHZm?oc=5",
-     "pub": "2026-12-08T18:03+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal : Mikel Arteta répond cash sur Vinicius Jr",
-     "url": "https://www.footmercato.net/a1968386418185722862-arsenal-mikel-arteta-repond-cash-sur-vinicius-jr",
-     "pub": "2026-12-08T15:27+00:00"
-    },
     {
      "medio": "Sky Sports",
      "titulo": "Arteta meets Mourinho having won in England the 'Jose way'",
@@ -1130,26 +515,81 @@
      "pub": "2026-12-09T08:00+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta claims Arsenal transfer is 'working' despite internal disagreement",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-mikel-arteta-bruno-guimaraes-37961720",
-     "pub": "2026-12-09T19:44+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Jose Mourinho is the cartoon villain immune to failure: Worshipped and dismissed as a busted flush in equal measure, football's Pied Piper revels in the drama and the mischief ahead of return to England, writes OLIVER HOLT",
+     "url": "https://www.dailymail.com/sport/football/article-16354575/jose-mourinho-england-real-madrid-arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T18:42+00:00"
     },
     {
      "medio": "Football365",
      "titulo": "Mourinho insists Arteta ‘lucky’ to avoid Arsenal sack as Real Madrid boss engages in mind games",
      "url": "https://www.football365.com/news/mourinho-arteta-lucky-arsenal-real-madrid-pressure-ucl-clash",
      "pub": "2026-12-09T17:45+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-10T09:53+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
+     "url": "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
+     "pub": "2026-12-09T23:02+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Jose Mourinho hails ‘perfect’ Jude Bellingham and insists Real Madrid are just getting started",
+     "url": "https://talksport.com/football/4758854/jose-mourinho-jude-bellingham-praise-real-madrid-plan-arsenal-champions-league/",
+     "pub": "2026-12-09T23:22+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Real Madrid's mockery of Arsenal: Jose Mourinho slyly digs at old foe Arsene Wenger - while Bernardo Silva gestures to fans about his Man City titles during 4-2 beating",
+     "url": "https://www.dailymail.com/sport/football/article-16358397/Jose-Mourinho-dig-Arsene-Wenger-Real-Madrid-Arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-10T09:47+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal 2-4 Real Madrid: Jose Mourinho gives honest verdict on Ezri Konsa after Kylian Mbappe humiliation",
+     "url": "https://www.football365.com/news/jose-mourinho-jude-bellingham-enzi-konsa-kylian-mbappe-real-madrid-arsenal",
+     "pub": "2026-12-10T09:24+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Real Madrid: Mourinho offers rare apology to Arsenal target Vinicius Junior over brutal snub",
+     "url": "https://www.football365.com/news/real-madrid-mourinho-offers-rare-apology-arsenal-target-vinicius-jr-over-brutal-snub",
+     "pub": "2026-12-10T08:59+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal defender ‘incredibly average’ as Arteta outclassed by ‘busted’ Mourinho",
+     "url": "https://www.football365.com/news/arsenal-defender-incredibly-average-arteta-mailbox",
+     "pub": "2026-12-10T08:28+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Jose Mourinho gives two-word half-time team talk after dominant Real Madrid display over Arsenal",
+     "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-gives-two-word-084939697.html",
+     "pub": "2026-12-10T08:49+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Could Jose Mourinho lead Real Madrid to Champions League glory?",
+     "url": "https://sports.yahoo.com/soccer/articles/could-jose-mourinho-lead-real-084200606.html",
+     "pub": "2026-12-10T08:42+00:00"
     }
    ]
   },
   {
    "tema": "Clement",
-   "medios": 10,
+   "medios": 11,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Foot Mercato",
+    "Google News EN",
     "Guardian",
     "Kicker",
     "L'Equipe",
@@ -1225,157 +665,124 @@
      "titulo": "Philippe Clement annonce souffrir d’un cancer du pancréas",
      "url": "https://www.footmercato.net/a4314400422358196884-philippe-clement-annonce-souffrir-dun-cancer-du-pancreas",
      "pub": "2026-12-09T17:38+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Football unites behind Norwich City boss Clement",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EbVdNaFRKSFJ1RW5XNW9xOVA5MHZyVFlxTzhWeGRTdE5EVE84NkVsV1ljZm5hSE9Hck9kLVpVSXdvX2lWMF9mZmlZQjFOOGdrbWJJWnZwQ1czS2s?oc=5",
+     "pub": "2026-12-10T06:19+00:00"
     }
    ]
   },
   {
-   "tema": "Utd",
-   "medios": 9,
-   "lista_medios": [
-    "BBC",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports",
-    "Telegraph",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Man Utd fan group rules out protest before Leipzig game",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-08T16:59+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Zirkzee and Heaven start for Man Utd vs RB Leipzig LIVE!",
-     "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
-     "pub": "2026-12-08T17:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd forced into change hours before RB Leipzig clash after Carrington protest vow",
-     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-protest-coventry-leipzig-37957761",
-     "pub": "2026-12-08T17:59+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd 'takeover talks held' as Saudis prepare record-breaking bid to meet Glazer demands",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-glazers-saudi-bid-37957581",
-     "pub": "2026-12-08T16:57+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd learn extent of Leny Yoro injury with blame pointed at the Premier League",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-united-leny-yoro-injury-37957119",
-     "pub": "2026-12-08T15:51+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd fan group release protest statement after school closed ahead of RB Leipzig clash",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-leipzig-37956427",
-     "pub": "2026-12-08T13:52+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd staff email leaked as school forced to shut over protest and safety fears",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-protest-school-closures-37955563",
-     "pub": "2026-12-08T11:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Wayne Rooney's MOTD return date as Man Utd icon leaves I'm A Celeb jungle with no prize money",
-     "url": "https://www.mirror.co.uk/sport/football/news/breaking-wayne-rooney-bbc-return-37955158",
-     "pub": "2026-12-08T09:45+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Man Utd quiz: Name the XI that thrashed RB Leipzig 5-0 in 2020",
-     "url": "https://www.planetfootball.com/quizzes/man-utd-xi-thrashed-rb-leipzig-2020",
-     "pub": "2026-12-08T11:56+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd takeover: Glazer family to sell on one condition as Saudi bidders receive ‘sufficient encouragement’",
-     "url": "https://www.football365.com/news/man-utd-takeover-glazer-family-sell-one-condition-saudi-bidders-encouragement",
-     "pub": "2026-12-08T18:09+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd protest group respond as school shuts amid fears of incident before RB Leipzig game",
-     "url": "https://www.football365.com/news/man-utd-protest-group-respond-school-shuts-fears-incident-rb-leipzig-game",
-     "pub": "2026-12-08T16:30+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: Laurence Stewart reaches decision on replacing Jason Wilcox at Old Trafford",
-     "url": "https://www.football365.com/news/laurence-stewart-jason-wilcox-manchester-united-al-ahli",
-     "pub": "2026-12-08T16:05+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Mourinho",
-   "medios": 9,
+   "tema": "Mbappé",
+   "medios": 11,
    "lista_medios": [
     "AS",
-    "Daily Mail",
-    "Football365",
+    "Foot Mercato",
     "Google News ES",
-    "Mirror",
+    "Guardian",
+    "Infobae",
+    "Kicker",
+    "L'Equipe",
     "Mundo Deportivo",
-    "Sky Sports",
+    "Record",
     "Yahoo",
     "ge.globo"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
-     "medio": "Sky Sports",
-     "titulo": "How Bellingham has improved under Mourinho explained",
-     "url": "https://www.skysports.com/football/news/12040/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
-     "pub": "2026-12-08T19:00+00:00"
+     "medio": "Yahoo",
+     "titulo": "🤩 Mbappé breaks Messi's UCL record with stunning brace vs Arsenal",
+     "url": "https://sports.yahoo.com/soccer/articles/mbapp-breaks-messis-ucl-record-202700262.html",
+     "pub": "2026-12-09T20:27+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Mourinho talks Mbappe, Vinicius, Bernardo, Camavinga, Arteta ahead of Arsenal vs Real Madrid",
-     "url": "https://sports.yahoo.com/soccer/articles/mourinho-talks-mbappe-vinicius-bernardo-192000596.html",
-     "pub": "2026-12-08T19:20+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Mourinho: “Estoy más preocupado de la corrupción deportiva que de la económica”",
-     "url": "https://as.com/futbol/champions/mourinho-mbappe-y-los-medicos-decidiran-si-esta-para-ser-titular-f202612-n/",
-     "pub": "2026-12-08T18:55+00:00"
+     "titulo": "🚨 Arsenal vs Real Madrid: Mbappé starts, Vinicius on the bench!",
+     "url": "https://sports.yahoo.com/soccer/articles/arsenal-vs-real-madrid-mbapp-185000847.html",
+     "pub": "2026-12-09T18:50+00:00"
     },
     {
      "medio": "Mundo Deportivo",
-     "titulo": "Mourinho: \"No vamos a hablar en Inglaterra del 'Caso Negreira' porque no queremos que se enteren\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260681/mourinho-no-hablar-inglaterra-caso-negreira-no-queremos-enteren.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Mourinho, el profeta de Arteta",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260530/mourinho-profeta-arteta.html",
+     "titulo": "Mbappé se disfraza de Ronaldo Nazario para marcar uno de los goles de la Champions",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261165/mbappe-disfraza-ronaldo-nazario-marcar-goles-champions.html",
      "pub": ""
     },
     {
      "medio": "Google News ES",
-     "titulo": "Mikel Arteta se rinde por completo a José Mourinho y le coloca entre los más grandes: \"Es uno de los mejores de la historia de este deporte\"",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcy1rRk9ReFNpX3paWnhsSktyeS11OXk1bjVHLVNZSS1DZnIwdGNpQjMtOGdvWXc4RHFZOVhJS0g5S241UWEta1hGUFpKZm9ZU1Z3VzZ1czhYNzVpSjhvNWlfOVJEYlNiZ0J2MkNkMmxrekllYmNjcnRoMkF4Q0JCYWxodHM3RWxTLTMxLTZTanBjYWhwWV8yXzA1ZDBGckVFVTU2dVZ4NkU4eDVYSmdWSXNuSWJ4bkl2WGszRU44ZUxhc3N3bGhEYzl1eG1UQS1jbmVVeVpwYzJTRGpGQmx4ejU1VE9SaGRVVkRiNmdEaVpLWHZm?oc=5",
-     "pub": "2026-12-08T18:03+00:00"
+     "titulo": "\"No sé de dónde sale esto\": el acalorado debate sobre el papel de Kylian Mbappé en los partidos importantes enciende Trending",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOWlIckZ6VDhFcVh6UVVTNXVxT0d1RllsdlVvQXByalExM25WdG1zYTAtU1doOUNOdEJ4NUFxdjlMbTZTSnNqTGVxRlhPT2tiRlMzMWpZU2huMm5vTzFrY09ubnljQnpWMFFiMEw3eGE3aVRVeHVEMjRXZ0NjSnBpVGJGNU9qNlp4SW4wYkFtY0pxME1NQ0Jsc3JlNmJGaThENHB1SzNUeVZhNFhsSGdRelJJSlpEYWVqWU5qMzMwNmFOZHNybXBHN1VYakV4SGNscXVaR3A5MjUxYWhpZ0VsUTRxc25POUVnOVc0WE14c3JTVTJ4RHc?oc=5",
+     "pub": "2026-12-09T15:46+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "José Mourinho defende Vini Jr de críticas: \"Trabalho extraordinário\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/noticia/2026/12/08/jose-mourinho-defende-vini-jr-de-criticas-trabalho-extraordinario.ghtml",
-     "pub": "2026-12-08T18:48+00:00"
+     "medio": "Kicker",
+     "titulo": "Schnell wie der Blitz: Mbappé schickt Konsa auf die Bretter und trifft zum 3:1",
+     "url": "https://www.kicker.de/schnell-wie-der-blitz-mbapp-schickt-konsa-auf-die-bretter-und-trifft-zum-3-1-1279654/video#omrss",
+     "pub": "2026-12-09T20:26+00:00"
     },
+    {
+     "medio": "Kicker",
+     "titulo": "Schneller Haken, starker Abschluss: Mbappé sorgt für schnelle Real-Führung",
+     "url": "https://www.kicker.de/schneller-haken-starker-abschluss-mbapp-sorgt-fuer-schnelle-real-fuehrung-1279643/video#omrss",
+     "pub": "2026-12-09T20:07+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Les deux superbes buts de Kylian Mbappé face à Arsenal en Ligue des champions en vidéo",
+     "url": "https://www.lequipe.fr/Football/Actualites/Les-deux-superbes-buts-de-kylian-mbappe-face-a-arsenal-en-ligue-des-champions-en-video/1749705#at_medium=RSS_feeds",
+     "pub": "2026-12-09T20:58+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Kylian Mbappé titulaire pour le choc de Ligue des champions entre Arsenal et le Real Madrid, Saliba sur le banc côté Gunners",
+     "url": "https://www.lequipe.fr/Football/Actualites/Kylian-mbappe-titulaire-pour-le-choc-de-ligue-des-champions-entre-arsenal-et-le-real-madrid-saliba-sur-le-banc-cote-gunners/1749682#at_medium=RSS_feeds",
+     "pub": "2026-12-09T19:12+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Compos Stuttgart-Lille : Ethan Mbappé sur le banc, Nathan Ngoy à droite",
+     "url": "https://www.lequipe.fr/Football/Actualites/Compos-stuttgart-lille-ethan-mbappe-sur-le-banc-nathan-ngoy-a-droite/1749681#at_medium=RSS_feeds",
+     "pub": "2026-12-09T19:06+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Ligue des Champions : le second but exceptionnel de Kylian Mbappé",
+     "url": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
+     "pub": "2026-12-09T20:28+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Ligue des Champions : le golazo de Kylian Mbappé après 90 secondes",
+     "url": "https://www.footmercato.net/a5731225321867329614-ligue-des-champions-le-golazo-de-kylian-mbappe-apres-90-secondes",
+     "pub": "2026-12-09T20:08+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
+     "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+     "pub": "2026-12-09T22:05+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Arteta",
+   "medios": 10,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Sky Sports",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
     {
      "medio": "Sky Sports",
      "titulo": "Arteta meets Mourinho having won in England the 'Jose way'",
@@ -1383,112 +790,251 @@
      "pub": "2026-12-09T08:00+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Jose Mourinho is the cartoon villain immune to failure: Worshipped and dismissed as a busted flush in equal measure, football's Pied Piper revels in the drama and the mischief ahead of return to England, writes OLIVER HOLT",
-     "url": "https://www.dailymail.com/sport/football/article-16354575/jose-mourinho-england-real-madrid-arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T18:42+00:00"
-    },
-    {
      "medio": "Mirror",
-     "titulo": "Jose Mourinho gives Arsenal fresh Vinicius Jr transfer hope with new update",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-vinicius-jr-transfer-update-37958028",
-     "pub": "2026-12-08T19:58+00:00"
+     "titulo": "Mikel Arteta claims Arsenal transfer is 'working' despite internal disagreement",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-mikel-arteta-bruno-guimaraes-37961720",
+     "pub": "2026-12-09T19:44+00:00"
     },
     {
      "medio": "Football365",
      "titulo": "Mourinho insists Arteta ‘lucky’ to avoid Arsenal sack as Real Madrid boss engages in mind games",
      "url": "https://www.football365.com/news/mourinho-arteta-lucky-arsenal-real-madrid-pressure-ucl-clash",
      "pub": "2026-12-09T17:45+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+     "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
+     "pub": "2026-12-10T00:03+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "The key areas of concern for Mikel Arteta amid Arsenal's slump: A misfiring frontline after stark mistake in transfer market, the gaping hole in midfield and the star who should be dropped, writes ISAAN KHAN",
+     "url": "https://www.dailymail.com/sport/football/article-16356785/arsenal-mikel-arteta-real-madrid.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-10T07:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal defender ‘incredibly average’ as Arteta outclassed by ‘busted’ Mourinho",
+     "url": "https://www.football365.com/news/arsenal-defender-incredibly-average-arteta-mailbox",
+     "pub": "2026-12-10T08:28+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal star ‘not happy’ with Arteta after Real Madrid decision and Henry takes his side",
+     "url": "https://www.football365.com/news/arsenal-star-not-happy-arteta-real-madrid-henry-takes-his-side",
+     "pub": "2026-12-10T07:42+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Arteta finds encouragement amid Arsenal’s defensive shortcomings against Real Madrid",
+     "url": "https://sports.yahoo.com/soccer/articles/arteta-finds-encouragement-amid-arsenal-084100006.html",
+     "pub": "2026-12-10T08:41+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Arteta nach 2:4: \"Das habe ich noch nicht erlebt\"",
+     "url": "https://www.kicker.de/arteta-nach-2-4-das-habe-ich-noch-nicht-erlebt-1279740/video#omrss",
+     "pub": "2026-12-10T07:37+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Arteta : «C’est quelque chose que je n’ai jamais vécu»",
+     "url": "https://www.lequipe.fr/Football/Video/Ligue-des-champions-mikel-arteta-c-est-quelque-chose-que-je-n-ai-jamais-vecu/20247347#at_medium=RSS_feeds",
+     "pub": "2026-12-10T07:17+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Arsenal : sonné par le Real Madrid, Mikel Arteta s’enfonce dans une crise sans précédent",
+     "url": "https://www.footmercato.net/a1501688428635339247-arsenal-sonne-par-le-real-madrid-mikel-arteta-senfonce-dans-une-crise-sans-precedent",
+     "pub": "2026-12-09T23:27+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Arsenal vive maior jejum de vitórias da era Arteta e acumula seis jogos sem vencer",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/10/arsenal-vive-maior-jejum-de-vitorias-da-era-arteta-e-acumula-seis-jogos-sem-vencer.ghtml",
+     "pub": "2026-12-10T09:30+00:00"
     }
    ]
   },
   {
-   "tema": "Bayern",
-   "medios": 9,
+   "tema": "Kylian",
+   "medios": 10,
    "lista_medios": [
-    "AS",
     "Daily Mail",
     "Foot Mercato",
-    "Football Italia",
-    "Google News EN",
-    "Guardian",
-    "Kicker",
+    "Football365",
+    "Google News ES",
     "L'Equipe",
-    "Record"
+    "Mirror",
+    "Planet Football",
+    "Telegraph",
+    "Yahoo",
+    "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
-     "medio": "Google News EN",
-     "titulo": "European football news and transfers: Barcelona, Real Madrid, PSG, Bayern Munich latest and more",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY1Z2bEVib3I5Skd5TUdnQkR4TnhlYjZ0UDI1QWFqMmxGd3M5WENFa1FaRmVjR01JRmpOeG1BRWxRSDBPNU41YTYtMEl6ZFlLeUxPWUx0Q05lVGM5MV9ScVpyRjFJVFA0TGw2NHRtRl9qLUZwWUpvdThaallfb0h2NUFpd2VxYjkzclNEUm1pYTdaeG1iV0Vkb1Q5d3dlX0FMSFRJelkzQU5MQmpBNGhpM1VDQTlmT2V4V29XeGE3d29Qd2lLaEdfZm1NVXhGR1BLZmk4VURndnRUUzh5MnRV?oc=5",
-     "pub": "2026-12-08T16:32+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Kylian Mbappe bullies Arsenal defence with masterclass as Gunners suffer unwanted history",
+     "url": "https://talksport.com/football/4758512/kylian-mbappe-real-madrid-arsenal-unwanted-history/",
+     "pub": "2026-12-09T20:46+00:00"
     },
     {
-     "medio": "AS",
-     "titulo": "Bayern - Slavia de Praga en directo: UEFA Champions League hoy en vivo",
-     "url": "https://as.com/futbol/champions/bayern-slavia-de-praga-en-directo-uefa-champions-league-hoy-en-vivo-f202612-d/",
-     "pub": "2026-12-08T19:39+00:00"
+     "medio": "Yahoo",
+     "titulo": "Kylian Mbappe toys with Ezri Konsa, scores off world-class dribble in Arsenal vs Real Madrid",
+     "url": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-toys-ezri-konsa-202902606.html",
+     "pub": "2026-12-09T20:29+00:00"
     },
     {
-     "medio": "Football Italia",
-     "titulo": "Marotta makes Pio Esposito stance clear after Bayern, Arsenal and Man City links",
-     "url": "https://football-italia.net/marotta-makes-pio-esposito-stance-clear/",
-     "pub": "2026-12-08T13:19+00:00"
+     "medio": "Yahoo",
+     "titulo": "Champions League scores, live updates: Kylian Mbappé's brace has Real Madrid up on Arsenal after 6-goal first half",
+     "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html",
+     "pub": "2026-12-09T19:00+00:00"
     },
     {
-     "medio": "Kicker",
-     "titulo": "Rot für Dante, Santos mit dem späten Ausgleich: Bayern müssen ums Weiterkommen in der Youth League zittern",
-     "url": "https://www.kicker.de/bayern-gegen-slavia-2026-uefa-youth-league-5264994/spielbericht#omrss",
-     "pub": "2026-12-08T17:06+00:00"
+     "medio": "Google News ES",
+     "titulo": "\"No sé de dónde sale esto\": el acalorado debate sobre el papel de Kylian Mbappé en los partidos importantes enciende Trending",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOWlIckZ6VDhFcVh6UVVTNXVxT0d1RllsdlVvQXByalExM25WdG1zYTAtU1doOUNOdEJ4NUFxdjlMbTZTSnNqTGVxRlhPT2tiRlMzMWpZU2huMm5vTzFrY09ubnljQnpWMFFiMEw3eGE3aVRVeHVEMjRXZ0NjSnBpVGJGNU9qNlp4SW4wYkFtY0pxME1NQ0Jsc3JlNmJGaThENHB1SzNUeVZhNFhsSGdRelJJSlpEYWVqWU5qMzMwNmFOZHNybXBHN1VYakV4SGNscXVaR3A5MjUxYWhpZ0VsUTRxc25POUVnOVc0WE14c3JTVTJ4RHc?oc=5",
+     "pub": "2026-12-09T15:46+00:00"
     },
     {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Bayern Munique-Slavia Praga ]]>",
-     "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/bayern-munique-slavia-praga",
-     "pub": "2026-12-08T19:04+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Les deux superbes buts de Kylian Mbappé face à Arsenal en Ligue des champions en vidéo",
+     "url": "https://www.lequipe.fr/Football/Actualites/Les-deux-superbes-buts-de-kylian-mbappe-face-a-arsenal-en-ligue-des-champions-en-video/1749705#at_medium=RSS_feeds",
+     "pub": "2026-12-09T20:58+00:00"
     },
     {
-     "medio": "Guardian",
-     "titulo": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-     "url": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-     "pub": "2026-12-09T15:15+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Kylian Mbappé titulaire pour le choc de Ligue des champions entre Arsenal et le Real Madrid, Saliba sur le banc côté Gunners",
+     "url": "https://www.lequipe.fr/Football/Actualites/Kylian-mbappe-titulaire-pour-le-choc-de-ligue-des-champions-entre-arsenal-et-le-real-madrid-saliba-sur-le-banc-cote-gunners/1749682#at_medium=RSS_feeds",
+     "pub": "2026-12-09T19:12+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Ligue des Champions : le second but exceptionnel de Kylian Mbappé",
+     "url": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
+     "pub": "2026-12-09T20:28+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Ligue des Champions : le golazo de Kylian Mbappé après 90 secondes",
+     "url": "https://www.footmercato.net/a5731225321867329614-ligue-des-champions-le-golazo-de-kylian-mbappe-apres-90-secondes",
+     "pub": "2026-12-09T20:08+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Bayern Munich in turmoil after 'utter humiliation': Captain Joshua Kimmich calls for 'honest' showdown talks after shock defeat by Slavia Prague - with German press hitting out at 'laughing stock' team",
-     "url": "https://www.dailymail.com/sport/football/article-16356109/bayern-munich-joshua-kimmich-showdown-talks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T10:24+00:00"
+     "titulo": "Arsenal 2-4 Real Madrid PLAYER RATINGS: Which Gunners star was badly outdone? Who had a tough night? And who starred alongside Kylian Mbappe?",
+     "url": "https://www.dailymail.com/sport/football/article-16356789/Arsenal-2-4-Real-Madrid-PLAYER-RATINGS-Kylian-Mbappe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T23:27+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Bayern Munich, un automne de malheurs",
-     "url": "https://www.lequipe.fr/Football/Article/Hospitalisation-de-kompany-blessures-en-cascade-affaire-musiala-resultats-decevants-le-bayern-munich-va-t-il-se-relever-de-cet-automne-de-malheurs/1749608#at_medium=RSS_feeds",
-     "pub": "2026-12-09T20:10+00:00"
+     "medio": "Mirror",
+     "titulo": "Jamie Carragher points the blame as Real Madrid and Kylian Mbappe expose Arsenal",
+     "url": "https://www.mirror.co.uk/sport/football/news/jamie-carragher-points-blame-real-37962792",
+     "pub": "2026-12-10T10:28+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Franck Ribéry et Arjen Robben ont été intronisés au Hall of Fame du Bayern Munich",
-     "url": "https://www.lequipe.fr/Football/Actualites/Franck-ribery-et-arjen-robben-ont-ete-intronises-au-hall-of-fame-du-bayern-munich/1749637#at_medium=RSS_feeds",
-     "pub": "2026-12-09T16:49+00:00"
+     "medio": "Mirror",
+     "titulo": "Arsenal handed humbling reality check as Kylian Mbappe-inspired Real Madrid throw off shackles",
+     "url": "https://www.mirror.co.uk/sport/football/match-reports/arsenal-real-madrid-goals-highlights-37961959",
+     "pub": "2026-12-09T21:54+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "JT Foot Mercato : le Bayern abandonne le top 8",
-     "url": "https://www.footmercato.net/a2260957663325131422-jt-foot-mercato-le-bayern-abandonne-le-top-8",
-     "pub": "2026-12-09T16:54+00:00"
+     "medio": "Telegraph",
+     "titulo": "King Kylian exposes Arsenal’s suicidal tactics",
+     "url": "https://www.telegraph.co.uk/football/2026/12/09/arsenal-vs-real-madrid-live-score-latest-champions-league/",
+     "pub": "2026-12-10T07:43+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Man",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Football365",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Sky Sports",
+    "Telegraph",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Concern or defiance? Man City fans' verdict on the club they love",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T13:36+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Bayern Munich : Franck Ribéry et Arjen Robben entrent au Hall of Fame",
-     "url": "https://www.footmercato.net/a8466576387146680928-bayern-munich-franck-ribery-et-arjen-robben-entrent-au-hall-of-fame",
-     "pub": "2026-12-09T15:15+00:00"
+     "medio": "BBC",
+     "titulo": "Why Man City scandal has been met by wall of silence in Abu Dhabi",
+     "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T14:44+00:00"
     },
     {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Bayern em crise após o fiasco diante do Slavia em Munique ]]>",
-     "url": "https://www.record.pt/internacional/paises/alemanha/detalhe/bayern-em-crise-apos-o-fiasco-diante-do-slavia-em-munique",
-     "pub": "2026-12-09T21:15+00:00"
+     "medio": "BBC",
+     "titulo": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T10:22+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "No protests, but no win - Man Utd take precautions after fan unrest",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-08T23:51+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T00:07+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
+     "url": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+     "pub": "2026-12-09T14:14+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+     "url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+     "pub": "2026-12-09T16:50+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
+     "url": "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
+     "pub": "2026-12-09T10:30+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Xabi Alonso has an ideal Chelsea XI in plain sight for Man City clash, and it doesn’t feature Cole Palmer",
+     "url": "https://talksport.com/football/4752352/xabi-alonso-best-chelsea-xi-xabi-alonso-cole-palmer-man-city/",
+     "pub": "2026-12-09T19:01+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Man City rivals demand huge 115 charges payout, Liverpool power shift after Jeff Bezos deal, Premier League clubs scout Brazilian duo",
+     "url": "https://talksport.com/football/4757299/man-city-rivals-demand-payout-liverpool-shift/",
+     "pub": "2026-12-09T16:15+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Nico Paz warned against Man United transfer unless major demand is met",
+     "url": "https://talksport.com/football/4756631/nico-paz-man-united-transfer-major-demand-tottenham/",
+     "pub": "2026-12-09T14:58+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Man United project chief reveals what will happen to £2bn new stadium if club are relegated",
+     "url": "https://talksport.com/football/4756358/man-united-project-chief-new-stadium-relegated-protests/",
+     "pub": "2026-12-09T11:58+00:00"
     }
    ]
   },
@@ -1583,32 +1129,175 @@
    ]
   },
   {
+   "tema": "Bayern",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Google News EN",
+    "Guardian",
+    "Infobae",
+    "L'Equipe",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+     "url": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+     "pub": "2026-12-09T15:15+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Bayern Munich in turmoil after 'utter humiliation': Captain Joshua Kimmich calls for 'honest' showdown talks after shock defeat by Slavia Prague - with German press hitting out at 'laughing stock' team",
+     "url": "https://www.dailymail.com/sport/football/article-16356109/bayern-munich-joshua-kimmich-showdown-talks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T10:24+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Bayern Munich, un automne de malheurs",
+     "url": "https://www.lequipe.fr/Football/Article/Hospitalisation-de-kompany-blessures-en-cascade-affaire-musiala-resultats-decevants-le-bayern-munich-va-t-il-se-relever-de-cet-automne-de-malheurs/1749608#at_medium=RSS_feeds",
+     "pub": "2026-12-09T20:10+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Franck Ribéry et Arjen Robben ont été intronisés au Hall of Fame du Bayern Munich",
+     "url": "https://www.lequipe.fr/Football/Actualites/Franck-ribery-et-arjen-robben-ont-ete-intronises-au-hall-of-fame-du-bayern-munich/1749637#at_medium=RSS_feeds",
+     "pub": "2026-12-09T16:49+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "JT Foot Mercato : le Bayern abandonne le top 8",
+     "url": "https://www.footmercato.net/a2260957663325131422-jt-foot-mercato-le-bayern-abandonne-le-top-8",
+     "pub": "2026-12-09T16:54+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Bayern Munich : Franck Ribéry et Arjen Robben entrent au Hall of Fame",
+     "url": "https://www.footmercato.net/a8466576387146680928-bayern-munich-franck-ribery-et-arjen-robben-entrent-au-hall-of-fame",
+     "pub": "2026-12-09T15:15+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Bayern em crise após o fiasco diante do Slavia em Munique ]]>",
+     "url": "https://www.record.pt/internacional/paises/alemanha/detalhe/bayern-em-crise-apos-o-fiasco-diante-do-slavia-em-munique",
+     "pub": "2026-12-09T21:15+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T22:05+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Champions League power rankings: We have a new No 1 – as Bayern Munich slide continues",
+     "url": "https://sports.yahoo.com/soccer/articles/champions-league-power-rankings-no-082646785.html",
+     "pub": "2026-12-10T10:34+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Bayern Munich is valuable in football landscape, but can improve as global brand",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVXVaVHUwVzNhaTJKMWMyTW93VlBnalJoVHdzb01qVElIYnpCRHk1bGR3Vmg0LXdTZ1h4eWdwc2hZRzI1X0MxY1NwejZTcmpSVTVhV3VDZXRfa0tNQWJ6WHVmNERMMzNMRkk3QjEtcHFReTdCOUZsOEh3SmliME1PYU10UVpFMW5OMHNBRTZKSkF2dlZnRm9rSTZpRjJ5OWxaU0wwVUo4QzZEMExjOVFDcDFlanN2WUFEWmV5aXFERjNDSzRkMkFiVEtUUnp1Tk81YjgtNnpDYWExZVZKM3JXZzNjYTRobDVPeEFwbElkMA?oc=5",
+     "pub": "2026-12-10T09:30+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Mercato : les mots forts du président du Bayern Munich",
+     "url": "https://www.footmercato.net/a601299289238261925-la-solution-ne-reside-pas-dans-le-mercato-hivernal-les-mots-forts-du-president-du-bayern-munich",
+     "pub": "2026-12-10T09:04+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Bayern, Rummenigge : « l’OM a soudainement annoncé une indemnité de transfert dépassant les 50 M€ »",
+     "url": "https://www.footmercato.net/a1066414084888224196-bayern-rummenigge-lom-a-soudainement-annonce-une-indemnite-de-transfert-depassant-les-50-meur",
+     "pub": "2026-12-10T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Norwich",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Google News EN",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Sky Sports",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Norwich City boss Clement diagnosed with cancer",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T17:37+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
+     "url": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+     "pub": "2026-12-09T17:42+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Norwich head coach Clement diagnosed with pancreatic cancer",
+     "url": "https://www.skysports.com/football/news/12040/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+     "pub": "2026-12-09T17:10+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Norwich manager Philippe Clement diagnosed with cancer",
+     "url": "https://talksport.com/football/4758044/norwich-city-philippe-clement-cancer-diagnosis/",
+     "pub": "2026-12-09T17:12+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Norwich boss Philippe Clement, 52, diagnosed with pancreatic cancer: Belgian to have chemo and surgery as he reveals diagnosis in emotional open letter after taking 'medical leave'",
+     "url": "https://www.dailymail.com/sport/football/article-16357607/Norwich-Philippe-Clement-pancreatic-cancer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T18:02+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Norwich City boss Philippe Clement announces cancer diagnosis and will undergo surgery",
+     "url": "https://www.mirror.co.uk/sport/football/news/philippe-clement-norwich-city-cancer-37961545",
+     "pub": "2026-12-09T17:19+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Philippe Clement, le coach de Norwich et ancien de Monaco, est atteint d'un cancer du pancréas",
+     "url": "https://www.lequipe.fr/Football/Actualites/Philippe-clement-le-coach-de-norwich-et-ancien-de-monaco-est-atteint-d-un-cancer-du-pancreas/1749655#at_medium=RSS_feeds",
+     "pub": "2026-12-09T17:46+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Football unites behind Norwich City boss Clement",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EbVdNaFRKSFJ1RW5XNW9xOVA5MHZyVFlxTzhWeGRTdE5EVE84NkVsV1ljZm5hSE9Hck9kLVpVSXdvX2lWMF9mZmlZQjFOOGdrbWJJWnZwQ1czS2s?oc=5",
+     "pub": "2026-12-10T06:19+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Martinez",
    "medios": 8,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Foot Mercato",
-    "Football365",
     "FourFourTwo",
+    "Google News EN",
     "Mirror",
     "Yahoo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
-    {
-     "medio": "Football365",
-     "titulo": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
-     "url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
-     "pub": "2026-12-08T18:39+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "La presse algérienne annonce l’arrivée de Roberto Martinez à la tête de la sélection !",
-     "url": "https://www.footmercato.net/a61386497290256698-la-presse-algerienne-annonce-larrivee-de-roberto-martinez-a-la-tete-de-la-selection",
-     "pub": "2026-12-08T14:31+00:00"
-    },
     {
      "medio": "BBC",
      "titulo": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
@@ -1644,6 +1333,196 @@
      "titulo": "Chivu explains difference between Provedel and Martinez as Inter visit B. Dortmund",
      "url": "https://sports.yahoo.com/soccer/articles/chivu-explains-difference-between-provedel-193400026.html",
      "pub": "2026-12-09T19:34+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Football gossip: Maguire, Martinez, Shaw, Raum, Ait-Nouri, Mitchell, Vinicius Jr, Ugochukwu",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94RVhwVXdDRk1jUWlfX3RKT0tKbUhMc2pZZWhXd3AyU2gzdUViV1JfZXZkbTdJRWROX1E4WFBRTkJjX2RjNFJqV0ozZFU0SVUwbTNOMy1JTzM3NFFmU3lsN3dubUFKbmxp?oc=5",
+     "pub": "2026-12-09T22:40+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "La déclaration fracassante d’Emiliano Martinez sur Birmingham",
+     "url": "https://www.footmercato.net/a2235120088562451877-la-declaration-fracassante-demiliano-martinez-sur-birmingham",
+     "pub": "2026-12-10T06:38+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Vinicius",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Mirror",
+    "Mundo Deportivo",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "Mirror",
+     "titulo": "Truth behind Arsenal's Vinicius Jr transfer swoop as deal came within DAYS of happening",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-vinicius-jr-real-madrid-37960328",
+     "pub": "2026-12-09T13:53+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Vinicius Junior snubbed an audacious transfer approach from Manchester United: report",
+     "url": "https://www.fourfourtwo.com/transfer/vinicius-junior-snubbed-an-audacious-transfer-approach-from-manchester-united-report",
+     "pub": "2026-12-09T19:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Arsenal chances of signing Vinicius Jr revealed, ahead of winter window: report",
+     "url": "https://www.fourfourtwo.com/transfer/arsenal-chances-of-signing-vinicius-jr-revealed-ahead-of-winter-window-report",
+     "pub": "2026-12-09T13:35+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal: Multiple sources reveal chance of Vinicius Junior joining Gunners in January",
+     "url": "https://www.football365.com/news/arsenal-multiple-sources-vinicius-junior-transfer-chances",
+     "pub": "2026-12-09T10:16+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Confirmed: Real Madrid starting lineup against Arsenal – Mbappe in, Vinicius out",
+     "url": "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-starting-lineup-185700215.html",
+     "pub": "2026-12-09T18:57+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🚨 Arsenal vs Real Madrid: Mbappé starts, Vinicius on the bench!",
+     "url": "https://sports.yahoo.com/soccer/articles/arsenal-vs-real-madrid-mbapp-185000847.html",
+     "pub": "2026-12-09T18:50+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T22:40+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Real Madrid: Mourinho offers rare apology to Arsenal target Vinicius Junior over brutal snub",
+     "url": "https://www.football365.com/news/real-madrid-mourinho-offers-rare-apology-arsenal-target-vinicius-jr-over-brutal-snub",
+     "pub": "2026-12-10T08:59+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Jose Mourinho talks Konsa, Mbappe, Vinicius, Bernardo after Arsenal 2-4 Real Madrid",
+     "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-talks-konsa-mbappe-081700089.html",
+     "pub": "2026-12-10T08:17+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Kylian Mbappe breaks Messi, Ronaldo and Vinicius’ records after Arsenal 2-4 Real Madrid",
+     "url": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-breaks-messi-ronaldo-080000323.html",
+     "pub": "2026-12-10T08:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Football gossip: Maguire, Martinez, Shaw, Raum, Ait-Nouri, Mitchell, Vinicius Jr, Ugochukwu",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94RVhwVXdDRk1jUWlfX3RKT0tKbUhMc2pZZWhXd3AyU2gzdUViV1JfZXZkbTdJRWROX1E4WFBRTkJjX2RjNFJqV0ozZFU0SVUwbTNOMy1JTzM3NFFmU3lsN3dubUFKbmxp?oc=5",
+     "pub": "2026-12-09T22:40+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Ojo a la reacción de Vinicius con un aficionado del Arsenal",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261309/ojo-reaccion-vinicius-aficionado-arsenal.html",
+     "pub": ""
+    }
+   ]
+  },
+  {
+   "tema": "Inter",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Football Italia",
+    "FourFourTwo",
+    "Guardian",
+    "Infobae",
+    "Ole",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Borussia Dortmund vs Inter Milan: FREE Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-borussia-dortmund-vs-inter-milan-champions-league-2026-27-free",
+     "pub": "2026-12-09T17:05+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Zielinski suffers new Inter injury in Champions League",
+     "url": "https://sports.yahoo.com/soccer/articles/zielinski-suffers-inter-injury-champions-204800407.html",
+     "pub": "2026-12-09T20:48+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Inter explore loan trick to beat competition for Gustavo Varela signing",
+     "url": "https://sports.yahoo.com/soccer/articles/inter-explore-loan-trick-beat-203000105.html",
+     "pub": "2026-12-09T20:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Chivu explains difference between Provedel and Martinez as Inter visit B. Dortmund",
+     "url": "https://sports.yahoo.com/soccer/articles/chivu-explains-difference-between-provedel-193400026.html",
+     "pub": "2026-12-09T19:34+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester City Are Facing Stiff Competition For This Inter Milan Ace: Is He Worth The Fight?",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-facing-stiff-competition-192000238.html",
+     "pub": "2026-12-09T19:20+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Champions League line-ups: Borussia Dortmund vs. Inter",
+     "url": "https://sports.yahoo.com/soccer/articles/champions-league-line-ups-borussia-185400501.html",
+     "pub": "2026-12-09T18:54+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Borussia Dortmund - Inter en directo: UEFA Champions League hoy en vivo",
+     "url": "https://as.com/futbol/champions/borussia-dortmund-inter-en-directo-uefa-champions-league-hoy-en-vivo-f202612-d/",
+     "pub": "2026-12-09T21:29+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Champions League Liveblog: Betis vs. Como, B Dortmund vs. Inter",
+     "url": "https://football-italia.net/champions-league-betis-como-b-dortmund-inter/",
+     "pub": "2026-12-09T20:00+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Video: la tremenda asistencia de taco de Lautaro Martínez para el Inter",
+     "url": "https://www.ole.com.ar/futbol-internacional/champions/lautaro-martinez-asistencia-interdortmund-champions-league-video-golazo_0_eddQdMgFRG.html",
+     "pub": "2026-12-09T21:05+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Beier scores stoppage-time winner as Dortmund beat Inter",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T22:21+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Champions League: Dortmund come from behind to beat Inter at the death",
+     "url": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
+     "pub": "2026-12-09T23:06+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Di Canio urges Marotta live on TV to sign ‘unhappy’ Ruben Dias for Inter",
+     "url": "https://sports.yahoo.com/soccer/articles/di-canio-urges-marotta-live-095500872.html",
+     "pub": "2026-12-10T09:55+00:00"
     }
    ]
   },
@@ -1660,20 +1539,8 @@
     "Ole",
     "Yahoo"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Fabregas: ‘Como level keeps going up’ with difficult Real Betis test",
-     "url": "https://sports.yahoo.com/soccer/articles/fabregas-como-level-keeps-going-190700235.html",
-     "pub": "2026-12-08T19:07+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Betis agota las entradas para el Como y apunta a un récord en La Cartuja",
-     "url": "https://www.mundodeportivo.com/futbol/betis/20261208/1004260647/betis-agota-entradas-apunta-record-cartuja.html",
-     "pub": ""
-    },
     {
      "medio": "Yahoo",
      "titulo": "Champions League: Betis and Como draw, Shakhtar win in Bratislava",
@@ -1733,82 +1600,198 @@
      "titulo": "Nach Griff ins Gesicht: VAR nimmt Rot für Betis' Bernal zurück",
      "url": "https://www.kicker.de/nach-griff-ins-gesicht-var-nimmt-rot-fuer-betis-bernal-zurueck-1279639/video#omrss",
      "pub": "2026-12-09T20:00+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Le duel sexy ne l'était pas : le Betis et Côme se neutralisent et restent installés dans le top 8 de Ligue des champions",
+     "url": "https://www.lequipe.fr/Football/Actualites/Le-duel-sexy-ne-l-etait-pas-le-betis-et-come-se-neutralisent-et-restent-installes-dans-le-top-8-de-ligue-des-champions/1749693#at_medium=RSS_feeds",
+     "pub": "2026-12-09T20:04+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Ligue des Champions : le Slovan Bratislava perd encore, pas de vainqueur entre le Betis et Côme",
+     "url": "https://www.footmercato.net/a3855069322673634826-ligue-des-champions-le-slovan-bratislava-perd-encore-pas-de-vainqueur-entre-le-betis-et-come",
+     "pub": "2026-12-09T19:41+00:00"
     }
    ]
   },
   {
-   "tema": "Rice",
+   "tema": "Birmingham",
    "medios": 7,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
-    "Football365",
+    "Foot Mercato",
     "FourFourTwo",
-    "Google News EN",
-    "Guardian",
+    "Infobae",
     "Mirror",
-    "Planet Football"
+    "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
-     "medio": "Guardian",
-     "titulo": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
-     "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-     "pub": "2026-12-08T10:25+00:00"
+     "medio": "BBC",
+     "titulo": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T13:17+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Emi Martinez denies making brutal comments disrespecting Birmingham after Chelsea transfer",
+     "url": "https://talksport.com/football/4756221/emi-martinez-aston-villa-reunion-chelsea-birmingham-horrible/",
+     "pub": "2026-12-09T11:04+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Declan Rice signs £350,000-a-week deal to stay at Arsenal until 2031... as Mikel Arteta calls on fans to generate another epic Emirates atmosphere against Real Madrid after midfielder's free-kick double",
-     "url": "https://www.dailymail.com/sport/football/article-16353535/Declan-Rice-signs-350-000-week-deal-stay-Arsenal-2031-Mikel-Arteta-calls-fans-generate-epic-Emirates-atmosphere-against-Real-Madrid-midfielders-free-kick-double.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:12+00:00"
+     "titulo": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
+     "url": "https://www.dailymail.com/sport/football/article-16354725/emiliano-martinez-aston-villa-chelsea-birmingham-london.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T08:23+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Declan Rice banks £6m pay rise but still trails top earner by eye-watering amount",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-declan-rice-salary-contract-37956567",
-     "pub": "2026-12-08T14:10+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Declan Rice signs new bumper Arsenal deal as midfielder becomes club's joint top earner",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-declan-rice-contract-salary-37955162",
-     "pub": "2026-12-08T10:00+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Ranking the 10 highest-paid English footballers: Kane, Rice, Bellingham…",
-     "url": "https://www.planetfootball.com/lists-and-rankings/highest-paid-english-footballers-wages-salary",
-     "pub": "2026-12-08T14:01+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "The 15 highest-paid players in world football: Ronaldo, Messi, Rice…",
-     "url": "https://www.planetfootball.com/stats-tables/highest-paid-players-world-football-salah-ranking",
-     "pub": "2026-12-08T11:48+00:00"
+     "titulo": "Emi Martinez tears into 'horrible' Birmingham and 'popped champagne' after Chelsea move",
+     "url": "https://www.mirror.co.uk/sport/football/news/emi-martinez-birmingham-chelsea-villa-37958588",
+     "pub": "2026-12-09T08:53+00:00"
     },
     {
      "medio": "FourFourTwo",
-     "titulo": "Declan Rice usurps Bukayo Saka after latest Arsenal development",
-     "url": "https://www.fourfourtwo.com/person/player/declan-rice-usurps-bukayo-saka-after-latest-arsenal-development",
-     "pub": "2026-12-08T15:45+00:00"
+     "titulo": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
+     "url": "https://www.fourfourtwo.com/person/player/chelsea-goalkeeper-emi-martinez-burns-his-last-aston-villa-bridge-with-horrible-comments-about-birmingham",
+     "pub": "2026-12-09T16:41+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Who are the Premier League’s best-paid players? Declan Rice in 300k club",
-     "url": "https://www.football365.com/news/highest-paid-players-in-premier-league-biggest-salary-wage",
-     "pub": "2026-12-08T09:55+00:00"
+     "medio": "Infobae",
+     "titulo": "La descontracturada frase de Dibu Martínez sobre su vida en Birmingham que desató una inesperada polémica en Inglaterra: “Es un cementerio”",
+     "url": "https://www.infobae.com/deportes/2026/12/09/la-descontracturada-frase-de-dibu-martinez-sobre-su-vida-en-birmingham-que-desato-una-inesperada-polemica-en-inglaterra-es-un-cementerio/",
+     "pub": "2026-12-09T15:49+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "Arsenal latest: Mikel Arteta delighted to confirm new contract for Declan Rice",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDBFZFo0NTdNRi1YNWpoTzIwSUpTLTdMRUhGX0NYRG1QTlJ4NmJKcHpSdnV5S1ZfVERRU2c3U2Q1QU1uczdpTWE2b2I5Qk85dmhZQk1BRFI4RHpUMlRTQm5kUFRmSk1GWHRybjN5eU41bWIzVkYyTkhoRFRlMTBmS0xSX3NTNWpXbWNyMm82bFdIYV9ySTJmaFlYQjVyYVhKRTlQZ1ZnUFZNY2N6d3NkcU0xQjJYTGpncjAtQ19nV1ZsaGJ4VGc?oc=5",
-     "pub": "2026-12-08T14:02+00:00"
+     "medio": "Foot Mercato",
+     "titulo": "La déclaration fracassante d’Emiliano Martinez sur Birmingham",
+     "url": "https://www.footmercato.net/a2235120088562451877-la-declaration-fracassante-demiliano-martinez-sur-birmingham",
+     "pub": "2026-12-10T06:38+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Messi",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "Google News ES",
+    "Infobae",
+    "Mundo Deportivo",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T16:03+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Mikel Arteta's belief on £75m Bruno Guimaraes was mistaken: Here's why Declan Rice has been left working harder than before - and the star some inside Arsenal thought was a better option",
-     "url": "https://www.dailymail.com/sport/football/article-16354111/Bruno-Guimaraes-Arsenal-Newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T14:09+00:00"
+     "medio": "Infobae",
+     "titulo": "La revelación de una leyenda del fútbol sobre su vínculo con Messi: el “ritual” antes de cada partido de Argentina en el Mundial",
+     "url": "https://www.infobae.com/deportes/2026/12/09/la-revelacion-de-una-leyenda-del-futbol-sobre-su-vinculo-con-messi-el-ritual-antes-de-cada-partido-de-argentina-en-el-mundial/",
+     "pub": "2026-12-09T20:15+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Messi tuvo una aparición especial en la promoción de la serie de Harry Potter: la emoción de Anto Roccuzzo y el fanatismo familiar por la mítica saga",
+     "url": "https://www.infobae.com/deportes/2026/12/09/lionel-messi-tuvo-una-aparicion-especial-en-la-promocion-de-la-nueva-serie-de-harry-potter-el-fanatismo-familiar-por-la-mitica-saga/",
+     "pub": "2026-12-09T16:36+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Kylian Mbappe breaks Messi, Ronaldo and Vinicius’ records after Arsenal 2-4 Real Madrid",
+     "url": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-breaks-messi-ronaldo-080000323.html",
+     "pub": "2026-12-10T08:00+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Mbappé rompe un récord de Messi y va a por Cristiano Ronaldo",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261322/mbappe-rompe-record-messi-cristiano-ronaldo.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Leo Messi: \"El fútbol siempre ha sido mucho más que lo que ocurre dentro del campo\"",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRnNIUUdnN2JDV09HblZuX0FQM3RUQlA4RDZ0M192aVdwWUYzLUFld2ZLRXdvYW9MWWF5Ymt3VkFXMnY2MkQ2OG9oRWtnWG5DUE1vMmt5Tlpyay13NXZySnJKeVRCNmlqYWI4SzFHVW0wakVqWFB4QVR6N3FVX0ZqOWt1blhiOVh1bEhlbVVzcw?oc=5",
+     "pub": "2026-12-10T06:38+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "« On dirait Messi » : Florian Thauvin met la presse européenne à ses pieds",
+     "url": "https://www.footmercato.net/a2904475948123463786-on-dirait-messi-florian-thauvin-met-leurope-a-ses-pieds",
+     "pub": "2026-12-10T08:28+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Ligue des Champions : Kylian Mbappé bat un record de Leo Messi",
+     "url": "https://www.footmercato.net/a7545519366480746393-ligue-des-champions-kylian-mbappe-bat-un-record-de-leo-messi",
+     "pub": "2026-12-09T23:02+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "“Siguiendo los pasos de su padre”: el video del caño de Thiago Messi en las inferiores del Inter Miami que causó furor en redes",
+     "url": "https://www.infobae.com/deportes/2026/12/10/siguiendo-los-pasos-de-su-padre-el-video-del-cano-de-thiago-messi-en-las-inferiores-del-inter-miami-que-causo-furor-en-redes/",
+     "pub": "2026-12-10T04:12+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El gol de Mbappé que causó la reacción de Haaland y el récord que el francés le sacó a Messi en la Champions League",
+     "url": "https://www.infobae.com/deportes/2026/12/10/el-gol-de-mbappe-que-causo-la-reaccion-de-haaland-y-el-record-que-el-frances-le-saco-a-messi-en-la-champions-league/",
+     "pub": "2026-12-10T00:02+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Mbappé supera Messi e iguala recorde de Cristiano Ronaldo na Champions",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/10/mbappe-supera-messi-e-iguala-recorde-de-cristiano-ronaldo-na-champions.ghtml",
+     "pub": "2026-12-10T05:36+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Utd",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Football365",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Sky Sports",
+    "Telegraph"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "No protests, but no win - Man Utd take precautions after fan unrest",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-08T23:51+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
+     "url": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+     "pub": "2026-12-09T14:14+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+     "url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+     "pub": "2026-12-09T16:50+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Huge amount Arsenal, Man Utd and Liverpool 'will demand' in Man City charges compensation",
+     "url": "https://www.mirror.co.uk/sport/football/news/huge-amount-arsenal-man-utd-37961909",
+     "pub": "2026-12-09T21:17+00:00"
     },
     {
      "medio": "Mirror",
@@ -1817,342 +1800,284 @@
      "pub": "2026-12-09T19:21+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "'Declan Rice and Harry Kane. They were both available. 'Too old, too much' - that was the answer' Missing link that cost Manchester United the title under Erik ten Hag revealed",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/steve-mcclaren-reveals-the-missing-link-that-cost-manchester-united-the-title-under-erik-ten-hag",
-     "pub": "2026-12-09T14:38+00:00"
+     "medio": "Mirror",
+     "titulo": "Antonio Nusa's Arsenal transfer audition analysed after £85m-rated target faces Man Utd",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/antonio-nusa-arsenal-manchester-united-37960446",
+     "pub": "2026-12-09T16:07+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "RB Leipzig slam officials after controversial Man Utd red card decision - 'Very clear'",
+     "url": "https://www.mirror.co.uk/sport/football/news/leipzig-manchester-united-champions-league-37959502",
+     "pub": "2026-12-09T12:46+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd project chief addresses fears relegation would see £2bn new stadium scrapped",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-stadium-plans-protests-37958551",
+     "pub": "2026-12-09T09:16+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd captain Bruno Fernandes in angry altercation with fans outside Old Trafford",
+     "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-man-utd-leipzig-37958630",
+     "pub": "2026-12-09T08:51+00:00"
+    },
+    {
+     "medio": "Telegraph",
+     "titulo": "Heaven and hell: Defender’s last-gasp howler costs Man Utd win over Leipzig",
+     "url": "https://www.telegraph.co.uk/football/2026/12/08/man-utd-vs-rb-leipzig-live-score-latest-champions-league/",
+     "pub": "2026-12-09T08:52+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd ready to sell Matthijs de Ligt as soon as one transfer is confirmed",
+     "url": "https://www.football365.com/news/man-utd-ready-sell-matthijs-de-ligt",
+     "pub": "2026-12-09T16:03+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd takeover: Chances of Glazers selling club INCREASE with deal tipped for 2027 on one condition",
+     "url": "https://www.football365.com/news/man-utd-takeover-chances-glazers-selling-club-increase-deal-2027-one-condition",
+     "pub": "2026-12-09T15:50+00:00"
     }
    ]
   },
   {
-   "tema": "Inter",
+   "tema": "Philippe",
    "medios": 7,
    "lista_medios": [
-    "AS",
+    "Daily Mail",
     "Foot Mercato",
-    "Football Italia",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
+     "url": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+     "pub": "2026-12-09T17:42+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Norwich manager Philippe Clement diagnosed with cancer",
+     "url": "https://talksport.com/football/4758044/norwich-city-philippe-clement-cancer-diagnosis/",
+     "pub": "2026-12-09T17:12+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Former Rangers manager Philippe Clement says he is determined to stay strong after being diagnosed with pancreatic cancer",
+     "url": "https://www.dailymail.com/sport/football/article-16357731/Rangers-Clement-cancer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T18:40+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Norwich boss Philippe Clement, 52, diagnosed with pancreatic cancer: Belgian to have chemo and surgery as he reveals diagnosis in emotional open letter after taking 'medical leave'",
+     "url": "https://www.dailymail.com/sport/football/article-16357607/Norwich-Philippe-Clement-pancreatic-cancer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T18:02+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Norwich City boss Philippe Clement announces cancer diagnosis and will undergo surgery",
+     "url": "https://www.mirror.co.uk/sport/football/news/philippe-clement-norwich-city-cancer-37961545",
+     "pub": "2026-12-09T17:19+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Philippe Clement anuncia que padece cáncer",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20261209/1004261145/philippe-clement-anuncia-padece-cancer.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Philippe Clement, le coach de Norwich et ancien de Monaco, est atteint d'un cancer du pancréas",
+     "url": "https://www.lequipe.fr/Football/Actualites/Philippe-clement-le-coach-de-norwich-et-ancien-de-monaco-est-atteint-d-un-cancer-du-pancreas/1749655#at_medium=RSS_feeds",
+     "pub": "2026-12-09T17:46+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Philippe Clement annonce souffrir d’un cancer du pancréas",
+     "url": "https://www.footmercato.net/a4314400422358196884-philippe-clement-annonce-souffrir-dun-cancer-du-pancreas",
+     "pub": "2026-12-09T17:38+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "David Hubert, entraîneur de l'Union Saint-Gilloise, rend hommage à Philippe Clement, atteint d'un cancer du pancréas",
+     "url": "https://www.lequipe.fr/Football/Actualites/David-hubert-entraineur-de-l-union-saint-gilloise-rend-hommage-a-philippe-clement-atteint-d-un-cancer-du-pancreas/1749775#at_medium=RSS_feeds",
+     "pub": "2026-12-10T06:56+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Villa",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Football365",
     "FourFourTwo",
     "Guardian",
-    "Ole",
+    "L'Equipe",
+    "Telegraph"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain | Nick Ames",
+     "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league",
+     "pub": "2026-12-08T23:59+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
+     "url": "https://www.dailymail.com/sport/football/article-16354725/emiliano-martinez-aston-villa-chelsea-birmingham-london.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T08:23+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Prince William watches as Aston Villa are denied victory by late PSG equaliser in blockbuster Champions League tie after pouring beers from behind the bar during surprise visit to Christmas market",
+     "url": "https://www.dailymail.com/sport/football/article-16354463/Prince-William-watches-Aston-Villa-PSG-Champions-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T09:12+00:00"
+    },
+    {
+     "medio": "Telegraph",
+     "titulo": "Aston Villa deserve to beat champions PSG but Emery left frustrated",
+     "url": "https://www.telegraph.co.uk/football/2026/12/08/aston-villa-vs-psg-live-score-champions-league-updates/",
+     "pub": "2026-12-09T08:22+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
+     "url": "https://www.fourfourtwo.com/person/player/chelsea-goalkeeper-emi-martinez-burns-his-last-aston-villa-bridge-with-horrible-comments-about-birmingham",
+     "pub": "2026-12-09T16:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Alejandro Garnacho: Chelsea face ‘forced’ Aston Villa agreement to avoid repeat of Liverpool mistake",
+     "url": "https://www.football365.com/news/alejandro-garnacho-chelsea-forced-aston-villa-agreement-repeat-liverpool-mistake",
+     "pub": "2026-12-09T09:18+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Une simple précaution ou un déclassement ? Resté sur le banc contre Aston Villa, Marquinhos menacé par la montée en puissance d'Illia Zabarnyi",
+     "url": "https://www.lequipe.fr/Football/Article/Une-simple-precaution-ou-un-declassement-reste-sur-le-banc-contre-aston-villa-marquinhos-menace-par-la-montee-en-puissance-d-illia-zabarnyi/1749630#at_medium=RSS_feeds",
+     "pub": "2026-12-09T17:15+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Villa fall short of impressive win as PSG snatch late draw",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T21:59+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Aston Villa return to land Euro giant defender following ‘all but done’ claim – journalist",
+     "url": "https://www.football365.com/news/aston-villa-return-pervis-estupinan-transfer",
+     "pub": "2026-12-10T10:16+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Aston",
+   "medios": 7,
+   "lista_medios": [
+    "Daily Mail",
+    "Football365",
+    "FourFourTwo",
+    "Guardian",
+    "L'Equipe",
+    "Telegraph",
     "Yahoo"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
      "medio": "Guardian",
-     "titulo": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-     "url": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-     "pub": "2026-12-08T11:50+00:00"
+     "titulo": "Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain | Nick Ames",
+     "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league",
+     "pub": "2026-12-08T23:59+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Chivu: ‘Inter and Borussia Dortmund have same ambitions’",
-     "url": "https://sports.yahoo.com/soccer/articles/chivu-inter-borussia-dortmund-same-183500653.html",
-     "pub": "2026-12-08T18:35+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
+     "url": "https://www.dailymail.com/sport/football/article-16354725/emiliano-martinez-aston-villa-chelsea-birmingham-london.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T08:23+00:00"
     },
     {
-     "medio": "Football Italia",
-     "titulo": "Kovac: ‘Inter one of the best teams in Europe, Esposito a top-level striker’",
-     "url": "https://football-italia.net/kovac-inter-one-of-the-best-teams-in-europe/",
-     "pub": "2026-12-08T14:52+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Prince William watches as Aston Villa are denied victory by late PSG equaliser in blockbuster Champions League tie after pouring beers from behind the bar during surprise visit to Christmas market",
+     "url": "https://www.dailymail.com/sport/football/article-16354463/Prince-William-watches-Aston-Villa-PSG-Champions-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T09:12+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Inter Milan : ça se bouscule pour la pépite algérienne Mahdi Maghlout",
-     "url": "https://www.footmercato.net/a1376918693728791209-inter-milan-ca-se-bouscule-pour-la-pepite-algerienne-mahdi-maghlout",
-     "pub": "2026-12-08T12:47+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "La deuda de Inter que preocupa cada vez más en Racing por la venta de Johan Carbonero",
-     "url": "https://www.ole.com.ar/racing/racing-carbonero-inter-deuda_0_SOZst89sXW.html",
-     "pub": "2026-12-08T19:20+00:00"
+     "medio": "Telegraph",
+     "titulo": "Aston Villa deserve to beat champions PSG but Emery left frustrated",
+     "url": "https://www.telegraph.co.uk/football/2026/12/08/aston-villa-vs-psg-live-score-champions-league-updates/",
+     "pub": "2026-12-09T08:22+00:00"
     },
     {
      "medio": "FourFourTwo",
-     "titulo": "How to watch Borussia Dortmund vs Inter Milan: FREE Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-borussia-dortmund-vs-inter-milan-champions-league-2026-27-free",
-     "pub": "2026-12-09T17:05+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Zielinski suffers new Inter injury in Champions League",
-     "url": "https://sports.yahoo.com/soccer/articles/zielinski-suffers-inter-injury-champions-204800407.html",
-     "pub": "2026-12-09T20:48+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Inter explore loan trick to beat competition for Gustavo Varela signing",
-     "url": "https://sports.yahoo.com/soccer/articles/inter-explore-loan-trick-beat-203000105.html",
-     "pub": "2026-12-09T20:30+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Chivu explains difference between Provedel and Martinez as Inter visit B. Dortmund",
-     "url": "https://sports.yahoo.com/soccer/articles/chivu-explains-difference-between-provedel-193400026.html",
-     "pub": "2026-12-09T19:34+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester City Are Facing Stiff Competition For This Inter Milan Ace: Is He Worth The Fight?",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-facing-stiff-competition-192000238.html",
-     "pub": "2026-12-09T19:20+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Champions League line-ups: Borussia Dortmund vs. Inter",
-     "url": "https://sports.yahoo.com/soccer/articles/champions-league-line-ups-borussia-185400501.html",
-     "pub": "2026-12-09T18:54+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Borussia Dortmund - Inter en directo: UEFA Champions League hoy en vivo",
-     "url": "https://as.com/futbol/champions/borussia-dortmund-inter-en-directo-uefa-champions-league-hoy-en-vivo-f202612-d/",
-     "pub": "2026-12-09T21:29+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Mikel",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "Google News EN",
-    "Google News ES",
-    "Mirror",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Mikel Arteta told to snub Vinicius Junior transfer for £60m star that feels more Arsenal",
-     "url": "https://talksport.com/football/4754266/arsenal-antonio-nusa-rb-leipzig-vinicius-jr-transfer/",
-     "pub": "2026-12-08T14:36+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Declan Rice signs £350,000-a-week deal to stay at Arsenal until 2031... as Mikel Arteta calls on fans to generate another epic Emirates atmosphere against Real Madrid after midfielder's free-kick double",
-     "url": "https://www.dailymail.com/sport/football/article-16353535/Declan-Rice-signs-350-000-week-deal-stay-Arsenal-2031-Mikel-Arteta-calls-fans-generate-epic-Emirates-atmosphere-against-Real-Madrid-midfielders-free-kick-double.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:12+00:00"
+     "titulo": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
+     "url": "https://www.fourfourtwo.com/person/player/chelsea-goalkeeper-emi-martinez-burns-his-last-aston-villa-bridge-with-horrible-comments-about-birmingham",
+     "pub": "2026-12-09T16:41+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Paul Scholes issues brutal verdict on Arsenal leading star and Mikel Arteta – ‘it’s f***ing boring’",
-     "url": "https://www.football365.com/news/paul-scholes-issues-brutal-verdict-arsenal-leading-star-arteta-its-fing-boring",
-     "pub": "2026-12-08T14:50+00:00"
+     "titulo": "Alejandro Garnacho: Chelsea face ‘forced’ Aston Villa agreement to avoid repeat of Liverpool mistake",
+     "url": "https://www.football365.com/news/alejandro-garnacho-chelsea-forced-aston-villa-agreement-repeat-liverpool-mistake",
+     "pub": "2026-12-09T09:18+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "Arsenal latest: Mikel Arteta delighted to confirm new contract for Declan Rice",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDBFZFo0NTdNRi1YNWpoTzIwSUpTLTdMRUhGX0NYRG1QTlJ4NmJKcHpSdnV5S1ZfVERRU2c3U2Q1QU1uczdpTWE2b2I5Qk85dmhZQk1BRFI4RHpUMlRTQm5kUFRmSk1GWHRybjN5eU41bWIzVkYyTkhoRFRlMTBmS0xSX3NTNWpXbWNyMm82bFdIYV9ySTJmaFlYQjVyYVhKRTlQZ1ZnUFZNY2N6d3NkcU0xQjJYTGpncjAtQ19nV1ZsaGJ4VGc?oc=5",
-     "pub": "2026-12-08T14:02+00:00"
+     "medio": "Yahoo",
+     "titulo": "Aston Villa’s 18-Year-Old Defender Target Could Slip Away: Should They Act Now?",
+     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-18-old-defender-210000555.html",
+     "pub": "2026-12-09T21:00+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "Mikel Arteta se rinde por completo a José Mourinho y le coloca entre los más grandes: \"Es uno de los mejores de la historia de este deporte\"",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcy1rRk9ReFNpX3paWnhsSktyeS11OXk1bjVHLVNZSS1DZnIwdGNpQjMtOGdvWXc4RHFZOVhJS0g5S241UWEta1hGUFpKZm9ZU1Z3VzZ1czhYNzVpSjhvNWlfOVJEYlNiZ0J2MkNkMmxrekllYmNjcnRoMkF4Q0JCYWxodHM3RWxTLTMxLTZTanBjYWhwWV8yXzA1ZDBGckVFVTU2dVZ4NkU4eDVYSmdWSXNuSWJ4bkl2WGszRU44ZUxhc3N3bGhEYzl1eG1UQS1jbmVVeVpwYzJTRGpGQmx4ejU1VE9SaGRVVkRiNmdEaVpLWHZm?oc=5",
-     "pub": "2026-12-08T18:03+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal : Mikel Arteta répond cash sur Vinicius Jr",
-     "url": "https://www.footmercato.net/a1968386418185722862-arsenal-mikel-arteta-repond-cash-sur-vinicius-jr",
-     "pub": "2026-12-08T15:27+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Mikel Arteta's belief on £75m Bruno Guimaraes was mistaken: Here's why Declan Rice has been left working harder than before - and the star some inside Arsenal thought was a better option",
-     "url": "https://www.dailymail.com/sport/football/article-16354111/Bruno-Guimaraes-Arsenal-Newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T14:09+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta claims Arsenal transfer is 'working' despite internal disagreement",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-mikel-arteta-bruno-guimaraes-37961720",
-     "pub": "2026-12-09T19:44+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Porto",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Football365",
-    "FourFourTwo",
-    "Guardian",
-    "Record",
-    "Sky Sports",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Liverpool's marathon man! Goalkeeper Alisson, 34, sets sights on playing into his 40s as he targets new Anfield deal ahead of Porto clash - with wife of late Diogo Jota to attend",
-     "url": "https://www.dailymail.com/sport/football/article-16354193/liverpool-alisson-contract-porto-jota.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T15:10+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Une simple précaution ou un déclassement ? Resté sur le banc contre Aston Villa, Marquinhos menacé par la montée en puissance d'Illia Zabarnyi",
+     "url": "https://www.lequipe.fr/Football/Article/Une-simple-precaution-ou-un-declassement-reste-sur-le-banc-contre-aston-villa-marquinhos-menace-par-la-montee-en-puissance-d-illia-zabarnyi/1749630#at_medium=RSS_feeds",
+     "pub": "2026-12-09T17:15+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Liverpool vs Porto prediction: Reds to outscore visitors in bounceback win",
-     "url": "https://www.football365.com/match-preview/liverpool-vs-porto-prediction-reds-to-outscore-visitors-in-bounceback-win",
-     "pub": "2026-12-08T12:24+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Liverpool x Porto na Champions League: onde assistir ao vivo e horário",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/liverpool-x-porto-na-champions-league-onde-assistir-ao-vivo-e-horario.ghtml",
-     "pub": "2026-12-08T17:59+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Liverpool v Porto: Champions League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
-     "pub": "2026-12-09T21:24+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Wirtz finds breakthrough for Liverpool against Porto LIVE!",
-     "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
-     "pub": "2026-12-09T17:05+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Arsenal vs Real Madrid - Champions League: Post denies visitors a FIFTH goal in thriller, Liverpool lead Porto",
-     "url": "https://www.dailymail.com/sport/football/article-16356771/Arsenal-vs-Real-Madrid-Champions-League-Liverpool-vs-Porto-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T21:30+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Liverpool vs Porto: FREE Streams and TV Channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-porto-champions-league-2026-27-free",
-     "pub": "2026-12-09T17:00+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Liverpool-FC Porto, 1-0 (2.ª parte) ]]>",
-     "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/20261209-141119-liverpool-fc-porto-em-direto",
-     "pub": "2026-12-09T21:04+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ O arrepiante momento do 'You'll Never Walk Alone' antes do Liverpool-FC Porto ]]>",
-     "url": "https://www.record.pt/multimedia/videos/detalhe/o-arrepiante-momento-do-you-ll-never-walk-alone-antes-do-liverpool-fc-porto",
-     "pub": "2026-12-09T20:04+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Liverpool x Porto - Liga dos Campeões 2026/2027 - Ao vivo - globoesporte.com",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/jogo/09-12-2026/Liverpool-porto-portugal.ghtml",
-     "pub": "2026-12-09T21:31+00:00"
+     "titulo": "Aston Villa return to land Euro giant defender following ‘all but done’ claim – journalist",
+     "url": "https://www.football365.com/news/aston-villa-return-pervis-estupinan-transfer",
+     "pub": "2026-12-10T10:16+00:00"
     }
    ]
   },
   {
-   "tema": "Pochettino",
+   "tema": "Mbappe",
    "medios": 7,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
     "Football365",
-    "FourFourTwo",
-    "Guardian",
     "Mirror",
+    "Planet Football",
     "Yahoo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Ex-Chelsea chief linked with Mauricio Pochettino reunion at Man United closes in on Saudi move as hunt for Jason Wilcox's successor goes on",
-     "url": "https://www.dailymail.com/sport/football/article-16353891/laurence-stewart-man-united-al-ahli-advanced-talks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T13:28+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
-     "url": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
-     "pub": "2026-12-09T12:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Mauricio Pochettino reveals candid transfer chat with Alex Ferguson ahead of key January window",
-     "url": "https://talksport.com/football/4756201/mauricio-pochettino-alex-ferguson-man-utd-january-transfers/",
-     "pub": "2026-12-09T10:17+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino sent Andrey Santos out on loan when he was at Chelsea but in the last four days he has proved the boss MUST pick him in United's starting XI, writes NATHAN SALT",
-     "url": "https://www.dailymail.com/sport/football/article-16354189/Mauricio-Pochettino-sent-Andre-Santos-loan-Chelsea-four-days-proved-boss-pick-Uniteds-starting-XI-writes-NATHAN-SALT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T15:13+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino decision backfires to leave Man Utd's Champions League hopes in doubt",
-     "url": "https://www.mirror.co.uk/sport/football/match-reports/manchester-united-leipzig-champions-league-37958130",
-     "pub": "2026-12-08T21:53+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino gets 'four players' Man Utd transfer advice from Sir Alex Ferguson",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-alex-ferguson-37958011",
-     "pub": "2026-12-08T19:53+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Mauricio Pochettino confirms Antonio Nusa talks - but claims Manchester United aren't interested",
-     "url": "https://www.fourfourtwo.com/transfer/mauricio-pochettino-confirms-that-chelsea-held-talks-to-sign-arsenal-target-but-has-denied-manchester-united-interest",
-     "pub": "2026-12-09T13:19+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: Pochettino reveals Ferguson private chat on January transfers with ‘most important’ factor",
-     "url": "https://www.football365.com/news/man-utd-pochettino-reveals-ferguson-private-chat-january-transfers-most-important-factor",
-     "pub": "2026-12-08T22:56+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester United Are Locked In A Battle For This Tottenham Hotspur Left-Back: Should Pochettino Snap Him Up?",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-locked-battle-tottenham-204000579.html",
-     "pub": "2026-12-09T20:40+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Kylian",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News ES",
-    "Infobae",
-    "L'Equipe",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Six teenagers arrested over alleged plot to kidnap Kylian Mbappe... after dramatic swoop by French police",
-     "url": "https://www.dailymail.com/sport/football/article-16351747/Six-teenagers-arrested-alleged-plot-kidnap-Kylian-Mbappe-dramatic-swoop-French-police.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T19:12+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Los detalles de la investigación que desbarató a la banda juvenil que planeaba secuestrar a Kylian Mbappé en Francia",
-     "url": "https://www.infobae.com/deportes/2026/12/08/los-detalles-de-la-investigacion-que-desbarato-a-la-banda-juvenil-que-planeaba-secuestrar-a-kylian-mbappe-en-francia/",
-     "pub": "2026-12-08T14:27+00:00"
-    },
     {
      "medio": "talkSPORT",
      "titulo": "Kylian Mbappe bullies Arsenal defence with masterclass as Gunners suffer unwanted history",
      "url": "https://talksport.com/football/4758512/kylian-mbappe-real-madrid-arsenal-unwanted-history/",
      "pub": "2026-12-09T20:46+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Who are the UEFA Champions League all-time goals leaders? Mbappe into top five, Kane slips by Muller",
+     "url": "https://sports.yahoo.com/articles/uefa-champions-league-time-scoring-204609184.html",
+     "pub": "2026-12-09T20:48+00:00"
     },
     {
      "medio": "Yahoo",
@@ -2162,121 +2087,57 @@
     },
     {
      "medio": "Yahoo",
-     "titulo": "Champions League scores, live updates: Kylian Mbappé's brace has Real Madrid up on Arsenal after 6-goal first half",
-     "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html",
-     "pub": "2026-12-09T19:00+00:00"
+     "titulo": "Confirmed: Real Madrid starting lineup against Arsenal – Mbappe in, Vinicius out",
+     "url": "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-starting-lineup-185700215.html",
+     "pub": "2026-12-09T18:57+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "\"No sé de dónde sale esto\": el acalorado debate sobre el papel de Kylian Mbappé en los partidos importantes enciende Trending",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOWlIckZ6VDhFcVh6UVVTNXVxT0d1RllsdlVvQXByalExM25WdG1zYTAtU1doOUNOdEJ4NUFxdjlMbTZTSnNqTGVxRlhPT2tiRlMzMWpZU2huMm5vTzFrY09ubnljQnpWMFFiMEw3eGE3aVRVeHVEMjRXZ0NjSnBpVGJGNU9qNlp4SW4wYkFtY0pxME1NQ0Jsc3JlNmJGaThENHB1SzNUeVZhNFhsSGdRelJJSlpEYWVqWU5qMzMwNmFOZHNybXBHN1VYakV4SGNscXVaR3A5MjUxYWhpZ0VsUTRxc25POUVnOVc0WE14c3JTVTJ4RHc?oc=5",
-     "pub": "2026-12-09T15:46+00:00"
+     "medio": "BBC",
+     "titulo": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-10T09:53+00:00"
     },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Les deux superbes buts de Kylian Mbappé face à Arsenal en Ligue des champions en vidéo",
-     "url": "https://www.lequipe.fr/Football/Actualites/Les-deux-superbes-buts-de-kylian-mbappe-face-a-arsenal-en-ligue-des-champions-en-video/1749705#at_medium=RSS_feeds",
-     "pub": "2026-12-09T20:58+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Kylian Mbappé titulaire pour le choc de Ligue des champions entre Arsenal et le Real Madrid, Saliba sur le banc côté Gunners",
-     "url": "https://www.lequipe.fr/Football/Actualites/Kylian-mbappe-titulaire-pour-le-choc-de-ligue-des-champions-entre-arsenal-et-le-real-madrid-saliba-sur-le-banc-cote-gunners/1749682#at_medium=RSS_feeds",
-     "pub": "2026-12-09T19:12+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Ligue des Champions : le second but exceptionnel de Kylian Mbappé",
-     "url": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
-     "pub": "2026-12-09T20:28+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Ligue des Champions : le golazo de Kylian Mbappé après 90 secondes",
-     "url": "https://www.footmercato.net/a5731225321867329614-ligue-des-champions-le-golazo-de-kylian-mbappe-apres-90-secondes",
-     "pub": "2026-12-09T20:08+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Milan",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football Italia",
-    "FourFourTwo",
-    "Infobae",
-    "L'Equipe",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
     {
      "medio": "Daily Mail",
-     "titulo": "'If you want a ticket into people's hearts, score against Newcastle': FABIO BORINI on the 'power' of Sunderland, derby goals, punched horses and why he'll be supporting the Mackems in Milan in battle of his old clubs",
-     "url": "https://www.dailymail.com/sport/football/article-16351937/Fabio-Borini-Sunderland-Milan-Newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-08T17:00+00:00"
+     "titulo": "Arsenal 2-4 Real Madrid PLAYER RATINGS: Which Gunners star was badly outdone? Who had a tough night? And who starred alongside Kylian Mbappe?",
+     "url": "https://www.dailymail.com/sport/football/article-16356789/Arsenal-2-4-Real-Madrid-PLAYER-RATINGS-Kylian-Mbappe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-09T23:27+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Jamie Carragher points the blame as Real Madrid and Kylian Mbappe expose Arsenal",
+     "url": "https://www.mirror.co.uk/sport/football/news/jamie-carragher-points-blame-real-37962792",
+     "pub": "2026-12-10T10:28+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Ranking the 10 best strikers in world football: Who is the best out of Raphinha, Mbappe and Haaland?",
+     "url": "https://www.planetfootball.com/lists-and-rankings/best-strikers-centre-forwards-world-football-ranked",
+     "pub": "2026-12-10T09:44+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name every club Kylian Mbappe has scored against in the Champions League?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-club-kylian-mbappe-scored-against-champions-league",
+     "pub": "2026-12-10T07:54+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal 2-4 Real Madrid: Jose Mourinho gives honest verdict on Ezri Konsa after Kylian Mbappe humiliation",
+     "url": "https://www.football365.com/news/jose-mourinho-jude-bellingham-enzi-konsa-kylian-mbappe-real-madrid-arsenal",
+     "pub": "2026-12-10T09:24+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Brighton earmark Rossonerri rising star Alphadjo Cisse; Milan deem attacking midfielder untouchable",
-     "url": "https://sports.yahoo.com/soccer/articles/brighton-earmark-rossonerri-rising-star-192100538.html",
-     "pub": "2026-12-08T19:21+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Report: Loftus-Cheek meets with LaLiga club as Milan exit nears",
-     "url": "https://football-italia.net/report-loftus-cheek-meets-with-la-liga-club/",
-     "pub": "2026-12-08T15:14+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Inter Milan : ça se bouscule pour la pépite algérienne Mahdi Maghlout",
-     "url": "https://www.footmercato.net/a1376918693728791209-inter-milan-ca-se-bouscule-pour-la-pepite-algerienne-mahdi-maghlout",
-     "pub": "2026-12-08T12:47+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How to watch Borussia Dortmund vs Inter Milan: FREE Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-borussia-dortmund-vs-inter-milan-champions-league-2026-27-free",
-     "pub": "2026-12-09T17:05+00:00"
+     "titulo": "Kylian Mbappe explains why Arsenal could not stop him: ‘If you give me 50 meters…’",
+     "url": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-explains-why-arsenal-084000338.html",
+     "pub": "2026-12-10T08:40+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Le Bris on historic Sunderland ‘milestone’ with Milan visit",
-     "url": "https://sports.yahoo.com/soccer/articles/le-bris-historic-sunderland-milestone-200000735.html",
-     "pub": "2026-12-09T20:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester City Are Facing Stiff Competition For This Inter Milan Ace: Is He Worth The Fight?",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-facing-stiff-competition-192000238.html",
-     "pub": "2026-12-09T19:20+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Hutchinson: ‘I want to be as electric as I can, I hope to be loved by Milan fans’",
-     "url": "https://football-italia.net/hutchinson-i-want-to-be-as-electric-as-i-can/",
-     "pub": "2026-12-09T14:14+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Invasion à Milan : pourquoi plus de 12 000 supporters de Sunderland s'emparent de la cité lombarde avant le choc en Ligue Europa",
-     "url": "https://www.lequipe.fr/Football/Actualites/Invasion-a-milan-pourquoi-plus-de-12-000-supporters-de-sunderland-s-emparent-de-la-cite-lombarde-avant-le-choc-en-ligue-europa/1749592#at_medium=RSS_feeds",
-     "pub": "2026-12-09T15:32+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Un ancien espoir de l’AC Milan meurt poignardé",
-     "url": "https://www.footmercato.net/a8426935057251227935-un-ancien-espoir-de-lac-milan-meurt-poignarde",
-     "pub": "2026-12-09T13:53+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Tenía 16 años, jugó en las Inferiores del Milan y lo asesinaron de una puñalada a media cuadra de su casa",
-     "url": "https://www.infobae.com/deportes/2026/12/09/tenia-16-anos-jugo-en-las-inferiores-del-milan-y-lo-asesinaron-de-una-punalada-a-media-cuadra-de-su-casa/",
-     "pub": "2026-12-09T20:47+00:00"
+     "titulo": "Jose Mourinho talks Konsa, Mbappe, Vinicius, Bernardo after Arsenal 2-4 Real Madrid",
+     "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-talks-konsa-mbappe-081700089.html",
+     "pub": "2026-12-10T08:17+00:00"
     }
    ]
   },
@@ -2292,20 +2153,8 @@
     "Yahoo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
-    {
-     "medio": "Football365",
-     "titulo": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
-     "url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
-     "pub": "2026-12-08T18:39+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Andoni Iraola shares his thoughts on Bradley Barcola’s red card against Chelsea",
-     "url": "https://sports.yahoo.com/soccer/articles/andoni-iraola-shares-thoughts-bradley-182000759.html",
-     "pub": "2026-12-08T18:20+00:00"
-    },
     {
      "medio": "talkSPORT",
      "titulo": "Xabi Alonso has an ideal Chelsea XI in plain sight for Man City clash, and it doesn’t feature Cole Palmer",
@@ -2365,144 +2214,40 @@
      "titulo": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
      "url": "https://www.fourfourtwo.com/person/player/chelsea-goalkeeper-emi-martinez-burns-his-last-aston-villa-bridge-with-horrible-comments-about-birmingham",
      "pub": "2026-12-09T16:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
+     "url": "https://www.football365.com/news/chelsea-decision-palmer-rogers-sanctions-5am-london-hotel",
+     "pub": "2026-12-09T19:42+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Chelsea: Fabrizio Romano confirms £30m signing is up for sale in January",
+     "url": "https://www.football365.com/news/chelsea-fabrizio-romano-confirms-malo-gusto-up-for-sale-january",
+     "pub": "2026-12-09T15:56+00:00"
     }
    ]
   },
   {
-   "tema": "Luis",
-   "medios": 7,
-   "lista_medios": [
-    "AS",
-    "Foot Mercato",
-    "Google News ES",
-    "Kicker",
-    "L'Equipe",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "“He hasn’t lost anything” – Luis Enrique backs struggling PSG transfer to get back to his best",
-     "url": "https://sports.yahoo.com/soccer/articles/hasn-t-lost-anything-luis-174400211.html",
-     "pub": "2026-12-08T17:44+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Conmoción en el fútbol base valenciano por la muerte de José Luis Soler, juvenil A del CD El Rumbo",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnNrUGI4TzJuZmhoSnVuRXJEVGUyakpTbFcyUGNkNk04SWtEeHFMZHcyVmExb0dTdmxJbHBRVk1SdHo1YnFFY3BpSkxSU1h2clZhVkl0LUNtUVBTUWlDaTMzUXN1Y2Y3cTc5LWREOGEzTW84Tml0OFZNMml5WXNRTUY0WXZ3OGJCa2tnMTBIcHZIdExVNU4yaHdvVE1WYUpxb1HSAacBQVVfeXFMTVVUOGhhNmZITTZyT1FsSjAtdVhES1BKQ2pfQkdmWmpKNy14MUpXeThhWjdsWVhOX3g2MU90OVVPNk1taXJqcXpTbGdzOGw4ZDN3V01FRFg0UFV3NS1rZjl3U0pmLVpGMlRCcXNjZGhxcjhnV2M5aTg1ZXhUYWVGSzV6dHVqRFVwOE41NVVvcXY5WFV3c09BU3c3UE9tankxQldIdk02ODg?oc=5",
-     "pub": "2026-12-08T17:47+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "LIVE! Pflichtaufgabe Slavia: Karl, Bischof, Luis Diaz, Olise stürmen - \"Upa\" zurück",
-     "url": "https://www.kicker.de/live-pflichtaufgabe-slavia-karl-bischof-luis-diaz-olise-stuermen-upa-zurueck-1278849/artikel#omrss",
-     "pub": "2026-12-08T19:10+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Un tormento acecha a Luis Enrique",
-     "url": "https://as.com/futbol/internacional/un-tormento-acecha-a-luis-enrique-f202612-n/",
-     "pub": "2026-12-09T19:59+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Filipe Luis avant le déplacement de Monaco à Brighton en Ligue Conférence : « L'occasion de voir la meilleure version de nos joueurs »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Filipe-luis-avant-le-deplacement-de-monaco-a-brighton-en-ligue-conference-l-occasion-de-voir-la-meilleure-version-de-nos-joueurs/1749698#at_medium=RSS_feeds",
-     "pub": "2026-12-09T20:39+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Ligue des Champions : la sortie provocatrice de Luis Enrique sur le Real Madrid et le FC Barcelone",
-     "url": "https://www.footmercato.net/a3222904587560018022-ligue-des-champions-la-sortie-provocatrice-de-luis-enrique-sur-le-real-madrid-et-le-fc-barcelone",
-     "pub": "2026-12-09T13:19+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Luis Enrique critica atuação do PSG às vésperas do Intercontinental: \"Dos piores jogos que já fizemos\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/noticia/2026/12/09/luis-enrique-critica-atuacao-do-psg-as-vesperas-do-intercontinental-dos-piores-jogos-que-ja-fizemos.ghtml",
-     "pub": "2026-12-09T17:38+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Birmingham",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "FourFourTwo",
-    "Google News EN",
-    "Infobae",
-    "Mirror",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-08T19:42+00:00",
-   "titulares": [
-    {
-     "medio": "Google News EN",
-     "titulo": "Birmingham is charming but no Paris, say French football fans",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ek5icFdWNkM0elpNX1A5TGtfYk12UUJmV01qWDE5MkJwdG9WblVPQ0hoSTBCYWtXemNVMGFXYVdyOFA2SEZMZVVDaHB4cTZ1X0hlWG9RMzlfcEk?oc=5",
-     "pub": "2026-12-08T15:32+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-09T13:17+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Emi Martinez denies making brutal comments disrespecting Birmingham after Chelsea transfer",
-     "url": "https://talksport.com/football/4756221/emi-martinez-aston-villa-reunion-chelsea-birmingham-horrible/",
-     "pub": "2026-12-09T11:04+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
-     "url": "https://www.dailymail.com/sport/football/article-16354725/emiliano-martinez-aston-villa-chelsea-birmingham-london.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T08:23+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Emi Martinez tears into 'horrible' Birmingham and 'popped champagne' after Chelsea move",
-     "url": "https://www.mirror.co.uk/sport/football/news/emi-martinez-birmingham-chelsea-villa-37958588",
-     "pub": "2026-12-09T08:53+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
-     "url": "https://www.fourfourtwo.com/person/player/chelsea-goalkeeper-emi-martinez-burns-his-last-aston-villa-bridge-with-horrible-comments-about-birmingham",
-     "pub": "2026-12-09T16:41+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La descontracturada frase de Dibu Martínez sobre su vida en Birmingham que desató una inesperada polémica en Inglaterra: “Es un cementerio”",
-     "url": "https://www.infobae.com/deportes/2026/12/09/la-descontracturada-frase-de-dibu-martinez-sobre-su-vida-en-birmingham-que-desato-una-inesperada-polemica-en-inglaterra-es-un-cementerio/",
-     "pub": "2026-12-09T15:49+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Bruno",
+   "tema": "Harry",
    "medios": 7,
    "lista_medios": [
     "Daily Mail",
     "Football365",
-    "Kicker",
-    "L'Equipe",
+    "FourFourTwo",
+    "Guardian",
+    "Infobae",
     "Mirror",
-    "Yahoo",
-    "ge.globo"
+    "talkSPORT"
    ],
-   "primera_vez": "2026-12-08T19:42+00:00",
+   "primera_vez": "2026-12-09T21:34+00:00",
    "titulares": [
     {
-     "medio": "Kicker",
-     "titulo": "Nkunku oder Baumgartner? Und welches Rezept hat Demichelis gegen Bruno Fernandes?",
-     "url": "https://www.kicker.de/nkunku-oder-baumgartner-und-welches-rezept-hat-demichelis-gegen-bruno-fernandes-1279050/artikel#omrss",
-     "pub": "2026-12-08T13:59+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Premier League star, 17, tipped to be Harry Kane successor despite already playing for another country",
+     "url": "https://talksport.com/football/4757199/harry-kane-england-successor-brian-madjo-aston-villa-luxembourg/",
+     "pub": "2026-12-09T17:07+00:00"
     },
     {
      "medio": "Daily Mail",
@@ -2511,46 +2256,280 @@
      "pub": "2026-12-09T19:13+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Mikel Arteta's belief on £75m Bruno Guimaraes was mistaken: Here's why Declan Rice has been left working harder than before - and the star some inside Arsenal thought was a better option",
-     "url": "https://www.dailymail.com/sport/football/article-16354111/Bruno-Guimaraes-Arsenal-Newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-09T14:09+00:00"
+     "medio": "Mirror",
+     "titulo": "Ex-Man Utd coach reveals why chiefs really snubbed Harry Kane and Declan Rice transfers",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-kane-rice-transfers-37961224",
+     "pub": "2026-12-09T19:21+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Man Utd captain Bruno Fernandes in angry altercation with fans outside Old Trafford",
-     "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-man-utd-leipzig-37958630",
-     "pub": "2026-12-09T08:51+00:00"
+     "medio": "FourFourTwo",
+     "titulo": "'Declan Rice and Harry Kane. They were both available. 'Too old, too much' - that was the answer' Missing link that cost Manchester United the title under Erik ten Hag revealed",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/steve-mcclaren-reveals-the-missing-link-that-cost-manchester-united-the-title-under-erik-ten-hag",
+     "pub": "2026-12-09T14:38+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Messi tuvo una aparición especial en la promoción de la serie de Harry Potter: la emoción de Anto Roccuzzo y el fanatismo familiar por la mítica saga",
+     "url": "https://www.infobae.com/deportes/2026/12/09/lionel-messi-tuvo-una-aparicion-especial-en-la-promocion-de-la-nueva-serie-de-harry-potter-el-fanatismo-familiar-por-la-mitica-saga/",
+     "pub": "2026-12-09T16:36+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+     "url": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+     "pub": "2026-12-10T08:00+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Arsenal signed Bruno Guimaraes over £100m ‘better option’ as Gunners rift revealed",
-     "url": "https://www.football365.com/news/arsenal-signed-bruno-guimaraes-over-100m-better-option-as-gunners-rift-revealed",
-     "pub": "2026-12-09T17:11+00:00"
+     "titulo": "Who is the top scorer of 2026? Raphinha now just one behind Harry Kane",
+     "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+     "pub": "2026-12-09T22:05+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Manchester",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "Football Italia",
+    "FourFourTwo",
+    "Google News EN",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Vinicius Junior snubbed an audacious transfer approach from Manchester United: report",
+     "url": "https://www.fourfourtwo.com/transfer/vinicius-junior-snubbed-an-audacious-transfer-approach-from-manchester-united-report",
+     "pub": "2026-12-09T19:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "'Declan Rice and Harry Kane. They were both available. 'Too old, too much' - that was the answer' Missing link that cost Manchester United the title under Erik ten Hag revealed",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/steve-mcclaren-reveals-the-missing-link-that-cost-manchester-united-the-title-under-erik-ten-hag",
+     "pub": "2026-12-09T14:38+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Mauricio Pochettino confirms Antonio Nusa talks - but claims Manchester United aren't interested",
+     "url": "https://www.fourfourtwo.com/transfer/mauricio-pochettino-confirms-that-chelsea-held-talks-to-sign-arsenal-target-but-has-denied-manchester-united-interest",
+     "pub": "2026-12-09T13:19+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Manchester United outcast in line for move as Serie A trio weigh up release clause in January: report",
+     "url": "https://www.fourfourtwo.com/transfer/manchester-united-outcast-in-line-for-move-as-serie-a-trio-weigh-up-release-clause-in-january-report",
+     "pub": "2026-12-09T12:19+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Manchester United set up with straightforward January transfer for disgruntled defender: report",
+     "url": "https://www.fourfourtwo.com/transfer/disgruntled-defender-makes-his-choice-as-manchester-united-and-chelsea-battle-over-january-transfer-report",
+     "pub": "2026-12-09T10:16+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "“Within a day I thought, ‘Yeah, this is the level, this is the club’”: Edwin van der Sar on the long road to Manchester United and how Louis van Gaal helped persuade him to join Fulham",
+     "url": "https://www.fourfourtwo.com/person/within-a-day-i-thought-yeah-this-is-the-level-this-is-the-club-edwin-van-der-sar-on-the-long-road-to-manchester-united-and-how-louis-van-gaal-helped-persuade-him-to-join-fulham",
+     "pub": "2026-12-09T09:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Why this USMNT star could be the difference between unprecedented Manchester United relegation and Premier League safety",
+     "url": "https://www.fourfourtwo.com/quiz/competitions/why-this-usmnt-star-could-be-the-difference-between-unprecedented-manchester-united-relegation-and-premier-league-safety",
+     "pub": "2026-12-09T07:00+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Arsenal team news confirmed as Bruno Guimaraes dropped for Real Madrid clash",
-     "url": "https://sports.yahoo.com/soccer/articles/arsenal-team-news-confirmed-bruno-185041238.html",
-     "pub": "2026-12-09T18:50+00:00"
+     "titulo": "Manchester United Are Locked In A Battle For This Tottenham Hotspur Left-Back: Should Pochettino Snap Him Up?",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-locked-battle-tottenham-204000579.html",
+     "pub": "2026-12-09T20:40+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester City Are Facing Stiff Competition For This Inter Milan Ace: Is He Worth The Fight?",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-facing-stiff-competition-192000238.html",
+     "pub": "2026-12-09T19:20+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona midfielder’s celebration against Manchester City was answer to the team’s critics – report",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-midfielder-celebration-against-manchester-190300986.html",
+     "pub": "2026-12-09T19:03+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Who Jamie O'Hara would sign for Manchester United in January",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtmNGdYWkgxSjF4NGczSkhDdHpySUxqQXlPS2hFQTZIRnMxME9HMzJCeGVmcDhXU09ONmpDd1Q4NWtnbDFjSDJMLXAtREFtdVZMdV8yVHA4eVB6cmp1WG5DeklQalRMRXVvU3czSS1fY2RrY0RBcGM4WGxSeS1TNExjSGl2c0dZM2JqdFZBM1lRaEd5VDhqMDlEUkV1UXo0emhmX2loZGdJVFAxSkl3?oc=5",
+     "pub": "2026-12-09T11:39+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Abankwah on Manchester United dream, Van Dijk love and toughest opponent",
+     "url": "https://football-italia.net/abankwah-on-manchester-united-dream-van-dijk/",
+     "pub": "2026-12-09T17:49+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Milan",
+   "medios": 7,
+   "lista_medios": [
+    "Foot Mercato",
+    "Football Italia",
+    "FourFourTwo",
+    "Guardian",
+    "Infobae",
+    "L'Equipe",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Borussia Dortmund vs Inter Milan: FREE Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-borussia-dortmund-vs-inter-milan-champions-league-2026-27-free",
+     "pub": "2026-12-09T17:05+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Le Bris on historic Sunderland ‘milestone’ with Milan visit",
+     "url": "https://sports.yahoo.com/soccer/articles/le-bris-historic-sunderland-milestone-200000735.html",
+     "pub": "2026-12-09T20:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester City Are Facing Stiff Competition For This Inter Milan Ace: Is He Worth The Fight?",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-facing-stiff-competition-192000238.html",
+     "pub": "2026-12-09T19:20+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Hutchinson: ‘I want to be as electric as I can, I hope to be loved by Milan fans’",
+     "url": "https://football-italia.net/hutchinson-i-want-to-be-as-electric-as-i-can/",
+     "pub": "2026-12-09T14:14+00:00"
     },
     {
      "medio": "L'Equipe",
-     "titulo": "Bruno Genesio insatisfait du montant des droits TV de la Ligue 1 : « On ne peut pas se réjouir d'avoir 300 millions alors qu'il y avait 600 millions d'euros il y a une dizaine d'années »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Bruno-genesio-insatisfait-du-montant-des-droits-tv-de-la-ligue-1-on-ne-peut-pas-se-rejouir-d-avoir-300-millions-alors-qu-il-y-avait-600-millions-d-euros-il-y-a-une-dizaine-d-annees/1749657#at_medium=RSS_feeds",
-     "pub": "2026-12-09T17:48+00:00"
+     "titulo": "Invasion à Milan : pourquoi plus de 12 000 supporters de Sunderland s'emparent de la cité lombarde avant le choc en Ligue Europa",
+     "url": "https://www.lequipe.fr/Football/Actualites/Invasion-a-milan-pourquoi-plus-de-12-000-supporters-de-sunderland-s-emparent-de-la-cite-lombarde-avant-le-choc-en-ligue-europa/1749592#at_medium=RSS_feeds",
+     "pub": "2026-12-09T15:32+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Bruno Genesio avant le match de Ligue Europa OM-Celta Vigo, qui se jouera à huis clos : « Je vais faire attention à ne pas trop crier... »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Bruno-genesio-avant-le-match-de-ligue-europa-om-celta-vigo-qui-se-jouera-a-huis-clos-je-vais-faire-attention-a-ne-pas-trop-crier/1749603#at_medium=RSS_feeds",
-     "pub": "2026-12-09T15:51+00:00"
+     "medio": "Foot Mercato",
+     "titulo": "Un ancien espoir de l’AC Milan meurt poignardé",
+     "url": "https://www.footmercato.net/a8426935057251227935-un-ancien-espoir-de-lac-milan-meurt-poignarde",
+     "pub": "2026-12-09T13:53+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Dupla de goleiros do Avaí, Igor Bohn e Bruno Ferreira deixam o clube",
-     "url": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/09/dupla-de-goleiros-do-avai-igor-bohn-e-bruno-ferreira-deixam-o-clube.ghtml",
-     "pub": "2026-12-09T14:10+00:00"
+     "medio": "Infobae",
+     "titulo": "Tenía 16 años, jugó en las Inferiores del Milan y lo asesinaron de una puñalada a media cuadra de su casa",
+     "url": "https://www.infobae.com/deportes/2026/12/09/tenia-16-anos-jugo-en-las-inferiores-del-milan-y-lo-asesinaron-de-una-punalada-a-media-cuadra-de-su-casa/",
+     "pub": "2026-12-09T20:47+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Mackems in Milan: Sunderland’s European adventure puts old taunts to bed",
+     "url": "https://www.theguardian.com/football/2026/dec/10/mackems-milan-sunderland-europa-league-taunts",
+     "pub": "2026-12-10T08:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Europa League: Milan vs. Sunderland – probable line-ups, where to watch on TV",
+     "url": "https://sports.yahoo.com/soccer/articles/europa-league-milan-vs-sunderland-093500465.html",
+     "pub": "2026-12-10T09:35+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Today’s Papers – Painful Inter defeat, valuable Como draw, now Milan, Juve and Atalanta",
+     "url": "https://sports.yahoo.com/soccer/articles/today-papers-painful-inter-defeat-084900931.html",
+     "pub": "2026-12-10T08:49+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Dortmund",
+   "medios": 7,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Football Italia",
+    "FourFourTwo",
+    "Guardian",
+    "Kicker",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-09T21:34+00:00",
+   "titulares": [
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Borussia Dortmund vs Inter Milan: FREE Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-borussia-dortmund-vs-inter-milan-champions-league-2026-27-free",
+     "pub": "2026-12-09T17:05+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Chivu explains difference between Provedel and Martinez as Inter visit B. Dortmund",
+     "url": "https://sports.yahoo.com/soccer/articles/chivu-explains-difference-between-provedel-193400026.html",
+     "pub": "2026-12-09T19:34+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Champions League line-ups: Borussia Dortmund vs. Inter",
+     "url": "https://sports.yahoo.com/soccer/articles/champions-league-line-ups-borussia-185400501.html",
+     "pub": "2026-12-09T18:54+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Borussia Dortmund - Inter en directo: UEFA Champions League hoy en vivo",
+     "url": "https://as.com/futbol/champions/borussia-dortmund-inter-en-directo-uefa-champions-league-hoy-en-vivo-f202612-d/",
+     "pub": "2026-12-09T21:29+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Champions League Liveblog: Betis vs. Como, B Dortmund vs. Inter",
+     "url": "https://football-italia.net/champions-league-betis-como-b-dortmund-inter/",
+     "pub": "2026-12-09T20:00+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Beier scores stoppage-time winner as Dortmund beat Inter",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-09T22:21+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Champions League: Dortmund come from behind to beat Inter at the death",
+     "url": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
+     "pub": "2026-12-09T23:06+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Chivu: ‘Inter deserved more in Dortmund, need to accept injustice’",
+     "url": "https://football-italia.net/chivu-inter-deserved-more-dortmund-injustice/",
+     "pub": "2026-12-09T22:55+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Bisseck disgusted by Inter penalty decision in Dortmund: ‘We never improve’",
+     "url": "https://football-italia.net/bisseck-disgusted-by-inter-penalty-decision/",
+     "pub": "2026-12-09T22:22+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "UCL | Borussia Dortmund 2-1 Inter: Another controversial Nerazzurri collapse",
+     "url": "https://football-italia.net/ucl-borussia-dortmund-2-1-inter-new-collapse/",
+     "pub": "2026-12-09T22:01+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "\"Endlich mal wieder eine magische Champions-League-Nacht in Dortmund\"",
+     "url": "https://www.kicker.de/endlich-mal-wieder-eine-magische-champions-league-nacht-in-dortmund-1279710/video#omrss",
+     "pub": "2026-12-09T23:11+00:00"
     }
    ]
   }
