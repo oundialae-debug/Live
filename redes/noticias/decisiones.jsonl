@@ -317,3 +317,4 @@
 {"t": "2026-12-08T19:44+00:00", "estado": "descartar", "temas": ["Liverpool"], "clave": "bezos-liverpool-stake", "motivo": "vocabulario de apuestas"}
 {"t": "2026-12-10T10:43+00:00", "estado": "publicado", "temas": ["Madrid", "Arsenal", "Mourinho"], "clave": "arsenal-real-madrid-cl", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-10_1143_arsenal-real-madrid-cl.mp4"}
 {"t": "2026-12-10T10:43+00:00", "estado": "revisar", "temas": ["Liverpool", "Porto"], "clave": "liverpool-porto-cl", "motivo": "datos que no salen en los titulares: Portuguese"}
+{"t": "2026-12-12T22:39+00:00", "estado": "publicado", "temas": ["Chelsea", "Manchester", "Man", "Palmer"], "clave": "chelsea-manchester-city-draw", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-12_2338_chelsea-manchester-city-draw.mp4"}
