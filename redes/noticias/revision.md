@@ -1350,3 +1350,21 @@
 - Sky Sports: Wirtz finds breakthrough for Liverpool against Porto LIVE!
 - talkSPORT: Man City rivals demand huge 115 charges payout, Liverpool power shift after Jeff Bezos deal, Premier League clubs scout Brazilian duo
 
+## 12/12 23:39 · Burnham's 54 City meetings · revisar
+- Motivo: categoría sensible: politics
+- Temas: Manchester
+- BBC: Burnham releases list of 54 events showing dealings with Manchester City
+- Guardian: Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama
+- Guardian: Manchester City may have avoided paying up to £58m tax, analysis suggests
+- Guardian: Andy Burnham attended 54 events linked to Manchester City, records show
+- Daily Mail: Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - days after 5am Mayfair hotel bust-up
+
+## 12/12 23:39 · City tax dodge claim · revisar
+- Motivo: categoría sensible: legal
+- Temas: Manchester
+- BBC: Burnham releases list of 54 events showing dealings with Manchester City
+- Guardian: Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama
+- Guardian: Manchester City may have avoided paying up to £58m tax, analysis suggests
+- Guardian: Andy Burnham attended 54 events linked to Manchester City, records show
+- Daily Mail: Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - days after 5am Mayfair hotel bust-up
+
