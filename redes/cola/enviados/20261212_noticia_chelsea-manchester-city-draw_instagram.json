@@ -1,5 +1,5 @@
 {
- "red": "tiktok",
+ "red": "instagram",
  "hora": "2026-12-12T23:42:17+01:00",
  "tipo": "noticia",
  "partido": "Chelsea 3‑3 Man City",
@@ -9,5 +9,5 @@
  "musica": "hh08",
  "variante": "seg=5.0;arranque=s0;hook=pregunta;musica=hh08;formato=auto_noticia;hora=23",
  "notas": "noticia automática (IA + reglas): BBC: Man City draw with Chelsea in six-goal thriller after late own goal; BBC: Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
- "titulo": "Chelsea vs Man City 3‑3: VAR drama and late own‑goal!"
+ "estado": "caducado"
 }
