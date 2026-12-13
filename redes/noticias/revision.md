@@ -1368,3 +1368,48 @@
 - Guardian: Andy Burnham attended 54 events linked to Manchester City, records show
 - Daily Mail: Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - days after 5am Mayfair hotel bust-up
 
+## 13/12 23:07 · Liverpool held 0-0 by Leeds · revisar
+- Motivo: datos que no salen en los titulares: 0, 13
+- Temas: Liverpool, Leeds
+- BBC: Liverpool frustrated by Leeds in goalless draw at Anfield
+- Guardian: Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow
+- Sky Sports: Boos heard at Anfield as Liverpool held to goalless draw by Leeds
+- Sky Sports: Liverpool and Leeds play out entertaining goalless draw
+- talkSPORT: Andoni Iraola told Liverpool star is a hindrance and must change position amid worrying form
+
+## 13/12 23:07 · Arsenal title hopes fade · revisar
+- Motivo: datos que no salen en los titulares: 16
+- Temas: Arsenal
+- Daily Mail: RIATH AL-SAMARRAI: Arsenal are no longer a match for the best teams in Europe - they've regressed since last season and Mikel Arteta's 'wildcatting' is proof even he knows it
+- Mirror: Enzo Maresca fires title warning to Arsenal despite dropping more points vs Chelsea
+- Football365: Arsenal ready to pay €80m to sign Spanish left-winger in January – report
+- Yahoo: Arsenal Get January Update On 26-Year-Old Winger: Should They Still Want Him?
+- Yahoo: Aston Villa Chase £70m Winger Arsenal Want: Is He Worth The Gamble?
+
+## 13/12 23:07 · Palace stun United · revisar
+- Motivo: datos que no salen en los titulares: 0
+- Temas: Palace
+- Guardian: Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson
+- BBC: Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd
+- BBC: Man Utd stay in relegation zone after defeat by bottom side Palace
+- BBC: Palace hold defending champions Man City in entertaining draw
+- Guardian: Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United
+
+## 13/12 23:07 · Barcelona rout Malaga 6‑0 · revisar
+- Motivo: palabra sensible en los titulares: broken
+- Temas: Barcelona
+- BBC: Jesus scores double as Barcelona put six past Malaga
+- Guardian: European football: López and Jesus star as Barcelona hit Malaga for six
+- Planet Football: Barcelona have just broken a wild, 134-year record across all of European football
+- Football365: Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed
+- Yahoo: Barcelona secure thumping win away to hopeless Málaga
+
+## 13/12 23:07 · Madrid comeback beats Alavés · revisar
+- Motivo: datos que no salen en los titulares: 12
+- Temas: Madrid
+- Yahoo: Mourinho Makes His Real Madrid Call On 28-Year-Old Amid Premier League Talk: Is It The Right One?
+- AS: Flick: “¿Once puntos al Madrid? No me dice nada..."
+- AS: Superdotada Cristóbal sube la nota de fin de año del Madrid
+- Mundo Deportivo: 2-3: El Real Madrid remonta al Alavés para cerrar el año liguero con triunfo
+- Google News ES: Once inicial del Real Madrid contra el Alavés
+
