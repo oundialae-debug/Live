@@ -1,17 +1,12 @@
-# Tendencias de fútbol (2026-12-14 10:08 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-15 07:53 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | glazer ownership of manchester united | 2000+ | How long will Glazers stick it out at a club in civil war? |
-| UK | man utd pochettino january transfers | 500+ | Can the January transfer window save desperate Manchester United? |
-| Spain | highlights real madrid osasuna | 100+ | Real Madrid 5-0 Osasuna: Bernardo Silva nets first La Liga goal in rout |
-| Spain | manchester city football club | 500+ | Manchester City appeal against guilty verdict on breaching Premier League financial rules set to sta |
-| Spain | lautaro martínez | 1000+ | Laporta: “Sí, intentamos fichar a Haaland” |
-| Italy | carminati | 200+ | Estorsioni di stampo mafioso, misura cautelare per Carminati |
-| Argentina | se cayo instagram | 5000+ | Usuarios de WhatsApp, Instagram y Facebook reportan fallos en las aplicaciones y una caída a nivel m |
-| Brazil | vôlei | 200+ | Choque com gigantes e patamar elevado: as lições do Mundial para Osasco e Sesi-Bauru |
-| Portugal | rúben dias | 2000+ | Ingleses dizem que Rúben Dias deixará o City no verão e revelam destino provável |
-| Portugal | canada vs nepal | 100+ | Nepal to face Canada in crucial World Cup qualifier match today |
-| Mexico | quien elimino al america en la liga mx 2026 | 200+ |  |
+| Spain | gerard lópez | 200+ | Un ex del Barça denuncia que "por norma los jugadores del Real Madrid tienen tendencia a tirarse" |
+| Spain | jennifer hermoso | 500+ | El Tribunal Supremo examina la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso |
+| Spain | jorge mendes | 100+ | Mendes: "Lamine es el mejor del mundo con mucha diferencia sobre el siguiente" |
+| Italy | bisseck inter | 100+ | "Meglio mi trattenga", "chi non vuole restare se ne vada": quando Lautaro alza la voce coi compagni |
+| Brazil | 9 | 100+ | Jags dominate Steelers, move to brink of AFC South title |
+| Mexico | denzell garcía | 2000+ | Bravos de Juárez pierden a Denzell García y pone las maletas hacia Guadalajara |
