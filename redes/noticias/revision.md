@@ -1413,3 +1413,12 @@
 - Mundo Deportivo: 2-3: El Real Madrid remonta al Alavés para cerrar el año liguero con triunfo
 - Google News ES: Once inicial del Real Madrid contra el Alavés
 
+## 15/12 08:54 · Hull stun Spurs, climb to sixth · revisar
+- Motivo: datos que no salen en los titulares: European
+- Temas: Hull, Tottenham
+- BBC: 'Brain team & the professor' - how Hull City are defying the odds
+- Yahoo: Hull vs Spurs: Prediction, betting tips and lineups
+- BBC: Hull punish Spurs' early errors to extend unbeaten run
+- BBC: Two big mistakes cost Spurs in defeat by Hull - De Zerbi
+- Guardian: Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger
+

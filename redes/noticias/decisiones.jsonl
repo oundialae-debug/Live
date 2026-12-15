@@ -327,3 +327,5 @@
 {"t": "2026-12-13T22:07+00:00", "estado": "revisar", "temas": ["Barcelona"], "clave": "barcelona-malaga-record", "motivo": "palabra sensible en los titulares: broken"}
 {"t": "2026-12-13T22:07+00:00", "estado": "revisar", "temas": ["Madrid"], "clave": "real-madrid-alaves-win", "motivo": "datos que no salen en los titulares: 12"}
 {"t": "2026-12-14T10:09+00:00", "estado": "descartar", "temas": ["Pochettino"], "clave": "pochettino-man-utd", "motivo": "falta question"}
+{"t": "2026-12-15T07:54+00:00", "estado": "descartar", "temas": ["Pochettino", "Man", "Manchester", "Crystal"], "clave": "man-utd-palace-relegation", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-15T07:54+00:00", "estado": "revisar", "temas": ["Hull", "Tottenham"], "clave": "hull-spurs-sixth", "motivo": "datos que no salen en los titulares: European"}
