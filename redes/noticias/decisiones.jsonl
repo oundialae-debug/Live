@@ -329,3 +329,8 @@
 {"t": "2026-12-14T10:09+00:00", "estado": "descartar", "temas": ["Pochettino"], "clave": "pochettino-man-utd", "motivo": "falta question"}
 {"t": "2026-12-15T07:54+00:00", "estado": "descartar", "temas": ["Pochettino", "Man", "Manchester", "Crystal"], "clave": "man-utd-palace-relegation", "motivo": "repetida (ya publicada/decidida)"}
 {"t": "2026-12-15T07:54+00:00", "estado": "revisar", "temas": ["Hull", "Tottenham"], "clave": "hull-spurs-sixth", "motivo": "datos que no salen en los titulares: European"}
+{"t": "2026-12-16T17:31+00:00", "estado": "revisar", "temas": ["Arsenal"], "clave": "arsenal-title-injuries", "motivo": "datos que no salen en los titulares: European"}
+{"t": "2026-12-16T17:31+00:00", "estado": "revisar", "temas": ["Arsenal"], "clave": "arsenal-cushing-manager", "motivo": "datos que no salen en los titulares: Gunners"}
+{"t": "2026-12-16T17:31+00:00", "estado": "revisar", "temas": ["Arsenal"], "clave": "arsenal-havertz-bayern", "motivo": "sin foto buena con cara visible"}
+{"t": "2026-12-16T17:31+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arsenal-vini-jr", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-16T17:31+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arsenal-timber-extension", "motivo": "importancia 5 < 7"}

@@ -1422,3 +1422,30 @@
 - BBC: Two big mistakes cost Spurs in defeat by Hull - De Zerbi
 - Guardian: Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger
 
+## 16/12 18:31 · Arsenal win title despite injuries · revisar
+- Motivo: datos que no salen en los titulares: European
+- Temas: Arsenal
+- Football365: Arsenal reach decision on selling Kai Havertz to Bayern Munich amid Harry Kane injury
+- Yahoo: Liverpool legend backs Real Madrid for Champions League glory; compares Mbappe to Arsenal legend
+- ge.globo: Arsenal pode pagar quase R$ 800 milhões por Vini Jr., diz rádio inglesa
+- BBC: Arsenal agree deal to appoint Cushing as manager
+- BBC: Arsenal won title despite most injuries in Europe
+
+## 16/12 18:31 · Arsenal name Cushing boss · revisar
+- Motivo: datos que no salen en los titulares: Gunners
+- Temas: Arsenal
+- Football365: Arsenal reach decision on selling Kai Havertz to Bayern Munich amid Harry Kane injury
+- Yahoo: Liverpool legend backs Real Madrid for Champions League glory; compares Mbappe to Arsenal legend
+- ge.globo: Arsenal pode pagar quase R$ 800 milhões por Vini Jr., diz rádio inglesa
+- BBC: Arsenal agree deal to appoint Cushing as manager
+- BBC: Arsenal won title despite most injuries in Europe
+
+## 16/12 18:31 · Arsenal consider Havertz sale · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Arsenal
+- Football365: Arsenal reach decision on selling Kai Havertz to Bayern Munich amid Harry Kane injury
+- Yahoo: Liverpool legend backs Real Madrid for Champions League glory; compares Mbappe to Arsenal legend
+- ge.globo: Arsenal pode pagar quase R$ 800 milhões por Vini Jr., diz rádio inglesa
+- BBC: Arsenal agree deal to appoint Cushing as manager
+- BBC: Arsenal won title despite most injuries in Europe
+
