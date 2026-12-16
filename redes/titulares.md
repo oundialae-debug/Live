@@ -1,4 +1,4 @@
-# Titulares de fútbol (2026-12-15 07:53 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-16 17:30 UTC, últimas 36 h)
 
 Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 medios; fuentes en `redes/fuentes.md`.
 
@@ -6,357 +6,357 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Hull | 14 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Guardia | 'Brain team & the professor' - how Hull City are defying the odds |
-| Tottenham | 13 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, L'Equip | De Zerbi's January dilemma as Tottenham striker problems laid bare |
-| Arsenal | 12 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, Mirror, Plane | PSG rival Arsenal for Nusa - Tuesday's gossip |
-| Man | 10 | BBC, Daily Mail, Football365, FourFourTwo, Mirror, Planet Football, Sky Sports,  | How Man Utd defence has got worse - and a dilemma for January |
-| Manchester | 9 | Foot Mercato, Football365, FourFourTwo, Google News EN, Guardian, L'Equipe, Yaho | Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes |
-| Madrid | 9 | AS, Foot Mercato, Football365, Google News ES, Infobae, Mirror, Mundo Deportivo, | Real Madrid and Vinicius Jr heading for &#8216;amicable divorce&#8217; as Arsenal told new price tag |
-| Utd | 7 | BBC, Football365, Mirror, Planet Football, Sky Sports, Telegraph, talkSPORT | How Man Utd defence has got worse - and a dilemma for January |
-| Nusa | 7 | AS, BBC, Google News EN, L'Equipe, Mirror, Sky Sports, Yahoo | PSG rival Arsenal for Nusa - Tuesday's gossip |
-| Pannick | 6 | BBC, Daily Mail, Football365, Google News EN, Guardian, Sky Sports | Man City lawyer Pannick 'confident' as appeal begins |
-| Spurs | 6 | BBC, Daily Mail, FourFourTwo, Google News EN, Sky Sports, Yahoo | Hull punish Spurs' early errors to extend unbeaten run |
-| Pochettino | 6 | BBC, Daily Mail, Football365, Guardian, Mirror, talkSPORT | Pochettino 'not surprised' by Man Utd issues after defeat at Palace |
-| Juventus | 6 | Foot Mercato, Football Italia, Infobae, Kicker, L'Equipe, Yahoo | Dybala and Kone to be benched vs Juventus |
-| Monza | 6 | Foot Mercato, Football Italia, Infobae, Kicker, L'Equipe, Yahoo | McKennie: ‘Juventus must take responsibility and match Monza intensity’ |
-| Galliani | 6 | Foot Mercato, Football Italia, Google News AR, Google News EN, Google News ES, L | Galliani elected president of crisis-hit Italian Football Federation |
-| Kane | 5 | BBC, Daily Mail, Football365, Guardian, Planet Football | Kane is crowned BBC's Sports Personality of the Year |
-| Villa | 5 | BBC, FourFourTwo, Google News AR, Guardian, Sky Sports | 'Inconsistent but electric' - why future looks bright for Emery's new Villa |
-| Bayern | 5 | BBC, Foot Mercato, Football365, L'Equipe, Mirror | Bayern finally beaten in Bundesliga after shock loss at Hoffenheim |
-| Liverpool | 5 | BBC, Daily Mail, Football365, Mirror, Yahoo | Olsson scores four in 16 minutes as Liverpool beat Birmingham |
-| Jamie | 5 | Daily Mail, Football365, Mirror, Yahoo, talkSPORT | Hull star booked for brutal trolling of Jamie O&#8217;Hara with mask celebrations after goal against Tottenham |
-| Barcelona | 5 | Football365, Google News ES, Infobae, Yahoo, ge.globo | Erling Haaland transfer: Guardiola ensures Barcelona move after he &#8216;accepts Man City relegation&#8217; |
-| Zaragoza | 5 | AS, Google News ES, Mundo Deportivo, Yahoo, ge.globo | Copa del Rey opportunity awaits: Two Barcelona youth prospects tipped to start against Real Zaragoza |
-| London | 4 | BBC, Daily Mail, Google News EN, Yahoo | 'A lot of confusion' - why isn't Earps starting for London City? |
-| Earps | 4 | BBC, Google News EN, Guardian, Yahoo | 'A lot of confusion' - why isn't Earps starting for London City? |
-| Zerbi | 4 | BBC, Football365, Sky Sports, Yahoo | Two big mistakes cost Spurs in defeat by Hull - De Zerbi |
-| Palace | 4 | BBC, Daily Mail, Mirror, Sky Sports | Pochettino 'not surprised' by Man Utd issues after defeat at Palace |
+| Newcastle | 13 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Guardia | Newcastle United announce plan to build new stadium |
+| Arsenal | 13 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Guardia | Arsenal agree deal to appoint Cushing as manager |
+| Liverpool | 10 | BBC, Daily Mail, Football Italia, Football365, FourFourTwo, Mirror, Planet Footb | Why Liverpool and Iraola must restore Anfield fear factor |
+| Manchester | 10 | Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, L'Equipe, Ole, Pla | Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts |
+| Sundowns | 10 | AS, Foot Mercato, Football365, FourFourTwo, Google News ES, Infobae, Kicker, L'E | Watch PSG vs Mamelodi Sundowns for FREE: Live Streams |
+| Man | 9 | BBC, Daily Mail, Football365, Google News EN, Mirror, Planet Football, Sky Sport | 'Nonsense' - clubs frustrated by potential Man City January transfers |
+| Mamelodi | 9 | AS, Foot Mercato, Football365, FourFourTwo, Google News ES, Infobae, L'Equipe, M | Watch PSG vs Mamelodi Sundowns for FREE: Live Streams |
+| Mourinho | 9 | AS, Foot Mercato, Football Italia, Kicker, L'Equipe, Mundo Deportivo, Ole, Yahoo | Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’ |
+| James | 8 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Mirror, Yahoo,  | Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium |
+| Endrick | 8 | AS, Foot Mercato, Football Italia, L'Equipe, Mundo Deportivo, Ole, Yahoo, ge.glo | Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’ |
+| FIFA | 8 | Foot Mercato, Google News AR, Infobae, Kicker, L'Equipe, Mundo Deportivo, Ole, Y | 🚨FIFA confirms 2030 World Cup places for each confederation |
+| William | 7 | BBC, Daily Mail, Football365, Google News EN, Guardian, Mirror, ge.globo | Prince William criticises football finance regulations |
+| Park | 7 | Daily Mail, Foot Mercato, FourFourTwo, Guardian, Mirror, Yahoo, talkSPORT | Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium |
+| Chelsea | 7 | Daily Mail, Foot Mercato, Football Italia, Football365, Mirror, Sky Sports, talk | Liverpool eye Monaco midfielder previously targeted by Chelsea |
+| Fifa | 6 | BBC, Google News EN, Google News ES, Guardian, Yahoo, ge.globo | Fifa to revamp Peace Prize after Trump controversy |
+| Championship | 6 | BBC, Football365, Google News EN, Mirror, Sky Sports, Yahoo | Watford owner Pozzo in talks to sell Championship club |
+| Prince | 6 | BBC, Daily Mail, Football365, Google News EN, Guardian, Mirror | Prince William criticises football finance regulations |
+| Messi | 6 | Google News ES, Guardian, Infobae, L'Equipe, ge.globo, talkSPORT | Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does |
+| Barcelona | 6 | Football Italia, Football365, Google News ES, Guardian, Kicker, Yahoo | Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match |
+| Madrid | 6 | AS, Football Italia, Guardian, L'Equipe, Mundo Deportivo, Yahoo | Spurs softened up by Tigers and what next for Trent in Madrid? | Football Weekly – video |
+| Trump | 5 | BBC, Google News EN, L'Equipe, Ole, Yahoo | Fifa to revamp Peace Prize after Trump controversy |
+| Europe | 5 | BBC, Daily Mail, Foot Mercato, Google News EN, Yahoo | Man City will still qualify for Europe if they win EFL Cup |
+| Rooney | 5 | BBC, Foot Mercato, Mirror, Planet Football, talkSPORT | 'Liability' Fernandes among those who should not be at Man Utd - Rooney |
+| West | 5 | BBC, Daily Mail, Guardian, Planet Football, talkSPORT | West Ham co-owner Sullivan faces new sexual misconduct claims |
+| Ham | 5 | BBC, Daily Mail, Guardian, Planet Football, talkSPORT | West Ham co-owner Sullivan faces new sexual misconduct claims |
 
 ## Titulares por medio
 
-**BBC** (34)
-- A 'weird' and 'chaotic' Premier League - low quality or harder than ever?
-- How positions are losing meaning in modern football
-- De Zerbi's January dilemma as Tottenham striker problems laid bare
-- 'A lot of confusion' - why isn't Earps starting for London City?
-- 'Brain team & the professor' - how Hull City are defying the odds
-- How Man Utd defence has got worse - and a dilemma for January
-- Who has made Troy's Premier League team of the week?
+**BBC** (29)
+- Newcastle United announce plan to build new stadium
+- 'Nonsense' - clubs frustrated by potential Man City January transfers
+- Fifa to revamp Peace Prize after Trump controversy
+- Watford owner Pozzo in talks to sell Championship club
+- Arsenal agree deal to appoint Cushing as manager
+- Man City will still qualify for Europe if they win EFL Cup
+- From Man Utd exit to a 'good moment' - what Amorim did next
+- Arsenal won title despite most injuries in Europe
+- O'Neill cited by SFA over criticism of referee in Hearts defeat
+- No win in nine - can O'Neil save big-spending Ipswich?
+- How Man Utd youngsters can help first-team situation
 - Who am I? Plus today's other quizzes
-- Man City lawyer Pannick 'confident' as appeal begins
-- Scottish Women's Football reported to Uefa over handling of bullying claims at club
-- PSG rival Arsenal for Nusa - Tuesday's gossip
-- Hull punish Spurs' early errors to extend unbeaten run
 
-**Guardian** (17)
-- Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr
-- Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger
-- Only two Fifa council members took chance to read World Cup sell-off documents
-- Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes
-- VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson
-- Lazio survive Rome derby of rage to suggest they can do a Leicester
-- Getafe’s bad boys have lost their bite – and José Bordalás is losing patience
-- Manchester City lawyer David Pannick confident of winning appeal as hearing begins
-- WSL talking points: Olsson makes history and Earps watches thrashing from bench
-- Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’
-- The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub
-- PSG ease to victory against Paris FC in a derby that does not yet really matter
+**Guardian** (21)
+- Arsenal won Premier League in 2025-26 despite heading top-tier injury table
+- Prince William gets royal with it as Aston Villa’s financial woes test his patience
+- Some football clubs have looked to profit from associated charities, report claims
+- Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts
+- Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’
+- TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch
+- Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium
+- West Ham co-owner David Sullivan faces new sexual misconduct claims
+- Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does
+- For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge
+- Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley
+- Prince William claims Premier League financial rules are ‘not fit for purpose’
 
-**Sky Sports** (20)
-- What will a Fleming and Root England team look like?
-- Warren: Dubois would take Joshua rematch 'in a heartbeat'
-- De Zerbi: We gave Hull a 'big gift for Christmas'
-- Michael Smith sets Worlds alight as Cross, Ross Smith also progress
-- Toothless Tottenham hand Hull win as Tigers move up to sixth
-- Hull move sixth with big win over wasteful Spurs
-- Brundle: Hamilton and Leclerc will be shocked Vasseur has gone
-- Carra: Man Utd must stop trying to play like a top team away from home
-- 'Brilliant' Smith produces performance of Worlds so far - now can he beat Anderson?
-- Palace latest: Eagles open to ending Guessand’s loan from Villa
-- Curry scores 40 but Coward's 44 leads Grizzlies over Warriors
-- Jags beat Steelers to close in on division title
+**Sky Sports** (19)
+- Gawlas celebrates Rock scalp: 'We have had a lot of upsets here!'
+- Rock stunned by Gawlas in shock Ally Pally exit
+- World Darts Championship schedule: Humphries, RvB in action on Wednesday
+- Scheffler wins fifth-straight PGA Tour Player of the Year award
+- Rock lands NO-LOOK 180 before sinking 140 checkout!
+- 'He doesn't fancy this!' - Doets wins 27-dart leg after THREE visits to madhouse!
+- Hall and Robinson among Man Utd January targets but not Balogun
+- PGA Tour announces first European winner of Rookie of the Year award
+- Arsenal Women agree deal to appoint Cushing
+- The next Ally Pally SUPERSTAR? Watch Archie Self's nine darter at just 16!
+- McIlroy to design 2031 Ryder Cup course in Spain
+- Wilder 'doesn't want to accept retirement'
 
-**talkSPORT** (26)
-- Carabao Cup semi-final draw date, time, ball numbers and how to follow
-- talkSPORT tips – Best football bets and expert advice for Tuesday 15 December
-- Oli McBurnie and Jason Cundy explain how they pulled off best Premier League prank ever
-- Arsenal told to consider re-signing former star as January transfer priority named
-- Ipswich and Ed Sheeran to build brand new venue next to Portman Road
-- Hull star booked for brutal trolling of Jamie O&#8217;Hara with mask celebrations after goal against Tottenham
-- Premier League club plan ambitious £200m stadium project that will raise capacity to 53,000
-- &#8216;Silly little boys&#8217; &#8211; Simon Jordan slams &#8216;imbecilic&#8217; Cole Palmer and Morgan Rogers in scathing rant
-- Ex-EFL striker spared deportation after lengthy jail sentence over laughing gas offences
-- Premier League captain and USMNT legend retires at 39 in emotional statement
-- Ex-EFL star and Arsenal youth player set for first international call-up after obtaining new passport
-- Premier League odds changes: Man Utd 7/2 to be RELEGATED plus shake up in manager market
+**talkSPORT** (32)
+- Phil Parkinson makes Wrexham promise and retirement decision after key figure&#8217;s departure
+- Manchester United backed to make surprise move for zero-goal Premier League striker
+- EFL club reach takeover agreement with consortium that could end owner&#8217;s controversial reign
+- EFL club adjust design on new £100m stadium mid-construction ahead of exit from 121-year home
+- Chelsea can fix major issue by signing 94-cap England international
+- Bruno Guimaraes is not Arsenal&#8217;s top dog, he could be over-compensating
+- Newcastle plan to build £1.3bn stadium to replace St James&#8217; Park in major announcement
+- EFL club get six-figure boost for transfer window despite cup mauling
+- Premier League chief says he is not afraid to make difficult decisions amid pressure on manager
+- Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks
+- talkSPORT tips – Best football bets and expert advice for Wednesday 16 December
+- Ex-Chelsea youngster could switch international allegiance from England
 
 **Daily Mail** (36)
-- Hull City are a secret no longer. This gritty, ferocious side are picking off opponents with no regard for status or reputation, writes MATT
-- What should Man United do now? Vote for how YOU would run the club - from team selection calls to transfer window spending as Red Devils try
-- Hull City boss Sergej Jakirovic spoils the party after his players conspired with wind-up merchant Jason Cundy to mock Spurs with bizarre Ja
-- Paul Scholes accuses Man United of 'throwing Ayden Heaven to the lions' - as he tears into young defender for being 'away with the fairies' 
-- Patrice Evra claims QPR '100 per cent threw the game' against Man City to prevent Man United from winning 2012 title: 'It was the biggest ro
-- Steven Gerrard tells Arne Slot to keep quiet: Liverpool legend says his former team were 'terrible' and 'boring' under Dutchman last season 
-- Man United's £210m attack is letting them down as much as their defence, how Hull are flying the flag for British talent - and Xabi Alonso's
-- Revealed: Liverpool's failed attempt to reunite Alexander Isak with Jacob Murphy in bold summer transfer plot... as Newcastle tie down winge
-- 'I woke up from surgery on my tumour to see Sir Alex had resigned. It was horrendous': NICK POWELL on shock discovery in Man United medical,
-- Man United fans rebel against plans to bulldoze Old Trafford for £2bn 'Wembley of the North' - with just one in four now supporting it
-- Don't Pannick! Man City's lawyer all smiles as he arrives for London appeal showdown as club insist they are 'confident' they will overturn 
-- Keely Hodgkinson leaves BBC Sports Personality of the Year after-party barefoot after presenting the top prize to Harry Kane
+- Liverpool have lost their fear factor at Anfield - and now Andoni Iraola's team are paying for it on the pitch, writes LEWIS STEELE
+- Inside Netflix's ruthless $20bn sports takeover: Streaming juggernaut have outgunned Fox Sports for the World Cup and have left rivals looki
+- 'We've got unfinished business - I want to be remembered for winning trophies': JURRIEN TIMBER on why he signed new Arsenal contract, faith,
+- From Ruben Amorim's takedown of his squad's mentality to Joshua Zirkzee telling everyone he is NOT a striker... these are the warning signs 
+- Former Man City star Joao Cancelo sent off for 'telling referee he needs glasses' - after picking up hat-trick of assists in Barcelona's 3-0
+- CRAIG HOPE: Newcastle leaving St James' Park is the RIGHT call - no matter the sadness and the risks, this is why ambition must trump emotio
+- Newcastle to build £1.3BILLION super stadium: Club announce plan to leave St James' Park for 66,000-seater arena by 2033 - waving goodbye to
+- Inside the rise of Jason Cundy and Jamie O'Hara: How bickering talkSPORT stars became the Morecambe and Wise of football
+- David Sullivan faces further sexual misconduct claims as 12 more women come forward with allegations against West Ham co-owner
+- The only person who failed to enjoy Oli McBurnie's mask stunt was the referee but the joke highlighted a worrying trend: the fun police are 
+- Man City edge closer to another trophy that CAN'T be erased from their history - and a route into Europe next season as Premier League case 
+- Aston Villa superfan Prince William reveals he secretly watches matches on his phone while Prince George plays football - and often misses h
 
-**Mirror** (22)
-- Jamie Carragher slams Harry Maguire for bad habit that could cost Man Utd - 'I'd be furious'
-- Transfer news LIVE: Bayern plot £50m Havertz move, Man Utd eye defender, Arsenal step up Nusa chase
-- Jamie O'Hara reacts as Hull ace Matt Crooks mocks ex-Tottenham star in goal celebration
-- Bayern Munich plot Kai Havertz transfer swoop as Arsenal faced with ultimatum
-- Man Utd flop 'offering nothing' called out as 'toxic behaviour' spotted
-- Steven Gerrard sets Arne Slot straight as he tells sacked Liverpool boss to keep quiet
-- Arsenal chief defends major transfer as he claims goals 'not enough to guarantee victory'
-- Jose Mourinho uses Mikel Arteta example as Real Madrid boss hits back at question
-- Mauricio Pochettino eyes first Man Utd signing amid competition from Premier League rivals
-- Paul Merson adamant he could keep Man Utd in Premier League and says 'I'd do it for free'
-- Man Utd face bleak relegation reality THIRTY sides have failed to overcome
-- Sports Direct scraps 'junior boys' boot signs after Rob Beckett's daughter ask why girls are left out
+**Mirror** (25)
+- Man Utd's 5 January targets as Mauricio Pochettino can trigger £19m clause in exactly 16 days
+- How to watch Liverpool vs Bournemouth for free - TV channel, live stream, kick-off time
+- All SIX hosts to automatically qualify for 2030 World Cup despite some staging one match
+- Transfer news LIVE: Nusa to Arsenal blow, Man Utd want £70m star, Liverpool chase Barca deal
+- Liverpool's trio of January transfers that transformed club's fortunes - take note Man Utd
+- Premier League clubs fuming as Man City free to complete 'nonsense' January transfers
+- Elliot Anderson moment during Man City vs Chelsea named as best of the weekend
+- Newcastle Utd new stadium: Location, name and why they are leaving St James' Park
+- Inside the announcement that could swing Antonio Nusa transfer battle in Arsenal's favour
+- Newcastle United to LEAVE St James' Park as bombshell stadium announcement made
+- FREE £2 William Hill Shop Bet inside Saturday's Daily Mirror
+- Man Utd takeover: Glazers make final decision on sale after Saudi offer talks
 
 **Telegraph** (1)
-- Desperate Man Utd self-destruct to lose relegation six-pointer
+- Rayan Cherki proves worth in City’s thrashing of 10-man Bradford
 
 **90min** (0)
 
 **Planet Football** (10)
-- What would the Premier League table look like if Man City get kicked out?
-- 6 of the most mental Man Utd stats from this season that make no sense
-- The top 10 currently active players with the most goals in Europe’s top five leagues
-- The top 10 Premier League goalscorers of the 2020s: When will Haaland catch Salah?
-- The top 10 goalscorers in Europe in the 2020s: Mbappe vs Haaland for top spot, Salah 5th…
-- Can you name Liverpool’s XI from Michael Owen’s debut in 1997?
-- James Trafford has overcome John Terry’s Arsenal curse to prove his Leeds worth
-- Hull City: Name everybody to have scored 5+ Premier League goals
-- Tottenham: Name every goalkeeper in Premier League history
-- Comparing the stats of the main 2027 Ballon d’Or contenders: Kane, Yamal, Olise, Raphinha, Mbappe…
+- Arsenal’s 10 worst transfer mistakes of the Premier League era: Gyokeres, Pepe, Willian…
+- The best retro Manchester United shirts including Rooney and Beckham’s best
+- Can you name every year that Liverpool have won the League Cup?
+- Premier League quiz: Name the 30 players with the most assists
+- Arsenal quiz: Every club captain of the Premier League era
+- The worst uses of AI slop in football: Kit launches, TikToks, training schedules and more
+- 7 former West Ham players we can’t believe are still playing in 2026
+- Can you name every player used by Andre Villas-Boas at Tottenham?
+- Iconic Games: Name Man Utd’s XI from Jose Mourinho’s final match, 2018
+- Joao Cancelo sent off for mimicking glasses at referee who wasn’t having any of it
 
-**FourFourTwo** (15)
-- How two Dutchman transformed Tottenham Hotspur's defence
-- Quickfire Quiz 267: Can you answer 10 questions in 90 seconds?
-- Watch Hull vs Spurs: FREE stream
-- Arsenal report: 'Ostracised' star set to be first January transfer
-- "I was pretty good back then!" In 2001 FourFourTwo named Djibril Cisse the best young player in the world ahead of Fernando Torres, Andrés I
-- What is Unai Emery's 'false counter'? Inside the unnamed tactical trick Aston Villa might have perfected after 15 years
-- Five Man Wall: Can you match legendary players from the same squad?
-- HENRY WINTER: Unai Emery still doesn't get the respect he deserves even after turning summer transfer profit into 11-game unbeaten run
-- Football still has a head injury problem after latest Manchester United incident - bring in independent specialists now
-- Pre-Match Poser no.57: Can you answer this elite-level football quiz question?
-- The Big Manchester City Crossword
-- Liverpool's dire home form could be down to one simple concern of appointing Andoni Iraola in the first place
+**FourFourTwo** (28)
+- Watch Liverpool vs Bournemouth for FREE: Live Streams
+- Arsenal may have to sell Kai Havertz - however much Mikel Arteta loves him - for one simple reason
+- Every player set to miss Premier League Boxing Day fixture if they pick up a yellow card this weekend
+- First Manchester United January move given green light, as Mauricio Pochettino weakens rivals: report
+- Newcastle United leaving St James' Park for new, 66,000-capacity stadium is the best outcome - even if you don't want it
+- When Manchester City were rubbish: How the 1998/99 season changed a football club’s destiny
+- Arsenal approach for Portuguese manager revealed, with 'trouble stirring' mentioned
+- Glazers won't sell Manchester United until the Premier League's 35th anniversary - and this is why
+- Watch PSG vs Mamelodi Sundowns for FREE: Live Streams
+- Quiz! Can you name the 10 most-booked players in the Premier League?
+- Quickfire Quiz 268: Can you answer 10 questions in 90 seconds?
+- Martin Keown recalls his son expecting a trophy after every Arsenal match
 
 **Football365** (40)
-- Man Utd survival hope abounds in top 10 relegation-dodging January transfers
-- Arsenal reach decision on selling Kai Havertz to Bayern Munich amid Harry Kane injury
-- Carabao Cup quarter-finalists ranked by how much they should care
-- What has happened to Alexander Isak? Liverpool&#8217;s £125m striker looks a shadow of his Newcastle self
-- De Zerbi responds to Jamie O&#8217;Hara mask shenanigans with toothless Tottenham display
-- Carragher slams Maguire for doing &#8216;one of the worst things in football&#8217; &#8211; Man Utd trio right to be &#8216;furious&#8217;
-- Gerrard tells Arne Slot to keep his mouth shut after ex-Liverpool boss moans about Reds sacking
-- Gerrard rips into Man Utd flop &#8216;offering nothing&#8217; as &#8216;toxic behaviour&#8217; called out
-- Pochettino slammed for &#8216;swanning around&#8217; at Man Utd as Merson insists &#8216;I can keep this team up&#8217;
-- Man City FFP: Players &#8216;devastated&#8217; by 958-page report as Soriano and Al Mubarak exposed by &#8217;emphatic&#8217; verdict
-- Vinicius Junior: Euro expert drops Real Madrid &#8216;divorce&#8217; bombshell as Arsenal set new asking price
-- Man City FFP: Lord Pannick delivers bullish three-word appeal message as PL told to fear relegation
+- Man Utd: INEOS triple January budget as Red Devils choose between two left-backs
+- Man Utd: £60m Liverpool target &#8216;interested&#8217; in Old Trafford move as Red Devils consider PL outcast
+- Gyokeres VAR audio confirms that &#8216;good process&#8217; remains hilariously broken after Diaz debacle
+- Man City FFP: PL rivals fume at &#8216;nonsense&#8217; decision to sanction Championship &#8216;stockpiling&#8217;
+- Man Utd: Mateta makes decision on moving to Old Trafford after Crystal Palace win
+- How to watch PSG vs Mamelodi Sundowns in the Intercontinental Cup Final
+- Massive Man Utd takeover blow as Glazers &#8216;not keen to sell&#8217; with Saudi price unacceptable
+- Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez
+- Arsenal reach decision on signing Antonio Nusa for €125m in January
+- Newcastle announce plans for second-biggest club ground in UK after board approval
+- Andy Robertson makes shock Liverpool return while historic privilege finds an unlikely foe
+- Man Utd: Monaco reach decision on selling Balogun to Red Devils in &#8216;realistic scenario&#8217;
 
 **Yahoo** (40)
-- Gasperini likely to be suspended for two matchdays
-- Why did Hull celebrate with a Jamie O’Hara mask in Premier League win over Tottenham?
-- Steven Gerrard explains why Liverpool will not mount a title challenge this season
-- Copa del Rey opportunity awaits: Two Barcelona youth prospects tipped to start against Real Zaragoza
-- Liverpool legend backs Real Madrid for Champions League glory; compares Mbappe to Arsenal legend
-- Celtic-linked Chiakha could make January move - gossip
-- Carabao Cup odds: Liverpool vs Bournemouth, Bradford vs Man City and more
-- Bologna interested in bringing Joshua Zirkzee back from Manchester United
-- Mourinho calls up three Real Madrid academy talents ahead of Copa del Rey opener – report
-- Laporta compares Pau Cubarsi with Barcelona legends after 2026 Golden Boy win: &#8216;He&#8217;s the best centre-back in the world&#8217;
-- Man United fans withdraw support for new stadium plans as trust in club collapses
-- &#39;A lot of confusion&#39; - why isn&#39;t Earps starting for London City?
+- Does being bottom of Premiership at Christmas mean you&#39;re doomed?
+- Confirmed: Real Madrid defender suffers knee injury; will return in 2027
+- Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free
+- Hansi Flick sends clear message regarding Barcelona hierarchy in goalkeeping position
+- Watford owner Pozzo in talks to sell club
+- Fifa to ‘revamp and relaunch’ controversial Peace Prize awarded to Trump
+- Howard Webb admits VAR made mistake over Gyokeres handball in Arsenal vs Man City
+- 🚨 Injury update: Dean Huijsen suffered a sprained knee ligament
+- EXCLUSIVE | Frank Leboeuf: &#8216;The Nations League means nothing to me. I want Zinédine Zidane to win the European Championship and the Wo
+- Newcastle United Announce Plans For &#8220;World Class Stadium&#8221;
+- 🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32
+- £10m move for Ligue1 midfielder an option for Liverpool
 
 **Google News EN** (40)
-- How positions are losing meaning in modern football
-- Who am I? Plus today's other quizzes
-- Martin Tyler interview: Ending the 3pm blackout would be bad for football
-- Mailbag: Who is the most important player in the Premier League?
-- Football, family and loss: ‘Games transport me to happy times with granda – and trigger a yearning too’
-- Hull City 2-0 Spurs | Premier League highlights
-- Serie A Table: Football Scores, Results & Fixtures
-- The Mo Salah effect: football, faith, and the limits of soft power
-- These Football Legends Are STILL Playing, Fiago
-- Youth Football Framework is ‘making the game better’...
-- Scottish Women's Football reported to Uefa over handling of bullying claims at club
-- LINAF National Foot 1 Table: Football Scores, Results & Fixtures
+- Bandero welcomed as Official Tequila Supplier | News | Official Site
+- From grassroots to academy coaching: Sebastian’s Football and Sports Coaching degree at USW
+- Some football clubs have looked to profit from associated charities, report claims
+- Sports Direct to change children's football boots labels after Rob Beckett speaks out
+- My Football Philosophy: Paula Partido
+- Galgorm football centre faces full environmental assessment
+- Laura Berry Signs Contract Extension
+- Milton Keynes National Bowl sold to football club
+- Newcastle United announce plan to build new stadium
+- Newcastle CEO David Hopkinson shares thoughts behind 'St James' Quarter'
+- Welsh football sets its sights on the Christmas charts
+- ‘It’s a support system’: families fear loss of south London football pitch
 
 **AS** (27)
-- Puado, pesadilla antes de Navidad
-- La Selección de nuestras vidas
-- Mbappé, reconocido en los Premios AS del Deporte 2026
-- Bellingham, reconocido en los Premios AS del Deporte 2026
-- Camello, una escuela de valores
-- El mejor Madrid del año
-- Resumen y goles del Espanyol vs. Celta de Vigo, jornada 16 de LaLiga EA Sports
-- Los López del Andorra encuentran petróleo en Elda
-- Batacazo bianconeri
-- McBurnie quiere jugar en Europa
-- Ángel Torres: “Asumo la responsabilidad, tengo más culpa que nadie”
-- Iago Aspas, el jugador más positivo
+- Sigue en directo la rueda de prensa de Mourinho antes del Ávila-Real Madrid
+- El agente de Endrick: “Si al menos le dejaran jugar...”
+- César Jiménez: “El Madrid llamó y mi padre pensó que era una broma”
+- Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...
+- Tebas: “Si sigue Infantino, la final del Mundial no se va a jugar en España”
+- La plantilla del Málaga se enteró por las redes sociales del fichaje de Paco López
+- ¡Otro de Ferran para ser Campeón del Mundo: golazo!
+- Bellingham pega un subidón
+- El fútbol, al límite
+- Ni fútbol ni retirada
+- La sociedad de la niebla
+- Doble alerta amarilla para el derbi gallego
 
 **Mundo Deportivo** (40)
-- Alejandro Quintero, el árbitro del Real Madrid- Osasuna, pita el Barça - Zaragoza
-- El balón parado vuelve a dar gol y punto al Athletic
-- "Haría bien en callarse la boca sobre el motivo de su despido"
-- La veteranía es un grado en el Athletic de Terzic
-- Jesús Manuel Sánchez, alcalde de Ávila: "Con el gol de Koeman rompí un sofá"
-- "El Barça es un equipo sin mucho ego que sabe identificar quién es la estrella"
-- Las reacciones del Athletic llegan con ayuda
-- "El club más grande de todos, le guste a la gente o no, es el Real Madrid''
-- Los 'onces' de la jornada en Primera, Segunda y Tercera Federación, Div. Honor juvenil y Lliga Elit
-- Xisco Campos, una confianza a prueba de resultados
-- El fútbol territorial, al día
-- Álvaro Torres afronta con optimismo su recuperación
+- Reus FCR - Real Sociedad, en directo | Copa del Rey
+- Castellón - Albacete, en directo | Copa del Rey
+- Dani Díaz estrena titularidad en una Real en la que 'Rino' aumenta el número de cambios hasta 9
+- Orgullo en La Masia por los siete subcampeones del Mundial Sub-17
+- Cerezo, tajante sobre el futuro de Simeone y el "calvario" que dice que vive Julián Álvarez
+- La millonada que repartirá la FIFA entre todos los clubes del mundo
+- PSG - Mamelodi Sundowns, en directo
+- Confirmadas las selecciones que jugarán el Mundial 2030
+- Tebas, al ataque
+- Míchel, sorprendido con el Getafe
+- Mourinho: "Quien traiciona al grupo, una cruz, y una cruz pesada"
+- Las grandes ausencias del Real Madrid en Ávila
 
 **Google News ES** (40)
-- Moeve Fútbol Zone 2x14: El Barça se exhibe, el Madrid responde… Y Haaland espera
-- Louzán premia a sus afines con 162.387 euros para que gestionen el hotel de la selección y arrojan unas pérdidas de medio millón de euros
-- Edu Pidal: "Es inexplicable que alguien piense que al fútbol le podría venir bien el regreso de Rubiales"
-- José Alberto defiende en Logroño que el fútbol «va de jugar bien»
-- Arracada de Oro colectiva 2026. El fútbol de Villena, más unido que nunca
-- 130 años jugando al fútbol en Águilas
-- El fútbol moderno llama a la puerta de uno de los padres de LaLiga
-- El Real Zaragoza, el histórico del fútbol español que ha renacido cuando más muerto parecía
-- Pau Cubarsí (Golden Boy 2026): “El fútbol no deja mucho tiempo. Me lleva tres tardes a la semana y es más relajado que la universidad, que r
-- Los banquillos de fútbol, una máquina de billetes: de Inzhaghi a Luis Enrique
+- El Ayuntamiento de Valladolid presenta el III Torneo de Fútbol Solidario de Zavae Sports a beneficio de Cruz Roja
+- Calendario de partidos de la Eurocopa Femenina de Fútbol Sala de la UEFA 2027
+- Cártama albergará este sábado los torneos solidarios de fútbol y baloncesto de Navidad de la Diputación de Málaga
+- El Fontanal acogerá el 27 de diciembre un torneo de fútbol a beneficio de la campaña ‘Ningún Niño sin Juguetes’
+- La Asamblea del fútbol español aprueba el presupuesto más alto de la historia de la RFEF | www.rfef.es
 - Copa del Rey: horarios y dónde ver los partidos de dieciseisavos
-- Alemania levanta un muro frente al fútbol de los multimillonarios
+- RDP Prepartido J19 Ander Cantero | Burgos Club de Fútbol
+- "En fútbol nunca se sabe lo que puede pasar"
+- PSG vs Mamelodi Sundowns: cuándo es, fecha, a qué hora es, canal, TV, cómo y dónde ver gratis online la final de la Copa Intercontinental 20
+- Carles Manso, técnico del Andorra: "Queremos seguir hablando solo de fútbol y centrarnos en ello"
+- El fútbol, al límite
+- ¡La Fiesta del Fútbol ya está aquí! Disfruta de 40 partidos en 16 días
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
-- Report Oosterwolde targeted by Juventus after failed Roma move
-- McKennie: ‘Juventus must take responsibility and match Monza intensity’
-- Spalletti: ‘Juventus so sluggish, difficult to explain, but there was a red card’
-- Kenan Yildiz comeback after 5 months ruined by Juventus defeat
-- Serie A | Juventus 1-2 Monza: Unexpected collapse for Old Lady
-- Francisco Conceicao ‘very happy at Juventus, but they need to decide’ warns agent
-- Sarri ‘can finally feel Atalanta are my team’ after 3-0 victory
-- Why Italy international Tonali is out of Tottenham’s Premier League match tonight
-- Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa
-- Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’
-- Serie A | Atalanta 3-0 Genoa: Krstovic can’t stop and Dea leapfrog Napoli
-- Official: Ferguson out for 6-8 weeks after Bologna injury
+- Iraola confirms Chiesa’s out-of-favour status at Liverpool: ‘Don’t give up’
+- Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’
+- Malagò and Buonfiglio argue over bugged office allegations: ‘I’d already reported it to the police’
+- Official: Juventus appoint Cangini as new Head of Scouting
+- Why Juventus and Napoli Are Struggling to Keep Pace with Serie A’s Leading Clubs
+- Video: Fabregas welcomes Cassano back to Como after Italy U17 World Cup victory
+- Report: Napoli secure Thorstvedt but could bring transfer forward to January
+- Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka
+- Barcelona President Laporta sends Balde warning to Juventus: ‘Convinced he can stay’
+- Como interested in January loan for Chelsea striker Emegha
+- Napoli make contact with Ranieri after resignation from Italy role
+- Report: Milan lining up €10m Nagida bid and have two Premier League alternatives
 
 **Kicker** (20)
-- Die 15 steht in der Luft, der BVB mit der Schale da
-- ESP - CEL: Elfmeter in der 97. Minute
-- Woltemade mit der Spitze, Gatti mit dem Eigentor: Juventus verliert gegen Monza
-- Espanyol - Vigo: Gelb-Rote Karte für Febas in der 90.+4 Minute
-- ESP - CEL: Rote Karte für in der 93. Minute
-- Espanyol - Vigo: Tor zum 1:1 durch Ilaix Moriba in der 84. Minute
-- Monza dreht das Spiel: Juve-Verteidiger Gatti grätscht ins eigene Tor
-- Juventus - Monza: Tor zum 1:1 durch Touré in der 77. Minute
-- "Haben schon Gespräche geführt": Hirsch will MSV-Personaldecke aufplustern
-- Nach Playoff-Aus: Baumgartl verlängert in St. Louis
-- Schöner Steckpass leitet ein: Woltemade trifft schon wieder für Juve
-- Espanyol - Vigo: Tor zum 1:0 durch Javi Hernandez in der 16. Minute
+- Nach Pyro-Vorfall in Kiel: Verletzter Fan auf dem Weg der Besserung
+- BVB-Frauen auf Kurs: Maximal-Ausbeute und ein klarer Auftrag
+- WM 2030: Sechs Teams qualifiziert und wohl keine Aufstockung auf 64 WM-Teilnehmer
+- Eigner verlängert in Eltersdorf und könnte Vereinsgeschichte schreiben
+- Nach Trump-Ehrung: FIFA überarbeitet umstrittenen Friedenspreis
+- Mourinho kontert Kritik von Endrick-Berater: "Wenn er ihm mehr Ruhe geben würde ..."
+- LIVE! PSG nachlässig: Sundowns verbuchen ersten Schuss aufs Tor
+- Gouweleeuw mit emotionalen Worten: "Kreis schließt sich für mich"
+- Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten
+- Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung
+- Neues Stadion und neuer Stadtteil: Newcastle plant Großprojekt
+- Zuletzt zwei Siege: Kommt die Winterpause für Kaiserslautern II zur Unzeit?
 
 **L'Equipe** (40)
-- Futur stade du PSG : l'heure de vérité finalement repoussée à 2027 ?
-- 700 000 euros bruts mensuels et primes pour actions « décisives » : le contrat en or de Pierre-Emerick Aubameyang à l'OM
-- Bruno Genesio veut garder à tout prix Amine Gouiri, la pierre angulaire de son attaque à l'OM
-- L'arbitrage français joue sa petite comédie en coulisses et les clubs en sont les dindons de la farce
-- Tenu en haute estime par son entraîneur et fixé en pointe, Amine Gouiri est devenu plus fort que jamais à l'OM
-- Toujours sous « vigilance renforcée » en raison du conflit au Moyen-Orient, Doha se prépare à accueillir la finale de la Coupe intercontinen
-- Le scandale Bastien : les mots qui déchirent l'arbitrage français
-- Benfica vient à bout de Braga au buzzer dans un choc spectaculaire et reste au contact de Porto
-- Malago dénonce une mise sur écoute de ses bureaux
-- Vincent Hognon se plaint d'un penalty oublié pour Sochaux contre Montpellier : « S'ils ne voient pas ça, il faut changer de métier... »
-- Jorge Mendes : « Avec 1000 buts, Cristiano Ronaldo sera le plus grand »
-- Malago : « Le football italien avait l’occasion de changer »
+- Un an après son attribution controversée à Donald Trump, le prix FIFA de la paix va être remanié
+- Mourinho tacle l'agent d'Endrick
+- Mourinho : « Nous ne pouvons pas nous faire éliminer par Avila »
+- Cible du PSG, Antonio Nusa a-t-il le profil pour remplacer Désiré Doué et Khvitcha Kvaratskhelia ?
+- Ligue 2 : le match entre Reims et Laval décalé de deux jours à la demande de la préfecture de la Marne
+- Miguel Cardoso, l'entraîneur qui jouait « à la baballe » au FC Nantes, s'est offert une douce revanche aux Mamelodi Sundowns
+- Le PSG met son équipe type avec Warren Zaïre-Emery au milieu pour la finale de la Coupe intercontinentale
+- Où voir la finale PSG - Mamelodi Sundowns ?
+- Incidents en tribunes lors de la réception du Levski Sofia : les sanctions de l'UEFA contre l'OM finalement annoncées vendredi
+- Des représentants du Real Madrid se rendent à Hong Kong pour tourner la page de la polémique Kylian Mbappé en Chine
+- Au niveau des sponsors, le PSG est désormais beaucoup moins dépendant du Qatar
+- Jusqu'à 112 000 euros à se partager par match : les juteux déplacements des arbitres étrangers en Arabie saoudite
 
 **Foot Mercato** (40)
-- Le Bayern Munich va tenter de recruter Kai Havertz
-- OM : la réponse cash d’Amine Gouiri sur son avenir
-- Real Madrid : Kylian Mbappé a remporté un nouveau trophée
-- Ligue 1 : le nouveau scandale d’arbitrage met le feu aux poudres !
-- Patrice Evra porte une lourde accusation contre Manchester City et QPR !
-- L’Inter veut déjà se débarrasser de John Stones
-- "Même pas le droit de nettoyer nos crampons" : Patrice Evra détruit les joueurs de Manchester United !
-- PSG : Jérôme Rothen critique la méthode Luis Enrique
-- Coupe Intercontinentale 2026 : qui est le Mamelodi Sundowns, futur adversaire du PSG
-- PL : Hull City fait chuter Tottenham et grimpe à la 6e place
-- Serie A : la Juventus battue à domicile par Monza
-- Ligue 2 : pas de vainqueur entre Sochaux et Montpellier
+- PSG : l’ouverture du score de Ferran Torres face au Mamelodi
+- La presse russe annonce une surprenante piste pour l’OM !
+- Arsenal-Manchester City : les audios de la VAR révèlent une grosse erreur d’arbitrage
+- Barcelone : Alejandro Balde ouvre la porte à un départ cet hiver
+- JT Foot Mercato : le Bayern veut virer une nouvelle star
+- Crise à Strasbourg, le directeur sportif tire la sonnette d’alarme
+- L’OL et Monaco sur Norman Bassette
+- Coupe du Monde 2030 : la FIFA officialise les six premiers pays qualifiés
+- Leonardo Jardim révèle l’incroyable boulette commise par Monaco avec Kylian Mbappé
+- «Si son agent lui apportait la tranquillité d’esprit, il jouerait peut-être davantage», José Mourinho cartonne l’entourage d’Endrick
+- PSG - Mamelodi Sundowns : les compositions officielles
+- L’Algérie annonce refuser d’organiser les prochaines CAN
 
 **Record** (20)
-- <![CDATA[ Campeões Knicks resistem em Houston com Mikal Bridges em destaque ]]>
-- <![CDATA[ Luz explodiu ao último toque ]]>
-- <![CDATA[ Sem pedir licença: Neemias Queta voou num alley oop e afundou na cara de Alex Sarr ]]>
-- <![CDATA[ Jogadores do Hull City festejam com máscara da cara de ex-Tottenham: «Sem dúvida valeu o cartão amarelo» ]]>
-- <![CDATA[ Neemias Queta faz uma das suas melhores exibições da época e Celtics somam sétima vitória seguida ]]>
-- <![CDATA[ Caio Santana vai para cima de Maxi Araújo: «No futebol não há impossíveis» ]]>
-- <![CDATA[ Gifford Miller a torcer pelo Atlético... em bom português: «Vou estar na bancada» ]]>
-- <![CDATA[ Ferro chega moralizado a Alvalade para entrar no lote de centenários na 1.ª Liga ]]>
-- <![CDATA[ Rafa gera impaciência ]]>
-- <![CDATA[ FC Porto nota atitude provocatória em João Gonçalves ]]>
-- <![CDATA[ Os segredos de Kaique: dos penáltis com muito estudo e mind games até à liderança silenciosa ]]>
-- <![CDATA[ Chelsea quer Derry a jogar ]]>
+- <![CDATA[ Miguel Lima e Manel Pires Lima baixam a terceiro em 420 no Mundial de vela jovem ]]>
+- <![CDATA[ Sport volta a sondar Matheus Mendes ]]>
+- <![CDATA[ Belgrano contrata astrólogo para duelo com Boca Juniors ]]>
+- <![CDATA[ The Sims junta-se novamente à Primark ]]>
+- <![CDATA[ Al Fayha-Al Nassr, em direto ]]>
+- <![CDATA[ PSG-Mamelodi, em direto ]]>
+- <![CDATA[ César Peixoto recuperou mística do Wolverhampton ]]>
+- <![CDATA[ A conversão ]]>
+- <![CDATA[ Marco Silva volta à arbitragem da eliminatória com o Torreense: «Não apontei o dedo a ninguém...» ]]>
+- <![CDATA[ Marco Silva coloca água na fervura: «Ninguém está eufórico com absolutamente nada» ]]>
+- <![CDATA[ Matheus Assunção despede-se do Joinville e vai reforçar o Benfica ]]>
+- <![CDATA[ Compra do Cagliari deixa Serie A com 13 clubes entregues a capital estrangeiro ]]>
 
 **Ole** (10)
-- Campaz les ofreció disculpas a los hinchas de Rosario Central
-- "Cuando el mundo se detiene", el documental que repasa el Mundial 2026, con la narración de Guillermo Francella
-- La reconstrucción de Belgrano en la era Artime y el nuevo desafío ante River
-- De juntarse a ver los partidos a competir en el fútbol español: la increíble historia de San Lorenzo de Catalunya
-- El Comisionado de la MLS dejó atrás su cruce con Messi y lo llenó de elogios: "Le mostró al mundo cómo cambió la liga"
-- Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami
-- Zielinski, a detalles de renovar con Belgrano en vísperas del Trofeo de Campeones ante River
-- River, el campeón más extremista
-- Se crió en un club, se forjó en el Ascenso y es amigo de Tapia: el camino de Nakis a la presidencia de Independiente
-- Boca superó a River en el ranking de la Conmebol y lo desplazó del podio
+- La disputa entre River, Independiente, Mineiro y otro grande de Brasil por Nicolás Tagliafico
+- La millonaria cifra que desembolsaría el Manchester United de Pochettino por un delantero
+- La FIFA revisará el Premio de la Paz tras la polémica por la distinción a Donald Trump
+- Las duras críticas de D'Onofrio luego del título de River
+- Alerta en San Lorenzo: Facundo Farías intimó al club
+- Oficial: ¿cómo se reparten los 48 cupos para el Mundial 2030?
+- Emelec despidió a un ex Boca tras solo nueve partidos y se quedó sin entrenador
+- Mourinho recogió el guante y apuntó contra el representante de Endrick: “Necesita tranquilidad”
+- La vuelta de Cristian Medina a Boca: el pedido del Vasco y qué chances hay
+- Kudelka explicó las razones de su salida de Newell's: "La parte económica no es ningún motivo de no continuar"
 
 **Infobae** (40)
-- Mano a mano con el argentino Mattia Colnaghi: “Red Bull no tiene miedo en poner a sus jóvenes en un auto de Fórmula 1”
-- Los futbolistas de River Plate que deben volver luego de sus préstamos en otros clubes
-- Toti Pasman redobló la apuesta y volvió a cruzar al conductor de El Chiringuito tras la derrota de España en la final del Mundial Sub 17
-- “Si seguimos así, estamos jodidos”: la fuerte arenga de Cristiano Ronaldo en el calentamiento que expuso al Al Nassr ante Al Shabab
-- La sorprendente actuación de Rodrigo De Paul en su despedida de soltero: el histórico tema que cantó con una reconocida banda
-- “¿Nunca me va a hablar?“: una ex figura del Barcelona reveló cómo lo sorprendió Messi el día en el que rompió el hielo
-- Video: las mejores jugadas del Changuito Zeballos en el histórico triunfo del Monza ante la Juventus en Turín
-- Le atajó un penal a su novia y la eliminó de un importante torneo: “Nuestra relación es fuera de la cancha”
-- Alpine reveló el impacto que tuvo el road show de Colapinto en un F1 en Buenos Aires: “El amor y la pasión están ahí”
-- La increíble pelea de boxeo en vivo entre Oscar Ruggeri y Federico Bulos: “El Cabezón es una bestia”
-- “La saqué barata”: el durísimo accidente que sufrió Tiziano Gravier, el hijo de Valeria Mazza, de cara a la Copa del Mundo de esquí
-- Dejó en el camino a su marcador y definió con jerarquía: el golazo del Diablito Echeverri en el triunfo del Benfica
+- PSG le gana 1-0 al Mamelodi Sundowns por la final de la Copa Intercontinental
+- FIFA confirmó cómo repartirá las plazas entre las federaciones para el Mundial 2030 y anunció un cambio clave para clasificar al certamen
+- Tiziano Gravier habló de su brutal accidente a 120 km/h: “Tuvimos que ir de urgencia a la clínica para chequear que no me haya roto la tibia
+- Maxi Moralez reveló el diálogo sobre Racing que derivó en un tenso cruce con Rodrigo De Paul y Lionel Messi
+- La insólita posición de Franco Colapinto en el ranking de los mejores pilotos de la F1 que elaboró un medio inglés
+- El detalle de los 35 millones que debe Independiente: “Hay más deudas que alcanzan los 45 o 50 millones”
+- La decisión de Boca Juniors con los futbolistas que vuelven de los préstamos en otros clubes
+- Histórico: Conmebol podría tener hasta ocho selecciones en el Mundial 2030
+- La pregunta a Juan Román Riquelme por la reelección que generó un incómodo momento durante una nota en vivo: “Chau, chau…”
+- Una patada en los testículos desató una tensa pelea entre Nikola Jokic y Ja Morant en la NBA: ambos fueron expulsados
+- El plan de seducción de la figura del tenis Jannik Sinner para conocer a una modelo que tiene pareja: “A él le gustaría algo más que una ami
+- Las razones detrás de la renuncia del director de Ferrari que impactó a la F1: la crisis con Hamilton, su salud y las críticas por el idioma
 
 **Google News AR** (40)
-- De juntarse a ver los partidos a competir en el fútbol español: la increíble historia de San Lorenzo de Catalunya
-- Un histórico arquero del fútbol internacional confirmó su presencia en la despedida de Carlos Tevez
-- Estudiantes quiere hacerse fuerte en el “fútbol 5”
-- Trabajos en Pontevedra y tecnología para el fútbol
-- Este VAR altera el espíritu del fútbol
-- La Escuela de Fútbol del Club Clodomira tuvo un merecido reconocimiento
-- Viedma será sede de una clínica de fútbol femenino a cargo de la referente Valentina Cámara
-- Racing confirmó dos incorporaciones para el área de fútbol profesional de cara a 2027
-- Venció dos veces al cáncer y se despide del fútbol con una Eurocopa y cinco títulos con el Inter: “He caído y me he levantado”
-- La respuesta de Estudio Fútbol a los dichos de Gaudio
-- Luciano Nakis rearma el fútbol de Independiente: candidatos a DT y asesores
-- Villa presentó la segunda edición del Seven de Fútbol playero juvenil
+- Venta de entradas para el Trofeo de Campeonas - Racing Club
+- La Escuela Sociodeportiva de Fútbol celebró el cierre de sus actividades con una jornada recreativa
+- De Alta Córdoba a Doha. Cavagliatto, cada vez más fuerte en el poder del fútbol argentino
+- Boca tiene al jugador más caro del fútbol argentino
+- Se conoció el top 10 de los clubes más cotizados del fútbol argentino: el astronómico valor de Boca y River
+- "Histórico para el fútbol sudamericano": Domínguez celebró la decisión de FIFA
+- El VAR y la utopía del fútbol justo
+- Acuerdo histórico en el fútbol europeo: nuevas reglas de descanso para frenar la sobrecarga de partidos
+- El fútbol europeo acordó nuevas pautas de descanso para los jugadores: los detalles de la resolución
+- Aranda destronó a Almada y es el jugador más caro del fútbol argentino
+- 25 de Mayo: Egüen cerró la primera etapa del programa “25 Fútbol Camp” con 10 juveniles que llegarán a Nueva Chicago
+- Fernando Gaibor alza la voz por la violencia en el fútbol peruano
 
 **ge.globo** (40)
-- Arsenal pode pagar quase R$ 800 milhões por Vini Jr., diz rádio inglesa
-- Mau cheio e busca por culpados: câmeras flagram cena inusitada no vestiário do Barcelona: “Quem foi?”
-- Corinthians: Seedorf chama Lucca Caramico, joia da base, para pré-temporada no profissional
-- Corinthians x Athletico pela Supercopa Sub-17: onde assistir ao vivo, horário e informações
-- Fábio, do Fluminense, entra para o Livro dos Recordes como jogador com mais partidas na história do futebol
-- Cédric desabafa sobre afastamento no São Paulo: "Tiraram meu chão e até hoje não entendi"
-- Gol de Huguinho contra o Bahia é eleito o mais bonito do Botafogo em 2026; veja
-- Palmeiras supera em quase 400% a previsão do orçamento com premiações em 2026
-- Roberto Firmino celebra conquista da Copa do Catar com o Al Sadd: "Merecemos o título"
-- Chegada de Joaquín Papa pode dar sobrevida a De la Cruz no Flamengo
-- Conheça Breno Sales, jovem que pode render mais de R$ 100 milhões ao Vasco antes de entrar em campo
-- Como promessa do Atlético-MG desbancou Neymar e Gabigol em desafio e renovou contrato
+- Paris Saint-Germain x Mamelodi Sundowns - Copa Intercontinental 2026 - Ao vivo - globoesporte.com
+- Ex-Fluminense, volante do Atlético-MG promove evento de Natal em comunidade onde cresceu no Rio
+- Libertadores: com Santos e Athletico-PR, veja potes para sorteio da fase prévia
+- Aos 24 anos, Bucky Irving publica despedida e indica aposentadoria da NFL
+- Jardim admite dificuldades de técnicos no Flamengo após sucesso de Jesus e cita conjunto de fatores em saída
+- Fluminense cai em ranking de jogadores formados na base utilizados no Brasileirão; veja o detalhamento
+- Vitor Roque, do Palmeiras, é punido com um jogo de suspensão por expulsão na final da Copa do Brasil
+- Fifa aprova distribuição de 250 milhões de dólares a clubes; América do Sul terá 30 milhões
+- Rafael Guanaes assina contrato com o São Paulo
+- Cabe no seu time? Cria do Cruzeiro rescinde contrato na China e fica livre no mercado
+- Copa do Mundo 2030: Fifa anuncia divisão de vagas por continente; veja
+- Defesa de Bigode critica decisão a favor de Scarpa em caso de criptomoedas: "Potencial violação à Constituição"
 
 Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)
