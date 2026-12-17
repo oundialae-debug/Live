@@ -1449,3 +1449,21 @@
 - BBC: Arsenal agree deal to appoint Cushing as manager
 - BBC: Arsenal won title despite most injuries in Europe
 
+## 17/12 14:42 · Newcastle plan new stadium · revisar
+- Motivo: palabra sensible en los titulares: bombshell
+- Temas: Newcastle
+- BBC: Newcastle United announce plan to build new stadium
+- Guardian: Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium
+- Sky Sports: Newcastle to explore development of new 'world-class' stadium
+- talkSPORT: Newcastle plan to build £1.3bn stadium to replace St James’ Park in major announcement
+- Daily Mail: CRAIG HOPE: Newcastle leaving St James' Park is the RIGHT call - no matter the sadness and the risks, this is why ambition must trump emotion
+
+## 17/12 14:42 · United eye surprise striker · revisar
+- Motivo: datos que no salen en los titulares: 0
+- Temas: Manchester
+- Guardian: Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts
+- Guardian: Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’
+- talkSPORT: Manchester United backed to make surprise move for zero-goal Premier League striker
+- Planet Football: The best retro Manchester United shirts including Rooney and Beckham’s best
+- FourFourTwo: First Manchester United January move given green light, as Mauricio Pochettino weakens rivals: report
+
