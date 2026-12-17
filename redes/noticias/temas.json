@@ -1,6 +1,102 @@
 {
- "generado": "2026-12-17T13:40+00:00",
+ "generado": "2026-12-17T19:13+00:00",
  "temas": [
+  {
+   "tema": "Bayern",
+   "medios": 15,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football365",
+    "Google News AR",
+    "Google News ES",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Ole",
+    "Record",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal: Ornstein clarifies Bayern Munich interest in Havertz after claims Gunners are ready to sell",
+     "url": "https://www.football365.com/news/arsenal-ornstein-bayern-munich-havertz-ready-sell",
+     "pub": "2026-12-16T10:03+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "JT Foot Mercato : le Bayern veut virer une nouvelle star",
+     "url": "https://www.footmercato.net/a1828250644075737368-jt-foot-mercato-le-bayern-veut-virer-une-nouvelle-star",
+     "pub": "2026-12-16T15:59+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Agacé, le Bayern Munich a fixé le prix de vente de Lennart Karl !",
+     "url": "https://www.footmercato.net/a7314357627025701336-agace-le-bayern-munich-a-fixe-le-prix-de-vente-de-lennart-karl",
+     "pub": "2026-12-16T13:22+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
+     "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+     "pub": "2026-12-17T13:04+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
+     "url": "https://www.espn.com/soccer/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot",
+     "pub": "2026-12-17T13:32+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "UWCL grades for all 18 teams: Bayern get A+ after surprise 4-2 win vs. Barça",
+     "url": "https://www.espn.com/soccer/story/_/id/50789758/women-champions-league-uwcl-barcelona-bayern-arsenal",
+     "pub": "2026-12-17T08:44+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Lewandowski se ofrece al Bayern: \"Estaría encantado de ayudar\"",
+     "url": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264213/lewandowski-ofrece-bayern-estaria-encantado-ayudar.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Kompany: \"Bayern ist nicht wie Vereine in der Premier League\"",
+     "url": "https://www.kicker.de/kompany-bayern-ist-nicht-wie-vereine-in-der-premier-league-1281925/video#omrss",
+     "pub": "2026-12-17T09:46+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
+     "url": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel#omrss",
+     "pub": "2026-12-17T09:02+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "L'international marocain Ismael Saibari a repris la course à l'entraînement avec le Bayern Munich",
+     "url": "https://www.lequipe.fr/Football/Actualites/L-international-marocain-ismael-saibari-a-repris-la-course-a-l-entrainement-avec-le-bayern-munich/1751521#at_medium=RSS_feeds",
+     "pub": "2026-12-17T13:20+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Un retour de Lewandowski, des recrues cet hiver… le Bayern Munich fait le point sur les dossiers chauds du mercato",
+     "url": "https://www.footmercato.net/a6734781915330134048-un-retour-de-lewandowski-des-recrues-cet-hiver-le-bayern-munich-fait-le-point-sur-les-dossiers-chauds-du-mercato",
+     "pub": "2026-12-17T11:45+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Police called after masked man invades Bayern Munich’s training ground",
+     "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+     "pub": "2026-12-17T18:33+00:00"
+    }
+   ]
+  },
   {
    "tema": "Newcastle",
    "medios": 13,
@@ -97,7 +193,7 @@
   },
   {
    "tema": "Arsenal",
-   "medios": 12,
+   "medios": 13,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -108,6 +204,7 @@
     "Google News EN",
     "Guardian",
     "L'Equipe",
+    "Mirror",
     "Planet Football",
     "Sky Sports",
     "Yahoo"
@@ -157,12 +254,6 @@
      "pub": "2026-12-16T15:17+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "'It will live with me forever': Revealed - the secrets of how Fleetwood beat Arsenal, from 'a job and a half' to why they targeted Martin Zubimendi and their penalty training, as they bid to take down Everton",
-     "url": "https://www.dailymail.com/sport/football/article-16370503/fleetwood-jake-batty-arsenal-everton-cup.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-16T02:00+00:00"
-    },
-    {
      "medio": "Planet Football",
      "titulo": "Arsenal quiz: Every club captain of the Premier League era",
      "url": "https://www.planetfootball.com/quizzes/arsenal-every-captain-premier-league-era",
@@ -185,6 +276,106 @@
      "titulo": "Martin Keown recalls his son expecting a trophy after every Arsenal match",
      "url": "https://www.fourfourtwo.com/person/dad-why-didnt-they-hand-out-a-trophy-martin-keown-on-his-sons-hilariously-high-expectations-after-arsenals-double",
      "pub": "2026-12-16T09:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal reach decision on signing Antonio Nusa for €125m in January",
+     "url": "https://www.football365.com/news/antonio-nusa-arsenal-rb-leipzig-january-transfer-latest",
+     "pub": "2026-12-16T13:49+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Liverpool",
+   "medios": 13,
+   "lista_medios": [
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "FourFourTwo",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Planet Football",
+    "Sky Sports",
+    "Telegraph",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "Sky Sports",
+     "titulo": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+     "url": "https://www.skysports.com/football/news/12040/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+     "pub": "2026-12-16T14:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Liverpool have lost their fear factor at Anfield - and now Andoni Iraola's team are paying for it on the pitch, writes LEWIS STEELE",
+     "url": "https://www.dailymail.com/sport/football/article-16370619/Liverpool-fans-Anfield-owners-FSG-Bhatia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-16T15:44+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "How to watch Liverpool vs Bournemouth for free - TV channel, live stream, kick-off time",
+     "url": "https://www.mirror.co.uk/sport/football/news/how-watch-liverpool-vs-bournemouth-37978978",
+     "pub": "2026-12-16T17:00+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name every year that Liverpool have won the League Cup?",
+     "url": "https://www.planetfootball.com/quizzes/liverpool-every-year-win-league-cup",
+     "pub": "2026-12-16T14:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Liverpool vs Bournemouth for FREE: Live Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-bournemouth-carabao-cup-2026-27-free",
+     "pub": "2026-12-16T17:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd: £60m Liverpool target ‘interested’ in Old Trafford move as Red Devils consider PL outcast",
+     "url": "https://www.football365.com/news/man-utd-jacobs-interest-pl-outcast-cb-alternative-bassey-collins",
+     "pub": "2026-12-16T16:16+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Andy Robertson makes shock Liverpool return while historic privilege finds an unlikely foe",
+     "url": "https://www.football365.com/news/andy-robertson-liverpool-return-spending-fairness-mediawatch",
+     "pub": "2026-12-16T12:30+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Iraola approves £100m Liverpool transfer for Premier League ‘class act’ – ‘I’m sure they will’",
+     "url": "https://www.football365.com/news/liverpool-iraola-approves-scott-transfer-bournemouth",
+     "pub": "2026-12-16T11:26+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd, Liverpool suffer big Balde blow as INEOS could ‘overpay’ for Araujo instead",
+     "url": "https://www.football365.com/news/man-utd-suffer-huge-balde-barcelona-blow-overpay-araujo",
+     "pub": "2026-12-16T10:42+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer ‘plans’ revealed",
+     "url": "https://www.football365.com/news/liverpool-react-chelsea-ryan-gravenberch-transfer-plans-revealed",
+     "pub": "2026-12-16T08:45+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free",
+     "url": "https://sports.yahoo.com/soccer/articles/liverpool-v-bournemouth-tv-channel-060000930.html",
+     "pub": "2026-12-16T17:13+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "£10m move for Ligue1 midfielder an option for Liverpool",
+     "url": "https://sports.yahoo.com/soccer/articles/10m-move-ligue1-midfielder-option-165000705.html",
+     "pub": "2026-12-16T16:50+00:00"
     }
    ]
   },
@@ -282,95 +473,94 @@
    ]
   },
   {
-   "tema": "Liverpool",
-   "medios": 12,
+   "tema": "FIFA",
+   "medios": 11,
    "lista_medios": [
     "Daily Mail",
     "ESPN",
     "Foot Mercato",
-    "Football Italia",
-    "Football365",
-    "FourFourTwo",
-    "Guardian",
+    "Google News AR",
+    "Infobae",
+    "Kicker",
     "L'Equipe",
     "Mirror",
-    "Planet Football",
-    "Sky Sports",
+    "Mundo Deportivo",
+    "Ole",
     "Yahoo"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
     {
-     "medio": "Sky Sports",
-     "titulo": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-     "url": "https://www.skysports.com/football/news/12040/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-     "pub": "2026-12-16T14:00+00:00"
+     "medio": "Yahoo",
+     "titulo": "🚨FIFA confirms 2030 World Cup places for each confederation",
+     "url": "https://sports.yahoo.com/soccer/articles/fifa-confirms-2030-world-cup-151900056.html",
+     "pub": "2026-12-16T15:19+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Liverpool have lost their fear factor at Anfield - and now Andoni Iraola's team are paying for it on the pitch, writes LEWIS STEELE",
-     "url": "https://www.dailymail.com/sport/football/article-16370619/Liverpool-fans-Anfield-owners-FSG-Bhatia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-16T15:44+00:00"
+     "medio": "Mundo Deportivo",
+     "titulo": "La millonada que repartirá la FIFA entre todos los clubes del mundo",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20261216/1004263878/millonada-repartira-fifa-todos-clubes-mundo.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Nach Trump-Ehrung: FIFA überarbeitet umstrittenen Friedenspreis",
+     "url": "https://www.kicker.de/nach-trump-ehrung-fifa-ueberarbeitet-umstrittenen-friedenspreis-1281746/artikel#omrss",
+     "pub": "2026-12-16T15:46+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Un an après son attribution controversée à Donald Trump, le prix FIFA de la paix va être remanié",
+     "url": "https://www.lequipe.fr/Football/Actualites/Un-an-apres-son-attribution-controversee-a-donald-trump-le-prix-fifa-de-la-paix-va-etre-remanie/1751362#at_medium=RSS_feeds",
+     "pub": "2026-12-16T17:09+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Manoeuvres pour lui nuire, manque de transparence... Philippe Diallo se plaint auprès de la FIFA",
+     "url": "https://www.lequipe.fr/Football/Article/Manoeuvres-pour-lui-nuire-manque-de-transparence-philippe-diallo-se-plaint-aupres-de-la-fifa/1751181#at_medium=RSS_feeds",
+     "pub": "2026-12-16T10:03+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Coupe du Monde 2030 : la FIFA officialise les six premiers pays qualifiés",
+     "url": "https://www.footmercato.net/a3395824672838129533-coupe-du-monde-2030-la-fifa-officialise-les-six-premiers-pays-qualifies",
+     "pub": "2026-12-16T15:28+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "La FIFA revisará el Premio de la Paz tras la polémica por la distinción a Donald Trump",
+     "url": "https://www.ole.com.ar/futbol-internacional/fifa-revisara-premio-paz-tras-polemica-distincion-donald-trump_0_A7I1QJfCAj.html",
+     "pub": "2026-12-16T17:09+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "FIFA confirmó cómo repartirá las plazas entre las federaciones para el Mundial 2030 y anunció un cambio clave para clasificar al certamen",
+     "url": "https://www.infobae.com/deportes/2026/12/16/fifa-confirmo-como-repartira-las-plazas-entre-las-federaciones-para-el-mundial-2030-y-anuncio-un-cambio-clave-para-clasificar-al-certamen/",
+     "pub": "2026-12-16T16:36+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "\"Histórico para el fútbol sudamericano\": Domínguez celebró la decisión de FIFA",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMzgwMVNQVDlVeG11b256OGRjTXFaUU96OXN0YVNUcXlhOXVmYXB0SGN1dHRZUDN2Zmw2VHhpaU1DV0lQVk9MWnNTUm9sLTZMZ1JmWndlRTJNalFaMTREdTZtMWhRZWhKMzA1TV9yel9ZN18yUVlJTXFiZXB3NE83RFJaRzR3RnJUVjNWSU5iRkdtUG5PS1MzQVJrNnR5N1lnUUl6X2stNzBvbHo4akxHX3RfRW56UGdwM1JnWVd4UmJYVEh2Y0N1M3F1NDlaRnhwRTdQT21LWmp0WEVKaENCRkpCOVpZbDN6bkdsbndkQ1FxRW12R1pVNGtiTQ?oc=5",
+     "pub": "2026-12-16T16:08+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
+     "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+     "pub": "2026-12-17T13:32+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "How to watch Liverpool vs Bournemouth for free - TV channel, live stream, kick-off time",
-     "url": "https://www.mirror.co.uk/sport/football/news/how-watch-liverpool-vs-bournemouth-37978978",
-     "pub": "2026-12-16T17:00+00:00"
+     "titulo": "FIFA peace prize will not be awarded this year after Donald Trump win",
+     "url": "https://www.mirror.co.uk/sport/football/news/fifa-peace-prize-donald-trump-37985594",
+     "pub": "2026-12-16T18:30+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Can you name every year that Liverpool have won the League Cup?",
-     "url": "https://www.planetfootball.com/quizzes/liverpool-every-year-win-league-cup",
-     "pub": "2026-12-16T14:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Liverpool vs Bournemouth for FREE: Live Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-bournemouth-carabao-cup-2026-27-free",
-     "pub": "2026-12-16T17:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: £60m Liverpool target ‘interested’ in Old Trafford move as Red Devils consider PL outcast",
-     "url": "https://www.football365.com/news/man-utd-jacobs-interest-pl-outcast-cb-alternative-bassey-collins",
-     "pub": "2026-12-16T16:16+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Andy Robertson makes shock Liverpool return while historic privilege finds an unlikely foe",
-     "url": "https://www.football365.com/news/andy-robertson-liverpool-return-spending-fairness-mediawatch",
-     "pub": "2026-12-16T12:30+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Iraola approves £100m Liverpool transfer for Premier League ‘class act’ – ‘I’m sure they will’",
-     "url": "https://www.football365.com/news/liverpool-iraola-approves-scott-transfer-bournemouth",
-     "pub": "2026-12-16T11:26+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd, Liverpool suffer big Balde blow as INEOS could ‘overpay’ for Araujo instead",
-     "url": "https://www.football365.com/news/man-utd-suffer-huge-balde-barcelona-blow-overpay-araujo",
-     "pub": "2026-12-16T10:42+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer ‘plans’ revealed",
-     "url": "https://www.football365.com/news/liverpool-react-chelsea-ryan-gravenberch-transfer-plans-revealed",
-     "pub": "2026-12-16T08:45+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-v-bournemouth-tv-channel-060000930.html",
-     "pub": "2026-12-16T17:13+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "£10m move for Ligue1 midfielder an option for Liverpool",
-     "url": "https://sports.yahoo.com/soccer/articles/10m-move-ligue1-midfielder-option-165000705.html",
-     "pub": "2026-12-16T16:50+00:00"
+     "medio": "Kicker",
+     "titulo": "Fall Balogun: Belgien will juristisch gegen FIFA vorgehen",
+     "url": "https://www.kicker.de/fall-balogun-belgien-will-juristisch-gegen-fifa-vorgehen-1281903/artikel#omrss",
+     "pub": "2026-12-17T09:08+00:00"
     }
    ]
   },
@@ -466,6 +656,97 @@
    ]
   },
   {
+   "tema": "Chelsea",
+   "medios": 10,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "Google News EN",
+    "Mirror",
+    "Sky Sports",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "Sky Sports",
+     "titulo": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+     "url": "https://www.skysports.com/football/news/12040/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+     "pub": "2026-12-16T14:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Chelsea can fix major issue by signing 94-cap England international",
+     "url": "https://talksport.com/football/4769222/chelsea-john-stones-transfer-inter-milan/",
+     "pub": "2026-12-16T13:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
+     "url": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-16T17:00+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
+     "url": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
+     "pub": "2026-12-16T14:19+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer ‘plans’ revealed",
+     "url": "https://www.football365.com/news/liverpool-react-chelsea-ryan-gravenberch-transfer-plans-revealed",
+     "pub": "2026-12-16T08:45+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
+     "url": "https://football-italia.net/report-inter-offered-chuwuemeka/",
+     "pub": "2026-12-16T13:59+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Como interested in January loan for Chelsea striker Emegha",
+     "url": "https://football-italia.net/como-interested-in-january-loan-for-emegha/",
+     "pub": "2026-12-16T12:32+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Chelsea : Côme prêt à récupérer Emegha !",
+     "url": "https://www.footmercato.net/a1633764050751989296-chelsea-come-pret-a-recuperer-emegha",
+     "pub": "2026-12-16T12:00+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Can Palmer salvage his season with Chelsea?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-17T07:13+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+     "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-17T09:49+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+     "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+     "pub": "2026-12-16T22:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'",
+     "url": "https://www.dailymail.com/sport/football/article-16376815/Former-Chelsea-Tottenham-boss-Andre-Villas-Boas-slapped-30-day-ban-amid-claims-told-sons-b-es-rivals-holes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T13:07+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Sundowns",
    "medios": 10,
    "lista_medios": [
@@ -557,93 +838,92 @@
    ]
   },
   {
-   "tema": "FIFA",
-   "medios": 10,
+   "tema": "Bournemouth",
+   "medios": 9,
    "lista_medios": [
-    "ESPN",
+    "Daily Mail",
     "Foot Mercato",
-    "Google News AR",
-    "Infobae",
-    "Kicker",
+    "Football365",
+    "FourFourTwo",
+    "Guardian",
     "L'Equipe",
     "Mirror",
-    "Mundo Deportivo",
-    "Ole",
-    "Yahoo"
+    "Yahoo",
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
     {
+     "medio": "Mirror",
+     "titulo": "How to watch Liverpool vs Bournemouth for free - TV channel, live stream, kick-off time",
+     "url": "https://www.mirror.co.uk/sport/football/news/how-watch-liverpool-vs-bournemouth-37978978",
+     "pub": "2026-12-16T17:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Liverpool vs Bournemouth for FREE: Live Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-bournemouth-carabao-cup-2026-27-free",
+     "pub": "2026-12-16T17:00+00:00"
+    },
+    {
      "medio": "Yahoo",
-     "titulo": "🚨FIFA confirms 2030 World Cup places for each confederation",
-     "url": "https://sports.yahoo.com/soccer/articles/fifa-confirms-2030-world-cup-151900056.html",
-     "pub": "2026-12-16T15:19+00:00"
+     "titulo": "Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free",
+     "url": "https://sports.yahoo.com/soccer/articles/liverpool-v-bournemouth-tv-channel-060000930.html",
+     "pub": "2026-12-16T17:13+00:00"
     },
     {
-     "medio": "Mundo Deportivo",
-     "titulo": "La millonada que repartirá la FIFA entre todos los clubes del mundo",
-     "url": "https://www.mundodeportivo.com/futbol/internacional/20261216/1004263878/millonada-repartira-fifa-todos-clubes-mundo.html",
-     "pub": ""
+     "medio": "Guardian",
+     "titulo": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+     "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+     "pub": "2026-12-16T21:58+00:00"
     },
     {
-     "medio": "Kicker",
-     "titulo": "Nach Trump-Ehrung: FIFA überarbeitet umstrittenen Friedenspreis",
-     "url": "https://www.kicker.de/nach-trump-ehrung-fifa-ueberarbeitet-umstrittenen-friedenspreis-1281746/artikel#omrss",
-     "pub": "2026-12-16T15:46+00:00"
+     "medio": "Daily Mail",
+     "titulo": "James McConnell comes of age on memorable night for Liverpool's Kop Kids as Victor Munoz shows Andoni Iraola why he can rival struggling Alexander Isak in Bournemouth win, writes LEWIS STEELE",
+     "url": "https://www.dailymail.com/sport/football/article-16373291/James-McConnell-Liverpool-Kop-Kids-4-2-Bournemouth-LEWIS-STEELE-Carabao-Cup.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T09:51+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Un an après son attribution controversée à Donald Trump, le prix FIFA de la paix va être remanié",
-     "url": "https://www.lequipe.fr/Football/Actualites/Un-an-apres-son-attribution-controversee-a-donald-trump-le-prix-fifa-de-la-paix-va-etre-remanie/1751362#at_medium=RSS_feeds",
-     "pub": "2026-12-16T17:09+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Manoeuvres pour lui nuire, manque de transparence... Philippe Diallo se plaint auprès de la FIFA",
-     "url": "https://www.lequipe.fr/Football/Article/Manoeuvres-pour-lui-nuire-manque-de-transparence-philippe-diallo-se-plaint-aupres-de-la-fifa/1751181#at_medium=RSS_feeds",
-     "pub": "2026-12-16T10:03+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Coupe du Monde 2030 : la FIFA officialise les six premiers pays qualifiés",
-     "url": "https://www.footmercato.net/a3395824672838129533-coupe-du-monde-2030-la-fifa-officialise-les-six-premiers-pays-qualifies",
-     "pub": "2026-12-16T15:28+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "La FIFA revisará el Premio de la Paz tras la polémica por la distinción a Donald Trump",
-     "url": "https://www.ole.com.ar/futbol-internacional/fifa-revisara-premio-paz-tras-polemica-distincion-donald-trump_0_A7I1QJfCAj.html",
-     "pub": "2026-12-16T17:09+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "FIFA confirmó cómo repartirá las plazas entre las federaciones para el Mundial 2030 y anunció un cambio clave para clasificar al certamen",
-     "url": "https://www.infobae.com/deportes/2026/12/16/fifa-confirmo-como-repartira-las-plazas-entre-las-federaciones-para-el-mundial-2030-y-anuncio-un-cambio-clave-para-clasificar-al-certamen/",
-     "pub": "2026-12-16T16:36+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "\"Histórico para el fútbol sudamericano\": Domínguez celebró la decisión de FIFA",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMzgwMVNQVDlVeG11b256OGRjTXFaUU96OXN0YVNUcXlhOXVmYXB0SGN1dHRZUDN2Zmw2VHhpaU1DV0lQVk9MWnNTUm9sLTZMZ1JmWndlRTJNalFaMTREdTZtMWhRZWhKMzA1TV9yel9ZN18yUVlJTXFiZXB3NE83RFJaRzR3RnJUVjNWSU5iRkdtUG5PS1MzQVJrNnR5N1lnUUl6X2stNzBvbHo4akxHX3RfRW56UGdwM1JnWVd4UmJYVEh2Y0N1M3F1NDlaRnhwRTdQT21LWmp0WEVKaENCRkpCOVpZbDN6bkdsbndkQ1FxRW12R1pVNGtiTQ?oc=5",
-     "pub": "2026-12-16T16:08+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
-     "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
-     "pub": "2026-12-17T13:32+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Liverpool vs Bournemouth: Reds reach semi-finals despite brief scare late on as youngsters shine for Andoni Iraola",
+     "url": "https://www.dailymail.com/sport/football/article-16373289/Liverpool-vs-Bournemouth-Carabao-Cup-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-16T22:50+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "FIFA peace prize will not be awarded this year after Donald Trump win",
-     "url": "https://www.mirror.co.uk/sport/football/news/fifa-peace-prize-donald-trump-37985594",
-     "pub": "2026-12-16T18:30+00:00"
+     "titulo": "Andoni Iraola's gamble pays off but two problems remain after win over Bournemouth",
+     "url": "https://www.mirror.co.uk/sport/football/match-reports/liverpool-bournemouth-iraola-munoz-nyoni-37985847",
+     "pub": "2026-12-16T21:52+00:00"
     },
     {
-     "medio": "Kicker",
-     "titulo": "Fall Balogun: Belgien will juristisch gegen FIFA vorgehen",
-     "url": "https://www.kicker.de/fall-balogun-belgien-will-juristisch-gegen-fifa-vorgehen-1281903/artikel#omrss",
-     "pub": "2026-12-17T09:08+00:00"
+     "medio": "Football365",
+     "titulo": "Rio Ngumoha struggles highlighted by superb Liverpool pair in Bournemouth victory",
+     "url": "https://www.football365.com/news/opinion-rio-ngumoha-struggles-highlighted-superb-liverpool-pair-bournemouth-victory",
+     "pub": "2026-12-16T22:23+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Alexis Mac Allister praises Liverpool youngsters after Bournemouth win",
+     "url": "https://sports.yahoo.com/soccer/articles/alexis-mac-allister-praises-liverpool-115000237.html",
+     "pub": "2026-12-17T11:50+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Liverpool régale face à Bournemouth et rallie les demi-finales de la Coupe de la Ligue",
+     "url": "https://www.lequipe.fr/Football/Actualites/Liverpool-regale-face-a-bournemouth-et-rallie-les-demi-finales-de-la-coupe-de-la-ligue/1751425#at_medium=RSS_feeds",
+     "pub": "2026-12-16T22:05+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "League Cup : Liverpool s’offre Bournemouth dans un festival de buts",
+     "url": "https://www.footmercato.net/a7681770839970767577-league-cup-liverpool-soffre-bournemouth-dans-un-festival-de-buts",
+     "pub": "2026-12-16T21:53+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Alex Scott, Adrien Truffert and Eli Kroupi Jr update as Premier League clubs track Bournemouth stars",
+     "url": "https://talksport.com/football/4773820/bournemouth-transfer-update-scott-truffert-kroupi/",
+     "pub": "2026-12-17T16:11+00:00"
     }
    ]
   },
@@ -828,6 +1108,353 @@
    ]
   },
   {
+   "tema": "McTominay",
+   "medios": 9,
+   "lista_medios": [
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football Italia",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-17T13:40+00:00",
+   "titulares": [
+    {
+     "medio": "ESPN",
+     "titulo": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa",
+     "url": "https://www.espn.com/soccer/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card",
+     "pub": "2026-12-17T13:32+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Scott McTominay issues apology as nasty ‘tear up’ leaves Napoli star bloodied",
+     "url": "https://talksport.com/football/4772902/scott-mctominay-bloodied-fiorentina-brawl-statement-viery/",
+     "pub": "2026-12-17T09:09+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Furious Scott McTominay is left bloodied in violent brawl with opponent: Napoli and Fiorentina players rush in to separate feuding stars before both are sent off in ugly scenes",
+     "url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T09:46+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Scott McTominay left bloodied after ex-Man Utd star involved in ugly brawl",
+     "url": "https://www.mirror.co.uk/sport/football/news/scott-mctominay-brawl-man-utd-37986407",
+     "pub": "2026-12-17T08:39+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "McTominay se disculpa tras la trifulca: \"Pido perdón, especialmente a Viery\"",
+     "url": "https://www.mundodeportivo.com/futbol/serie-a/20261217/1004264126/mctominay-disculpa-trifulca-pido-perdon-especialmente-viery.html",
+     "pub": ""
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Viery makes peace with McTominay after violent Coppa Italia clash",
+     "url": "https://football-italia.net/viery-makes-peace-with-mctominay-cup-clash/",
+     "pub": "2026-12-17T10:53+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "McTominay issues apology after Coppa Italia headloss: ‘It can happen’",
+     "url": "https://football-italia.net/mctominay-issues-apology-coppa-italia-headloss/",
+     "pub": "2026-12-17T09:02+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Today’s Papers: Napoli out of the cup, McTominay fury",
+     "url": "https://football-italia.net/todays-papers-napoli-out-mctominay-fury/",
+     "pub": "2026-12-17T08:46+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Allegri: ‘Many reasons for bad Napoli season, McTominay not fully fit’",
+     "url": "https://football-italia.net/allegri-many-reasons-for-bad-napoli-season/",
+     "pub": "2026-12-16T22:58+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Video: McTominay and Viery sent off for violent brawl",
+     "url": "https://football-italia.net/mctominay-viery-sent-off-for-violent-brawl/",
+     "pub": "2026-12-16T22:25+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Scott McTominay s'excuse après sa bagarre avec Viery en Coupe d'Italie : « Un manque de professionnalisme »",
+     "url": "https://www.lequipe.fr/Football/Actualites/Scott-mctominay-s-excuse-apres-sa-bagarre-avec-viery-en-coupe-d-italie-un-manque-de-professionnalisme/1751494#at_medium=RSS_feeds",
+     "pub": "2026-12-17T11:34+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Une bagarre dingue en Coupe d'Italie entre Viery et Scott McTominay, qui sort avec la bouche en sang",
+     "url": "https://www.lequipe.fr/Football/Actualites/Une-bagarre-dingue-en-coupe-d-italie-entre-viery-et-scott-mctominay-qui-sort-avec-la-bouche-en-sang/1751446#at_medium=RSS_feeds",
+     "pub": "2026-12-16T23:33+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Ronaldo",
+   "medios": 9,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Infobae",
+    "Mirror",
+    "Mundo Deportivo",
+    "Ole",
+    "Planet Football",
+    "Record",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-17T13:40+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
+     "url": "https://talksport.com/football/691008/highest-goalscorers-ever-ronaldo-messi-josef-bican-pele/",
+     "pub": "2026-12-17T11:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Cristiano Ronaldo hits all-time football record as 1,000-goal milestone edges nearer",
+     "url": "https://talksport.com/football/4772835/cristiano-ronaldo-breaks-goal-record-al-nassr/",
+     "pub": "2026-12-16T23:06+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Cristiano Ronaldo bags brace in Al-Nassr victory to move NINE goals away from landmark of 1000 - with help from VAR - as 41-year-old keeps up red hot scoring streak",
+     "url": "https://www.dailymail.com/sport/football/article-16375107/Cristiano-Ronaldo-Al-Nassr-1000-goals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-16T19:57+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Cristiano Ronaldo accused of body shaming young steward: Boy claims he was called 'short and fat' by Portugal icon in pre-match exchange",
+     "url": "https://www.dailymail.com/sport/football/article-16376331/Cristiano-Ronaldo-accused-body-shaming-young-steward.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T10:59+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Cristiano Ronaldo accused of body shaming as he laughs at 'small and fat' steward",
+     "url": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
+     "pub": "2026-12-16T23:44+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Comparing Cristiano Ronaldo and Lionel Messi’s stats in 2026 so far: Goals, assists, penalties…",
+     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-stats-2026-lionel-messi-goals-assists-trophies",
+     "pub": "2026-12-17T11:25+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "When will Cristiano Ronaldo score his 1000th career goal? Exact date and game predicted",
+     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-1000-goals-milestone-predicting-games-date",
+     "pub": "2026-12-17T10:15+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Cristiano Ronaldo au cœur d’une improbable polémique de harcèlement",
+     "url": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement",
+     "pub": "2026-12-17T08:20+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
+     "url": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
+     "pub": "2026-12-16T23:12+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
+     "url": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
+     "pub": "2026-12-16T19:50+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr",
+     "url": "https://talksport.com/football/4774194/manchester-united-mohamed-simakan-cristiano-ronaldo-al-nassr-transfer/",
+     "pub": "2026-12-17T16:55+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Ferran Torres, más tiburón que nunca: alcanza una cifra redonda e iguala un hito de Ronaldo",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264324/ferran-torres-tiburon-nunca-alcanza-cifra-redonda-e-iguala-hito-ronaldo.html",
+     "pub": ""
+    }
+   ]
+  },
+  {
+   "tema": "Cristiano",
+   "medios": 9,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Infobae",
+    "Mirror",
+    "Mundo Deportivo",
+    "Ole",
+    "Planet Football",
+    "Record",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-17T13:40+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
+     "url": "https://talksport.com/football/691008/highest-goalscorers-ever-ronaldo-messi-josef-bican-pele/",
+     "pub": "2026-12-17T11:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Cristiano Ronaldo hits all-time football record as 1,000-goal milestone edges nearer",
+     "url": "https://talksport.com/football/4772835/cristiano-ronaldo-breaks-goal-record-al-nassr/",
+     "pub": "2026-12-16T23:06+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Cristiano Ronaldo bags brace in Al-Nassr victory to move NINE goals away from landmark of 1000 - with help from VAR - as 41-year-old keeps up red hot scoring streak",
+     "url": "https://www.dailymail.com/sport/football/article-16375107/Cristiano-Ronaldo-Al-Nassr-1000-goals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-16T19:57+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Cristiano Ronaldo accused of body shaming young steward: Boy claims he was called 'short and fat' by Portugal icon in pre-match exchange",
+     "url": "https://www.dailymail.com/sport/football/article-16376331/Cristiano-Ronaldo-accused-body-shaming-young-steward.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T10:59+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Cristiano Ronaldo accused of body shaming as he laughs at 'small and fat' steward",
+     "url": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
+     "pub": "2026-12-16T23:44+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Comparing Cristiano Ronaldo and Lionel Messi’s stats in 2026 so far: Goals, assists, penalties…",
+     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-stats-2026-lionel-messi-goals-assists-trophies",
+     "pub": "2026-12-17T11:25+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "When will Cristiano Ronaldo score his 1000th career goal? Exact date and game predicted",
+     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-1000-goals-milestone-predicting-games-date",
+     "pub": "2026-12-17T10:15+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Cristiano Ronaldo au cœur d’une improbable polémique de harcèlement",
+     "url": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement",
+     "pub": "2026-12-17T08:20+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
+     "url": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
+     "pub": "2026-12-16T23:12+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
+     "url": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
+     "pub": "2026-12-16T19:50+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr",
+     "url": "https://talksport.com/football/4774194/manchester-united-mohamed-simakan-cristiano-ronaldo-al-nassr-transfer/",
+     "pub": "2026-12-17T16:55+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Man United 'plot January move for Cristiano Ronaldo's Al-Nassr team-mate Mohamed Simakan' - as embattled chiefs scramble to bolster Mauricio Pochettino's leaky defence",
+     "url": "https://www.dailymail.com/sport/football/article-16377267/Man-United-plot-January-Al-Nassr-defender-Mohamed-Simakan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T15:04+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Everton",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Everton to stage gigs at Hill Dickinson Stadium",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-16T12:08+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Everton news: Dixie - The Story of Football's Greatest Goalscorer",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVThwa2RwZEdCa0NmTUhRYTJUT2F5bVNOZk1VOVRtX2NFejAtM1FTTjVZbzNvNTJXZWpZMHVWSlEzdGhOUWw4RmZCSXZEYVNvTkxnMTNWVUdSZ0Y0YzBrVDhWUk54bjl2?oc=5",
+     "pub": "2026-12-16T12:19+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Prestons return as match sponsors for Everton quarter-final",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0V1c2xvcUtKbm1FUndzc1hPTnc1a2JLNGI3ZGRHTkhyWHM4X0oyN1dEUnRtODlDUk5OdVZyTjhFdUx4TUZ6Q1FlNVVPajEwejVEcXFaQ3o4YzNUM2xVSXc0Ylo2STQ2aXV6eU9rVS1Db3VyYU9JV0dzd252MmQ1RklKR2l5Q1l4NDBLdEktb0VlMWpIWUxV?oc=5",
+     "pub": "2026-12-16T17:12+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "John Stones to Chelsea claim emerges amid Everton possibility",
+     "url": "https://www.football365.com/news/john-stones-chelsea-everton-inter-milan-january-transfer-latest",
+     "pub": "2026-12-17T07:27+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Everton retain interest in Monaco’s Folarin Balogun, but…",
+     "url": "https://sports.yahoo.com/soccer/articles/everton-retain-interest-monaco-folarin-113700363.html",
+     "pub": "2026-12-17T11:37+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "STAR FOOTBALL PREVIEW Thurs: Fleetwood Town v Everton",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFRmNV83UEYzVUFfQzdHZmdJb1QyX3dCX2sxQ0wyMmR6WjgyQkVBTGFRUERPb2E3ZC1Cdy1BMldzV1dCSzhkdzY5VEcyQVFkYWpucEhOcXctUUZNc2dZNmtrdFIzZl9aNnZESlpmLXlXQ0ZTSk0yQ2R0eW02VlFtQnplbXNxY1AwZjZIQ0Fn?oc=5",
+     "pub": "2026-12-17T13:23+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+     "pub": "2026-12-17T18:51+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Everton go strong as Fleetwood eye another upset LIVE!",
+     "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049",
+     "pub": "2026-12-17T18:30+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Carabao Cup semi-final draw LIVE: Liverpool, Man City, Crystal Palace and Everton learn opponents",
+     "url": "https://www.mirror.co.uk/sport/football/news/carabao-cup-semifinal-draw-live-37987349",
+     "pub": "2026-12-17T18:46+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Fleetwood Town vs Everton for FREE: Live Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-fleetwood-town-vs-everton-carabao-cup-2026-27-free",
+     "pub": "2026-12-17T16:00+00:00"
+    }
+   ]
+  },
+  {
    "tema": "James",
    "medios": 8,
    "lista_medios": [
@@ -917,25 +1544,191 @@
    ]
   },
   {
-   "tema": "Chelsea",
+   "tema": "Messi",
+   "medios": 8,
+   "lista_medios": [
+    "Foot Mercato",
+    "Google News AR",
+    "Google News ES",
+    "Guardian",
+    "Infobae",
+    "Kicker",
+    "L'Equipe",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+     "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
+     "pub": "2026-12-16T09:00+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Marc Cucurella desvela su conversación con Leo Messi tras pedir su expulsión en la final del Mundial: \"¿Tú no lo harías?\"",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRUZjUUdPd3hVb0I4NEJDalpBRmQxbkc0djA3T2ZSYm9kbFVZVzVHdzdnX3duQWNjYkRGZWhKTWdjSndDaFhlWThEdWhaZ0ZYV0N6YTBZd1VYaVVkcHJ4VlNnS3dBc1Njbl9BZ1NLSnNxZ0t1RFRSRWg1UGk1UDZPQlJYcVlqNHBhZUt3TjYzLUhBVzg4eF8zaGstYmRrWWVZRy1Ha3F6bWNZN3RHRl9YR19JNFhhZmVSRFd0WnpsSjBoenViUEw0Q2xVSXlPWUZmWUVySHU0ajY5eExQMkkwam0yYi1mc2FzVV9vLUd2R3JELXUy?oc=5",
+     "pub": "2026-12-16T15:46+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Les statistiques de la saison de Messi, MVP de MLS",
+     "url": "https://www.lequipe.fr/Football/Video/Mls-inter-miami-les-statistiques-de-la-saison-de-messi-mvp-de-mls/20247789#at_medium=RSS_feeds",
+     "pub": "2026-12-16T11:24+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Maxi Moralez reveló el diálogo sobre Racing que derivó en un tenso cruce con Rodrigo De Paul y Lionel Messi",
+     "url": "https://www.infobae.com/deportes/2026/12/16/maxi-moralez-revelo-el-dialogo-sobre-racing-que-derivo-en-un-tenso-cruce-con-rodrigo-de-paul-y-lionel-messi/",
+     "pub": "2026-12-16T16:09+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La revelación de una figura de España sobre el diálogo que tuvo con Messi durante una de las jugadas polémicas en la final del Mundial",
+     "url": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-de-una-figura-de-espana-sobre-el-dialogo-que-tuvo-con-messi-durante-una-de-las-jugadas-polemicas-en-la-final-del-mundial/",
+     "pub": "2026-12-16T11:57+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
+     "url": "https://talksport.com/football/691008/highest-goalscorers-ever-ronaldo-messi-josef-bican-pele/",
+     "pub": "2026-12-17T11:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Four clubs want Chelsea’s ‘Moroccan Messi’ as Blues fight to keep wonderkid",
+     "url": "https://talksport.com/football/4771751/chelsea-transfer-moroccan-messi-ibrahim-rabbaj/",
+     "pub": "2026-12-16T17:34+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
+     "url": "https://www.infobae.com/deportes/2026/12/16/de-lionel-messi-a-harry-kane-quienes-son-los-99-mejores-atletas-de-los-deportes-colectivos-en-2026/",
+     "pub": "2026-12-16T20:38+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
+     "url": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
+     "pub": "2026-12-16T19:50+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "Partido homenaje a Carlos Tévez, con Messi y Agüero · Fecha, hora y dónde verlo en vivo el 20 de diciembre",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWVsYTRoVW9SbWJUNlFmb2VWU2ZjUDdNSXZiQS1mcVNENXVPMlZzTzJqajZTZ213bVZTNTdzN3k0ZVY1bmN6c1IyTnI3dUFMUXRyeFRETVh6QmlPZzZkZ3F1WS0yeF83WWxYQ2pvREtRNjZaTzRVNTZ4aHVrcmZpTmFDRGY1bDNwOG1nS01ab1k2YVFBeTAxdHVUS3JGMUg1?oc=5",
+     "pub": "2026-12-17T11:54+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Messi, Mbappé, Schalke, Ajax: Kehrer gibt spannende Einblicke",
+     "url": "https://www.kicker.de/messi-mbappe-schalke-ajax-kehrer-gibt-spannende-einblicke-1281786/artikel#omrss",
+     "pub": "2026-12-17T14:26+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Patrice Evra fracasse les détracteurs de Cristiano Ronaldo et envoie une pique à Messi !",
+     "url": "https://www.footmercato.net/a972077107152818899-patrice-evra-fracasse-les-detracteurs-de-cristiano-ronaldo-et-envoie-une-pique-a-messi",
+     "pub": "2026-12-17T17:54+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Balogun",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "Football365",
+    "Google News AR",
+    "Kicker",
+    "L'Equipe",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "Sky Sports",
+     "titulo": "Hall and Robinson among Man Utd January targets but not Balogun",
+     "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
+     "pub": "2026-12-16T14:45+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd: Monaco reach decision on selling Balogun to Red Devils in ‘realistic scenario’",
+     "url": "https://www.football365.com/news/man-utd-monaco-reach-decision-balogun-transfer-realistic",
+     "pub": "2026-12-16T12:26+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Belgian FA considers legal action against Fifa over Balogun",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-17T11:05+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach decision on signing Folarin Balogun in January after Romano confirms Monaco ‘open doors’",
+     "url": "https://www.football365.com/news/man-utd-decision-signing-balogun-january-romano-confirms-monaco-open-doors",
+     "pub": "2026-12-17T07:36+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Everton retain interest in Monaco’s Folarin Balogun, but…",
+     "url": "https://sports.yahoo.com/soccer/articles/everton-retain-interest-monaco-folarin-113700363.html",
+     "pub": "2026-12-17T11:37+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Fall Balogun: Belgien will juristisch gegen FIFA vorgehen",
+     "url": "https://www.kicker.de/fall-balogun-belgien-will-juristisch-gegen-fifa-vorgehen-1281903/artikel#omrss",
+     "pub": "2026-12-17T09:08+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Affaire Balogun : l'Union Belge fait appel à des experts juridiques externes à la suite de l'absence de réponse de la FIFA",
+     "url": "https://www.lequipe.fr/Football/Actualites/Affaire-balogun-l-union-belge-fait-appel-a-des-experts-juridiques-externes-a-la-suite-de-l-absence-de-reponse-de-la-fifa/1751503#at_medium=RSS_feeds",
+     "pub": "2026-12-17T11:58+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "La Federación Belga de Fútbol estudia emprender acciones legales por el caso Balogun en el Mundial",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzdSTUxkWFFnSmRvRTc2Qkg5bnMxSnQ0NkVmR1lkVWxJTWx6TjBlcjBmYWtac1g2YUhLaDI5UnMtWlV1amtqUDE1ZEY1a1ZwdkxBRVJkWlp5T3pHNW1wZzBPd1l2dVlRX0Zmd0J1QkUtZ1BnY0YyTjJYd3Z6Ty1tdEd6OXU4SnBBM0NSLU9zNzRuQWtyaUZlbFFzOEJWbzlnNERFNThGQjBOSllm?oc=5",
+     "pub": "2026-12-17T08:19+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Dossier Balogun : la Belgique va saisir la justice contre la FIFA",
+     "url": "https://www.footmercato.net/a4157508934399223949-dossier-balogun-la-belgique-va-saisir-la-justice-contre-la-fifa",
+     "pub": "2026-12-17T16:52+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "La Federación Belga de Fútbol solicita asesoramiento jurídico contra la FIFA en el caso Balogun",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWlZUm9iblFVTHZiWDNYbV9vNUhtMktCbTNIemNGN3g1SHNqRVI0N2QzSlpQUmItclhMUTI0TjRiR1ZpLWs0MzlQTW9CaHVlRE9rMVRMMk9vTUsweVpCWjlYWHQxWU1lcDdGRzdWZkdaaUtTTXplTnlobnNwM09SUk5jbU9SSmk4NVJYZm5ITUl6dmEzMXdhV0p0MkYtUzVYN0doS2I4SXFXaTdqNGs5bHh2Nktybjl0V2FrNkR3NFUxMENDLVhCVHlLbnZ1cTZ2cTF4MVlpdG85XzdnbkR4aWlR0gH8AUFVX3lxTE8zbGNNWEpnQ21oTV9jTUdCMU1ZX1lPUUFOa3FjZGlHdTJqZk16dThWSUl3RjJ0UUFFb0l1R1ZmYUxrM1R5SmswU1ZfZW16RzV0TXVLQW91Szc1LU9FWGVLMVlKYnVqQmE3cm90NWljZXR4OFBwM2xEVlB5cy0tenc4VVdsbTZwY3VTNHNoNVlFV0x1azBmX0NNZWFPUEpZQ0hHcWNRZ1R6NTRtZDVCRlpJQXI2c0pjR0k3dWpEbXVVWEZyN1FNeXNQT05iZVA0d2w1TmRfcll1NXdLM3VsY1BRWkJLazJVMkRkMlVvWkc5Zk5KdE9sc0FfVWZYLQ?oc=5",
+     "pub": "2026-12-17T14:16+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "England",
    "medios": 8,
    "lista_medios": [
     "BBC",
     "Daily Mail",
-    "Foot Mercato",
     "Football Italia",
-    "Football365",
+    "Kicker",
     "Mirror",
     "Sky Sports",
+    "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
     {
      "medio": "Sky Sports",
-     "titulo": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-     "url": "https://www.skysports.com/football/news/12040/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-     "pub": "2026-12-16T14:00+00:00"
+     "titulo": "Bavuma back to lead South Africa vs England with Pretorius called up",
+     "url": "https://www.skysports.com/cricket/news/12040/13624362/south-africa-vs-england-temba-bavuma-returns-from-injury-as-lhuan-dre-pretorius-is-brought-in-for-first-test",
+     "pub": "2026-12-16T09:10+00:00"
     },
     {
      "medio": "talkSPORT",
@@ -944,153 +1737,147 @@
      "pub": "2026-12-16T13:00+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
-     "url": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-16T17:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
-     "url": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
-     "pub": "2026-12-16T14:19+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer ‘plans’ revealed",
-     "url": "https://www.football365.com/news/liverpool-react-chelsea-ryan-gravenberch-transfer-plans-revealed",
-     "pub": "2026-12-16T08:45+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
-     "url": "https://football-italia.net/report-inter-offered-chuwuemeka/",
-     "pub": "2026-12-16T13:59+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Como interested in January loan for Chelsea striker Emegha",
-     "url": "https://football-italia.net/como-interested-in-january-loan-for-emegha/",
-     "pub": "2026-12-16T12:32+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea : Côme prêt à récupérer Emegha !",
-     "url": "https://www.footmercato.net/a1633764050751989296-chelsea-come-pret-a-recuperer-emegha",
-     "pub": "2026-12-16T12:00+00:00"
-    },
-    {
      "medio": "BBC",
-     "titulo": "Can Palmer salvage his season with Chelsea?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-17T07:13+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-     "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-17T09:49+00:00"
+     "titulo": "Le Tissier dreaming of World Cup with England",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-17T08:14+00:00"
     },
     {
      "medio": "Sky Sports",
-     "titulo": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-     "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
-     "pub": "2026-12-16T22:00+00:00"
+     "titulo": "Tribe passes fifty after England lose Root and Brook in successive balls LIVE!",
+     "url": "https://www.skysports.com/cricket/live-blog/12040/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg",
+     "pub": "2026-12-17T06:55+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Jermain Defoe and England stars join aspiring coaches for Wembley pitch experience",
+     "url": "https://www.mirror.co.uk/sport/football/news/jermain-defoe-england-stars-join-37983700",
+     "pub": "2026-12-17T04:00+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Von England bis Spanien: Wie Europa seine Ligen ordnet",
+     "url": "https://www.kicker.de/von-england-bis-spanien-wie-europa-seine-ligen-ordnet-1277234/artikel#omrss",
+     "pub": "2026-12-17T09:48+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Highlights: Nortje stars as England collapse after super start in South Africa",
+     "url": "https://www.skysports.com/watch/video/13624964/south-africa-vs-england-first-test-day-one-highlights",
+     "pub": "2026-12-17T15:55+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "England collapse against Nortje-inspired South Africa after brilliant start",
+     "url": "https://www.skysports.com/cricket/news/12040/13624937/england-collapse-against-south-africa-in-first-test-as-anrich-nortje-stars-after-runs-for-ben-duckett-emilio-gay-and-asa-tribe",
+     "pub": "2026-12-17T15:30+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'",
-     "url": "https://www.dailymail.com/sport/football/article-16376815/Former-Chelsea-Tottenham-boss-Andre-Villas-Boas-slapped-30-day-ban-amid-claims-told-sons-b-es-rivals-holes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T13:07+00:00"
+     "titulo": "Former England captain Paul Ince, 59, charged with attacking police officer in alleged 2.40am incident - with ex-Man United star set to face court in February",
+     "url": "https://www.dailymail.com/sport/football/article-16377667/Paul-Ince-attack-police-officer-drink-driving.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T16:59+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Arsenal 14yo scores 1st England u16 goal",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/arsenal-14yo-scores-1st-england-170100455.html",
+     "pub": "2026-12-17T17:01+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Chivu admits ‘it’s not easy’ for England trio Stones, Spence and Jones at Inter",
+     "url": "https://football-italia.net/chivu-admits-not-easy-for-stones-spence-jones/",
+     "pub": "2026-12-17T14:41+00:00"
     }
    ]
   },
   {
-   "tema": "Bournemouth",
+   "tema": "Barcelona",
    "medios": 8,
    "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
+    "Football Italia",
     "Football365",
-    "FourFourTwo",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
+    "Google News ES",
+    "Infobae",
+    "Kicker",
+    "Mundo Deportivo",
+    "Record",
     "Yahoo"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
     {
-     "medio": "Mirror",
-     "titulo": "How to watch Liverpool vs Bournemouth for free - TV channel, live stream, kick-off time",
-     "url": "https://www.mirror.co.uk/sport/football/news/how-watch-liverpool-vs-bournemouth-37978978",
-     "pub": "2026-12-16T17:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Liverpool vs Bournemouth for FREE: Live Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-bournemouth-carabao-cup-2026-27-free",
-     "pub": "2026-12-16T17:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Why Andoni Iraola needs to unleash Liverpool's academy goal machine against Bournemouth",
-     "url": "https://www.fourfourtwo.com/person/player/why-andoni-iraola-needs-to-unleash-liverpools-academy-goal-machine-against-bournemouth",
-     "pub": "2026-12-16T07:00+00:00"
+     "medio": "Football365",
+     "titulo": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
+     "url": "https://www.football365.com/news/man-utd-romano-truth-revealed-barcelona-martinez-balde-swap",
+     "pub": "2026-12-16T13:58+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-v-bournemouth-tv-channel-060000930.html",
-     "pub": "2026-12-16T17:13+00:00"
+     "titulo": "Hansi Flick sends clear message regarding Barcelona hierarchy in goalkeeping position",
+     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-sends-clear-message-170000524.html",
+     "pub": "2026-12-16T17:00+00:00"
     },
     {
-     "medio": "Guardian",
-     "titulo": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-     "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-     "pub": "2026-12-16T21:58+00:00"
+     "medio": "Yahoo",
+     "titulo": "Barcelona reach agreement to renew the contract of young midfielder",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-reach-agreement-renew-contract-164700052.html",
+     "pub": "2026-12-16T16:47+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "James McConnell comes of age on memorable night for Liverpool's Kop Kids as Victor Munoz shows Andoni Iraola why he can rival struggling Alexander Isak in Bournemouth win, writes LEWIS STEELE",
-     "url": "https://www.dailymail.com/sport/football/article-16373291/James-McConnell-Liverpool-Kop-Kids-4-2-Bournemouth-LEWIS-STEELE-Carabao-Cup.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T09:51+00:00"
+     "medio": "Google News ES",
+     "titulo": "Fútbol: Logroño - Barcelona, en directo | Copa Reina 20/12",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0YzNGVtMEtySzdKWnpOSF9HMEdOYUdwMktiSWxLaUpJZWZPNUFON1VVc0t1MndmaVA0cmNDbVRvWGRLOG15THJtdDhPQTJJT0x3eGdRZHVUdUZqYUptNzBHS3BsX0dGVVlrWHlGcjhxSnU1aV8xZHZoUlUwRXA1T1dYeHhSLTFBdWEzOVRpaU1yc043aUNhZ19R?oc=5",
+     "pub": "2026-12-16T13:50+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Liverpool vs Bournemouth: Reds reach semi-finals despite brief scare late on as youngsters shine for Andoni Iraola",
-     "url": "https://www.dailymail.com/sport/football/article-16373289/Liverpool-vs-Bournemouth-Carabao-Cup-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-16T22:50+00:00"
+     "medio": "Google News ES",
+     "titulo": "Lewandowski confiesa lo que sintió antes de fichar por el Barcelona: \"Pensé que les faltaba algo en el campo…\"",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMHJGZGJKdXVfVkRVVzVyM1dwMkljQ1NYSTRQcnBEbUdmYUpyaXhJejRBTHB0YVdBRjdSazJiREVZLXBRUGpfbF9xVTZkOGFzaUtHY0djUTJyd1hxV3UwZ1pRb0NVdWw1UU12MWxEeXZUSTJTaktyM180cmNQMldOc0w2X0pIVUhzTHRHcHVnT092VHFHTnA2emY4aXFXeGZCdjBORTI4aUpHeGVTVkxzalRrVnZfZ0ZLMmxPT3B0YnZDMS1GN0VzSHBwSEFHQzBpcE16Z1I1U1VzSHRYWDRqZDJWaw?oc=5",
+     "pub": "2026-12-16T16:36+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Andoni Iraola's gamble pays off but two problems remain after win over Bournemouth",
-     "url": "https://www.mirror.co.uk/sport/football/match-reports/liverpool-bournemouth-iraola-munoz-nyoni-37985847",
-     "pub": "2026-12-16T21:52+00:00"
+     "medio": "Google News ES",
+     "titulo": "Samuel Umititi habla sin tapujos de su lesión en el Barcelona: \"Necesitaba ayuda y cariño\"",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1dCV0hOVjB5VFVhMTktSlFLSVFPX28yLWV0cWctcUJvSDZyNXRjSWV5cThtREVJeExZamdfc0x6Mnc3MVk2cGZaOTB6a1dRZzZpN2o1UnoyeHpfbTdDMjVxcm16U3JVT2dubjE2TlMxV2JlRnFQQ19ya0dTVHh6UUxTUjBXZ3YzUUU4cC1oTEU2NmlvY0IxdjZiaUJ3YUpXSWFQa1pEdGpBdlk4WHVWWGZBN2NVYzR6WmE3dUV1QXNnQk5YWXpjc2Z5SXJrZTQ?oc=5",
+     "pub": "2026-12-16T16:33+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Barcelona President Laporta sends Balde warning to Juventus: ‘Convinced he can stay’",
+     "url": "https://football-italia.net/laporta-sends-balde-warning-to-juventus/",
+     "pub": "2026-12-16T13:21+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "\"Boah, Barcelona!\": Wie Kett den Champion endlich packen will",
+     "url": "https://www.kicker.de/boah-barcelona-wie-kett-den-champion-endlich-packen-will-1281250/artikel#omrss",
+     "pub": "2026-12-16T13:01+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Rio Ngumoha struggles highlighted by superb Liverpool pair in Bournemouth victory",
-     "url": "https://www.football365.com/news/opinion-rio-ngumoha-struggles-highlighted-superb-liverpool-pair-bournemouth-victory",
-     "pub": "2026-12-16T22:23+00:00"
+     "titulo": "Erling Haaland ‘excited’ for potential Barcelona move as ‘three important factors’ are revealed",
+     "url": "https://www.football365.com/news/erling-haaland-man-city-excited-barcelona-transfer-three-important-factors",
+     "pub": "2026-12-17T11:06+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool: Romano reveals Van Dijk’s ‘first choice’ option as Barcelona decide on January deal",
+     "url": "https://www.football365.com/news/liverpool-romano-van-dijk-first-choice-barcelona-decide",
+     "pub": "2026-12-17T09:40+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Alexis Mac Allister praises Liverpool youngsters after Bournemouth win",
-     "url": "https://sports.yahoo.com/soccer/articles/alexis-mac-allister-praises-liverpool-115000237.html",
-     "pub": "2026-12-17T11:50+00:00"
+     "titulo": "Barcelona file formal complaint with RFEF and police after team bus attack in Zaragoza",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-file-formal-complaint-rfef-130800575.html",
+     "pub": "2026-12-17T13:08+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Liverpool régale face à Bournemouth et rallie les demi-finales de la Coupe de la Ligue",
-     "url": "https://www.lequipe.fr/Football/Actualites/Liverpool-regale-face-a-bournemouth-et-rallie-les-demi-finales-de-la-coupe-de-la-ligue/1751425#at_medium=RSS_feeds",
-     "pub": "2026-12-16T22:05+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "League Cup : Liverpool s’offre Bournemouth dans un festival de buts",
-     "url": "https://www.footmercato.net/a7681770839970767577-league-cup-liverpool-soffre-bournemouth-dans-un-festival-de-buts",
-     "pub": "2026-12-16T21:53+00:00"
+     "medio": "Yahoo",
+     "titulo": "Barcelona youth team gem determined to establish himself in first team after dream debut",
+     "url": "https://sports.yahoo.com/college-sports/articles/barcelona-youth-team-gem-determined-121100907.html",
+     "pub": "2026-12-17T12:11+00:00"
     }
    ]
   },
@@ -1184,95 +1971,6 @@
    ]
   },
   {
-   "tema": "McTominay",
-   "medios": 8,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Football Italia",
-    "L'Equipe",
-    "Mirror",
-    "Mundo Deportivo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-17T13:40+00:00",
-   "titulares": [
-    {
-     "medio": "ESPN",
-     "titulo": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa",
-     "url": "https://www.espn.com/soccer/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card",
-     "pub": "2026-12-17T13:32+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Scott McTominay issues apology as nasty ‘tear up’ leaves Napoli star bloodied",
-     "url": "https://talksport.com/football/4772902/scott-mctominay-bloodied-fiorentina-brawl-statement-viery/",
-     "pub": "2026-12-17T09:09+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Furious Scott McTominay is left bloodied in violent brawl with opponent: Napoli and Fiorentina players rush in to separate feuding stars before both are sent off in ugly scenes",
-     "url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T09:46+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Scott McTominay left bloodied after ex-Man Utd star involved in ugly brawl",
-     "url": "https://www.mirror.co.uk/sport/football/news/scott-mctominay-brawl-man-utd-37986407",
-     "pub": "2026-12-17T08:39+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "McTominay se disculpa tras la trifulca: \"Pido perdón, especialmente a Viery\"",
-     "url": "https://www.mundodeportivo.com/futbol/serie-a/20261217/1004264126/mctominay-disculpa-trifulca-pido-perdon-especialmente-viery.html",
-     "pub": ""
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Viery makes peace with McTominay after violent Coppa Italia clash",
-     "url": "https://football-italia.net/viery-makes-peace-with-mctominay-cup-clash/",
-     "pub": "2026-12-17T10:53+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "McTominay issues apology after Coppa Italia headloss: ‘It can happen’",
-     "url": "https://football-italia.net/mctominay-issues-apology-coppa-italia-headloss/",
-     "pub": "2026-12-17T09:02+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Today’s Papers: Napoli out of the cup, McTominay fury",
-     "url": "https://football-italia.net/todays-papers-napoli-out-mctominay-fury/",
-     "pub": "2026-12-17T08:46+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Allegri: ‘Many reasons for bad Napoli season, McTominay not fully fit’",
-     "url": "https://football-italia.net/allegri-many-reasons-for-bad-napoli-season/",
-     "pub": "2026-12-16T22:58+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Video: McTominay and Viery sent off for violent brawl",
-     "url": "https://football-italia.net/mctominay-viery-sent-off-for-violent-brawl/",
-     "pub": "2026-12-16T22:25+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Scott McTominay s'excuse après sa bagarre avec Viery en Coupe d'Italie : « Un manque de professionnalisme »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Scott-mctominay-s-excuse-apres-sa-bagarre-avec-viery-en-coupe-d-italie-un-manque-de-professionnalisme/1751494#at_medium=RSS_feeds",
-     "pub": "2026-12-17T11:34+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Une bagarre dingue en Coupe d'Italie entre Viery et Scott McTominay, qui sort avec la bouche en sang",
-     "url": "https://www.lequipe.fr/Football/Actualites/Une-bagarre-dingue-en-coupe-d-italie-entre-viery-et-scott-mctominay-qui-sort-avec-la-bouche-en-sang/1751446#at_medium=RSS_feeds",
-     "pub": "2026-12-16T23:33+00:00"
-    }
-   ]
-  },
-  {
    "tema": "Park",
    "medios": 7,
    "lista_medios": [
@@ -1361,236 +2059,254 @@
    ]
   },
   {
-   "tema": "Messi",
+   "tema": "Christmas",
    "medios": 7,
    "lista_medios": [
-    "Google News AR",
-    "Google News ES",
+    "BBC",
+    "Daily Mail",
+    "ESPN",
+    "Google News EN",
     "Guardian",
-    "Infobae",
-    "L'Equipe",
-    "ge.globo",
-    "talkSPORT"
+    "Mirror",
+    "Yahoo"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
     {
      "medio": "Guardian",
-     "titulo": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
-     "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
-     "pub": "2026-12-16T09:00+00:00"
+     "titulo": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
+     "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
+     "pub": "2026-12-16T08:00+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "Marc Cucurella desvela su conversación con Leo Messi tras pedir su expulsión en la final del Mundial: \"¿Tú no lo harías?\"",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRUZjUUdPd3hVb0I4NEJDalpBRmQxbkc0djA3T2ZSYm9kbFVZVzVHdzdnX3duQWNjYkRGZWhKTWdjSndDaFhlWThEdWhaZ0ZYV0N6YTBZd1VYaVVkcHJ4VlNnS3dBc1Njbl9BZ1NLSnNxZ0t1RFRSRWg1UGk1UDZPQlJYcVlqNHBhZUt3TjYzLUhBVzg4eF8zaGstYmRrWWVZRy1Ha3F6bWNZN3RHRl9YR19JNFhhZmVSRFd0WnpsSjBoenViUEw0Q2xVSXlPWUZmWUVySHU0ajY5eExQMkkwam0yYi1mc2FzVV9vLUd2R3JELXUy?oc=5",
-     "pub": "2026-12-16T15:46+00:00"
+     "medio": "Yahoo",
+     "titulo": "Does being bottom of Premiership at Christmas mean you're doomed?",
+     "url": "https://sports.yahoo.com/soccer/articles/does-being-bottom-premiership-christmas-164309903.html",
+     "pub": "2026-12-16T17:19+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Les statistiques de la saison de Messi, MVP de MLS",
-     "url": "https://www.lequipe.fr/Football/Video/Mls-inter-miami-les-statistiques-de-la-saison-de-messi-mvp-de-mls/20247789#at_medium=RSS_feeds",
-     "pub": "2026-12-16T11:24+00:00"
+     "medio": "Yahoo",
+     "titulo": "Laporta could launch fresh attack on Real Madrid in Barcelona’s Christmas dinner speech – report",
+     "url": "https://sports.yahoo.com/soccer/articles/laporta-could-launch-fresh-attack-151000325.html",
+     "pub": "2026-12-16T15:10+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "Maxi Moralez reveló el diálogo sobre Racing que derivó en un tenso cruce con Rodrigo De Paul y Lionel Messi",
-     "url": "https://www.infobae.com/deportes/2026/12/16/maxi-moralez-revelo-el-dialogo-sobre-racing-que-derivo-en-un-tenso-cruce-con-rodrigo-de-paul-y-lionel-messi/",
-     "pub": "2026-12-16T16:09+00:00"
+     "medio": "Google News EN",
+     "titulo": "Welsh football sets its sights on the Christmas charts",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkJuQVMybUdoandKVE9oWFhYUTRrYlJfZXdfOHp3S3ZzNzZDZkMwN3lvME16VGoxZXdxakduZkVKOVpOSE11RWN0YUhfNWkzdUVzYVBIaUt6N1dndXhOVjNCSVJNbFRBU0FycXVuYjF6RkoybjVnTzJ4bUx0a2d2anRMVkg3Tk01V0xDc1YwZ2VoNW9uUHNNN2RTMnhQMWJK?oc=5",
+     "pub": "2026-12-16T15:42+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "La revelación de una figura de España sobre el diálogo que tuvo con Messi durante una de las jugadas polémicas en la final del Mundial",
-     "url": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-de-una-figura-de-espana-sobre-el-dialogo-que-tuvo-con-messi-durante-una-de-las-jugadas-polemicas-en-la-final-del-mundial/",
-     "pub": "2026-12-16T11:57+00:00"
+     "medio": "Google News EN",
+     "titulo": "The Invermen's Christmas Assist: Giving a helping hand this Christmas",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDQ3bzdTd3pzaXZCUGhfNXNOSW95QzNCekpiX0ZORnZqWmozUmM2ajF1NEs2TkFJOGhZZS1iYkw5MEdxcTh1UUxSMEpQQUhRLVRwQXNReXc4RC03ZC15cHh1eXBDRHYweG5wSGF0NVd4V3Bzd3g5dlRMcUpaVFFDb3RaSmxkSnRqYXROcTlR?oc=5",
+     "pub": "2026-12-16T14:00+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Cucurella revela o que Messi disse ao pedir sua expulsão na final da Copa do Mundo",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/16/cucurella-revela-o-que-messi-disse-ao-pedir-sua-expulsao-na-final-da-copa.ghtml",
-     "pub": "2026-12-16T06:25+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
-     "url": "https://talksport.com/football/691008/highest-goalscorers-ever-ronaldo-messi-josef-bican-pele/",
-     "pub": "2026-12-17T11:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Four clubs want Chelsea’s ‘Moroccan Messi’ as Blues fight to keep wonderkid",
-     "url": "https://talksport.com/football/4771751/chelsea-transfer-moroccan-messi-ibrahim-rabbaj/",
-     "pub": "2026-12-16T17:34+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
-     "url": "https://www.infobae.com/deportes/2026/12/16/de-lionel-messi-a-harry-kane-quienes-son-los-99-mejores-atletas-de-los-deportes-colectivos-en-2026/",
-     "pub": "2026-12-16T20:38+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
-     "url": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
-     "pub": "2026-12-16T19:50+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Partido homenaje a Carlos Tévez, con Messi y Agüero · Fecha, hora y dónde verlo en vivo el 20 de diciembre",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWVsYTRoVW9SbWJUNlFmb2VWU2ZjUDdNSXZiQS1mcVNENXVPMlZzTzJqajZTZ213bVZTNTdzN3k0ZVY1bmN6c1IyTnI3dUFMUXRyeFRETVh6QmlPZzZkZ3F1WS0yeF83WWxYQ2pvREtRNjZaTzRVNTZ4aHVrcmZpTmFDRGY1bDNwOG1nS01ab1k2YVFBeTAxdHVUS3JGMUg1?oc=5",
-     "pub": "2026-12-17T11:54+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Balogun",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Football365",
-    "Google News AR",
-    "Kicker",
-    "L'Equipe",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "Sky Sports",
-     "titulo": "Hall and Robinson among Man Utd January targets but not Balogun",
-     "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-     "pub": "2026-12-16T14:45+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: Monaco reach decision on selling Balogun to Red Devils in ‘realistic scenario’",
-     "url": "https://www.football365.com/news/man-utd-monaco-reach-decision-balogun-transfer-realistic",
-     "pub": "2026-12-16T12:26+00:00"
+     "medio": "Google News EN",
+     "titulo": "Is the side bottom of the Premiership on Christmas Day doomed?",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JUjZJbFh4SXk2N1Bla3c2eGt0TXpvOGpqN3Qwbms2bHpzbmhhc1NMOGU3Um5OVUNnTWZvYWlrdzNzcnVQalR6RmZwbjNESThSYXNZcmFHTlZwYk1mVUJyaFJEbjFMVUxndnU4?oc=5",
+     "pub": "2026-12-16T16:40+00:00"
     },
     {
      "medio": "BBC",
-     "titulo": "Belgian FA considers legal action against Fifa over Balogun",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-17T11:05+00:00"
+     "titulo": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+     "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-17T06:24+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Man Utd reach decision on signing Folarin Balogun in January after Romano confirms Monaco ‘open doors’",
-     "url": "https://www.football365.com/news/man-utd-decision-signing-balogun-january-romano-confirms-monaco-open-doors",
-     "pub": "2026-12-17T07:36+00:00"
+     "medio": "Guardian",
+     "titulo": "The Football Daily Christmas Awards 2026",
+     "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
+     "pub": "2026-12-17T11:30+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Everton retain interest in Monaco’s Folarin Balogun, but…",
-     "url": "https://sports.yahoo.com/soccer/articles/everton-retain-interest-monaco-folarin-113700363.html",
-     "pub": "2026-12-17T11:37+00:00"
+     "medio": "Guardian",
+     "titulo": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+     "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
+     "pub": "2026-12-17T13:00+00:00"
     },
     {
-     "medio": "Kicker",
-     "titulo": "Fall Balogun: Belgien will juristisch gegen FIFA vorgehen",
-     "url": "https://www.kicker.de/fall-balogun-belgien-will-juristisch-gegen-fifa-vorgehen-1281903/artikel#omrss",
-     "pub": "2026-12-17T09:08+00:00"
+     "medio": "ESPN",
+     "titulo": "Bah! Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams",
+     "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+     "pub": "2026-12-17T13:19+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Affaire Balogun : l'Union Belge fait appel à des experts juridiques externes à la suite de l'absence de réponse de la FIFA",
-     "url": "https://www.lequipe.fr/Football/Actualites/Affaire-balogun-l-union-belge-fait-appel-a-des-experts-juridiques-externes-a-la-suite-de-l-absence-de-reponse-de-la-fifa/1751503#at_medium=RSS_feeds",
-     "pub": "2026-12-17T11:58+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Football's festive conspiracy: Ex-players and referees claim some get yellow-carded deliberately to enjoy Christmas off... so, with TWENTY-SEVEN stars one caution away from missing Boxing Day - is it fact or fiction?",
+     "url": "https://www.dailymail.com/sport/football/article-16373457/premier-league-yellow-card-christmas-boxing-day.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T12:30+00:00"
     },
     {
-     "medio": "Google News AR",
-     "titulo": "La Federación Belga de Fútbol estudia emprender acciones legales por el caso Balogun en el Mundial",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzdSTUxkWFFnSmRvRTc2Qkg5bnMxSnQ0NkVmR1lkVWxJTWx6TjBlcjBmYWtac1g2YUhLaDI5UnMtWlV1amtqUDE1ZEY1a1ZwdkxBRVJkWlp5T3pHNW1wZzBPd1l2dVlRX0Zmd0J1QkUtZ1BnY0YyTjJYd3Z6Ty1tdEd6OXU4SnBBM0NSLU9zNzRuQWtyaUZlbFFzOEJWbzlnNERFNThGQjBOSllm?oc=5",
-     "pub": "2026-12-17T08:19+00:00"
+     "medio": "Mirror",
+     "titulo": "Erling Haaland swaps goals for gifts as he goes undercover as Santa to hand out Christmas presents",
+     "url": "https://www.mirror.co.uk/news/uk-news/erling-haaland-christmas-manchester-city-37988242",
+     "pub": "2026-12-17T15:52+00:00"
     }
    ]
   },
   {
-   "tema": "Barcelona",
+   "tema": "Antonio",
    "medios": 7,
    "lista_medios": [
-    "Football Italia",
+    "Foot Mercato",
     "Football365",
     "Google News ES",
-    "Infobae",
-    "Kicker",
+    "L'Equipe",
+    "Mirror",
     "Mundo Deportivo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-16T17:30+00:00",
+   "titulares": [
+    {
+     "medio": "Mirror",
+     "titulo": "Inside the announcement that could swing Antonio Nusa transfer battle in Arsenal's favour",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-antonio-nusa-transfer-news-37983860",
+     "pub": "2026-12-16T12:09+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal reach decision on signing Antonio Nusa for €125m in January",
+     "url": "https://www.football365.com/news/antonio-nusa-arsenal-rb-leipzig-january-transfer-latest",
+     "pub": "2026-12-16T13:49+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal react after learning PSG want to sign Antonio Nusa in January",
+     "url": "https://www.football365.com/news/arsenal-psg-antonio-nusa-rb-leipzig-january-2027-transfer",
+     "pub": "2026-12-16T09:58+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Cible du PSG, Antonio Nusa a-t-il le profil pour remplacer Désiré Doué et Khvitcha Kvaratskhelia ?",
+     "url": "https://www.lequipe.fr/Football/Article/Cible-du-psg-antonio-nusa-a-t-il-le-profil-pour-remplacer-desire-doue-et-khvitcha-kvaratskhelia/1751172#at_medium=RSS_feeds",
+     "pub": "2026-12-16T16:20+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Arsenal doit casser sa tirelire et doubler le PSG pour Antonio Nusa",
+     "url": "https://www.footmercato.net/a2882656830711624448-arsenal-doit-casser-sa-tirelire-et-doubler-le-psg-pour-antonio-nusa",
+     "pub": "2026-12-16T14:01+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Arsenal's five Antonio Nusa alternatives after eye-watering transfer demand",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-transfer-news-antonio-nusa-37987406",
+     "pub": "2026-12-17T12:12+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Chelsea plan to hijack Arsenal move for Antonio Nusa includes offering unwanted star in swap deal",
+     "url": "https://www.football365.com/news/chelsea-plan-hijack-arsenal-antonio-nusa-includes-swap-proposal-unwanted-star",
+     "pub": "2026-12-17T12:21+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Antonio Pérez, elegido mejor jugador del mundo de fútbol sala",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264181/antonio-perez-elegido-mejor-jugador-mundo-futbol-sala.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "El español Antonio, mejor jugador del mundo de fútbol sala",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0s2R3hPN2l1d2pNYmVUNmxpZ19sU21rTVJPeTVZaVhCcVRSQl95T3BwUlhub05IaEl0YmhyS2lrcUJGY2ktUjZLVmRCOVE1NjZkSE1IZ3NLek00eXhmSlItSjRTbmNqZXZudnVqZm1wTGxSb1Y3VW45d0h4dng0NkZadEV1Mm9XLXYtdXNKTHRQRTh1TDc3LU1TRldaN1JVSlRWM2pZMEluMlhs0gHAAUFVX3lxTE5xSkJMQWtSekFqQi0xSU5KQ0c2c3lIcTZDRXd6NEh5MS1kbW1FWUlXWjFIMkFuVjZZTW02bmFDYWtyd3o0Qko2S2huWU1faUdDdXVrMUZlN2V3TUI4aEpFUkJuSEsyczEyTUU2a1JTSm8yWF9HOW41NnY1UXo2bXdBOHVVbldkM1lidndLRjhwMGlnUUZ5TDA3ME9yNjJDaWZhV0FrbUxFYnNFb3pfbHFyeUJlamNoWER2VjRwR0psWg?oc=5",
+     "pub": "2026-12-17T10:30+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Arsenal’s disadvantage going into January transfer window amid Antonio Nusa and Vinicius Jr links",
+     "url": "https://talksport.com/football/4773965/arsenal-january-transfer-window-antonio-nusa-vinicius-jr/",
+     "pub": "2026-12-17T16:38+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Arsenal and Antonio Nusa 'reach agreement' as RB Leipzig chief speaks out on January deal",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-transfer-news-antonio-nusa-37989873",
+     "pub": "2026-12-17T18:20+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal ‘reach agreement’ for Antonio Nusa with January transfer to be completed on one condition",
+     "url": "https://www.football365.com/news/arsenal-reach-agreement-antonio-nusa-january-transfer-completed-one-condition",
+     "pub": "2026-12-17T17:30+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Munich",
+   "medios": 7,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Google News AR",
+    "Google News ES",
+    "L'Equipe",
     "Yahoo"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
     {
      "medio": "Football365",
-     "titulo": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
-     "url": "https://www.football365.com/news/man-utd-romano-truth-revealed-barcelona-martinez-balde-swap",
-     "pub": "2026-12-16T13:58+00:00"
+     "titulo": "Arsenal: Ornstein clarifies Bayern Munich interest in Havertz after claims Gunners are ready to sell",
+     "url": "https://www.football365.com/news/arsenal-ornstein-bayern-munich-havertz-ready-sell",
+     "pub": "2026-12-16T10:03+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Agacé, le Bayern Munich a fixé le prix de vente de Lennart Karl !",
+     "url": "https://www.footmercato.net/a7314357627025701336-agace-le-bayern-munich-a-fixe-le-prix-de-vente-de-lennart-karl",
+     "pub": "2026-12-16T13:22+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "L'international marocain Ismael Saibari a repris la course à l'entraînement avec le Bayern Munich",
+     "url": "https://www.lequipe.fr/Football/Actualites/L-international-marocain-ismael-saibari-a-repris-la-course-a-l-entrainement-avec-le-bayern-munich/1751521#at_medium=RSS_feeds",
+     "pub": "2026-12-17T13:20+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Un retour de Lewandowski, des recrues cet hiver… le Bayern Munich fait le point sur les dossiers chauds du mercato",
+     "url": "https://www.footmercato.net/a6734781915330134048-un-retour-de-lewandowski-des-recrues-cet-hiver-le-bayern-munich-fait-le-point-sur-les-dossiers-chauds-du-mercato",
+     "pub": "2026-12-17T11:45+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Terrifying scenes as man climbs floodlight and threatens to set himself on fire at Bayern Munich training ground, with police on high alert and area in state of emergency",
+     "url": "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T19:05+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Hansi Flick sends clear message regarding Barcelona hierarchy in goalkeeping position",
-     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-sends-clear-message-170000524.html",
-     "pub": "2026-12-16T17:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona reach agreement to renew the contract of young midfielder",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-reach-agreement-renew-contract-164700052.html",
-     "pub": "2026-12-16T16:47+00:00"
+     "titulo": "Police called to Bayern Munich training ground after masked man climbs floodlight",
+     "url": "https://sports.yahoo.com/soccer/articles/police-called-bayern-munich-training-181908026.html",
+     "pub": "2026-12-17T18:19+00:00"
     },
     {
      "medio": "Google News ES",
-     "titulo": "Fútbol: Logroño - Barcelona, en directo | Copa Reina 20/12",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0YzNGVtMEtySzdKWnpOSF9HMEdOYUdwMktiSWxLaUpJZWZPNUFON1VVc0t1MndmaVA0cmNDbVRvWGRLOG15THJtdDhPQTJJT0x3eGdRZHVUdUZqYUptNzBHS3BsX0dGVVlrWHlGcjhxSnU1aV8xZHZoUlUwRXA1T1dYeHhSLTFBdWEzOVRpaU1yc043aUNhZ19R?oc=5",
-     "pub": "2026-12-16T13:50+00:00"
+     "titulo": "\"Dije que si hacía falta, estoy listo\": Robert Lewandowski se deja querer por el Bayern Munich ante la lesión de Harry Kane",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ2ptZmYxOWZYWU5URG8yUGRFbldMa0VSb3dOUFVNb08xWmhJVkZNRUVSMFNidXFQTmU2TG1PUjlFSlJKTjRZWHZicDFGVS1acFJ2SlNKbGZSalBwSF9sMDVhZU5oYWJmSGk2TmphdTlDMkRjRDZUNnlPZ01fMHlKdnAzcjNod1ZWVEl2aWxVdV9aWUx0aVRNQTZkdG4xczJfR2RZZ1Vxb3lWTWF0N25sWjRZV1FfdTV1ZUtwdm93LTNTcF9CUGdxUmQzY2VWTHBpZk1xcXNGSDNjdEQ2R1pjRkdya1ljUnl6Rnc?oc=5",
+     "pub": "2026-12-17T15:32+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "Lewandowski confiesa lo que sintió antes de fichar por el Barcelona: \"Pensé que les faltaba algo en el campo…\"",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMHJGZGJKdXVfVkRVVzVyM1dwMkljQ1NYSTRQcnBEbUdmYUpyaXhJejRBTHB0YVdBRjdSazJiREVZLXBRUGpfbF9xVTZkOGFzaUtHY0djUTJyd1hxV3UwZ1pRb0NVdWw1UU12MWxEeXZUSTJTaktyM180cmNQMldOc0w2X0pIVUhzTHRHcHVnT092VHFHTnA2emY4aXFXeGZCdjBORTI4aUpHeGVTVkxzalRrVnZfZ0ZLMmxPT3B0YnZDMS1GN0VzSHBwSEFHQzBpcE16Z1I1U1VzSHRYWDRqZDJWaw?oc=5",
-     "pub": "2026-12-16T16:36+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Un homme grimpe sur un projecteur et menace de s'immoler s'il ne parle pas avec Joshua Kimmich pendant l'entraînement du Bayern Munich",
+     "url": "https://www.lequipe.fr/Football/Actualites/Un-homme-grimpe-sur-un-projecteur-et-menace-de-s-immoler-s-il-ne-parle-pas-avec-joshua-kimmich-pendant-l-entrainement-du-bayern-munich/1751587#at_medium=RSS_feeds",
+     "pub": "2026-12-17T16:39+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "Samuel Umititi habla sin tapujos de su lesión en el Barcelona: \"Necesitaba ayuda y cariño\"",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1dCV0hOVjB5VFVhMTktSlFLSVFPX28yLWV0cWctcUJvSDZyNXRjSWV5cThtREVJeExZamdfc0x6Mnc3MVk2cGZaOTB6a1dRZzZpN2o1UnoyeHpfbTdDMjVxcm16U3JVT2dubjE2TlMxV2JlRnFQQ19ya0dTVHh6UUxTUjBXZ3YzUUU4cC1oTEU2NmlvY0IxdjZiaUJ3YUpXSWFQa1pEdGpBdlk4WHVWWGZBN2NVYzR6WmE3dUV1QXNnQk5YWXpjc2Z5SXJrZTQ?oc=5",
-     "pub": "2026-12-16T16:33+00:00"
+     "medio": "Foot Mercato",
+     "titulo": "Bayern Munich : tentative de suicide au centre d’entraînement",
+     "url": "https://www.footmercato.net/a2521449810318101388-bayern-munich-tentative-de-suicide-au-centre-dentrainement",
+     "pub": "2026-12-17T14:37+00:00"
     },
     {
-     "medio": "Football Italia",
-     "titulo": "Barcelona President Laporta sends Balde warning to Juventus: ‘Convinced he can stay’",
-     "url": "https://football-italia.net/laporta-sends-balde-warning-to-juventus/",
-     "pub": "2026-12-16T13:21+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "\"Boah, Barcelona!\": Wie Kett den Champion endlich packen will",
-     "url": "https://www.kicker.de/boah-barcelona-wie-kett-den-champion-endlich-packen-will-1281250/artikel#omrss",
-     "pub": "2026-12-16T13:01+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Erling Haaland ‘excited’ for potential Barcelona move as ‘three important factors’ are revealed",
-     "url": "https://www.football365.com/news/erling-haaland-man-city-excited-barcelona-transfer-three-important-factors",
-     "pub": "2026-12-17T11:06+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool: Romano reveals Van Dijk’s ‘first choice’ option as Barcelona decide on January deal",
-     "url": "https://www.football365.com/news/liverpool-romano-van-dijk-first-choice-barcelona-decide",
-     "pub": "2026-12-17T09:40+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona file formal complaint with RFEF and police after team bus attack in Zaragoza",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-file-formal-complaint-rfef-130800575.html",
-     "pub": "2026-12-17T13:08+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona youth team gem determined to establish himself in first team after dream debut",
-     "url": "https://sports.yahoo.com/college-sports/articles/barcelona-youth-team-gem-determined-121100907.html",
-     "pub": "2026-12-17T12:11+00:00"
+     "medio": "Google News AR",
+     "titulo": "Tensión en el fútbol alemán: un hombre trepó un poste de luz y amenazó con prenderse fuego durante la práctica del Bayern Munich",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUktyLTZ5Ql9rNnIzZWl6Y2NQZjdpLWdvcUQzNm9DRHVZVDlkM2tXem1heUM0d2VCYVVjaUhFNjV3WlJQVWxaUDJGbGprR2Z1TUh6clJvckFlRWJ5emZRazY1V3dvU24yQ2ItbWxNVFJBWkhtZjZPWkRVb3podEg1SzZGWFRjSEE1UXlxNTJPM3hsRFVWT19yT0lUN05DdHNlbGhHclZXLUIwZkRERGg1VUJwUnRkOTZpZ1BRWEd5ei1DYlNZUW1aUmxoMTlVbE84Q2VlbWR0U0JJM0JrMklZQ1BFTG0yVlV6TWhJRUl3YzBxQmlORnZreGNkbEp5VUQ2WTZn0gGXAkFVX3lxTE9fcmc5aXdUbTVqeVJWcGNVU0VaTWFpRkxmWkE4dmZYQ0x6SXFLbXp6YVF6WWFZRGFVS0JrTFpqbVpHdG42Rkp4NHBibk5rQ045UkFxd3BuOXI2NTVQel96WTRoRlE1RjFoR1NLOERZbmE1THgySDZyQVkxdjZSVU9VWEd5dTNTX2dqTGlFaVhsZEQtRFlNZWNrNmxRRVZaMW5qblRrVlhqSlowWjVzc3NZejZMZjdnLXdwa01leXlMN05NWFR2dUttcDRCWm4zR3U2bHFxZGV1WE41ZjVOa3RTNEN5WmRtcWsxWFNGZXAzb0owVmMzZG1jdUtIb3VKc2N6NHd1d1ZwLXFxb015WWtqTEI3djNtWQ?oc=5",
+     "pub": "2026-12-17T17:43+00:00"
     }
    ]
   },
@@ -1673,561 +2389,25 @@
      "titulo": "Triple fórmula con Endrick",
      "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264121/triple-formula-endrick.html",
      "pub": ""
-    }
-   ]
-  },
-  {
-   "tema": "Utd",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "Football365",
-    "Google News EN",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "From Man Utd exit to a 'good moment' - what Amorim did next",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-16T07:28+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "How Man Utd youngsters can help first-team situation",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-16T07:52+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Hall and Robinson among Man Utd January targets but not Balogun",
-     "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-     "pub": "2026-12-16T14:45+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Liverpool's trio of January transfers that transformed club's fortunes - take note Man Utd",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/liverpool-man-utd-january-signings-37984810",
-     "pub": "2026-12-16T15:46+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Newcastle Utd new stadium: Location, name and why they are leaving St James' Park",
-     "url": "https://www.mirror.co.uk/sport/football/news/newcastle-new-stadium-name-location-37983999",
-     "pub": "2026-12-16T13:05+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd takeover: Glazers make final decision on sale after Saudi offer talks",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-takeover-glazers-make-37982923",
-     "pub": "2026-12-16T11:06+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Jamie Carragher gives Mauricio Pochettino reality check and says Man Utd must change",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-jamie-carragher-pochettino-37982629",
-     "pub": "2026-12-16T10:25+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Victor Osimhen lashes out in X-rated response to fresh Man Utd transfer links",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/victor-osimhen-lashes-out-x-37981968",
-     "pub": "2026-12-16T05:30+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: INEOS triple January budget as Red Devils choose between two left-backs",
-     "url": "https://www.football365.com/news/man-utd-ineos-triple-january-budget-red-devils-choose-two-left-backs",
-     "pub": "2026-12-16T16:51+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: £60m Liverpool target ‘interested’ in Old Trafford move as Red Devils consider PL outcast",
-     "url": "https://www.football365.com/news/man-utd-jacobs-interest-pl-outcast-cb-alternative-bassey-collins",
-     "pub": "2026-12-16T16:16+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: Mateta makes decision on moving to Old Trafford after Crystal Palace win",
-     "url": "https://www.football365.com/news/man-utd-mateta-makes-decision-move-crystal-palace-win",
-     "pub": "2026-12-16T15:05+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Massive Man Utd takeover blow as Glazers ‘not keen to sell’ with Saudi price unacceptable",
-     "url": "https://www.football365.com/news/man-utd-takeover-blow-glazers-not-keen-sell-saudi-price",
-     "pub": "2026-12-16T14:33+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Christmas",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "ESPN",
-    "Google News EN",
-    "Guardian",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-     "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
-     "pub": "2026-12-16T08:00+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Does being bottom of Premiership at Christmas mean you're doomed?",
-     "url": "https://sports.yahoo.com/soccer/articles/does-being-bottom-premiership-christmas-164309903.html",
-     "pub": "2026-12-16T17:19+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Laporta could launch fresh attack on Real Madrid in Barcelona’s Christmas dinner speech – report",
-     "url": "https://sports.yahoo.com/soccer/articles/laporta-could-launch-fresh-attack-151000325.html",
-     "pub": "2026-12-16T15:10+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Welsh football sets its sights on the Christmas charts",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkJuQVMybUdoandKVE9oWFhYUTRrYlJfZXdfOHp3S3ZzNzZDZkMwN3lvME16VGoxZXdxakduZkVKOVpOSE11RWN0YUhfNWkzdUVzYVBIaUt6N1dndXhOVjNCSVJNbFRBU0FycXVuYjF6RkoybjVnTzJ4bUx0a2d2anRMVkg3Tk01V0xDc1YwZ2VoNW9uUHNNN2RTMnhQMWJK?oc=5",
-     "pub": "2026-12-16T15:42+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "The Invermen's Christmas Assist: Giving a helping hand this Christmas",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDQ3bzdTd3pzaXZCUGhfNXNOSW95QzNCekpiX0ZORnZqWmozUmM2ajF1NEs2TkFJOGhZZS1iYkw5MEdxcTh1UUxSMEpQQUhRLVRwQXNReXc4RC03ZC15cHh1eXBDRHYweG5wSGF0NVd4V3Bzd3g5dlRMcUpaVFFDb3RaSmxkSnRqYXROcTlR?oc=5",
-     "pub": "2026-12-16T14:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Is the side bottom of the Premiership on Christmas Day doomed?",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JUjZJbFh4SXk2N1Bla3c2eGt0TXpvOGpqN3Qwbms2bHpzbmhhc1NMOGU3Um5OVUNnTWZvYWlrdzNzcnVQalR6RmZwbjNESThSYXNZcmFHTlZwYk1mVUJyaFJEbjFMVUxndnU4?oc=5",
-     "pub": "2026-12-16T16:40+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
-     "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-17T06:24+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "The Football Daily Christmas Awards 2026",
-     "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
-     "pub": "2026-12-17T11:30+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-     "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
-     "pub": "2026-12-17T13:00+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Bah! Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams",
-     "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-     "pub": "2026-12-17T13:19+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Football's festive conspiracy: Ex-players and referees claim some get yellow-carded deliberately to enjoy Christmas off... so, with TWENTY-SEVEN stars one caution away from missing Boxing Day - is it fact or fiction?",
-     "url": "https://www.dailymail.com/sport/football/article-16373457/premier-league-yellow-card-christmas-boxing-day.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Antonio",
-   "medios": 6,
-   "lista_medios": [
-    "Foot Mercato",
-    "Football365",
-    "Google News ES",
-    "L'Equipe",
-    "Mirror",
-    "Mundo Deportivo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "Inside the announcement that could swing Antonio Nusa transfer battle in Arsenal's favour",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-antonio-nusa-transfer-news-37983860",
-     "pub": "2026-12-16T12:09+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal reach decision on signing Antonio Nusa for €125m in January",
-     "url": "https://www.football365.com/news/antonio-nusa-arsenal-rb-leipzig-january-transfer-latest",
-     "pub": "2026-12-16T13:49+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal react after learning PSG want to sign Antonio Nusa in January",
-     "url": "https://www.football365.com/news/arsenal-psg-antonio-nusa-rb-leipzig-january-2027-transfer",
-     "pub": "2026-12-16T09:58+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Cible du PSG, Antonio Nusa a-t-il le profil pour remplacer Désiré Doué et Khvitcha Kvaratskhelia ?",
-     "url": "https://www.lequipe.fr/Football/Article/Cible-du-psg-antonio-nusa-a-t-il-le-profil-pour-remplacer-desire-doue-et-khvitcha-kvaratskhelia/1751172#at_medium=RSS_feeds",
-     "pub": "2026-12-16T16:20+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal doit casser sa tirelire et doubler le PSG pour Antonio Nusa",
-     "url": "https://www.footmercato.net/a2882656830711624448-arsenal-doit-casser-sa-tirelire-et-doubler-le-psg-pour-antonio-nusa",
-     "pub": "2026-12-16T14:01+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Arsenal's five Antonio Nusa alternatives after eye-watering transfer demand",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-transfer-news-antonio-nusa-37987406",
-     "pub": "2026-12-17T12:12+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Chelsea plan to hijack Arsenal move for Antonio Nusa includes offering unwanted star in swap deal",
-     "url": "https://www.football365.com/news/chelsea-plan-hijack-arsenal-antonio-nusa-includes-swap-proposal-unwanted-star",
-     "pub": "2026-12-17T12:21+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Antonio Pérez, elegido mejor jugador del mundo de fútbol sala",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264181/antonio-perez-elegido-mejor-jugador-mundo-futbol-sala.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "El español Antonio, mejor jugador del mundo de fútbol sala",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0s2R3hPN2l1d2pNYmVUNmxpZ19sU21rTVJPeTVZaVhCcVRSQl95T3BwUlhub05IaEl0YmhyS2lrcUJGY2ktUjZLVmRCOVE1NjZkSE1IZ3NLek00eXhmSlItSjRTbmNqZXZudnVqZm1wTGxSb1Y3VW45d0h4dng0NkZadEV1Mm9XLXYtdXNKTHRQRTh1TDc3LU1TRldaN1JVSlRWM2pZMEluMlhs0gHAAUFVX3lxTE5xSkJMQWtSekFqQi0xSU5KQ0c2c3lIcTZDRXd6NEh5MS1kbW1FWUlXWjFIMkFuVjZZTW02bmFDYWtyd3o0Qko2S2huWU1faUdDdXVrMUZlN2V3TUI4aEpFUkJuSEsyczEyTUU2a1JTSm8yWF9HOW41NnY1UXo2bXdBOHVVbldkM1lidndLRjhwMGlnUUZ5TDA3ME9yNjJDaWZhV0FrbUxFYnNFb3pfbHFyeUJlamNoWER2VjRwR0psWg?oc=5",
-     "pub": "2026-12-17T10:30+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Carabao",
-   "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Guardian",
-    "Mirror",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "When is the Carabao Cup draw? Date, time and TV channel as semi-final ties decided",
-     "url": "https://www.mirror.co.uk/sport/football/news/carabao-cup-draw-time-watch-37981749",
-     "pub": "2026-12-16T07:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-v-bournemouth-tv-channel-060000930.html",
-     "pub": "2026-12-16T17:13+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Carabao Cup draw: Start time, ball numbers and how to watch as teams learn semi-final fate",
-     "url": "https://sports.yahoo.com/soccer/articles/carabao-cup-draw-start-time-095729473.html",
-     "pub": "2026-12-16T16:08+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
-     "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton",
-     "pub": "2026-12-17T08:00+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-     "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-     "pub": "2026-12-16T21:58+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-     "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-     "pub": "2026-12-16T21:57+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
-     "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
-     "pub": "2026-12-16T21:36+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Man City reach Carabao Cup semifinals and it might mean more than any PL result",
-     "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
-     "pub": "2026-12-17T08:44+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Thomas Frank hits out at scheduling after Crystal Palace beat Sunderland to reach Carabao Cup semi-finals as Eagles continue to show signs of improvement, writes WILL PICKWORTH",
-     "url": "https://www.dailymail.com/sport/football/article-16373293/Thomas-Frank-hits-scheduling-Crystal-Palace-beat-Sunderland-reach-Carabao-Cup-semi-finals-Eagles-continue-signs-improvement-writes-PICKWORTH.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T10:51+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Liverpool’s Carabao Cup star James McConnell reveals tricky loan situation",
-     "url": "https://sports.yahoo.com/college-football/articles/liverpool-carabao-cup-star-james-120028970.html",
-     "pub": "2026-12-17T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Bayern",
-   "medios": 6,
-   "lista_medios": [
-    "ESPN",
-    "Foot Mercato",
-    "Football365",
-    "Kicker",
-    "L'Equipe",
-    "Mundo Deportivo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal: Ornstein clarifies Bayern Munich interest in Havertz after claims Gunners are ready to sell",
-     "url": "https://www.football365.com/news/arsenal-ornstein-bayern-munich-havertz-ready-sell",
-     "pub": "2026-12-16T10:03+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "JT Foot Mercato : le Bayern veut virer une nouvelle star",
-     "url": "https://www.footmercato.net/a1828250644075737368-jt-foot-mercato-le-bayern-veut-virer-une-nouvelle-star",
-     "pub": "2026-12-16T15:59+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Agacé, le Bayern Munich a fixé le prix de vente de Lennart Karl !",
-     "url": "https://www.footmercato.net/a7314357627025701336-agace-le-bayern-munich-a-fixe-le-prix-de-vente-de-lennart-karl",
-     "pub": "2026-12-16T13:22+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-     "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-     "pub": "2026-12-17T13:04+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
-     "url": "https://www.espn.com/soccer/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot",
-     "pub": "2026-12-17T13:32+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "UWCL grades for all 18 teams: Bayern get A+ after surprise 4-2 win vs. Barça",
-     "url": "https://www.espn.com/soccer/story/_/id/50789758/women-champions-league-uwcl-barcelona-bayern-arsenal",
-     "pub": "2026-12-17T08:44+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Lewandowski se ofrece al Bayern: \"Estaría encantado de ayudar\"",
-     "url": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264213/lewandowski-ofrece-bayern-estaria-encantado-ayudar.html",
-     "pub": ""
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Kompany: \"Bayern ist nicht wie Vereine in der Premier League\"",
-     "url": "https://www.kicker.de/kompany-bayern-ist-nicht-wie-vereine-in-der-premier-league-1281925/video#omrss",
-     "pub": "2026-12-17T09:46+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
-     "url": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel#omrss",
-     "pub": "2026-12-17T09:02+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "L'international marocain Ismael Saibari a repris la course à l'entraînement avec le Bayern Munich",
-     "url": "https://www.lequipe.fr/Football/Actualites/L-international-marocain-ismael-saibari-a-repris-la-course-a-l-entrainement-avec-le-bayern-munich/1751521#at_medium=RSS_feeds",
-     "pub": "2026-12-17T13:20+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Un retour de Lewandowski, des recrues cet hiver… le Bayern Munich fait le point sur les dossiers chauds du mercato",
-     "url": "https://www.footmercato.net/a6734781915330134048-un-retour-de-lewandowski-des-recrues-cet-hiver-le-bayern-munich-fait-le-point-sur-les-dossiers-chauds-du-mercato",
-     "pub": "2026-12-17T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Rey",
-   "medios": 6,
-   "lista_medios": [
-    "AS",
-    "Foot Mercato",
-    "Google News ES",
-    "Infobae",
-    "Mundo Deportivo",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
-     "url": "https://sports.yahoo.com/soccer/articles/reus-v-real-sociedad-line-165000940.html",
-     "pub": "2026-12-16T16:50+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Reus FCR - Real Sociedad, en directo | Copa del Rey",
-     "url": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261216/1004262042/reus-fcr-real-sociedad-directo-copa-rey.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Castellón - Albacete, en directo | Copa del Rey",
-     "url": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261216/1004262036/castellon-albacete-directo-copa-rey.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Rueda de prensa de Mourinho, en directo | Previa del Real Ávila - Real Madrid de Copa del Rey",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263242/rueda-prensa-mourinho-directo-previa-real-avila-real-madrid-copa-rey.html",
-     "pub": ""
-    },
-    {
-     "medio": "AS",
-     "titulo": "De Cestero a Naasei: los canteranos que pueden jugar con el Real Madrid en la Copa del Rey frente al Ávila",
-     "url": "https://as.com/futbol/de-cestero-a-liberto-los-canteranos-que-pueden-jugar-con-el-real-madrid-en-la-copa-del-rey-frente-al-avila-f202612-n/",
-     "pub": "2026-12-17T08:10+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Horarios y resultados de los dieciseisavos de final de la Copa del Rey",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUlRrb0FBWHJSNE1wclhTUlBJWS16clAwREJIZThjajdoNW1pbmc4bnRWWmdJdDJNRXJYLUF6Y1ZrM2lQOTlVa0NhMjl1cG45cnpKQUl5eGpNZEZPQ3BSUWRnQXJQMjhXd2F6Mkh6eWEyZDd0VGFGMkJkR0M4QU1ESEdKcWdLTEpUOERIYlR6Rlp1czZ4VFB4S3U2QVIwNVQ2N2RWQmdtUWhndGFOVW53UmdocUxRT29qZlo3NXBhMVltQm16UmJTeUVNUmlGUkpJb3J3RVM4U09mZw?oc=5",
-     "pub": "2026-12-17T08:09+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Granada vs Athletic Club de dieciseisavos de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek1tbDZtZXVoOHE2akJEdVdwWlJYNTk5VXl0X0FGRzRMVEZheFR0ckowb05nTFU5VzlscnhIVURqdFdTRm8wSnhFNWFHUU1xanFBc1BtdXlxRnAzV2EzXzRyV21JbUxsWFB0bnBIcDQ5N1ZsV2owNVl4V1ROMGROeloySUk5QmdmSlBZeGE0YWR0OWZXQldnemFBbGxiNlgtSEota0x3NEp5R3NIeTNJSWxkZHpiSDdvWGpNWFJiSzB0WVNkeGt5LWJ0S2E4X0NKTHVoTkwyNlRjR2JVY2tTTFhUS2xvMy01NWU5bnZfWUQ?oc=5",
-     "pub": "2026-12-17T11:00+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Ávila - Real Madrid: horario y dónde ver hoy en TV y online el partido de Copa del Rey",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0lYM3pjLTZySE9uZ2U4MkgxX3BiNnJDOEw0NmVlOEhEWm5WQm00OWpSU2t4Wkl2bFF4ajFXLTlCUWI2LTM1T2xQdHFIYTRzNzFUZllpQk82VlRjSm5ORzBFXzRxTmxZVkM2Wk5YQnBRR3Y4Z3ZGNWUydVlDdDhlX3hqY2JrTnV3eXljNG85cnpzTnd5OTNvZDJPV1E3MF9kSTBXSVZLTDhuRkNaWDI5QUxEOS3SAbQBQVVfeXFMTUVteWktTUtkVHdOLU1GR0dxaUd5MXBFbHd1YjZvQ3A2dWVSaFBCSDYtdDJwZEM0X0ZEV2hwTHFhS04wN3NwRDRLVTFFUGdlMXJNVlJIVERJQkNIZDRJU3pOMjZEYUM1VW5QNU5QQzZiVDFvWGtPVmV0SWFlVmdlSi15NTY1ZUdNRENFckNWYzRKTW44RVZyaWJ6b3VhXzNWbF9YeDlVemxxcUpsT19WWTVqVzIx?oc=5",
-     "pub": "2026-12-17T09:20+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Granada - Athletic: horario y dónde ver hoy en TV el partido de Copa del Rey",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWtMV2Y5MzVkT1VaVm8yd2IwZm1nVUIyMmtQbzMtYzg4WEpyeThxREVEdFRoMkFUbWJXZkI3THN0SEZSSEhSUHBaM0sxVV9hT3JCUHQ5dy1JNFAwUHg4LWlBa3JDYWxRR2ZyQUNJX3JVbVBSVVNKc0ZnaHg5bHpiWFJzWXYtRFFRSDE0alZjNnZ0OWk4UzI4R2Y5aE5PRkt6MVB3MmtfWmthUdIBqgFBVV95cUxQYW4zUXNpTnVkN19vMDZkeHkwbnBIM1k3NmJ6d1ZYVE1Ia09UejlodEhPSm9RcXQta0pHVnZHN2JzVk1SY1B1b05USWVtRnFQdGlEbDJiejJCczlfSldwOWZtZVozNF9UeVJ3YURSSWYtTTZ5OEVUZXBHQ09PcGtnUDJRa0wzU1hoLVc1OE9qc21HeTFIRjFHUDZTZktXN3U2RzVHX1hPNFozdw?oc=5",
-     "pub": "2026-12-17T09:35+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Real Madrid : Mbappé, Bellingham et Courtois absents en Copa del Rey",
-     "url": "https://www.footmercato.net/a2655601343422168526-real-madrid-mbappe-bellingham-et-courtois-absents-en-copa-del-rey",
-     "pub": "2026-12-17T11:04+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Salto y cabezazo preciso: el tanto del Cuti Romero que abrió la goleada del Atlético de Madrid en su debut por la Copa del Rey",
-     "url": "https://www.infobae.com/deportes/2026/12/16/salto-y-cabezazo-preciso-el-tanto-del-cuti-romero-que-abrio-la-goleada-del-atletico-de-madrid-en-su-debut-por-la-copa-del-rey/",
-     "pub": "2026-12-16T22:36+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Atlético",
-   "medios": 6,
-   "lista_medios": [
-    "AS",
-    "Foot Mercato",
-    "Google News ES",
-    "Infobae",
-    "L'Equipe",
-    "Mundo Deportivo"
-   ],
-   "primera_vez": "2026-12-16T17:30+00:00",
-   "titulares": [
-    {
-     "medio": "AS",
-     "titulo": "Los cuatro posibles debuts y dos repetidores del Atlético en Copa",
-     "url": "https://as.com/futbol/copa_del_rey/los-cuatro-posibles-debuts-y-dos-repetidores-del-atletico-en-copa-f202612-n/",
-     "pub": "2026-12-16T10:50+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Atlético busca nuevos socios con la Ciudad del Deporte como reclamo",
-     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261216/1004263772/atletico-busca-nuevos-socios-ciudad-deporte-reclamo.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Atlético, sin VAR en Copa y con un árbitro de mal recuerdo",
-     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261216/1004263798/atletico-var-copa-arbitro-mal-recuerdo.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "24 minutos que evidencian un problema en este Atlético",
-     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261217/1004264163/24-minutos-evidencian-problema-atletico.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Lío en el fútbol femenino: cruce de acusaciones entre el Atlético Femenino Ciudad de Salamanca y el Salamanca FF por una recogida solidaria de juguetes",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNVHZqWkh3Uk93aUNfYTlOZE9mT2I5LU8zejl5NkN5Q3dhSVBKc2NrblNBX0o1STJTU18ySzBMdlZtUjlNQ0xfS05QRmktOGFwUDNNcHVsSm1oSEVBdjFJVVVNVTdIUGVsdUFqaHpnaWRQaU5VN0stbHFlQnN2NXdCRjhubk1WelFvYkIxMWJMUk9yLVQ0c1I3WWhyazJJX3Fwcl8yRXhMM3hCN281NG9DQURBUTZSR3FicXl4blZSWDEyWThfT19PQ0x1dEFocU9fc3NQd2xIRzd1MTZuV09aeTVta3Y1UUxWaE5kT1psQTl1dmVQMEJEUEJ2dC0ySjhSNGhpM1loODB4VlpKNlFHeFphdXpwMHVYVmVnWlFuVFNyWGY4NzdHNjVnaHhOdw?oc=5",
-     "pub": "2026-12-17T08:43+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Coupe du Roi : l'Atlético de Madrid déroule, la Real Sociedad et Valence se font peur, Osasuna éliminé par une D3",
-     "url": "https://www.lequipe.fr/Football/Actualites/Coupe-du-roi-l-atletico-de-madrid-deroule-la-real-sociedad-et-valence-se-font-peur-osasuna-elimine-par-une-d3/1751444#at_medium=RSS_feeds",
-     "pub": "2026-12-16T23:33+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Coupe du Roi : l’Atlético se qualifie en huitièmes grâce à un quadruplé d’Arnau Ortiz !",
-     "url": "https://www.footmercato.net/a1610058191899507557-coupe-du-roi-latletico-se-qualifie-en-huitiemes-grace-a-un-quadruple-darnau-ortiz",
-     "pub": "2026-12-16T21:52+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Sorpresa en Atlético Madrid: aseguran que Diego Cholo Simeone podría dejar de ser el DT tras 15 años y ya suenan dos nombres de peso para sucederlo",
-     "url": "https://www.infobae.com/deportes/2026/12/17/sorpresa-en-atletico-madrid-aseguran-que-diego-cholo-simeone-podria-dejar-de-ser-el-dt-tras-15-anos-y-ya-suenan-dos-nombres-de-peso-para-sucederlo/",
-     "pub": "2026-12-17T12:59+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Salto y cabezazo preciso: el tanto del Cuti Romero que abrió la goleada del Atlético de Madrid en su debut por la Copa del Rey",
-     "url": "https://www.infobae.com/deportes/2026/12/16/salto-y-cabezazo-preciso-el-tanto-del-cuti-romero-que-abrio-la-goleada-del-atletico-de-madrid-en-su-debut-por-la-copa-del-rey/",
-     "pub": "2026-12-16T22:36+00:00"
+     "titulo": "Milan want Nottingham Forest’s Arnaud Kalimuendo as alternative to Real Madrid’s Endrick",
+     "url": "https://sports.yahoo.com/soccer/articles/milan-want-nottingham-forest-arnaud-184600642.html",
+     "pub": "2026-12-17T18:46+00:00"
     }
    ]
   },
   {
    "tema": "Haaland",
-   "medios": 6,
+   "medios": 7,
    "lista_medios": [
     "ESPN",
     "Foot Mercato",
     "Football365",
     "Google News EN",
     "Infobae",
+    "Mirror",
     "Mundo Deportivo"
    ],
    "primera_vez": "2026-12-17T13:40+00:00",
@@ -2273,168 +2453,113 @@
      "titulo": "El álbum de fotos que compartió Enzo Fernández: la imagen de Haaland que volvió locos a los hinchas de River Plate",
      "url": "https://www.infobae.com/deportes/2026/12/17/el-album-de-fotos-que-compartio-enzo-fernandez-la-imagen-de-haaland-que-volvio-locos-a-los-hinchas-de-river-plate/",
      "pub": "2026-12-17T00:00+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Erling Haaland swaps goals for gifts as he goes undercover as Santa to hand out Christmas presents",
+     "url": "https://www.mirror.co.uk/news/uk-news/erling-haaland-christmas-manchester-city-37988242",
+     "pub": "2026-12-17T15:52+00:00"
     }
    ]
   },
   {
-   "tema": "Ronaldo",
-   "medios": 6,
+   "tema": "Scott",
+   "medios": 7,
    "lista_medios": [
     "Daily Mail",
     "Foot Mercato",
-    "Infobae",
+    "FourFourTwo",
+    "L'Equipe",
     "Mirror",
-    "Planet Football",
+    "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-17T13:40+00:00",
    "titulares": [
     {
      "medio": "talkSPORT",
-     "titulo": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
-     "url": "https://talksport.com/football/691008/highest-goalscorers-ever-ronaldo-messi-josef-bican-pele/",
-     "pub": "2026-12-17T11:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Cristiano Ronaldo hits all-time football record as 1,000-goal milestone edges nearer",
-     "url": "https://talksport.com/football/4772835/cristiano-ronaldo-breaks-goal-record-al-nassr/",
-     "pub": "2026-12-16T23:06+00:00"
+     "titulo": "Scott McTominay issues apology as nasty ‘tear up’ leaves Napoli star bloodied",
+     "url": "https://talksport.com/football/4772902/scott-mctominay-bloodied-fiorentina-brawl-statement-viery/",
+     "pub": "2026-12-17T09:09+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Cristiano Ronaldo bags brace in Al-Nassr victory to move NINE goals away from landmark of 1000 - with help from VAR - as 41-year-old keeps up red hot scoring streak",
-     "url": "https://www.dailymail.com/sport/football/article-16375107/Cristiano-Ronaldo-Al-Nassr-1000-goals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-16T19:57+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Cristiano Ronaldo accused of body shaming young steward: Boy claims he was called 'short and fat' by Portugal icon in pre-match exchange",
-     "url": "https://www.dailymail.com/sport/football/article-16376331/Cristiano-Ronaldo-accused-body-shaming-young-steward.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T10:59+00:00"
+     "titulo": "Furious Scott McTominay is left bloodied in violent brawl with opponent: Napoli and Fiorentina players rush in to separate feuding stars before both are sent off in ugly scenes",
+     "url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T09:46+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Cristiano Ronaldo accused of body shaming as he laughs at 'small and fat' steward",
-     "url": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
-     "pub": "2026-12-16T23:44+00:00"
+     "titulo": "Scott McTominay left bloodied after ex-Man Utd star involved in ugly brawl",
+     "url": "https://www.mirror.co.uk/sport/football/news/scott-mctominay-brawl-man-utd-37986407",
+     "pub": "2026-12-17T08:39+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Comparing Cristiano Ronaldo and Lionel Messi’s stats in 2026 so far: Goals, assists, penalties…",
-     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-stats-2026-lionel-messi-goals-assists-trophies",
-     "pub": "2026-12-17T11:25+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Scott McTominay s'excuse après sa bagarre avec Viery en Coupe d'Italie : « Un manque de professionnalisme »",
+     "url": "https://www.lequipe.fr/Football/Actualites/Scott-mctominay-s-excuse-apres-sa-bagarre-avec-viery-en-coupe-d-italie-un-manque-de-professionnalisme/1751494#at_medium=RSS_feeds",
+     "pub": "2026-12-17T11:34+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "When will Cristiano Ronaldo score his 1000th career goal? Exact date and game predicted",
-     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-1000-goals-milestone-predicting-games-date",
-     "pub": "2026-12-17T10:15+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Une bagarre dingue en Coupe d'Italie entre Viery et Scott McTominay, qui sort avec la bouche en sang",
+     "url": "https://www.lequipe.fr/Football/Actualites/Une-bagarre-dingue-en-coupe-d-italie-entre-viery-et-scott-mctominay-qui-sort-avec-la-bouche-en-sang/1751446#at_medium=RSS_feeds",
+     "pub": "2026-12-16T23:33+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Cristiano Ronaldo au cœur d’une improbable polémique de harcèlement",
-     "url": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement",
-     "pub": "2026-12-17T08:20+00:00"
+     "titulo": "Naples : les excuses de Scott McTominay après son pétage de plombs",
+     "url": "https://www.footmercato.net/a3494029824158765430-naples-les-excuses-de-scott-mctominay-apres-son-petage-de-plombs",
+     "pub": "2026-12-17T11:28+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
-     "url": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
-     "pub": "2026-12-16T23:12+00:00"
+     "medio": "Foot Mercato",
+     "titulo": "Bagarre violente entre Viery et Scott McTominay, l’Écossais sort avec la bouche en sang",
+     "url": "https://www.footmercato.net/a3291322398418337701-bagarre-violente-entre-viery-et-scott-mctominay-lecossais-sort-avec-la-bouche-en-sang",
+     "pub": "2026-12-16T22:26+00:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
-     "url": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
-     "pub": "2026-12-16T19:50+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Alex Scott, Adrien Truffert and Eli Kroupi Jr update as Premier League clubs track Bournemouth stars",
+     "url": "https://talksport.com/football/4773820/bournemouth-transfer-update-scott-truffert-kroupi/",
+     "pub": "2026-12-17T16:11+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Liverpool Confidential Q&A: Who is Andoni Iraola targeting in January? Is Alex Scott in the picture? Is Will Wright ready to step up and what's the latest on Hugo Ekitike's return to action?",
+     "url": "https://www.dailymail.com/sport/football/article-16376757/liverpool-january-transfer-targets-alex-scott-hugo-ekitike.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T17:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "“Kate Scott can save Match of the Day, she’s second to none” Malik Scott backs Champions League host to transform flagship BBC show",
+     "url": "https://www.fourfourtwo.com/person/kate-scott-can-save-match-of-the-day-shes-second-to-none-malik-scott-backs-champions-league-host-to-transform-flagship-bbc-show",
+     "pub": "2026-12-17T16:52+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Liverpool handed huge chance to hijack Alex Scott deal in January",
+     "url": "https://sports.yahoo.com/soccer/articles/liverpool-handed-huge-chance-hijack-175000748.html",
+     "pub": "2026-12-17T17:50+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Scott McTominay (Naples) et Viery (Fiorentina) écopent de trois matches de suspension en Coupe d'Italie après leur violente bagarre",
+     "url": "https://www.lequipe.fr/Football/Actualites/Scott-mctominay-naples-et-viery-fiorentina-ecopent-de-trois-matches-de-suspension-en-coupe-d-italie-apres-leur-violente-bagarre/1751622#at_medium=RSS_feeds",
+     "pub": "2026-12-17T18:00+00:00"
     }
    ]
   },
   {
-   "tema": "Cristiano",
+   "tema": "Trump",
    "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Infobae",
-    "Mirror",
-    "Planet Football",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-17T13:40+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
-     "url": "https://talksport.com/football/691008/highest-goalscorers-ever-ronaldo-messi-josef-bican-pele/",
-     "pub": "2026-12-17T11:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Cristiano Ronaldo hits all-time football record as 1,000-goal milestone edges nearer",
-     "url": "https://talksport.com/football/4772835/cristiano-ronaldo-breaks-goal-record-al-nassr/",
-     "pub": "2026-12-16T23:06+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Cristiano Ronaldo bags brace in Al-Nassr victory to move NINE goals away from landmark of 1000 - with help from VAR - as 41-year-old keeps up red hot scoring streak",
-     "url": "https://www.dailymail.com/sport/football/article-16375107/Cristiano-Ronaldo-Al-Nassr-1000-goals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-16T19:57+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Cristiano Ronaldo accused of body shaming young steward: Boy claims he was called 'short and fat' by Portugal icon in pre-match exchange",
-     "url": "https://www.dailymail.com/sport/football/article-16376331/Cristiano-Ronaldo-accused-body-shaming-young-steward.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-17T10:59+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Cristiano Ronaldo accused of body shaming as he laughs at 'small and fat' steward",
-     "url": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
-     "pub": "2026-12-16T23:44+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Comparing Cristiano Ronaldo and Lionel Messi’s stats in 2026 so far: Goals, assists, penalties…",
-     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-stats-2026-lionel-messi-goals-assists-trophies",
-     "pub": "2026-12-17T11:25+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "When will Cristiano Ronaldo score his 1000th career goal? Exact date and game predicted",
-     "url": "https://www.planetfootball.com/stats-tables/cristiano-ronaldo-1000-goals-milestone-predicting-games-date",
-     "pub": "2026-12-17T10:15+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Cristiano Ronaldo au cœur d’une improbable polémique de harcèlement",
-     "url": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement",
-     "pub": "2026-12-17T08:20+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
-     "url": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
-     "pub": "2026-12-16T23:12+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
-     "url": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
-     "pub": "2026-12-16T19:50+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Fifa",
-   "medios": 5,
    "lista_medios": [
     "BBC",
-    "Google News ES",
-    "Guardian",
-    "Yahoo",
-    "ge.globo"
+    "Daily Mail",
+    "L'Equipe",
+    "Mirror",
+    "Ole",
+    "Yahoo"
    ],
    "primera_vez": "2026-12-16T17:30+00:00",
    "titulares": [
@@ -2451,46 +2576,28 @@
      "pub": "2026-12-16T16:54+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Fifa confirms all six 2030 World Cup host nations will qualify automatically",
-     "url": "https://sports.yahoo.com/soccer/articles/fifa-confirms-six-2030-world-154253745.html",
-     "pub": "2026-12-16T15:42+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Un an après son attribution controversée à Donald Trump, le prix FIFA de la paix va être remanié",
+     "url": "https://www.lequipe.fr/Football/Actualites/Un-an-apres-son-attribution-controversee-a-donald-trump-le-prix-fifa-de-la-paix-va-etre-remanie/1751362#at_medium=RSS_feeds",
+     "pub": "2026-12-16T17:09+00:00"
     },
     {
-     "medio": "Google News ES",
-     "titulo": "Fifa distribuirá 250 millones de dólares en el fútbol de clubes",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTl9oZ0FVb1FSajlWd1dzekJOTlg0ZkxRc0ZpajZENnhGa0FqRW8zeVVQZy00WERHWHFLQk5HZ1dvWnUxZ0ZoazVKTGs3eFp4VmNTOUh4QlpIXzBYUzdQLXRWTHBDQThBb2N6T0F6cFZHYkRXWGhZY2J3bjZ3LUdzRWtEUGJQM1duVDRZNDhTNGxwR05Mc0FzMHFmVQ?oc=5",
-     "pub": "2026-12-16T15:31+00:00"
+     "medio": "Ole",
+     "titulo": "La FIFA revisará el Premio de la Paz tras la polémica por la distinción a Donald Trump",
+     "url": "https://www.ole.com.ar/futbol-internacional/fifa-revisara-premio-paz-tras-polemica-distincion-donald-trump_0_A7I1QJfCAj.html",
+     "pub": "2026-12-16T17:09+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Fifa aprova distribuição de 250 milhões de dólares a clubes; América do Sul terá 30 milhões",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/16/fifa-aprova-distribuicao-de-250-milhoes-de-dolares-a-clubes-america-do-sul-tera-30-milhoes.ghtml",
-     "pub": "2026-12-16T15:56+00:00"
+     "medio": "Mirror",
+     "titulo": "FIFA peace prize will not be awarded this year after Donald Trump win",
+     "url": "https://www.mirror.co.uk/sport/football/news/fifa-peace-prize-donald-trump-37985594",
+     "pub": "2026-12-16T18:30+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Copa do Mundo 2030: Fifa anuncia divisão de vagas por continente; veja",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/16/copa-do-mundo-2030-fifa-anuncia-nova-divisao-de-vagas-por-continente-veja.ghtml",
-     "pub": "2026-12-16T15:01+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Fifa muda repescagem, e América do Sul pode ter oito seleções na Copa do Mundo de 2030",
-     "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/12/16/fifa-amplia-vagas-e-america-do-sul-pode-ter-oito-selecoes-na-copa-do-mundo-de-2030.ghtml",
-     "pub": "2026-12-16T11:13+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Belgian FA considers legal action against Fifa over Balogun",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-17T11:05+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
-     "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
-     "pub": "2026-12-17T11:00+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Belgian soccer chiefs 'mulling legal action against FIFA' over World Cup saga that saw Trump intervene to overturn Folarin Balogun's suspension",
+     "url": "https://www.dailymail.com/sport/football/article-16377081/belgium-fifa-balogun-ban-trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-17T16:14+00:00"
     }
    ]
   }

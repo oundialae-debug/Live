@@ -1,16 +1,25 @@
-# Tendencias de fútbol (2026-12-17 13:40 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-17 19:13 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | daniel levy | 100+ | Revealed: Daniel Levy lined up for triumphant return to Tottenham boardroom |
-| UK | sunetra sarker | 200+ | Loose Women star left heartbroken as she announces death of famous mum |
-| UK | neil lennon | 200+ | Neil Lennon unscarred by Celtic trauma as shock Parkhead return down to 'powers that be' |
-| Spain | movistar plus+ | 200+ | ¡Solo hoy! Así puedes ver el Real Ávila - Real Madrid en Movistar Plus por solo 1 euro (y todo lo qu |
-| Spain | isabel preysler | 200+ | Tamara Falcó e Isabel Preysler de terciopelo a juego para la ópera en Madrid |
-| Spain | adamuz | 5000+ | El primer AVE Madrid - Sevilla tras el accidente de Urda sufre una incidencia frente a los restos de |
-| France | plus belle la vie en avance | 200+ | Plus belle la vie, encore plus belle du jeudi 17 décembre 2026 - Episode 738 |
-| France | tirage gambardella | 200+ | Gambardella : le tirage complet des 32es de finale |
-| Argentina | agente libre | 200+ | Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre |
-| Portugal | francisco conceição | 100+ | Juventus define preço para negociar Francisco Conceição em janeiro |
+| UK | nusa | 200+ | Arsenal target Antonio Nusa in January as Leipzig set asking price for Norway star |
+| Spain | real madrid - valencia | 1000+ | Real Madrid-Valencia Basket: duelo entre los dos mejores ataques de la Euroliga |
+| Spain | más madrid | 100+ | Una diputada de Más Madrid versiona a Mecano para criticar los Presupuestos de Ayuso: "Entre gritos  |
+| Italy | volo | 200+ | Oggetto sospetto in cabina di pilotaggio, volo per Tel Aviv rientra a Fiumicino |
+| Italy | si | 500+ | Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud |
+| Germany | michael olise | 2000+ | Olise bereit für einen Wechsel – ein Traumduo winkt 2027 |
+| France | antonio nusa | 500+ | Cible du PSG, Antonio Nusa a-t-il le profil pour remplacer Désiré Doué et Khvitcha Kvaratskhelia ? |
+| France | leiria - porto | 500+ | UD Leiria-FC Porto: Tralhão conhece a Taça, Farioli vai atrás dela |
+| USA | cj gardner johnson | 200+ | C.J. Gardner-Johnson Hired as DC at New Smyrna Beach HS After Bills Release |
+| Brazil | andorra fc | 100+ | FC Andorra vs Tenerife: Copa del Rey stats & head-to-head |
+| Brazil | leiria x porto | 2000+ | UD Leiria-FC Porto: Tralhão conhece a Taça, Farioli vai atrás dela |
+| Brazil | wsl ao vivo | 200+ | Maresias vai receber a elite do surfe em 2027 |
+| Portugal | paz | 200+ | FIFA revê Prémio da Paz após polémica com distinção atribuída a Donald Trump |
+| Portugal | leiria - porto | 20000+ | Jogos em Direto - União de Leiria vs FC Porto - Jornal Record |
+| Mexico | liga conferencia | 200+ | A qué hora y dónde ver Inter Escaldes vs. Aarhus, UEFA Conference League 2026-27 |
+| Mexico | taça de portugal | 100+ | União de Leiria x FC Porto AO VIVO e em direto, jogo ao minuto na Taça de Portugal (0-0) |
+| Mexico | club león | 200+ | León es inhabilitado por la FIFA para fichar; no podría contratar jugadores hasta 2028 |
+| Mexico | fc andorra - tenerife | 500+ | FC Andorra vs Tenerife, un juego con una trágica historia |
+| Mexico | cádiz - sporting gijón | 500+ | Alineaciones de Cádiz CF vs Sporting de Gijón: Estadísticas, horarios y dónde ver |
