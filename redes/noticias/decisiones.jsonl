@@ -337,3 +337,5 @@
 {"t": "2026-12-17T13:42+00:00", "estado": "revisar", "temas": ["Newcastle"], "clave": "newcastle-stadium-plan", "motivo": "palabra sensible en los titulares: bombshell"}
 {"t": "2026-12-17T13:42+00:00", "estado": "revisar", "temas": ["Manchester"], "clave": "man-utd-transfer-rumours", "motivo": "datos que no salen en los titulares: 0"}
 {"t": "2026-12-17T13:42+00:00", "estado": "publicado", "temas": ["Liverpool"], "clave": "liverpool-monsoe-target", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-17_1442_liverpool-monsoe-target.mp4"}
+{"t": "2026-12-17T19:15+00:00", "estado": "descartar", "temas": ["FIFA"], "clave": "fifa-peace-prize-controversy", "motivo": "falta question"}
+{"t": "2026-12-17T19:15+00:00", "estado": "revisar", "temas": ["Bayern"], "clave": "bayern-transfer-activity", "motivo": "palabra sensible en los titulares: Police"}

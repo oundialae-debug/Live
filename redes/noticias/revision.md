@@ -1467,3 +1467,12 @@
 - Planet Football: The best retro Manchester United shirts including Rooney and Beckham’s best
 - FourFourTwo: First Manchester United January move given green light, as Mauricio Pochettino weakens rivals: report
 
+## 17/12 20:15 · Bayern eye new signings · revisar
+- Motivo: palabra sensible en los titulares: Police
+- Temas: Bayern
+- Football365: Arsenal: Ornstein clarifies Bayern Munich interest in Havertz after claims Gunners are ready to sell
+- Foot Mercato: JT Foot Mercato : le Bayern veut virer une nouvelle star
+- Foot Mercato: Agacé, le Bayern Munich a fixé le prix de vente de Lennart Karl !
+- ESPN: ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?
+- ESPN: Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot
+
