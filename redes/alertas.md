@@ -1,23 +1,16 @@
-# Alertas de noticias (2026-12-16 17:30 UTC)
+# Alertas de noticias (2026-12-17 13:41 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Newcastle** (13 medios): Newcastle United announce plan to build new stadium
-- **Arsenal** (13 medios): Arsenal agree deal to appoint Cushing as manager
-- **Liverpool** (10 medios): Why Liverpool and Iraola must restore Anfield fear factor
-- **Manchester** (10 medios): Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts
-- **Sundowns** (10 medios): Watch PSG vs Mamelodi Sundowns for FREE: Live Streams
-- **Man** (9 medios): 'Nonsense' - clubs frustrated by potential Man City January transfers
-- **Mamelodi** (9 medios): Watch PSG vs Mamelodi Sundowns for FREE: Live Streams
-- **Mourinho** (9 medios): Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’
-- **James** (8 medios): Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium
-- **Endrick** (8 medios): Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’
-- **FIFA** (8 medios): 🚨FIFA confirms 2030 World Cup places for each confederation
-- **William** (7 medios): Prince William criticises football finance regulations
-- **Park** (7 medios): Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium
-- **Chelsea** (7 medios): Liverpool eye Monaco midfielder previously targeted by Chelsea
+- **Arsenal** (11 medios): The evolution of Arsenal - what is the next step for Arteta?
+- **Man** (10 medios): Will Sheikh Mansour be forced to sell Man City?
+- **Liverpool** (10 medios): Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis
+- **Manchester** (9 medios): Manchester United playing the right tune to be the Premier League’s Christmas No 20
+- **Bournemouth** (8 medios): Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis
+- **McTominay** (8 medios): McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa
+- **Madrid** (7 medios): Jude Bellingham: Real Madrid star unmatched in one area and nobody gets close
 
 ## Grandes ya cubiertas
 
