@@ -1476,3 +1476,30 @@
 - ESPN: ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?
 - ESPN: Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot
 
+## 18/12 14:15 · Endrick wants out · revisar
+- Motivo: datos que no salen en los titulares: 18
+- Temas: Endrick
+- AS: ¡80M€ por Endrick!
+- AS: ¿Quién es Frederico Pena? El agente de Endrick al que criticó Mourinho
+- Mundo Deportivo: Triple fórmula con Endrick
+- Yahoo: Milan want Nottingham Forest’s Arnaud Kalimuendo as alternative to Real Madrid’s Endrick
+- Yahoo: Report Endrick chance of joining Milan now ‘well under 50 per cent’
+
+## 18/12 14:15 · Manchester clubs update · revisar
+- Motivo: datos que no salen en los titulares: Manchester
+- Temas: Man
+- BBC: Will Sheikh Mansour be forced to sell Man City?
+- BBC: Man City put three past Austria Vienna but miss out on top four
+- ESPN: Cunha: Man United 'completely capable' of beating Arsenal at Emirates
+- ESPN: 🎅Haaland teases Man United fan while dressed as Santa
+- ESPN: Transfer rumors, news: Man United eye Dortmund defender Schlotterbeck
+
+## 18/12 14:15 · Chelsea in transfer frenzy · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Chelsea
+- BBC: Can Palmer salvage his season with Chelsea?
+- BBC: Chelsea ease past OH Leuven to reach Champions League quarter-finals
+- Daily Mail: Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'
+- Football365: Chelsea plan to hijack Arsenal move for Antonio Nusa includes offering unwanted star in swap deal
+- Football365: Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed
+

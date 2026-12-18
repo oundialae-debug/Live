@@ -339,3 +339,8 @@
 {"t": "2026-12-17T13:42+00:00", "estado": "publicado", "temas": ["Liverpool"], "clave": "liverpool-monsoe-target", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-17_1442_liverpool-monsoe-target.mp4"}
 {"t": "2026-12-17T19:15+00:00", "estado": "descartar", "temas": ["FIFA"], "clave": "fifa-peace-prize-controversy", "motivo": "falta question"}
 {"t": "2026-12-17T19:15+00:00", "estado": "revisar", "temas": ["Bayern"], "clave": "bayern-transfer-activity", "motivo": "palabra sensible en los titulares: Police"}
+{"t": "2026-12-18T13:15+00:00", "estado": "revisar", "temas": ["Endrick"], "clave": "endrick-leave-madrid", "motivo": "datos que no salen en los titulares: 18"}
+{"t": "2026-12-18T13:15+00:00", "estado": "revisar", "temas": ["Man"], "clave": "manchester-news-roundup", "motivo": "datos que no salen en los titulares: Manchester"}
+{"t": "2026-12-18T13:15+00:00", "estado": "revisar", "temas": ["Chelsea"], "clave": "chelsea-transfer-buzz", "motivo": "sin foto buena con cara visible"}
+{"t": "2026-12-18T13:15+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "real-madrid-avila-cup", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-18T13:15+00:00", "estado": "descartar", "temas": ["Everton"], "clave": "everton-cup-draw", "motivo": "importancia 6 < 7"}
