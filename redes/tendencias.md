@@ -1,38 +1,29 @@
-# Tendencias de fútbol (2026-12-18 18:18 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-18 22:20 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | ann summers | 500+ | Liverpool FC issues warning to fans after data breach |
-| UK | nick cushing | 200+ | Women's Super League: Arsenal confirm Nick Cushing as new manager |
-| UK | john eustace derby county takeover | 200+ | John Eustace: Derby County head coach calls for openness and honesty around latest Rams takeover att |
-| Spain | anadolu efes - olimpia milano | 200+ | Anadolu Efes Milano Maçı Bu Akşam! Saat Kaçta, Hangi Kanalda? |
-| Spain | olympique de marsella | 200+ | Durísima sanción de UEFA al Olympique de Marsella: a puerta cerrada toda la temporada |
-| Spain | adif | 500+ | El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevi |
-| Spain | frosinone - lazio | 1000+ | LIVE Frosinone-Lazio 0-0: ci Calò prova il destro, attento Mandas |
-| Italy | fisayo dele-bashiru | 500+ | Frosinone - Lazio Maçı Tahmini: Konuk ekip avantajını koruyabilecek mi? |
-| Italy | uefa women's champions league | 100+ | Brand identity unveiled for 2027 UEFA Women's Champions League final |
-| Italy | julia scheib | 2000+ | Licensable picture: Serie A - Frosinone v Lazio |
-| Italy | roma juventus | 100+ | Roma-Juve, in 11 avrebbero potuto giocarla con l'altra maglia: ecco chi sono |
-| Germany | vfl osnabrück | 200+ | Trainingsverletzung: Osnabrück ohne Kyereh nach Nürnberg |
-| France | reims rouen | 100+ | DIRECT. Reims - Rouen, Coupe de France : match en direct |
-| USA | fort bend crawford football | 200+ | Watch live: Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championshi |
-| Argentina | patrice evra | 100+ | Patrice Evra: "Tevez es mi hermano" |
-| Argentina | lazio vs | 100+ | Friday's Serie A predictions including Frosinone vs. Lazio |
-| Argentina | acuña | 100+ | El fuerte posteo de la mujer de Marcos Acuña tras el título de River en el Clausura: “Te tocó tragar |
-| Argentina | frosinone - lazio | 1000+ | Serie A: in campo Frosinone-Lazio 0-0 DIRETTA |
-| Argentina | pablo guede | 200+ | Josué Estrada reveló que los jugadores de Alianza Lima se reunieron con Pablo Guede para hacerle fir |
-| Brazil | lazio x | 200+ | Transmissão ao vivo de Frosinone x Lazio pelo Italiano: veja onde assistir |
-| Brazil | lazio fc | 500+ | Frosinone vs Lazio: Italian Serie A stats & head-to-head |
-| Brazil | reims fc | 200+ | Na Copa da França, Reims e Rouen disputam uma vaga na próxima fase |
-| Brazil | clube | 500+ | Pedro Raul é sondado pelo Inter e discute futuro no Corinthians |
-| Brazil | kauã prates | 200+ | Cruzeiro tem interesse em repatriar lateral do Borussia Dortmund |
-| Portugal | frosinone - lazio | 100+ | Serie A: in campo Frosinone-Lazio 0-0 DIRETTA |
-| Portugal | mota-engil | 100+ | Mota-Engil alia-se ao IFC para investir em África |
-| Portugal | olympique de marseille | 100+ | Huis clos total pour l'OM en Ligue Europa jusqu'à la fin de la saison et exclusion avec sursis pour  |
-| Portugal | zulmira garrido | 10000+ | Lei impede vontade de Judite Sousa relativamente à herança |
-| Mexico | nice vs | 200+ | Stade Bordelais vs. FC Lorient |
-| Mexico | lazio vs | 2000+ | Preview: Frosinone vs Lazio - prediction, team news, lineups |
-| Mexico | frosinone - lazio | 2000+ | Serie A: in campo Frosinone-Lazio 0-0 DIRETTA |
-| Mexico | copa de francia | 200+ | Luis Enrique reactiva su fichaje más olvidado |
+| Spain | us lecce contra inter milan | 200+ | US Lecce - Inter Milán en directo | Última hora de Serie A en vivo hoy |
+| Spain | posiciones de bayern contra werder bremen | 2000+ | Bayern Munich vs Werder Bremen: LIVE: German Bundesliga's BBC TV coverage, live clips & text updates |
+| Spain | posiciones de us lecce contra inter milan | 1000+ | Lecce vs Inter Milan: Italian Serie A stats & head-to-head |
+| Spain | la voz | 500+ | La calidad ofensiva del Inter frena el vuelo de O Parrulo Ferrol (5-0) |
+| Italy | u.s. lecce vs inter milan standings | 500+ | Lecce vs Inter Milan: Italian Serie A stats & head-to-head |
+| Italy | lautaro martínez | 200+ | Lecce vs Inter de Milán de Serie A 2026/2027: horario y dónde ver hoy por TV y online el partido de  |
+| Italy | classifica marcatori serie a | 200+ | Da Malen a Esposito, riecco il vero nove. Altobelli: “Finalmente”. Giordano: “Difensori peggiorati” |
+| Italy | ange-yoan bonny | 200+ | Overrule e scambio d'identità. L'arbitro Sacchi confonde Thuram e Bonny: cos'è successo |
+| Italy | bovio inter | 500+ | TRIBUNA.COM * SERIE A: «CHIVU ESALTA BOVIO! IL TECNICO DELL'INTER DÀ UN'INDICAZIONE PRECISA SU QUAND |
+| Germany | bayern munich vs sv werder bremen standings | 1000+ | Bayern Munich vs Werder Bremen: LIVE: German Bundesliga's BBC TV coverage, live clips & text updates |
+| Germany | ronaldo | 200+ | 991 goles de Cristiano Ronaldo |
+| France | stade bordelais – fc lorient | 1000+ | DIRECT. Lorient écrase le Stade bordelais pour son entrée en lice et se qualifie tranquillement pour |
+| France | michael olise | 1000+ | Une offre en or du Bayern et des géants d'Europe en embuscade: pourquoi Michael Olise pourrait être  |
+| France | classement us lecce – inter milan | 1000+ | Lecce vs Inter Milan: Italian Serie A stats & head-to-head |
+| USA | bayern munich vs sv werder bremen standings | 2000+ | Live ticker: FC Bayern vs. Bremen - Bundesliga 26/27 |
+| USA | college playoff schedule | 200+ | 2026-27 College Football Playoff schedule, dates, TV channel, sites |
+| Argentina | posiciones de bayern contra werder bremen | 500+ | Bayern Munich vs Werder Bremen: LIVE: German Bundesliga's BBC TV coverage, live clips & text updates |
+| Argentina | posiciones de us lecce contra inter milan | 5000+ | Lecce vs Inter Milan: Italian Serie A stats & head-to-head |
+| Brazil | mercado da bola | 100+ | Napoli avança em negociação por André mesmo depois de reduzir proposta ao Corinthians |
+| Portugal | classificações de bayern x werder bremen | 200+ | Bayern Munich vs Werder Bremen: LIVE: German Bundesliga's BBC TV coverage, live clips & text updates |
+| Mexico | posiciones de bayern contra werder bremen | 2000+ | Bayern Munich vs Werder Bremen: LIVE: German Bundesliga's BBC TV coverage, live clips & text updates |
+| Mexico | posiciones de us lecce contra inter milan | 5000+ | Lecce vs Inter Milan: Italian Serie A stats & head-to-head |
+| Mexico | michael olise | 200+ | Liverpool on red alert to developing Michael Olise story |
