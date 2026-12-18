@@ -1,22 +1,22 @@
-# Alertas de noticias (2026-12-17 19:13 UTC)
+# Alertas de noticias (2026-12-18 13:14 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Arsenal** (13 medios): The evolution of Arsenal - what is the next step for Arteta?
-- **Bayern** (12 medios): Police called after masked man invades Bayern Munich’s training ground
-- **Chelsea** (9 medios): Can Palmer salvage his season with Chelsea?
-- **Manchester** (9 medios): Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan
-- **Ronaldo** (9 medios): Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr
-- **Cristiano** (9 medios): Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr
-- **Newcastle** (8 medios): Newcastle United announce plan to build new stadium
-- **Madrid** (8 medios): Jude Bellingham: Real Madrid star unmatched in one area and nobody gets close
-- **Man** (7 medios): Will Sheikh Mansour be forced to sell Man City?
-- **England** (7 medios): Le Tissier dreaming of World Cup with England
-- **Liverpool** (7 medios): Do Liverpool have a big enough squad to compete on all fronts?
-- **Scott** (7 medios): Alex Scott, Adrien Truffert and Eli Kroupi Jr update as Premier League clubs track Bournemouth stars
-- **McTominay** (7 medios): Scott McTominay issues apology as nasty &#8216;tear up&#8217; leaves Napoli star bloodied
+- **Arsenal** (16 medios): Arsenal to face PSG in Champions League play-off
+- **Madrid** (14 medios): Brazil striker Endrick wants to leave Real Madrid
+- **Man** (12 medios): Man Utd boss Pochettino happy with Rashford talks
+- **Manchester** (12 medios): Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan
+- **Liverpool** (11 medios): Man City to face Everton, Liverpool land Palace in EFL Cup semis
+- **Endrick** (9 medios): Brazil striker Endrick wants to leave Real Madrid
+- **Chelsea** (9 medios): Time to buy Chelsea attackers? FPL gameweek 16 dilemmas
+- **Nusa** (9 medios): RB Leipzig ready to block January move by Arsenal for Antonio Nusa
+- **Pochettino** (8 medios): Man Utd boss Pochettino happy with Rashford talks
+- **Utd** (8 medios): Man Utd boss Pochettino happy with Rashford talks
+- **Everton** (8 medios): Man City to face Everton, Liverpool land Palace in EFL Cup semis
+- **Antonio** (8 medios): RB Leipzig ready to block January move by Arsenal for Antonio Nusa
+- **Leipzig** (7 medios): RB Leipzig ready to block January move by Arsenal for Antonio Nusa
 
 ## Grandes ya cubiertas
 

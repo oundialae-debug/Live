@@ -1,25 +1,17 @@
-# Tendencias de fútbol (2026-12-17 19:13 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-18 13:13 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | nusa | 200+ | Arsenal target Antonio Nusa in January as Leipzig set asking price for Norway star |
-| Spain | real madrid - valencia | 1000+ | Real Madrid-Valencia Basket: duelo entre los dos mejores ataques de la Euroliga |
-| Spain | más madrid | 100+ | Una diputada de Más Madrid versiona a Mecano para criticar los Presupuestos de Ayuso: "Entre gritos  |
-| Italy | volo | 200+ | Oggetto sospetto in cabina di pilotaggio, volo per Tel Aviv rientra a Fiumicino |
-| Italy | si | 500+ | Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud |
-| Germany | michael olise | 2000+ | Olise bereit für einen Wechsel – ein Traumduo winkt 2027 |
-| France | antonio nusa | 500+ | Cible du PSG, Antonio Nusa a-t-il le profil pour remplacer Désiré Doué et Khvitcha Kvaratskhelia ? |
-| France | leiria - porto | 500+ | UD Leiria-FC Porto: Tralhão conhece a Taça, Farioli vai atrás dela |
-| USA | cj gardner johnson | 200+ | C.J. Gardner-Johnson Hired as DC at New Smyrna Beach HS After Bills Release |
-| Brazil | andorra fc | 100+ | FC Andorra vs Tenerife: Copa del Rey stats & head-to-head |
-| Brazil | leiria x porto | 2000+ | UD Leiria-FC Porto: Tralhão conhece a Taça, Farioli vai atrás dela |
-| Brazil | wsl ao vivo | 200+ | Maresias vai receber a elite do surfe em 2027 |
-| Portugal | paz | 200+ | FIFA revê Prémio da Paz após polémica com distinção atribuída a Donald Trump |
-| Portugal | leiria - porto | 20000+ | Jogos em Direto - União de Leiria vs FC Porto - Jornal Record |
-| Mexico | liga conferencia | 200+ | A qué hora y dónde ver Inter Escaldes vs. Aarhus, UEFA Conference League 2026-27 |
-| Mexico | taça de portugal | 100+ | União de Leiria x FC Porto AO VIVO e em direto, jogo ao minuto na Taça de Portugal (0-0) |
-| Mexico | club león | 200+ | León es inhabilitado por la FIFA para fichar; no podría contratar jugadores hasta 2028 |
-| Mexico | fc andorra - tenerife | 500+ | FC Andorra vs Tenerife, un juego con una trágica historia |
-| Mexico | cádiz - sporting gijón | 500+ | Alineaciones de Cádiz CF vs Sporting de Gijón: Estadísticas, horarios y dónde ver |
+| UK | enzo maresca | 1000+ | Man City: Enzo Maresca says players will be 'very happy' to join in January |
+| UK | fazakerley | 1000+ | Two brothers die after being hit by car in Liverpool |
+| Spain | europa cf | 200+ | Otros dos equipos de Primera eliminados de la Copa del Rey |
+| Spain | castellon cf | 200+ | Ya a la venta las entradas visitantes del Real Oviedo vs CD Castellón | CD Castellón | Web Oficial |
+| Italy | ranking uefa | 200+ | Ranking Uefa per il 5° posto in Champions, dalla Conference per l’Italia arrivano una buona e una ca |
+| Italy | roma juve | 200+ | Roma-Juve, la conferenza di Gasperini in diretta LIVE |
+| Germany | schiedsrichter | 500+ | Darts-WM: Ex-Schiedsrichter im Ally Pally ausgebuht |
+| Germany | nick woltemade | 1000+ | Nick Woltemade sorgt für große Wende bei Juventus Turin |
+| France | football | 200+ | Where To Stream Every First-Round Game Of The 2026 College Football Playoff |
+| Portugal | endrick | 200+ | Milan: avançado português é alternativa a Endrick |
+| Portugal | ranking uefa | 500+ | Corrida por vaga extra na Champions: ranking com novo e surpreendente líder |
