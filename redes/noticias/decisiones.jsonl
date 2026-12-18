@@ -344,3 +344,7 @@
 {"t": "2026-12-18T13:15+00:00", "estado": "revisar", "temas": ["Chelsea"], "clave": "chelsea-transfer-buzz", "motivo": "sin foto buena con cara visible"}
 {"t": "2026-12-18T13:15+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "real-madrid-avila-cup", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-18T13:15+00:00", "estado": "descartar", "temas": ["Everton"], "clave": "everton-cup-draw", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Pochettino", "Rashford"], "clave": "pochettino-rashford-controversy", "motivo": "sin foto buena con cara visible"}
+{"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Arsenal"], "clave": "arsenal-transfer-upgrade", "motivo": "datos que no salen en los titulares: Gunners'"}
+{"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Tottenham"], "clave": "tottenham-forward-targets", "motivo": "datos que no salen en los titulares: Argentine"}
+{"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Europa"], "clave": "europa-mixed-news", "motivo": "palabra sensible en los titulares: muerte"}

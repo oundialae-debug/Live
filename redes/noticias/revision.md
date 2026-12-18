@@ -1503,3 +1503,39 @@
 - Football365: Chelsea plan to hijack Arsenal move for Antonio Nusa includes offering unwanted star in swap deal
 - Football365: Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed
 
+## 18/12 19:19 · Pochettino confronts Rashford · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Pochettino, Rashford
+- Football365: Sheringham condemns ‘not good enough’ Man Utd teen as Pochettino ‘looks for something that’s not there’
+- Football365: Scholes tells Pochettino to get rid of Man Utd trio as he rates relegation chances
+- Daily Mail: Alan Shearer warns 'fragile' Man United WILL get relegated in alarming verdict with Premier League legend adamant strugglers are 'getting WORSE' under Mauricio Pochettino
+- Football365: Alan Shearer says Man Utd could sack Mauricio Pochettino
+- Football365: Man Utd ready to activate release clause to thrash out first Mauricio Pochettino signing
+
+## 18/12 19:19 · Arsenal eye big upgrades · revisar
+- Motivo: datos que no salen en los titulares: Gunners'
+- Temas: Arsenal
+- BBC: The evolution of Arsenal - what is the next step for Arteta?
+- BBC: Russo scores hat-trick as Arsenal thrash Inter
+- Sky Sports: Who is Nick Cushing and why do Arsenal want him?
+- ESPN: Cunha: Man United 'completely capable' of beating Arsenal at Emirates
+- Planet Football: Can you name every player to appear for Arsenal under Mikel Arteta?
+
+## 18/12 19:19 · Spurs chase new forwards · revisar
+- Motivo: datos que no salen en los titulares: Argentine
+- Temas: Tottenham
+- Daily Mail: Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'
+- Planet Football: Tottenham: Six striker targets in January to boost Premier League campaign
+- Football365: Richarlison gutted as accepted Tottenham escape to ‘dream’ club crushed
+- Football365: Tottenham: ‘Preferred choice’ of PSG star revealed as Spurs push for transfer
+- Mirror: Two men charged after Tottenham star Destiny Udogie was 'threatened with a gun' by agent
+
+## 18/12 19:19 · Europa news roundup · revisar
+- Motivo: palabra sensible en los titulares: muerte
+- Temas: Europa
+- Mundo Deportivo: El Manchester City podrá jugar en Europa incluso si es descendido
+- Kicker: Von England bis Spanien: Wie Europa seine Ligen ordnet
+- Infobae: Conmoción por la repentina muerte de una famosa fisicoculturista a los 30 años que fue campeona en Europa
+- AS: El Europa se lleva el ‘Gordo’
+- Mundo Deportivo: Mourinho podrá espiar al Europa en Valdebebas
+
