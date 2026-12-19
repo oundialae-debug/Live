@@ -1557,3 +1557,39 @@
 - ge.globo: Hull City x Liverpool - Campeonato Inglês 2026/27 - globoesporte.com
 - BBC: Football regulator opens investigation into Hull City
 
+## 19/12 18:49 · Haaland Nets Double for Man City · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Haaland
+- Daily Mail: Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United
+- Yahoo: Enzo Maresca shares Erling Haaland fitness update ahead of Hull City clash
+- Kicker: Als Haaland Upamecano auf den Boden schickte
+- Foot Mercato: L’AC Milan refuse d’entrer en guerre avec le Real, l’attitude étrange du Barça dans le dossier Haaland
+- Guardian: Haaland double earns Manchester City win over Hull despite late Donnarumma howler
+
+## 19/12 18:49 · Araujo Opens Up on Mental Health · revisar
+- Motivo: categoría sensible: injury
+- Temas: Liverpool
+- Sky Sports: How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?
+- talkSPORT: Where to watch Liverpool vs Tottenham plus kick-off time and team news
+- Daily Mail: Liverpool and Man City AVOID each other in Carabao Cup semi-finals: Reds drawn to play Crystal Palace as Enzo Maresca's men take on Everton
+- Mirror: Liverpool star Ronald Araujo reveals mental health struggles and sleeping pill problem
+- Planet Football: Liverpool quiz: Name every player to wear No.7 shirt since 1992
+
+## 19/12 18:49 · United Face Defensive Injury Crisis · revisar
+- Motivo: categoría sensible: injury
+- Temas: Manchester
+- talkSPORT: 29 players face Boxing Day suspension but Manchester United and Arsenal are safe
+- Football365: Manchester United ‘green lights’ arrive amid ‘exciting’ Richarlison signing and Arsenal breakthrough
+- Yahoo: A major injury boost emerges for Manchester City as only one player is sidelined for Hull City clash
+- Yahoo: Manchester United facing defensive injury crisis ahead of Arsenal game
+- Google News EN: Everton v Manchester City Cup Semi-Final Ticket News
+
+## 19/12 18:49 · City Enjoys Minimal Injury List · revisar
+- Motivo: categoría sensible: injury
+- Temas: Manchester
+- talkSPORT: 29 players face Boxing Day suspension but Manchester United and Arsenal are safe
+- Football365: Manchester United ‘green lights’ arrive amid ‘exciting’ Richarlison signing and Arsenal breakthrough
+- Yahoo: A major injury boost emerges for Manchester City as only one player is sidelined for Hull City clash
+- Yahoo: Manchester United facing defensive injury crisis ahead of Arsenal game
+- Google News EN: Everton v Manchester City Cup Semi-Final Ticket News
+
