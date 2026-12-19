@@ -348,3 +348,7 @@
 {"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Arsenal"], "clave": "arsenal-transfer-upgrade", "motivo": "datos que no salen en los titulares: Gunners'"}
 {"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Tottenham"], "clave": "tottenham-forward-targets", "motivo": "datos que no salen en los titulares: Argentine"}
 {"t": "2026-12-18T18:19+00:00", "estado": "revisar", "temas": ["Europa"], "clave": "europa-mixed-news", "motivo": "palabra sensible en los titulares: muerte"}
+{"t": "2026-12-19T12:41+00:00", "estado": "revisar", "temas": ["Vancouver"], "clave": "vancouver-mls-cup", "motivo": "datos que no salen en los titulares: Canadian"}
+{"t": "2026-12-19T12:41+00:00", "estado": "revisar", "temas": ["Hull"], "clave": "hull-city-investigation", "motivo": "categoría sensible: legal"}
+{"t": "2026-12-19T12:41+00:00", "estado": "descartar", "temas": ["Gabriel"], "clave": "jj-gabriel-real-madrid", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-19T12:41+00:00", "estado": "descartar", "temas": ["Inter"], "clave": "inter-march-news", "motivo": "importancia 5 < 7"}

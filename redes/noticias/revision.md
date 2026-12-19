@@ -1539,3 +1539,21 @@
 - AS: El Europa se lleva el ‘Gordo’
 - Mundo Deportivo: Mourinho podrá espiar al Europa en Valdebebas
 
+## 19/12 13:41 · Vancouver clinch first MLS Cup · revisar
+- Motivo: datos que no salen en los titulares: Canadian
+- Temas: Vancouver
+- talkSPORT: MLS Cup win could ‘wake up’ Vancouver officials amid Whitecaps’ stadium and relocation uncertainty
+- Guardian: For Vancouver, MLS Cup is about a history honored – and hopefully continued
+- FourFourTwo: How to watch Vancouver Whitecaps vs New England Revolution: Free Streams
+- BBC: Muller and Gauld help Vancouver win first MLS Cup
+- Mundo Deportivo: 1-0: El Vancouver de Thomas Müller, campeón de la MLS tras noquear al New England de Carles Gil
+
+## 19/12 13:41 · Hull City under regulator probe · revisar
+- Motivo: categoría sensible: legal
+- Temas: Hull
+- Yahoo: Enzo Maresca Issues Update on Rayan Cherki’s Starting Line-Up Chances Against Hull City
+- Yahoo: Hull City dealt huge injury blow ahead of Liverpool clash
+- Yahoo: A major injury boost emerges for Manchester City as only one player is sidelined for Hull City clash
+- ge.globo: Hull City x Liverpool - Campeonato Inglês 2026/27 - globoesporte.com
+- BBC: Football regulator opens investigation into Hull City
+
