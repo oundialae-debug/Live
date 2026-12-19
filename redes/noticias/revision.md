@@ -1593,3 +1593,12 @@
 - Yahoo: Manchester United facing defensive injury crisis ahead of Arsenal game
 - Google News EN: Everton v Manchester City Cup Semi-Final Ticket News
 
+## 19/12 22:37 · Brentford stun Newcastle · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Brentford, Newcastle
+- talkSPORT: Brentford vs Newcastle super boost: NOW 6/4 Thiago and Barnes each 1+ SOT with talkSPORT BET
+- Yahoo: Brentford v Newcastle: Key stats and talking points
+- Guardian: Brentford v Newcastle United: Premier League – live
+- Sky Sports: Brentford take early lead over Newcastle LIVE!
+- FourFourTwo: How to watch Brentford vs Newcastle United for FREE
+
