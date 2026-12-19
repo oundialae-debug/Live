@@ -1,4 +1,4 @@
-# Titulares de fútbol (2026-12-19 17:49 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-19 21:37 UTC, últimas 36 h)
 
 Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 medios; fuentes en `redes/fuentes.md`.
 
@@ -6,77 +6,79 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Liverpool | 16 | AS, BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Gua | Chiesa seeking Liverpool exit - Saturday's gossip |
-| Hull | 16 | AS, Daily Mail, Foot Mercato, Football Italia, FourFourTwo, Google News EN, Guar | Haaland double earns Manchester City win over Hull despite late Donnarumma howler |
-| Manchester | 14 | AS, Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Google  | Haaland double earns Manchester City win over Hull despite late Donnarumma howler |
-| Tottenham | 13 | AS, Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, L'Equipe, Mirr | Liverpool v Tottenham: Premier League – live |
-| Haaland | 12 | AS, Daily Mail, Foot Mercato, Football365, Guardian, Infobae, Mundo Deportivo, R | Haaland double earns Manchester City win over Hull despite late Donnarumma howler |
-| Newcastle | 11 | BBC, Football365, FourFourTwo, Guardian, L'Equipe, Mundo Deportivo, Planet Footb | Jaissle's improving Newcastle are Premier League's best away team |
-| Arsenal | 11 | BBC, Daily Mail, Football365, FourFourTwo, Guardian, L'Equipe, Mirror, Mundo Dep | Why Arsenal spent £850k to make Cushing head coach |
-| Madrid | 11 | Daily Mail, Foot Mercato, Football Italia, Football365, Google News ES, L'Equipe | JJ Gabriel saga set to end as Real Madrid close in on agreement to sign wantaway Man United starlet |
-| Man | 10 | BBC, Daily Mail, Foot Mercato, Football365, Kicker, Mirror, Planet Football, Tel | Fernandez v Cherki - Man City's revolving door at number 10 |
-| Brentford | 10 | Daily Mail, Football365, FourFourTwo, Guardian, L'Equipe, Mirror, Mundo Deportiv | Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card |
-| Leeds | 9 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe, Mundo | Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run |
-| Endrick | 8 | AS, BBC, Foot Mercato, Football Italia, Football365, L'Equipe, Yahoo, ge.globo | Door 'even more closed' on Endrick exit - Mourinho |
-| Donnarumma | 8 | Daily Mail, Foot Mercato, Football Italia, Guardian, Mundo Deportivo, Record, Sk | Haaland double earns Manchester City win over Hull despite late Donnarumma howler |
-| Milan | 8 | AS, Foot Mercato, Football Italia, Kicker, Mundo Deportivo, Ole, Yahoo, ge.globo | Krösche: ‘Milan right place for Camarda, won’t comment on Endrick and Mourinho controversy’ |
-| Mourinho | 7 | AS, BBC, Foot Mercato, Football Italia, L'Equipe, Yahoo, ge.globo | Door 'even more closed' on Endrick exit - Mourinho |
-| Fulham | 7 | Daily Mail, FourFourTwo, Google News EN, Guardian, Mundo Deportivo, Sky Sports,  | Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run |
-| Coventry | 7 | FourFourTwo, Google News EN, Guardian, Mundo Deportivo, Record, Sky Sports, Yaho | Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run |
-| Dortmund | 7 | AS, Foot Mercato, Google News EN, Google News ES, Guardian, Mundo Deportivo, Rec | European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund |
-| Vancouver | 6 | BBC, Foot Mercato, FourFourTwo, Guardian, L'Equipe, talkSPORT | Muller and Gauld help Vancouver win first MLS Cup |
-| Bournemouth | 6 | FourFourTwo, Google News EN, Mundo Deportivo, Record, Sky Sports, Yahoo | Sakamoto's late header earns Coventry crucial point at Bournemouth |
-| Barnes | 6 | Daily Mail, Football365, L'Equipe, Sky Sports, Telegraph, talkSPORT | Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red |
-| Antony | 6 | AS, Daily Mail, Foot Mercato, Mirror, ge.globo, talkSPORT | Ex-Man United forward Antony accused of psychological violence as new charges filed |
-| Como | 6 | AS, Football Italia, Kicker, Mundo Deportivo, Ole, Yahoo | Fabregas explains Como ‘concern and opportunity for change’ against Milan |
-| Sociedad | 6 | AS, Foot Mercato, Google News ES, L'Equipe, Mundo Deportivo, ge.globo | Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo |
-| Bayern | 5 | BBC, Foot Mercato, Football365, FourFourTwo, Yahoo | Diaz and Upamecano earn Bayern win over Werder Bremen |
+| Liverpool | 16 | AS, BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Gua | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
+| Tottenham | 13 | AS, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Guardian | Gakpo double punishes Tottenham as Liverpool stay in touch at the top |
+| Gakpo | 12 | AS, BBC, Daily Mail, Foot Mercato, Football365, Guardian, L'Equipe, Mundo Deport | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
+| Hull | 12 | BBC, Daily Mail, Foot Mercato, Football Italia, FourFourTwo, Guardian, L'Equipe, | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
+| Man | 11 | BBC, Daily Mail, Foot Mercato, Football Italia, Football365, Mirror, Planet Foot | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
+| Arsenal | 11 | BBC, Daily Mail, Football Italia, Football365, FourFourTwo, L'Equipe, Mirror, Pl | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
+| Manchester | 11 | Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Guardian, I | Haaland double seals Manchester City win against Hull despite Donnarumma howler |
+| Milan | 11 | Foot Mercato, Football Italia, Google News AR, Google News EN, Guardian, Infobae | European football: Afonso Moreira double sends Leverkusen top; Milan held by Como |
+| Madrid | 10 | Daily Mail, Foot Mercato, Football Italia, Football365, Google News ES, Mirror,  | JJ Gabriel saga set to end as Real Madrid close in on agreement to sign wantaway Man United starlet |
+| Haaland | 9 | AS, BBC, Football365, Guardian, Infobae, Ole, Sky Sports, ge.globo, talkSPORT | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
+| Donnarumma | 9 | BBC, Daily Mail, Foot Mercato, Football Italia, Football365, Guardian, L'Equipe, | Donnarumma slips up again to leave questions over Man City keeper |
+| Brentford | 8 | BBC, Daily Mail, Football365, FourFourTwo, Guardian, Mirror, Telegraph, talkSPOR | Barnes scores twice as Newcastle come back to thrash Brentford |
+| Leeds | 8 | BBC, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe,  | Calvert-Lewin at the double as Leeds see off 10-man Fulham |
+| Maresca | 8 | BBC, Daily Mail, Foot Mercato, Football Italia, L'Equipe, Mirror, Sky Sports, Ya | Man City 'deserved' to win against 'complicated' Hull - Maresca |
+| Raphinha | 8 | Foot Mercato, Kicker, L'Equipe, Mundo Deportivo, Ole, Yahoo, ge.globo, talkSPORT | Raphinha on course to break Lionel Messi and Cristiano Ronaldo goal records but one thing could stop him |
+| Sociedad | 8 | AS, Foot Mercato, Google News ES, Mundo Deportivo, Ole, Record, Yahoo, ge.globo | Flick insists Barcelona duo &#8216;ready to play&#8217; against Real Sociedad after returning from injury |
+| Newcastle | 7 | BBC, Football365, FourFourTwo, Guardian, Planet Football, ge.globo, talkSPORT | Barnes scores twice as Newcastle come back to thrash Brentford |
+| Zerbi | 7 | BBC, Daily Mail, Foot Mercato, Football365, Mirror, Sky Sports, Yahoo | Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi |
+| Leverkusen | 7 | Google News EN, Guardian, Kicker, L'Equipe, Mundo Deportivo, Ole, Yahoo | European football: Afonso Moreira double sends Leverkusen top; Milan held by Como |
+| Spurs | 6 | BBC, Daily Mail, Football365, Sky Sports, Telegraph, Yahoo | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
+| Coventry | 6 | BBC, FourFourTwo, Google News EN, Guardian, Sky Sports, Yahoo | Coventry earn late point to extend Bournemouth's winless run |
+| Watkins | 6 | BBC, Daily Mail, Football365, Google News EN, Yahoo, talkSPORT | Watkins attracting Premier League interest - Sunday's gossip |
+| Iraola | 6 | BBC, Daily Mail, Football365, Mirror, Mundo Deportivo, Yahoo | Liverpool deserved win in 'high-level' game - Iraola |
+| Pochettino | 6 | Daily Mail, Google News EN, Guardian, L'Equipe, Mirror, talkSPORT | Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson |
+| Como | 6 | Football Italia, Google News EN, Guardian, Mundo Deportivo, Ole, Yahoo | European football: Afonso Moreira double sends Leverkusen top; Milan held by Como |
 
 ## Titulares por medio
 
-**BBC** (16)
+**BBC** (26)
+- Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two
+- Haaland scores twice as Man City beat Hull to keep pressure on Arsenal
+- Barnes scores twice as Newcastle come back to thrash Brentford
+- Calvert-Lewin at the double as Leeds see off 10-man Fulham
+- Coventry earn late point to extend Bournemouth's winless run
+- Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs
+- Donnarumma slips up again to leave questions over Man City keeper
+- McClaren takes interim charge of Rotherham after Bruce sacking
 - Jaissle's improving Newcastle are Premier League's best away team
-- Fernandez v Cherki - Man City's revolving door at number 10
-- Door 'even more closed' on Endrick exit - Mourinho
-- Do Celtic face goalkeeping conundrum for critical spell?
-- Diaz and Upamecano earn Bayern win over Werder Bremen
-- 'Irritated and angry' -  Frank's notes reveal player welfare worries
-- The people in football with a mission to save lives
-- Rangers 'deeply concerned' over Rommens penalty denial
-- Why the Scottish Premiership is Europe's most entertaining league
-- Football Daily
-- Muller and Gauld help Vancouver win first MLS Cup
-- 'We wanted to win for Demi' – Tenerife dedicate win to De Miguel
+- 'Best referees in the galaxy' - Arbeloa fumes after loss
+- Watkins attracting Premier League interest - Sunday's gossip
+- Clement celebrates Norwich win on call with team
 
-**Guardian** (21)
-- Liverpool v Tottenham: Premier League – live
-- Haaland double earns Manchester City win over Hull despite late Donnarumma howler
+**Guardian** (19)
+- Gakpo double punishes Tottenham as Liverpool stay in touch at the top
+- Haaland double seals Manchester City win against Hull despite Donnarumma howler
 - Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run
-- Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run
 - Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card
+- Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson
+- Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue
 - Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves
-- European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund
+- European football: Afonso Moreira double sends Leverkusen top; Milan held by Como
 - Mary Earps saves another penalty as London City Lionesses beat Aston Villa
 - As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth
 - Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm
-- Xaver Schlager: ‘We train our body every day but we should also train our mind’
 - ‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta
 
 **Sky Sports** (20)
-- Leeds late show sinks 10-man Fulham as VAR takes centre-stage
-- Boro stay top after edging past Portsmouth
+- Gakpo hits double to haunt Spurs again as Liverpool go third
+- Gakpo double sees Liverpool jump to third in PL table
+- World Darts Championship schedule: Littler and Greaves headline Sunday
+- World Darts Championship: Aspinall in action agaist Van Schie LIVE!
+- Falkirk comeback earns draw at St Mirren
+- Diabate's stoppage-time goal earns St Johnstone draw at Hibs
+- 'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar
 - Haaland sees off Hull despite scare after Donnarumma error
 - Sakamoto's late header earns Coventry crucial point at Bournemouth
-- Coventry score late to earn first away point of season at Bournemouth
-- Sheehan shines as Wade Out causes Long Walk upset
-- Solanke misses great chance for Spurs at Liverpool LIVE!
-- Highlights: England take control as Root and Ackerman hit centuries
-- Root scores sublime century as England on top despite Ackerman fireworks
-- Is 'box-office' Brook's form a concern for England?
-- Wade Out springs a surprise in the Long Walk Hurdle!
-- Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red
+- De Zerbi: 'We will wait for the excuse' after Spurs denied penalty
+- Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City
+- Ford spurs Sale to big upset win over Tigers
 
-**talkSPORT** (31)
+**talkSPORT** (32)
+- Steve McClaren returns to management at lowest-placed EFL club as head coach sacked
+- Phil Foden has to leave Man City in January after 18 years at the club
 - Rangers release furious statement hitting out at &#8216;clear failure of process&#8217;
 - Premier League clarifies why Erling Haaland was denied penalty despite being fouled
 - Richarlison transfer back on as long-term admirers reignite interest in Tottenham striker
@@ -87,11 +89,9 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Where to watch Liverpool vs Tottenham plus kick-off time and team news
 - talkSPORT tips – Best football bets and expert advice for Saturday December 19
 - Brentford vs Newcastle super boost: NOW 6/4 Thiago and Barnes each 1+ SOT with talkSPORT BET
-- Manchester United target David Raum keen on transfer with RB Leipzig handed last chance ultimatum
-- Robbie Keane beaten to New York City job by former EFL boss in surprise appointment
 
 **Daily Mail** (36)
-- Liverpool vs Spurs: Dominic Solanke misses HUGE chance inside first minute in fast start from the visitors
+- Liverpool vs Spurs: Reaction as Cody Gakpo haunts visitors again with brace to win three points for Reds
 - Harvey Barnes is now officially Newcastle's talisman: Red-hot winger strikes twice in 4-1 drubbing of 10-man Brentford - after Caoimhin Kell
 - Former Man United star Antony charged with assault after 'kicking, biting and headbutting' ex-girlfriend in Manchester hotel room
 - Hatred, failed truces, crude nicknames and the truth about their new 'friendship': The untold stories of Arsene Wenger v Alex Ferguson - and
@@ -105,20 +105,21 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Fitness troubles, a 'bitter' Belgium farewell and facing the axe at Fenerbahce after four months: Romelu Lukaku's goal-laden career faces fi
 
 **Mirror** (25)
+- Steve McClaren back in management after sacking of Man Utd legend's son
+- 'I know who's best out of Scholes, Lampard and Gerrard – I played with two of them'
+- Roberto de Zerbi calls out officials as Tottenham denied penalty before Liverpool winner
+- Man Utd used to poach Arsenal's best players - now they should target fourth-choice outcast
+- Liverpool’s last-minute transfer U-turn pays off again in priceless Tottenham win
+- Enzo Maresca hits back at Gianluigi Donarumma comments after latest Man City blunder
+- Matheus Cunha makes admission on Man Utd team-mates - 'I can't look you in the eye'
 - Antonio Nusa to Arsenal: RB Leipzig's January stance and rival club interest
 - Mauricio Pochettino quietly axes forgotten Man Utd star ahead of January transfer window
 - Three reasons Man Utd can avoid the drop and three more that could end in relegation
 - Yoane Wissa set for Premier League ban after celebration vs former team Brentford
 - Former Man Utd star Antony charged with 'kicking, biting and headbutting' ex-girlfriend
-- Who has been the Premier League's best manager so far in a season of surprises?
-- African nation ask FIFA to give them automatic World Cup spot due to CIVIL WAR
-- Mark Chapman’s furious BBC fallout, heartbreaking loss of wife and new lover
-- Ex-Man Utd star set for shock management switch from League One to 26-time title winners
-- Crystal Palace boss Thomas Frank rages at Premier League and EFL in extraordinary rant
-- Transfer news LIVE: Man Utd close to JJ Gabriel windfall, Arsenal sweat on Nusa deal, Liverpool latest
-- Alexander Isak must prove Andoni Iraola wrong as Liverpool face major concern
 
-**Telegraph** (2)
+**Telegraph** (3)
+- Intelligent nuisance Gakpo has last word against Spurs again
 - Brilliant Barnes sinks Brentford and sends Tuchel a message
 - Everton draw Man City after making first semi-final for 11 years
 
@@ -136,7 +137,7 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Planet Football Weekend Quiz: Man Utd, Aston Villa hat-tricks, St James’ Park & more
 - Sportword: Play daily football word game on Planet Sport
 
-**FourFourTwo** (24)
+**FourFourTwo** (20)
 - Igor Thiago on overcoming setbacks in his early days at Brentford
 - Watch Liverpool vs Tottenham Hotspur: FREE streams and TV channels
 - Kevin Lisbie opens up on the challenges of his first managerial role
@@ -151,6 +152,10 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - FourFourTwo's Weekend Crossword 84: Eagles, Seagulls and Vultures
 
 **Football365** (23)
+- Chelsea reach decision on selling Estevao to Arsenal for £90m in January
+- Tottenham: Roberto De Zerbi gives honest verdict on Dominic Solanke display v Liverpool
+- Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss
+- Donnarumma cannot be Manchester City undroppable after yet another clanger triggers panic
 - The ridiculous stats of Erling Haaland: More Premier League goals than Nicolas Anelka and Robbie Keane
 - Bayern Munich chief reveals January plans with Kai Havertz raid &#8216;not ruled out&#8217;
 - Ollie Watkins told Tottenham transfer &#8216;perfect&#8217; as Spurs &#8216;level&#8217; warning sent
@@ -159,205 +164,201 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Everton to torpedo Man Utd move for John Stones as David Moyes approves transfer
 - Man Utd reach decision on signing Richarlison with Tottenham sale now &#8216;advanced&#8217;
 - Real Madrid on alert as Szoboszlai &#8216;rocked&#8217; by Liverpool situation under Iraola
-- Man Utd: Al-Nassr will say YES to Mohamed Simakan transfer if clause amended
-- Liverpool plea for Lewis Hall revealed as former Red in &#8216;love&#8217; with Newcastle star
-- Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival
-- Tottenham &#8216;plan&#8217; whether to cancel Mudryk loan after just 16 minutes at the club
 
 **Yahoo** (40)
-- &#39;Not a pretty watch but resolute at the back&#39;
-- Improving Newcastle are Premier League&#39;s best away team
-- Bayern Munich not pursuing January deal for fringe Real Madrid defender &#8211; report
-- &#39;Cherries will rue not turning their dominance into more goals&#39;
-- Hull unbeaten run ends as McBurnie missed
-- Donnarumma howler is gift to Hull City, worrying Manchester City and Italy
-- Man City return to winning ways despite late Gianluigi Donnarumma clanger
-- Blues extend unbeaten league run with win over Reds
-- Hibernian 2-2 St Johnstone: What Valakari said
-- Millwall boss Alex Neil reacts after draw against Charlton
-- &#39;Arbeloa&#39;s side offered little after red card&#39;
-- Tatsuhiro Sakamoto comes off the bench to snatch Coventry a point at Bournemouth
+- Rotherham sack Bruce and put McClaren in interim charge
+- 📸 First Dortmund, now Barça! Star sent off for kick to the face
+- Enzo Maresca Explains Next Steps to Prevent Gianluigi Donnarumma Mistakes After Latest Man City Error
+- Aston Villa £18.2m Striker Handed A Fresh January Twist: Is Letting Him Go The Right Call?
+- 😒 Barça&#39;s week of red cards could undo Raphinha&#39;s brilliant blitz
+- Liverpool 2-1 Tottenham: What De Zerbi and Maddison said
+- Tottenham rue missed opportunity as Cody Gakpo inspires Liverpool win
+- 🎥 Over 30,000 in the ground! Incredible atmosphere in Germany’s sixth tier
+- &#39;Mr Argyle&#39; back in charge as Plymouth search for new boss
+- Watkins attracting Premier League interest - Sunday&#39;s gossip
+- 🚨 BREAKING: Milan defender Mario Gila suffers season-ending knee injury
+- Real Madrid Boss Settles Future Of 20-Year-Old Brazilian Forward: Has Mourinho Made The Right Call?
 
 **Google News EN** (40)
-- European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund
 - Football accumulator tips: This Week's Acca from Sporting Life for Saturday 19/12/26
+- European football: Afonso Moreira double sends Leverkusen top; Milan held by Como
+- Highlights: Limavady United 0–1 Larne
+- Liverpool 2-1 Tottenham Hotspur | Premier League highlights
+- A new take on football culture
+- GOALS APLENTY AS GLENAVON SET THE PACE
+- Sky Bet League One: Post-match stat pack
+- Football gossip: Watkins, Balde, Robinson, Veiga, Szoboszlai, Lukaku
+- Premier League Table: Football Scores, Results & Fixtures
+- Sky Bet League Two: Post-match stat pack
 - Sports News, Transfers, Scores | Watch Live Sport
 - What can you tell us about Liverpool? Phil McNulty, Chief Football Writer, BBC Sport
-- SUNDAY FOOTBALL AT THE JOBSERVE STADIUM
-- Premier League Table: Football Scores, Results & Fixtures
-- How Premier League clubs are tackling mental health and suicide prevention
-- Leeds vs Fulham LIVE! Premier League match updates, news and score
-- Manchester City 2-1 Hull City | Premier League highlights
-- York 4-1 Crawley
-- Newport 0-0 Oldham
-- Walsall 1-2 Shrewsbury
 
 **AS** (26)
-- Sarabia da un repaso en Mestalla
-- Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo
-- Nervión sueña en grande
 - Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo
+- El Spotify Camp Nou recibe a Márquez con silbidos y a Puigdemont, con aplausos
+- Mikautadze se apunta a Europa
+- Sarabia da un repaso en Mestalla
+- Nervión sueña en grande
+- Coudet, nuevo entrenador del Elche
+- Resumen y goles del Liverpool vs Tottenham, jornada 16 de Premier League
 - Las polémicas de la jornada 17 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas
-- Resumen y goles del Manchester City vs Hull City, jornada 16 de Premier League
 - Objetivo: secuestrar a Di Stéfano
 - Mourinho: “Si la puerta estaba cerrada para Endrick, ahora más”
 - Haaland siempre muerde
-- Milan - Como, en directo: Serie A, hoy en vivo
-- Liverpool - Tottenham en directo: Premier League hoy, en vivo
-- Los espejos de Endrick
+- Nico Paz silencia San Siro y lesión gravísima de Mario Gila
 
 **Mundo Deportivo** (40)
-- Donnarumma se viste de Papá Noel y hace sufrir al City con un cómico regalo
-- Valencia 0 - 2 Espanyol: resultado, resumen y goles | LaLiga EA Sports
-- 3-0: Calvert-Lewin hunde al Fulham de Álvaro Arbeloa
-- 0-2: Triunfazo del Espanyol para despedir 2026
-- 1-1: El Bournemouth se mete en un lío en el último minuto
-- 2-1: El Manchester City no falla ante el Hull con doblete de Haaland y presiona al Arsenal
-- Burgos - Girona, en directo
-- Osasuna - Villarreal, en directo
-- José Alberto López: "Nos han superado en intensidad, contundencia y energía"
-- Real Sociedad B - Córdoba, en directo
-- "Borja Iglesias lo está pasando mal"
-- García Plaza: “Somos el cuarto equipo más ganador”
+- Golazo de Cancelo con graciosa dedicatoria a otro árbitro
+- Arrasate: "Veo cosas positivas y me agarro a eso"
+- Iñigo Pérez: "El equipo viene demostrando una solidez importante"
+- Del recuerdo a Pasqual Maragall al décimo título de Márquez: Las mejores imágenes de los homenajes y actos en la previa del Barça - Real Soc
+- Chacho Coudet, nuevo entrenador del Elche
+- Márquez: "Yo confío y digo que sí a la Champions del Barça este año"
+- El 1x1 del Barça ante la Real al descanso
+- Expulsión de Gerard Martín, que se pierde el derbi
+- Urri: "Quiero acabar la temporada en el Sabadell"
+- El Atlético no quiere sustos en su estreno copero
+- Flash Raphinha: el 1-0 a los 33 segundos y golazo de falta en el minuto 5
+- Obolskii aprovecha su oportunidad para reivindicarse
 
 **Google News ES** (40)
-- Fútbol y solidaridad se unen en el evento “Ningún niño sin juguete”
-- Cervera: “El fútbol necesita gente como Raúl”
-- Cervera pide tranquilidad en el Tenerife: "Tenemos que descansar del fútbol"
-- Argual vs Real Madrid: cuándo es, fecha, a qué hora es, canal, TV y dónde ver online la Copa de la Reina en España
-- MNK Olmissum-Barça | Alineaciones | UEFA Champions League de Fútbol Sala 2026/27
-- Once inicial del Real Madrid contra el Argual
-- Ceuta - Eibar, en directo | LaLiga Hypermotion de fútbol: Segunda división
-- Real Sociedad B - Córdoba, en directo | LaLiga Hypermotion: Segunda división de fútbol
+- Alineaciones FC Barcelona vs Real Sociedad hoy: once inicial y banquillo de suplentes de Hansi Flick y el Pellegrino Matarazzo para la LaLig
+- Fútbol sin premio
 - Burgos - Girona, en directo | LaLiga Hypermotion: Segunda división de fútbol
-- Leipzig – Borussia Dortmund el partido de fútbol de la jornada 14 de la Bundesliga, en directo
-- Partidos de hoy de fútbol: horario y dónde ver por TV
-- Ibiza fútbol sala Es Viver San Pablo-Mataró.
+- Final de locura
+- Valioso empate con uno menos
+- Cervera pide tranquilidad en el Tenerife: "Tenemos que descansar del fútbol"
+- Cervera: “El fútbol necesita gente como Raúl”
+- Iturralde González señala el "gran problema" del fútbol actual: "Esto lo ha traído el VAR..."
+- Valencia de Javier Aguirre pierde racha positiva en LaLiga
+- Almería - Real Valladolid, en directo | LaLiga Hypermotion de fútbol: Segunda división
+- Pier Paolo Pasolini, el intelectual que vivía el fútbol con pasión y espíritu hooligan
+- Felipe de Luis destapa los secretos de Sito Miñanco en el fútbol: “Pagaba sueldos que ni el Celta ni el Deportivo podían ofrecer"
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
-- Donnarumma howler is gift to Hull City, worrying Manchester City and Italy
 - Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma
-- Napoli leave out Rrahmani, De Bruyne and Lucca amid transfer reports
-- Krösche: ‘Milan right place for Camarda, won’t comment on Endrick and Mourinho controversy’
-- Fabregas explains Como ‘concern and opportunity for change’ against Milan
-- Report Endrick agreed personal terms with Milan, but Real Madrid resist €80m offer
-- Serie A | Sassuolo 4-1 Parma: Late surge decides relegation battle
-- Serie A official line-ups: Milan vs. Como
-- Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent
-- Rivera makes peace with Milan and Cardinale after 125th anniversary snub
-- Report: Ancelotti questioning future as Brazil national team head coach
-- Report: Di Francesco resigns from Lecce job after one win in nine matches
+- Milan confirm worst Mario Gila injury with complete rupture of patellar tendon, out 7-9 months
+- Milan goalkeeper Maignan: ‘Gila wouldn’t have been injured if the referee did his job’
+- Cardinale hits out at ‘dubious’ decisions in Milan’s Como draw
+- Amorim: ‘Milan deserved victory, we cannot help Gila, understand Ramos frustration’
+- Fàbregas: ‘Como are four or five years ahead of schedule’ after Milan draw
+- Carnevali: ‘Juventus have never doubted Spalletti, club changed too many times’
+- Gritti: ‘Roma need to focus on winning, Dybala assist as good as a goal’
+- Serie A | Milan 1-1 Como: Nico Paz cancels out Pulisic after Gila injury scare
+- Serie A official line-ups: Roma vs. Juventus
+- Fenerbahçe make first move for Arsenal defender on Inter’s Christmas list
+- Maresca hits back over Man City’s Donnarumma errors: ‘And?’
 
 **Kicker** (20)
-- In Unterzahl: Ingolstadt nimmt drei Punkte aus Meppen mit
-- Milan - Como: Tor zum 1:0 durch Pulisic in der 40. Minute
-- Osasuna - Villarreal: Tor zum 1:1 durch Romero in der 8. Minute
-- Zieler: "Man hat gesehen, was ich imstande bin zu leisten"
-- Osasuna - Villarreal: Tor zum 1:0 durch Aimar in der 5. Minute
-- LIVE! RB beginnt druckvoll und Nkunku trifft früh
-- "Wir laufen auf der Felge": Duisburg schwinden zum Jahresende die Kräfte
-- Trotz Ansahs erstem PL-Treffer: Haalands Doppelpack führt ManCity zum Sieg über Hull
-- LIVE! Solanke verpasst Blitzstart - und Isak die LFC-Führung
-- Valencia - Espanyol: Eigentor zum 0:2 durch Copete in der 45.+1 Minute
-- Valencia - Espanyol: Eigentor zum 0:2 durch Copete in der 45.+1 Minute
-- Lindemann über Emdens weiteren Weg: "Es gibt keine Freifahrtscheine"
+- LIVE! Joao Cancelo legt für Barca nach - Garcia verletzt ausgewechselt
+- Raum über Vertrag: "Ich war im Austausch mit Roger Schmidt"
+- Roma - Juventus: Tor zum 0:3 durch Francisco Conceicao in der 79. Minute
+- Fünf Tore in Hälfte zwei: Magdeburg festigt in Bochum Rang 2
+- RB hat aufgedeckt, was sie selbst haben liegen lassen
+- Rakete in den Winkel: Joao Cancelo erhöht per Traumtor
+- Kovac hadert mit nicht gegebenem Elfmeter - Referee Schröder widerspricht
+- Übler Tritt an den Kopf: Martin sieht Rote Karte
+- Baum: "Tolle Momente, die wir mit dem Sieg noch toller gemacht haben"
+- Polzin schildert Halbzeitansprache: "Es waren tolle Worte von Loic"
+- Svilar verladen: Woltemade erhöht eiskalt für Juve
+- "Auf die Frage habe ich gewartet": Hütter erklärt Ebnoutalib-Verzicht
 
 **L'Equipe** (40)
-- Yoann Riou a donné le coup d'envoi de Lannion-Le Mans en Coupe de France
-- Montpellier et Annecy se font peur, Thaon crée l'exploit contre QRM en 32es de finale de Coupe de France
-- Avec Rayan Cherki titulaire, Manchester City bat Hull et revient à 3 points d'Arsenal, Leeds quatrième
-- Après Flavien, au tour de Matis et Loris d'entrer dans la lumière chez les Tait avec Castanet contre l'OM
-- Le Bayer Leverkusen s'offre l'Eintracht Francfort et s'installe provisoirement en tête de la Bundesliga
-- Un spectateur pris en charge par les secours pendant le match de Coupe de France Oberlauterbach-Strasbourg est mort
-- Des cours avec Rafel Pol, une semaine de stage avec Pochettino, un diplôme remis par Florentino Perez : Alexis Capela, l'entraîneur de Miliz
-- Fabregas : «Si on laisse Modric jouer, il peut continuer jusqu'à 50 ou 60 ans»
-- Séville régale contre Santander et termine l'année dans le top 5 de Liga
+- « J'en aurais sorti au moins un » : le gardien du Racing Erwan Regulus a cru jusqu'au bout défier Le Havre aux tirs au but
+- « On a pris 7-0. Un but par division » : Saint-Paul-en-Jarez n'a aucun regret après son élimination face à Troyes en Coupe de France
 - PSG, Bleues, affaire Diallo-Hamraoui... César Mavacala, le mauvais génie du football féminin français devenu fantôme
-- Seul contre tous : sanctionné coup sur coup par la DNCG puis l'UEFA, l'OM joue la carte de l'unité
-- Grâce à un Barnes étincelant, Newcastle s'impose à Brentford, réduit à 10 après l'exclusion de Kelleher
+- Devant plus de 30 000 spectateurs, les Girondins de Bordeaux battent Bayonne Croisés pour leurs retrouvailles avec Chaban-Delmas
+- Alexi Koum vers une première titularisation avec l'OM, Emerson de retour
+- Pour son retour à Chaban-Delmas, Bordeaux réunit 30 310 spectateurs en Régional 1 et bat le record dans l'histoire du foot amateur
+- Raphinha est-il le meilleur numéro 9 du monde ?
+- Pas de qualification face à Montpellier en Coupe de France, mais un plaisir fou pour la Tamponnaise
+- Après Flavien, au tour de Matis et Loris d'entrer dans la lumière chez les Tait avec Castanet contre l'OM
+- Orlando Gill titulaire dans les buts de Lille pour le match de Coupe de France à Valenciennes
+- Maresca : « J’ai été le premier à trembler »
+- Thaon auteur d'une nouvelle surprise en Coupe de France, aux dépens de QRM
 
 **Foot Mercato** (40)
-- PSG : Lucas Chevalier va rencontrer Luis Campos
-- Premier League : Man City se rassure contre Hull City, Leeds se rapproche du podium
-- Manchester City : la nouvelle boulette de Gianluigi Donnarumma
-- Coupe de France : deux clubs pros éliminés par des amateurs, Montpellier se qualifie dans la douleur contre une R1
-- Coupe de France : un spectacteur est mort après Strasbourg-Oberlauterbach
-- Real Madrid : Endrick s’est mis d’accord avec l’AC Milan
-- Stéphanie Frappart sacrée championne de France du 5 kilomètres sur route
-- Oleksandr Zinchenko rebondit au Royal Antwerp
-- FC Barcelone : ça tourne au cauchemar pour Dominik Livaković
-- Nantes : l’incroyable bourde de Maxime Dupé fait le tour du monde
-- Dortmund : Joane Gadou veut croire au titre face au Bayern
-- Liverpool : Federico Chiesa cherche désespérément une porte de sortie
+- Bordeaux entre dans l’histoire du foot amateur avec son retour à Chaban-Delmas
+- Balerdi au sol et finition clinique… le super but de Kolo Muani contre la Roma
+- Barça : Gerard Martin prend un carton rouge pour un coup de pied violent
+- « Un Bambi sur la glace » : que devient Bamba Dieng depuis son surprenant départ en Serbie ?
+- Coupe de France : la demande symbolique des Ulis à Thierry Henry
+- PSG : le nouveau message fort des ultras pour le Parc des Princes
+- AC Milan : rien ne va plus pour Gonçalo Ramos, sorti sous une bronca
+- Barça : le but de Raphinha contre la Real Sociedad… après 34 secondes de jeu
+- Le Real Madrid répond fermement à l’AC Milan pour Endrick
+- AC Milan : Mike Maignan pousse un coup de gueule contre l’arbitrage
+- Premier League : grâce à un doublé de Cody Gakpo, Liverpool s’offre Tottenham et grimpe sur le podium
+- Bundesliga : Leipzig fait tomber Dortmund, qui laisse filer la 1ère place
 
 **Record** (20)
-- <![CDATA[ Milan-Como, em direto ]]>
-- <![CDATA[ RB Leipzig-Borussia Dortmund, em direto ]]>
-- <![CDATA[ Liverpool-Tottenham, em direto ]]>
-- <![CDATA[ Vulcão de Alvalade em crescendo nos últimos anos: números diante do Atlético foram exceção ]]>
-- <![CDATA[ Que oferta incrível: o erro flagrante de Donnarumma na vitória do Manchester City ]]>
-- <![CDATA[ Quando pagam os salários? ]]>
-- <![CDATA[ A crónica do Amarante-Chaves, 0-2: flavienses voltam a sorrir ]]>
-- <![CDATA[ Influenciadora é amarrada por cinco assaltantes e sofre ferimentos durante roubo milionário ]]>
-- <![CDATA[ Real vence no Seixal e apura-se ]]>
-- <![CDATA[ Queixas sobre o pagamento dos prémios na Seleção: «Causaram uma verdadeira entorse na perceção pública da FPF» ]]>
-- <![CDATA[ Futebol de 2026, medidas de 2006! ]]>
-- <![CDATA[ Manchester City regressa às vitórias frente ao Hull City graças a bis de Haaland ]]>
+- <![CDATA[ Roma-Juventus, em direto ]]>
+- <![CDATA[ Arouca-Casa Pia, 1-1 (Intervalo) ]]>
+- <![CDATA[ De Sousa Cintra no Camp Nou aos "ciúmes" de Figo: Juskowiak recorda histórias inéditas do Sporting ]]>
+- <![CDATA[ Barcelona-Real Sociedad, em direto ]]>
+- <![CDATA[ Lance arrepiante no Barcelona-Real Sociedad: Gerard Martín expulso por dar pontapé na cara de Gorrotxategi ]]>
+- <![CDATA[ Kimi Antonelli acelera em Imola com a mãe como pendura e deixa-a em pânico entre gargalhadas ]]>
+- <![CDATA[ Trubin eleito Desportista do Ano na Ucrânia ]]>
+- <![CDATA[ Vítor Pinto sobre o lance anulado em Leiria: «Falhar o árbitro e o vídeo-árbitro é incompreensível» ]]>
+- <![CDATA[ Empréstimo de Mauro Couto em cima da mesa: extremo está no radar de dois emblemas da 1.ª Liga ]]>
+- <![CDATA[ Sporting vence Benfica na negra e continua invencível no campeonato de voleibol ]]>
+- <![CDATA[ Thomas Müller deixa reparo à MLS após conquistar o título: «Há jogadores com técnica, mas depois não querem saber...» ]]>
+- <![CDATA[ Marco Silva de olho em Bruno Lage: o que falta para igualar a série de 2024/25 ]]>
 
 **Ole** (10)
-- Lodico fue contundente después de un año lamentable para Racing
-- La San Silvestre porteña vuelve a despedir corriendo el año: cuándo es, mapa e inscripciones
-- Qué dicen en Chile sobre el pase de Carlos Palacios de Boca a Colo Colo
-- Entre egresados y nubes, cómo está el clima en Córdoba en la previa de River-Belgrano
-- El ex tenista argentino que ganó un viaje a Australia en cinco puntos y va por un millón de dólares
-- Milan vs. Como, EN VIVO, por la Serie A de Italia: comenzó el partido con Nico Paz y Máximo Perrone en la visita
-- Video: Paulo Dybala revolucionó un hospital de niños en Roma
-- Video viral: el triatleta que terminó la competencia de la mano de sus hijas
-- Fernando Belasteguín, de película: se estrena su documental en un fin de semana a puro vértigo
-- Visita de lujo: Buffon, Bonucci y Chiellini fueron a la Bombonera antes de la despedida de Tevez
+- La previa y los mejores videos de la final entre River y Belgrano
+- Vídeo: la polémica en la previa del gol de Deportivo Madryn
+- Coudet vuelve a dirigir tras su paso por River: reemplazará a Martín Anselmi en Elche
+- Los videos de la final del Ascenso: el gol a los 36 segundos de Madryn y el empate de Colón tras la mala salida del arquero
+- Video: Raphinha, intratable, le clavó dos goles en menos de cinco minutos a la Real Sociedad
+- Héroe total: un arquero atajó un penal y convirtió un gol agónico en el clásico de Hungría
+- Video: la impresionante lesión de un jugador de Milan ante el Como de Nico Paz
+- Después del histórico ascenso sin cobrar su sueldo, Vojvoda acordó la renovación en Fortaleza para dirigir el Brasileirao
+- Del mate a los goles: la letal sociedad de Enzo y Haaland en el City
+- Con Equi Fernández y Medina, el Bayer Leverkusen goleó y llegó a la punta de la Bundesliga
 
 **Infobae** (40)
-- Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el gol de Haaland en el triunfo 2-1 del Manchester C
-- La inesperada trama detrás del caso que envió a prisión a una ex figura de Fórmula 1: la estafa con autos de lujo a Hülkenberg y Zverev
+- Deportivo Madryn y Colón empatan en la final por el segundo ascenso a Primera División
+- A tres meses de su salida de River Plate, el Chacho Coudet fue presentado como nuevo entrenador de un club de España
 - River Plate y Belgrano disputarán la final del Trofeo de Campeones en Córdoba: hora, TV, posibles formaciones y lo que hay que saber
+- Espectacular doble nocaut que da la vuelta al mundo: se golpearon al mismo tiempo, cayeron a la lona y uno no pudo continuar la pelea
+- La fenomenal gambeta de Nico Paz para dejar en el camino a cuatro jugadores del Milan en un movimiento y el gol que aportó
+- La revolucionaria idea para sumar a una 12ª escudería a la Fórmula 1 con un singular método para elegir a los pilotos: “El perdedor tiene qu
+- Fue la piloto más joven de la Fórmula 1 Academy, pero decidió abandonar el automovilismo a los 16 años para estudiar astronomía
+- La Semana del Tenis, desde adentro: los detalles y las cifras del mega evento que reunió a toda la familia del deporte
+- El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones
+- Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el grito de Haaland en el triunfo 2-1 del Manchester
+- La inesperada trama detrás del caso que envió a prisión a una ex figura de Fórmula 1: la estafa con autos de lujo a Hülkenberg y Zverev
 - Se hizo uno de los goles en contra más insólitos del año y su equipo quedó eliminado de la Copa de Francia contra un rival de 3ª división
-- La Previa: Cómo puede Internacional Santa Tecla complicar a FAS en la final según el análisis de Josué Marroquín
-- Así fue el amistoso que acercó a los pequeños salvadoreños al fútbol profesional y los dejó cara a cara con Messi
-- Todas las competencias que jugará River Plate en 2027 si gana el Trofeo de Campeones
-- Escándalo en el tenis: una serbia fue suspendida 18 años por amaño de sus propios partidos
-- Cimbronazo en Brasil: Carlo Ancelotti evalúa dejar su cargo de entrenador al frente de la selección
-- En la previa al Trofeo de Campeones, los millones que lleva recaudados River Plate en premios en 2026
-- Crisis en Ferrari: asoma otra salida de peso y crece la opción de una doble conducción
-- Deportivo Madryn y Colón se enfrentarán en busca del segundo ascenso a Primera División: hora, TV y formaciones
 
 **Google News AR** (40)
 - Poggi participó del cierre de la temporada de Fútbol Seniors 2026
+- Fútbol libre de riesgo, EN VIVO: dónde ver el Trofeo de Campeones por TV y ONLINE
+- El dirigente multicampeón del fútbol argentino que se subió a la ola de Verón y apuntó contra Tapia y el formato
+- Resultados de Fútbol
+- Fútbol fuera de registro: cómo se sostiene una escuelita de barrio en San Juan
+- FERNANDO GRAY ENTREGÓ DIPLOMAS Y CALZADO DEPORTIVO A EGRESADAS Y EGRESADOS DE LA ESCUELA MUNICIPAL DE ARBITRAJE DE FÚTBOL
+- Gol de arquero en el fútbol de Hungría
+- El fútbol americano se expandió a Pilar
+- Fútbol Local: los números del 2026
 - Henry Homann: “Cipolletti es sinónimo de fútbol y pasión”
-- Fue campeón con Racing, sufrió ludopatía y vuelve al fútbol en Brasil :: Olé - ole.com.ar
 - Cómo quedaría la tabla histórica de títulos del fútbol argentino si River gana el Trofeo de Campeones
-- Así fue el amistoso que acercó a los pequeños salvadoreños al fútbol profesional y los dejó cara a cara con Messi
-- Reemplazó a Sabella en Estudiantes y vuelve al fútbol argentino para dirigir al club de sus amores
-- Locura en Ciudadela: Carlos Tevez llevó a grandes figuras del fútbol mundial a Fuerte Apache
-- Las formativas de fútbol femenino cierran el año
-- Fútbol libre de riesgo, EN VIVO: dónde ver el Trofeo de Campeones, por TV y ONLINE
-- Fútbol de Barrios en Carhué: RC Construcciones va por el bicampeonato; Mecánica Rivas quiere estirar la definición
-- Varias lesiones, un sueño que cambió de rumbo y una nueva oportunidad en el fútbol
-- En Adolfo Gonzales Chaves: tres jugadores del Fútbol Argentino darán una charla para contar cómo hicieron realidad sus sueños
+- Fútbol libre de riesgo: cómo ver EN VIVO por Internet Deportivo Madryn vs. Colón
 
 **ge.globo** (40)
-- Liverpool x Tottenham - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com
-- Joelinton faz gol e sofre falta que resultou em expulsão de rival em vitória do Newcastle
+- Barcelona x Real Sociedad - Campeonato Espanhol 2026/27 - Ao vivo - globoesporte.com
+- Brasileirão 2027: CBF divulga tabela
+- Zagueiro do Milan sofre lesão assustadora e pode ficar fora dos gramados até o fim da temporada
+- Raphinha, do Barcelona, distribui cestas básicas e brinquedos na periferia de Porto Alegre
+- Arsenal x Manchester United na Premier League: onde assistir ao vivo e horário
+- Grêmio acerta a contratação de Bruno Rodrigues, do Palmeiras
+- Gakpo decide jogaço entre Liverpool e Tottenham com dois gols
 - Com dois de Haaland, City vence o Hull e fica a três pontos do líder
-- Bastidores: Palmeiras optou por suspender salários de Jefté desde teste positivo em antidoping
-- Elogiado por Bap, Barroca explica missão no Flamengo em 2027: "Trabalho de construção"
-- Campeões pelo Flamengo, Filipe Luís e Leonardo Jardim se encontram em Monaco
-- Villalba diz não ter conversado com Botafogo sobre futuro e lamenta queda: "É difícil explicar"
-- Corinthians encaminha empréstimo de Pedro Raul ao Internacional
-- Da Série B à Sul-Americana: Josué consolida protagonismo no Coritiba e traça meta para 2027
-- Vasco celebra fim da supervisão da recuperação judicial: "Marco no processo de reestruturação"
-- Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; entenda
-- Olten Ayres é indicado e entra para o Conselho de Administração do São Paulo
+- O que muda no Vasco com o fim da supervisão da recuperação judicial? Entenda próximos passos
+- Róger Guedes, ex-Corinthians, faz dois gols, e Al-Rayyan é campeão com quarteto brasileiro
+- Qual foi o melhor jogo do Flamengo na temporada? Veja as opções e vote
+- Negociações pela saída de Endrick são encerradas, e atacante aceita seguir no Real Madrid
 
 Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)
