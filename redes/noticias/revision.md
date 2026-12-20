@@ -1602,3 +1602,12 @@
 - Sky Sports: Brentford take early lead over Newcastle LIVE!
 - FourFourTwo: How to watch Brentford vs Newcastle United for FREE
 
+## 20/12 13:47 · JJ Gabriel's £7m move to United · revisar
+- Motivo: datos que no salen en los titulares: 7, Manchester
+- Temas: Madrid
+- Yahoo: Real Madrid defender earns praise from Real Avila goalkeeper after heartwarming gesture: ‘A top-class player’
+- Yahoo: Real Madrid summer signing makes history with extraordinary goal return
+- Yahoo: ❌ Julián Álvarez fails fitness test, out of Celta-Atlético de Madrid
+- Yahoo: Real Madrid defender admits frustration after conceding penalty against Real Avila: ‘Sad about the mistake’
+- Google News EN: Man Utd transfer news: United expected to bank seven-figure transfer fee for JJ Gabriel from Real Madrid
+
