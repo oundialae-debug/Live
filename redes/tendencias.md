@@ -1,50 +1,29 @@
-# Tendencias de fútbol (2026-12-20 17:53 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-20 21:52 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | bayern munich interest rio ngumoha | 100+ | Rio Ngumoha to Bayern Munich claims from Germany explained |
-| UK | bruno fernandes | 2000+ | Bruno Fernandes sums up Man Utd's shooting problem as Ben White's overlaps unlock Arsenal - The Rada |
-| UK | beckham man utd takeover chances | 200+ | Man Utd news: Glazers could be forced to sell as Bruno Fernandes transfer decision made |
-| UK | alavés vs elche | 200+ | El Elche CF quiere atragantarse con el turrón y no con el descenso |
-| UK | madueke | 500+ | Liverpool ‘revelation’ forces awkward rethink after ‘French Madueke’ signed for silly money |
-| UK | senne lammens | 200+ | LIVE buitenlands voetbal | Arsenal verdubbelt voorsprong, Manchester United virtueel allerlaatste in |
-| Spain | deportivo real madrid | 100+ | Deportivo-Real Madrid: a cerrar el año con victoria |
-| Spain | posiciones de celta de vigo contra atlético de madrid | 10000+ | Celta Vigo vs. Atletico Madrid - Game Highlights |
-| Spain | cuti romero | 100+ | Cuti Romero pide el cambio, ¿nueva lesión del argentino? |
-| Spain | zaragoza - real madrid | 1000+ | Casademont Zaragoza-Real Madrid: el líder busca prolongar su racha |
-| Italy | reggiana - virtus bologna | 200+ | Basket city, una domenica di derby in trasferta: la Virtus a Reggio, la Fortitudo a Forlì |
-| Italy | ajax calcio | 100+ | Guarda l'arrivo dell'Ajax per la sfida con il Getafe |
-| Italy | getafe - levante | 200+ | Getafe vs Levante: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27 a través de  |
-| Italy | classifica di sport-club freiburg - vfb stuttgart | 200+ | Freiburg vs Stuttgart: German Bundesliga stats & head-to-head |
-| Italy | torino football club - cagliari calcio | 2000+ | Torino vs Cagliari: Italian Serie A stats & head-to-head |
-| Italy | palermo football club | 200+ | Palermo Women: successo per 4-3 contro la Salernitana |
-| Germany | schalke – mönchengladbach | 10000+ | Liveticker | FC Schalke 04 - Bor. Mönchengladbach : | 14. Spieltag | Bundesliga 2026/27 |
-| Germany | düsseldorf – rwe | 5000+ | Rot-Weiss Essen: Massive Pyro-Aktion erwartet - in Düsseldorf gibt es heute Hilfe von Austria Wien |
-| Germany | hsg wetzlar | 200+ | HSG Wetzlar empfängt BHC: Kellerduell in voller Arena |
-| France | léo dussollier | 200+ | Léo Dussollier, le fils d’André qui mène une double vie entre football et cinéma |
-| France | joão cancelo | 500+ | Joao Cancelo récidive avec son geste des lunettes, la Fédération espagnole ouvre un dossier contre s |
-| France | classement celta vigo – atlético madrid | 2000+ | Celta Vigo vs. Atletico Madrid - Game Highlights |
-| USA | rc celta de vigo vs atlético madrid | 5000+ | Celta Vigo vs. Atletico Madrid - Game Highlights |
-| Argentina | getafe - levante | 200+ | Getafe - Levante en directo | Última hora de LALIGA EA Sports en vivo hoy |
-| Argentina | posiciones de celta de vigo contra atlético de madrid | 2000+ | Celta Vigo vs. Atletico Madrid - Game Highlights |
-| Argentina | alavés - elche c. f. | 500+ | Alavés vs Elche, en vivo, por La Liga de España: minuto a minuto y qué canal pasa el partido por TV |
-| Argentina | posiciones de venezia football club contra ac monza | 200+ | Venezia vs Monza: Italian Serie A stats & head-to-head |
-| Argentina | al nassr | 1000+ | Cristiano Ronaldo es titular en la semifinal de la Supercopa de Arabia Saudita |
-| Argentina | fc union berlin - hoffenheim | 200+ | Gelingt Union gegen Hoffenheim der erste Sieg unter Trainer Thorup? |
-| Argentina | premier | 1000+ | Arsenal vs. Manchester United, EN VIVO, por la Premier League: el equipo de Pochettino sufrió un gol |
-| Brazil | cr7 | 200+ | Rafael Reis: Será que dá tempo? CR7 precisa de 'milagre' por gol 1.000 ainda neste ano |
-| Brazil | piero hincapié | 200+ | La crisis se agrava: todo lo que va mal en el Manchester United |
-| Brazil | tenerife fc | 100+ | 'We wanted to win for Demi' – Tenerife dedicate win to De Miguel |
-| Portugal | benfica - valadares gaia fc | 200+ | Ivan Batista alerta para a exigência do Valadares |
-| Portugal | arsenal x manchester united | 200+ | Arsenal-Manchester United: portugueses de início contra a depressão |
-| Portugal | al-nassr fc – al-kholood club | 100+ | Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0) |
-| Portugal | supercopa saudita | 100+ | Al Nassr vs Al Kholood EN VIVO: resultado y goles de Cristiano Ronaldo rumbo a los 1000 |
-| Portugal | joshua wynder | 500+ | À atenção do Benfica: New England Revolution pondera avançar a título definitivo por jovem defesa da |
-| Mexico | bruno fernandes | 200+ | El Real Madrid, atento: el Bayern abre la puerta a vender por 60 millones de euros a Lennart Karl, l |
-| Mexico | eto fc | 100+ | Budapest Honvéd - ETO FC Összefoglaló: Labdarúgás gólok & Összefoglalók |
-| Mexico | schalke 04 | 100+ | FC Schalke: Schalke will nachlegen: 04 Mutmacher für den Keller-Kracher |
-| Mexico | premier league posiciones | 200+ | Darío Osorio desatado: Debut goleador con doblete en Premier League |
-| Mexico | posiciones de celta de vigo contra atlético de madrid | 2000+ | Celta Vigo vs. Atletico Madrid - Game Highlights |
-| Mexico | piero hincapié | 200+ | ¡EN VIVO! Duelo de opuestos entre Arsenal y Manchester United por la Premier League |
+| UK | deportivo de la coruna vs real madrid lineups | 100+ | Deportivo de A Coruña vs Real Madrid: Spanish La Liga stats & head-to-head |
+| Spain | courtois | 200+ | Entramos en la espectacular casa de Thibaut Courtois y Mishel Gerzig en Madrid: con una cocina con u |
+| Spain | marc casadó | 500+ | La respuesta de Casadó sobre Mbappé, Bellingham y Vinicius que el madridismo no entiende |
+| Spain | la pedriza | 200+ | Muere Juan Molina Sebastián, periodista en prácticas de EL PAÍS, a los 27 años en un accidente de mo |
+| Spain | yeremay | 500+ | Yeremay, el niño que no encajó en el Real Madrid y conquistó al Deportivo |
+| Spain | bernardo silva | 200+ | Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius |
+| Spain | posiciones de real madrid | 500+ | Louzán, dale una vuelta a la Copa |
+| Italy | scamacca | 200+ | Atalanta, Gianluca Scamacca verso l'addio ma non a gennaio. L'idea è di salutarlo in estate |
+| Italy | partita addio tevez dove vederla | 100+ | Messi, Buffon, Mancini... l'Argentina si ferma per l'addio al calcio di Tevez. E lui porta gli ex co |
+| Italy | kylian mbappé | 200+ | Mbappé supera Messi: miglior marcatore del XXI secolo under 28 |
+| Italy | spinazzola | 200+ | Di Lorenzo esce per infortunio all'intervallo di Atalanta-Napoli: cos'è successo e cosa si è fatto |
+| Germany | kylian mbappé | 500+ | Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona |
+| USA | mason taylor | 2000+ | Bauer Sharp or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football |
+| Argentina | van der sar | 100+ | El invitado a la despedida de Tevez que paseó por La Boca en bicicleta |
+| Argentina | mbappe | 100+ | Mbappé marcó su gol 110 en 127 partidos con Real Madrid |
+| Brazil | marc casadó | 100+ | Marc Casado has epic response to Mbappe, Vinicius and Bellingham question ahead of Real Madrid clash |
+| Brazil | jude bellingham | 200+ | Bellingham wants a winning Real Madrid before signing a new deal |
+| Portugal | atalanta - napoli | 500+ | Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina |
+| Portugal | la coruña - real madrid | 10000+ | Deportivo - Real Madrid, hoy en directo | Última hora de LALIGA EA Sports en vivo |
+| Mexico | logroño united contra fútbol club barcelona femenino | 500+ | El Barça se clasifica para los cuartos de Copa con goleada |
+| Mexico | cronología de deportivo la coruña contra real madrid | 200+ | Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side |
+| Mexico | cristiano ronaldo | 5000+ | ¡A la Final! Al Nassr y Cristiano Ronaldo van por la Supercopa de Arabia Saudita |
+| Mexico | posiciones de schalke 04 contra borussia mönchengladbach | 200+ | Schalke 04 vs Borussia M'gladbach: German Bundesliga stats & head-to-head |

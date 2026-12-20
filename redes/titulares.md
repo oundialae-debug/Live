@@ -1,4 +1,4 @@
-# Titulares de fútbol (2026-12-20 17:53 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-20 21:52 UTC, últimas 36 h)
 
 Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 medios; fuentes en `redes/fuentes.md`.
 
@@ -6,54 +6,54 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Arsenal | 18 | AS, BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Gua | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
-| Manchester | 12 | AS, Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, Infobae, L' | Arsenal v Manchester United: Premier League – live |
-| Man | 11 | BBC, Daily Mail, Football Italia, Football365, Google News EN, Mirror, Planet Fo | Man Utd's January signings need 'mentality for a relegation battle' |
-| Madrid | 11 | AS, BBC, Foot Mercato, Football365, Google News EN, Google News ES, Kicker, L'Eq | Why Real Madrid are thriving in Europe but stumbling in La Liga |
-| Palace | 11 | BBC, Daily Mail, Football365, FourFourTwo, Google News EN, Guardian, L'Equipe, M | 'Proud that we kept believing' - Le Bris on late Palace draw |
-| Brighton | 11 | BBC, Daily Mail, Football365, FourFourTwo, Google News EN, Guardian, Kicker, L'E | WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run |
-| Liverpool | 9 | BBC, Daily Mail, Football365, FourFourTwo, Guardian, Mirror, Yahoo, ge.globo, ta | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
-| Ipswich | 9 | Daily Mail, Football365, FourFourTwo, Google News EN, Guardian, L'Equipe, Mundo  | Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing |
-| Sunderland | 8 | Daily Mail, FourFourTwo, Google News EN, Guardian, L'Equipe, Mundo Deportivo, Sk | Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead |
-| Tottenham | 8 | Daily Mail, Football365, FourFourTwo, Guardian, Mirror, Yahoo, ge.globo, talkSPO | Gakpo double punishes Tottenham as Liverpool stay in touch at the top |
-| Crystal | 8 | Daily Mail, Football365, FourFourTwo, Google News EN, L'Equipe, Mundo Deportivo, | Crystal Palace squander 2-0 lead at Sunderland as they concede their 13th goal in the last 15 minutes of a gam |
-| Everton | 7 | Daily Mail, FourFourTwo, Google News EN, Guardian, Mundo Deportivo, Sky Sports,  | Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton |
-| Arteta | 6 | BBC, Daily Mail, Foot Mercato, Guardian, Mirror, talkSPORT | Pochettino was once his 'protection', now Arteta is the benchmark |
-| Pochettino | 6 | BBC, Football365, Mirror, Ole, Yahoo, talkSPORT | Pochettino was once his 'protection', now Arteta is the benchmark |
-| Spurs | 6 | BBC, Daily Mail, Football365, Guardian, Telegraph, Yahoo | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
-| Gakpo | 6 | BBC, Daily Mail, Football365, Guardian, Telegraph, ge.globo | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
-| Haaland | 6 | AS, BBC, Guardian, Infobae, Yahoo, talkSPORT | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
-| Brentford | 6 | BBC, Daily Mail, FourFourTwo, Guardian, Mirror, Telegraph | Barnes scores twice as Newcastle come back to thrash Brentford |
-| Rangers | 6 | BBC, Google News EN, Guardian, Sky Sports, Yahoo, talkSPORT | The Rangers 'revelation' who trains in his local park |
-| Zerbi | 6 | BBC, Daily Mail, Football365, Guardian, L'Equipe, Mirror | Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi |
-| Nottingham | 6 | Daily Mail, FourFourTwo, Google News EN, Guardian, Mundo Deportivo, Yahoo | Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton |
-| Forest | 6 | FourFourTwo, Google News EN, Guardian, Mundo Deportivo, Sky Sports, Yahoo | Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton |
-| Utd | 6 | Football Italia, Football365, Mirror, Planet Football, Sky Sports, Yahoo | Man Utd strike back again in five-goal thriller vs Arsenal LIVE! & highlights |
-| Milan | 6 | Foot Mercato, Football Italia, Infobae, L'Equipe, Yahoo, ge.globo | ‼️Cardinale furious, Wesley returns and Rrahmani to Milan? Today&#39;s news 🔥 |
-| Hull | 5 | BBC, Daily Mail, FourFourTwo, Guardian, Yahoo | Haaland scores twice as Man City beat Hull to keep pressure on Arsenal |
+| Arsenal | 15 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Guardia | Arsenal eye winger Nusa as Arteta bids to boost attack |
+| Ipswich | 14 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Guardia | Ipswich sack manager O'Neil after just six months |
+| Manchester | 12 | Daily Mail, Foot Mercato, FourFourTwo, Google News AR, Google News EN, Guardian, | Manchester United bottom of Premier League at Christmas after Arsenal resist barrage |
+| Gary | 11 | Daily Mail, Foot Mercato, Football365, Google News EN, Guardian, L'Equipe, Mirro | Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone |
+| Madrid | 11 | AS, Foot Mercato, Football365, Google News EN, Google News ES, Kicker, L'Equipe, | Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision |
+| Man | 10 | BBC, Daily Mail, Football365, Google News EN, Mirror, Planet Football, Sky Sport | Man Utd bottom of the table at Christmas - what does history tell us? |
+| Pochettino | 10 | BBC, Daily Mail, Football365, Google News EN, Infobae, Mirror, Mundo Deportivo,  | Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary |
+| Arteta | 10 | BBC, Daily Mail, Google News EN, Google News ES, Guardian, Mirror, Mundo Deporti | Arsenal eye winger Nusa as Arteta bids to boost attack |
+| Christmas | 9 | BBC, Daily Mail, Football365, Google News EN, Guardian, Mirror, Sky Sports, Yaho | Man Utd bottom of the table at Christmas - what does history tell us? |
+| Palace | 9 | BBC, Daily Mail, Football365, FourFourTwo, Google News EN, Guardian, L'Equipe, S | Another collapse and a worrying injury - Palace rue latest costly finale |
+| Brighton | 9 | BBC, Daily Mail, Football365, FourFourTwo, Google News EN, L'Equipe, Mirror, Sky | Brighton dismantle Ipswich to bring O'Neil's reign to an end |
+| Liverpool | 8 | BBC, Daily Mail, Football365, FourFourTwo, Guardian, Mirror, Yahoo, talkSPORT | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
+| Deportivo | 8 | AS, Foot Mercato, Google News AR, Google News ES, Infobae, Mundo Deportivo, Yaho | La Liga: Mbappe gives Real Madrid lead at Deportivo |
+| Utd | 7 | BBC, Football365, Google News EN, Mirror, Planet Football, Sky Sports, Yahoo | Man Utd bottom of the table at Christmas - what does history tell us? |
+| Rangers | 7 | BBC, Daily Mail, Google News EN, Guardian, Sky Sports, Yahoo, talkSPORT | Top at Christmas - are McInnes' Rangers finally the real deal? |
+| Sunderland | 7 | BBC, Daily Mail, FourFourTwo, Google News EN, Guardian, L'Equipe, Sky Sports | Palace squander two-goal lead as Sunderland leave it late to earn point |
+| Everton | 7 | BBC, FourFourTwo, Google News EN, Guardian, Sky Sports, Yahoo, talkSPORT | Forest withstand nervy finish to earn win over Everton |
+| Tottenham | 7 | Daily Mail, Football365, FourFourTwo, Google News EN, Guardian, Mirror, talkSPOR | Gakpo double punishes Tottenham as Liverpool stay in touch at the top |
+| O'Neil | 6 | BBC, Daily Mail, L'Equipe, Mirror, Record, Sky Sports | Ipswich sack manager O'Neil after just six months |
+| Nusa | 6 | BBC, Football365, Google News EN, Mirror, Yahoo, talkSPORT | Arsenal eye winger Nusa as Arteta bids to boost attack |
+| Ngumoha | 6 | BBC, Football365, Google News EN, Mirror, Yahoo, talkSPORT | Bayern confident of Ngumoha deal - Monday's gossip |
+| Spurs | 6 | BBC, Daily Mail, Football365, Google News EN, Guardian, Telegraph | Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two |
+| O’Neil | 6 | Foot Mercato, Google News EN, Guardian, Planet Football, Yahoo, talkSPORT | Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone |
+| Mikel | 6 | Daily Mail, Google News ES, Guardian, Mirror, Yahoo, talkSPORT | ‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta |
+| Town | 6 | Foot Mercato, FourFourTwo, Google News EN, L'Equipe, Mirror, Yahoo | Ipswich Town sack Gary O'Neil after furious fans turn on boss in heavy Brighton loss |
 
 ## Titulares por medio
 
-**BBC** (32)
-- Moyes questions desire as Everton's season continues to drift
-- Man Utd's January signings need 'mentality for a relegation battle'
-- Pochettino was once his 'protection', now Arteta is the benchmark
-- Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two
-- Haaland scores twice as Man City beat Hull to keep pressure on Arsenal
-- Barnes scores twice as Newcastle come back to thrash Brentford
-- Calvert-Lewin at the double as Leeds see off 10-man Fulham
-- Coventry earn late point to extend Bournemouth's winless run
-- 'Disappointing and embarrassing' - what now for Bristol City?
-- Who am I? Plus today's other quizzes
-- Why Real Madrid are thriving in Europe but stumbling in La Liga
-- Spurs end Man Utd's unbeaten run to boost European hopes
+**BBC** (34)
+- Man Utd bottom of the table at Christmas - what does history tell us?
+- Ipswich sack manager O'Neil after just six months
+- Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
+- Arsenal eye winger Nusa as Arteta bids to boost attack
+- Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings
+- Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
+- Top at Christmas - are McInnes' Rangers finally the real deal?
+- Bayern confident of Ngumoha deal - Monday's gossip
+- Another collapse and a worrying injury - Palace rue latest costly finale
+- Teenager Van den Berg gives Celtic glimpse of life without McGregor
+- Palace squander two-goal lead as Sunderland leave it late to earn point
+- Forest withstand nervy finish to earn win over Everton
 
-**Guardian** (22)
-- Arsenal v Manchester United: Premier League – live
+**Guardian** (21)
+- Manchester United bottom of Premier League at Christmas after Arsenal resist barrage
+- Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone
 - Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead
-- Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing
 - Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton
-- Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL
+- Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL
 - Rangers thump Hearts at home to render title race a strictly Glasgow affair
 - How the Guardian ranked the 100 best male footballers in the world 2026
 - Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat
@@ -62,21 +62,26 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Gakpo double punishes Tottenham as Liverpool stay in touch at the top
 - Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run
 
-**Sky Sports** (20)
+**Sky Sports** (19)
+- Ipswich latest: Keane says Ipswich 'lost trust' in O'Neil
+- Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty
+- Palace latest: Frank says Sunderland draw tough to take  - 'We must learn'
+- Arsenal edge thriller to leave Man Utd bottom at Christmas
+- Sutton: Rangers the team to beat in title race
 - Sunderland snatch late point as Palace sacrifice another lead
 - Brighton thrash Ipswich to increase pressure on O'Neil
 - Root: England can't get carried away after 'brilliant' victory
-- 'Seriously professional England earn one of best overseas wins'
-- England claim thumping first Test win over South Africa
-- Man Utd strike back again in five-goal thriller vs Arsenal LIVE! & highlights
-- Forest survive nervy finish to secure win against Everton
-- Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace
-- That ROAR! Sunderland net last-gasp equaliser vs Palace
-- Bruno silences the Emirates with his second goal of the game
-- Havertz finally scores against Man Utd in mad start to second half
-- Fernandes pulls one back from the spot! But how soft was the pen?
+- NFL round-up: Panthers shock Burrow's Bengals to win division
+- Celtic cruise past Aberdeen as Duran continues fine form
+- 'You've just witnessed HISTORY!' Greaves completes epic comeback
+- Rashford debate: EVERY word of Keane and Richards' heated exchange
 
-**talkSPORT** (20)
+**talkSPORT** (24)
+- Calamity club Man United&#8217;s arrogant dereliction of duty laid bare in Arsenal defeat
+- Gary O’Neil sacked five days before Christmas as Ipswich identify ex-Premier League boss as replacement
+- David Moyes sends brutal message to Everton star after unseen exchange during game
+- Manchester United bottom of Premier League at Christmas and damning stats point to relegation disaster
+- Roy Keane has heated debate with Ian Wright as &#8216;stupid&#8217; Arsenal star slammed
 - Mikel Arteta has link to Antonio Nusa that could boost Arsenal transfer hunt
 - Major Man United transfer issue highlighted as budget update given
 - Manchester United star could be handed lifeline by Bayern Munich, claims Premier League hero
@@ -84,59 +89,55 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - European giants’ Rio Ngumoha transfer hopes revealed and bid could come in January
 - Kevin De Bruyne left out of Napoli squad ahead of £2.5m January transfer
 - Man United trolley dash in January transfer window might not benefit Mauricio Pochettino
-- talkSPORT tips – Best football bets and expert advice for Sunday 20 December
-- Furious Jamie O&#8217;Hara demands Tottenham sell star as brutal miss proves costly in Liverpool loss
-- Steve McClaren returns to management at lowest-placed EFL club as head coach sacked
-- Phil Foden has to leave Man City in January after 18 years at the club
-- Rangers release furious statement hitting out at &#8216;clear failure of process&#8217;
 
 **Daily Mail** (37)
-- Arsenal vs Man United: Bruno Fernandes scores his second goal straight after Kai Havertz restored hosts' two-goal lead as bottom-placed visi
-- Under-fire Ipswich boss Gary O'Neil serenaded with 'sacked in the morning' chants from his OWN fans as rampant Brighton continue to show no 
-- Everton were so easy to play through in 2-1 defeat, their fans have little to get excited about every week, while Dan Ndoye is no longer Not
+- Mauricio Pochettino admits being BOTTOM at Christmas is a 'disaster' but he and captain Bruno Fernandes insist relegation won't happen to Ma
+- Ipswich SACK Gary O'Neil after his OWN fans taunted him in 4-0 thrashing by Brighton - with club stuck in bottom three despite £170m net spe
+- David Moyes gives BRUTAL verdict on Everton's 2-1 defeat and takes swipe at Thierno Barry for 'falling down', while Dan Ndoye is no longer N
+- Arsenal made impoverished Man United look semi-competent with two gifts but the fallen kings weren't good enough to take advantage... they'r
 - Crystal Palace squander 2-0 lead at Sunderland as they concede their 13th goal in the last 15 minutes of a game this season to give down-and
-- Tottenham's need for goals is getting more desperate by the game: Spurs must act in the transfer market as Dominic Solanke struggles and £60
+- Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after go
 - Javier Hernandez becomes the latest footballer to turn social media conspiracy theorist as former Man United star asks his followers: 'What 
-- Roberto De Zerbi fumes after Tottenham denied 'clear' penalty in defeat by Liverpool: Sarcastic Spurs boss says club 'will wait for the excu
+- Jeremy Jacquet is a Rolls Royce defender in the making: Liverpool star has surpassed expectations, repaid Andoni Iraola's faith tenfold - an
 - The Emi Martinez Enigma: A pain, a wind-up, an uncomfortable team-mate... and why his Chelsea and Aston Villa managers have been happy to tu
-- Former Man United star Antony charged with assault after 'kicking, biting and headbutting' ex-girlfriend in Manchester hotel room
 - Inside Man United's spectacular collapse from third to 19th: The transfer mistakes, injury crisis and off-field turmoil that have left Mauri
 - Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equa
 - Waking up at 5:30am with no alarm, writing journal entries by the fire, overcoming 'fear' and seizing control: Mikel Arteta opens up on the 
 
 **Mirror** (25)
+- Arsenal's win over Man Utd labelled a 'great example' as Mikel Arteta spells out reality
+- Mikel Arteta spells out penalty reality in Premier League after firm warning
+- Ipswich Town sack Gary O'Neil after furious fans turn on boss in heavy Brighton loss
+- Mauricio Pochettino left with relegation omen he cannot ignore as Man Utd hit 90-year low
+- Bruno Fernandes dismisses Man Utd relegation fears despite being bottom at Christmas
+- Arsenal hold on for nervy Man Utd win - which leaves Red Devils bottom at Christmas
 - Roy Keane and Ian Wright in furious Sky Sports row over 'stupid' Arsenal vs Man United penalty
 - Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out
 - Struggling Man Utd star set to be axed by club in January transfer window
 - Transfer news LIVE: Man Utd dealt blow, Nusa sends Arsenal message, Ngumoha's Liverpool future
 - Liverpool star decides on transfer exit with Andoni Iraola's feelings clear
 - Mauricio Pochettino returns Marcus Rashford to Man Utd XI for Arsenal clash
-- Mauricio Pochettino warned all Man Utd signings this January must be 'relegation battle' ready
-- Andy Robertson drops hint over what really led to star's Liverpool exit
-- Man Utd 'take drastic action' amid fresh fears protests will cause Arsenal disruption
-- Andoni Iraola sends clear Rio Ngumoha contract message - 'There is no doubt'
-- Mikel Arteta reveals Mauricio Pochettino's classy gesture ahead of Arsenal vs Man Utd
-- Mauricio Pochettino puts Man Utd flops through DOUBLE training sessions - 'It was tough'
 
-**Telegraph** (2)
+**Telegraph** (3)
+- Man Utd’s dreadful defence may have provided survival blueprint
 - Intelligent nuisance Gakpo has last word against Spurs again
 - Brilliant Barnes sinks Brentford and sends Tuchel a message
 
 **90min** (0)
 
 **Planet Football** (10)
+- Ipswich: Six managers who’d keep them up as Gary O’Neil sacked
+- Premier League table vs squad cost 2026-27: Leeds the biggest overachievers while Man Utd laughable…
+- Man Utd truly shocking in 2026-27 Premier League wage bill vs. position comparison
+- Premier League ‘expected goals’ tables 2026-27: Are Arsenal really the best team in the league?
+- Premier League ‘big six’ head-to-head table 2026-27: Arsenal & City still unbeaten, Man Utd shocking
+- The embarrassing Premier League table since Man Utd appointed Mauricio Pochettino
+- What would the Premier League table look like if Man City get kicked out?
 - Arsenal vs. Man Utd: Which five Premier League stars have played for both clubs?
 - Premier League classics: Name Arsenal’s XI that beat Man Utd 3-2 in 1997
 - 7 football legends Kylian Mbappe has already outscored at the age of 28: Neymar, Cruyff…
-- Can you name every team Kylian Mbappe has scored 5+ goals against?
-- Can you name every World Cup Golden Boot winner since 1966?
-- Mbappe vs. Messi vs. Ronaldo: Comparing their career stats at the age of 28
-- The top goalscorers for club & country in 2026 so far: Kane, Yamal, Mbappe, Raphinha…
-- What would the Premier League table look like if Man City get kicked out?
-- Sportword: Play daily football word game on Planet Sport
-- Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick
 
-**FourFourTwo** (23)
+**FourFourTwo** (19)
 - Oli McBurnie talks FourFourTwo through a typical weekend
 - Watch Arsenal vs Manchester United for FREE: Live streams
 - Edwin van der Sar on being part of Louis van Gaal’s Champions League-winning Ajax team
@@ -150,7 +151,12 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Pre-Match Poser no.58: Can you answer this elite-level football quiz question?
 - Igor Thiago on overcoming setbacks in his early days at Brentford
 
-**Football365** (31)
+**Football365** (32)
+- Isak has forced as many Premier League manager sackings as Kane and Henry
+- Hurzeler claims second High Performance Premier League manager scalp
+- Gary O&#8217;Neil sacked with Ipswich 19th as favourite to take over revealed
+- Roy Keane disagrees with Bruno Fernandes in Man Utd relegation verdict
+- Man Utd bottom at Christmas despite Arsenal gifting them two goals and rare hope
 - Juventus response to Chelsea €100m Kenan Yildiz transfer plans revealed
 - Thomas Frank a mood-hoover who is sucking the life out of Crystal Palace&#8217;s good moments
 - Barcelona see Man City star as standout addition as Phil Foden exit chance revealed
@@ -158,206 +164,201 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision
 - Trent Alexander-Arnold &#8216;desperate&#8217; for Liverpool return after Real Madrid &#8216;mistake&#8217;
 - Man Utd: Ornstein predicts two &#8216;big&#8217; January signings; reveals huge budget update &#8211; &#8216;they can go further&#8217;
-- Pulis guarantees Man Utd relegation on one condition as Pochettino told what January &#8216;priority&#8217; must be
-- Man Utd striker offer revealed with green light given for January transfer as Mauricio Pochettino priority
-- Liverpool: Rio Ngumoha to Bayern Munich ON for one reason amid &#8216;ready to move in January&#8217; claim
-- Tottenham recommended Man Utd target as perfect Dominic Solanke replacement over two alternatives
-- Man Utd: Chances of David Beckham completing takeover revealed; &#8216;deal could be done&#8217; with Glazers
 
 **Yahoo** (40)
-- Roy Keane and Ian Wright clash over ‘scandalous’ Man United penalty decision
-- 📸 Contentious penalty decision sparks debate in Arsenal-Man Utd clash
-- Stoke must match resilience with ruthlessness
-- Man Utd battling bad omen as they enter Christmas break 🎄
-- Tom Cleverley quits Plymouth to take charge of Norwegian giants
-- Barcelona captain overtakes Neymar&#8217;s record after brace vs Sociedad; Messi&#8217;s record under threat
-- 🚨 Atlético Madrid end 2026 on a high with hard-fought win over Celta
-- ANOTHER DEFEAT FOR MILAN FUTURO
-- Brighton 4-0 Ipswich: What Hurzeler said
-- Nottingham Forest 2-1 Everton: What Glasner said
-- Brighton 4-0 Ipswich: What O&#39;Neil said
-- Nottingham Forest 2-1 Everton: What Moyes said
+- Arsenal eye winger Nusa as Arteta bids to boost attack
+- Serie A | Atalanta 2-2 Napoli: Partenopei twice pegged back in thrilling draw
+- Man Utd hit rock bottom but Pochettino sure &#39;disaster&#39; only temporary
+- McTominay unlocks new midfield dimension since Italy switch 🤩
+- Video: Why McTominay goal needed long VAR check for Atalanta 1-2 Napoli
+- Ipswich sack manager O&#39;Neil after just six months
+- La Liga: Mbappe gives Real Madrid lead at Deportivo
+- Arsenal ready to move for Bundesliga forward in January
+- Bayern confident of Ngumoha deal - Monday&#39;s gossip
+- Mbappé rings in birthday celebrations with another Madrid goal 🥳
+- Gwalia beat Arsenal U21s to make Plate quarters
+- Manchester City thrash Everton to keep pressure on WSL leaders Chelsea
 
 **Google News EN** (40)
 - Sports News, Transfers, Scores | Watch Live Sport
-- Team News: Crichton Names Side To Face Hibernian
-- From Real Madrid to the World Champions – Formula 1's Spanish football connections
-- Nottingham Forest vs Everton: Liam Delap doubles Forest's lead
-- Chukwuani Happy To Play His Part
-- McInnes: We Needed That Kind of Performance
-- Sports News, Transfers, Scores | Watch Live Sport
-- Sports News, Transfers, Scores | Watch Live Sport
-- Manchester City 5-1 Everton | Women's Super League highlights
-- Nottingham Forest vs Everton: Dan Ndoye gives Forest a deserved lead
-- Sunderland 2-2 Crystal Palace | Premier League highlights
+- Gallery: Gers Defeat Hearts
+- Football gossip: Ngumoha, Woltemade, Diallo, Stones, Zirkzee, Livramento
+- Patriots' TreVeyon Henderson out for Monday Night Football vs. Chiefs
+- Noni Madueke misses a golden opportunity to put Arsenal 3-0 up against Manchester United.
 - The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial
+- Premier League - The Football Hub 2026/27: Arsenal condemn United in Christmas cracker
+- Arsenal 3-2 Manchester United | Premier League highlights
+- Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
+- Brighton 4-0 Ipswich Town | Premier League highlights
+- Gary Neville discusses Manchester United's huge fixtures over the Christmas period
+- Premier League highlights: Brighton & Hove Albion 4-0 Ipswich Town
 
 **AS** (26)
-- El Atleti se levanta en Cholismo
-- Arsenal - Manchester United en directo: Premier League hoy, en vivo
-- Al Nassr - Al Kholood, en directo: semifinales de la Supercopa de Arabia Saudí, hoy en vivo
-- Getafe - Levante en directo: LaLiga EA Sports hoy en vivo
-- Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo
 - Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo
-- Resumen del Oviedo vs Tenerife, jornada 18 de LaLiga Hypermotion
-- Sigue en directo el Huesca-Real Madrid Castilla de Primera RFEF
-- Sporting-Leganés, en directo: LaLiga Hypermotion, hoy en vivo
-- Andorra-Cádiz, en directo: LaLiga Hypermotion, hoy en vivo
+- Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports
+- Castellón - Granada, en directo: LaLiga Hypermotion hoy en vivo
+- Caos histórico del United
+- El Atleti se levanta en Cholismo
+- Había morbo y la primera acción Cucurella vs Adama tras su pelea del año pasado no decepcionó: a los 13″ de salir
+- Otro penalti condena al Levante
 - El Rayo echa más sal en la herida del Málaga
-- Justo empate para despedir el año
+- Navidad, dulce Navidad en Vitoria
+- Otro Cristiano es posible
+- El Castilla vuelve a marcar... y el Castilla vuelve a ganar
+- Los goles vuelven a El Molinón-Quini para cerrar el año
 
 **Mundo Deportivo** (40)
-- Schalke 04 - Borussia M'gladbach, en directo | Bundesliga
-- Llorente: "Ojalá 2027 nos toque algún título"
-- Beñat San José alza la voz: "Veo mucha negatividad"
-- 0-2: El Atlético despide el año cogiendo aire en Balaídos
-- "Entiendo que pueda parecer una misión complicada pero no voy a dejar a nadie desde dentro que piense eso"
-- 2-1: El Bayern acaba el año cuarto tras ganar el Friburgo, segundo
-- Rajada contra el VAR: "Nos estamos cargando el fútbol"
-- Atlético, Real Sociedad, Tenerife y As Celtas sellan su pase a cuartos de la Copa de la Reina
-- Mbappé cumple 28 años con una felicitación especial
-- Getafe - Levante, en directo
-- Alavés - Elche, en directo
-- El Real Madrid no ha pedido nada de cara al duelo ante el Europa
+- 0-5: Rodillo culé en Logroño y billete a cuartos de Copa
+- Ansu Fati se reencuentra con el gol
+- Acaba la jornada 16 en Tercera Federación. Cae la Montañesa y el Badalona finaliza el año líder
+- Fulminante: tras Sage y Carrick, este es el tercer técnico despedido en la Premier
+- Ünal: "Ojalá tengamos un buen mercado; con unos jugadores más, vamos a estar bien"
+- Dela expresa su malestar con los arbitrajes: "Creo que la ha visto todo el mundo"
+- Todas las crónicas de la jornada 15 en la máxima categoría juvenil. El Espanyol se lleva el derbi ante el Barça
+- Cuatro partidos cierran la jornada en el grupo 2 de Segunda Federación
+- Gila pasa por el quirófano y no jugará hasta la próxima temporada
+- Finaliza la jornada 13 en el grupo 2 de Primera Catalana con seis partidos
+- 1-0: El Andorra despide el año con un póker de victorias
+- Mbappé celebra su cumpleaños con su quinto gol de penalti
 
 **Google News ES** (40)
+- El Castilla cierra el año con victoria en Huesca
+- Borja Jiménez: "Tenemos mucho trabajo por delante"
+- Castellón - Granada, en directo | LaLiga Hypermotion: Segunda división de fútbol
+- Luis García: “Nos estamos cargando el fútbol”
+- Gonza Fernández: «Era un día muy feo para jugar al fútbol»
+- Resultados y clasificaciones del fútbol altoaragonés del 19 y 20 de diciembre
+- Atalanta – Nápoles el partido de fútbol de la jornada 16 de la Serie A, en directo
+- ¡Así fue la tarde de fútbol en Marcador Asturias!
 - Logroño United vs FC Barcelona: cuándo es, fecha, a qué hora es, canal, TV y dónde ver online la Copa de la Reina en España
-- 'Fútbol Andando', un proyecto de la Fundación AD Ceuta FC dirigido a pacientes oncológicos
-- Albacete - Mallorca, en directo | LaLiga Hypermotion de fútbol: Segunda división
-- Tenerife - Real Oviedo, en directo | LaLiga Hypermotion
-- Sporting de Gijón - Leganés, en directo | LaLiga Hypermotion de fútbol: Segunda división
+- Alcantarilla Fútbol Club despide el año con un empate frente al Totana (1-1)
+- Juan Corellano, experto en el negocio del fútbol: "Creo que no hay ninguna empresa del mundo con 24 empleados que cobren 10 millones de euro
 - FC Andorra - Cádiz, en directo | LaLiga Hypermotion de fútbol: Segunda división
-- «Nos estamos cargando el fútbol»: Luis García estalla contra el arbitraje tras el Albacete-Mallorca
-- ¡Rumbo a cuartos!
-- Rajada contra el VAR: "Nos estamos cargando el fútbol"
-- III Concentración de la Liga Bebé AAFS: fútbol sala, sonrisas, regalos y Papá Noel
-- Volverán el 28
-- Zubieta será una fiesta
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
+- Writing on the wall for Allegri after latest Napoli setback: The disappointing numbers
+- Serie A | Atalanta 2-2 Napoli: Partenopei twice pegged back in thrilling draw
+- Video: Why McTominay goal needed long VAR check for Atalanta 1-2 Napoli
+- Five defenders on Inter’s shortlist as Stones and Pavard face uncertain futures
 - Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more
+- Manna: ‘Napoli need players 100 per cent focused’ as Rrahmani and De Bruyne absent
+- Sarri: ‘Atalanta not ready to set specific target for this season’
+- Serie A | Genoa 0-2 Udinese: Super subs give Friulani much needed gift
+- Serie A official line-ups: Atalanta vs. Napoli
+- Woltemade form convincing Juventus to postpone search for a new striker
+- Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury
 - Milan confirm successful Gila surgery as Inter send well wishes
-- Gila breaks silence after horror knee injury: ‘I will always be one of you’
-- Serie A | Torino 1-0 Cagliari: First penalty of the season ends win drought
-- Serie A | Venezia 1-2 Monza: Varela unstoppable with another victory
-- Paratici: ‘Fiorentina not afraid of relegation, certainly continue with Vanoli’
-- Fiorentina fans stage angry protest after 3-1 defeat
-- Official: Lecce and Di Francesco end contract by mutual consent
-- Serie A | Fiorentina 1-3 Bologna: Viola collapse after red card
-- Caqueret death threats after Gila injury and apology to Milan defender
-- Calabro and Giampaolo among Lecce targets to replace Di Francesco
-- Juventus eye move for Atalanta left-back Bernasconi
 
 **Kicker** (20)
-- LIVE! Auswärtsspiel in Düsseldorf: Überwintert Essen auf Platz 2?
-- LIVE! Kleindienst gibt Startelf-Comeback beim Kellergipfel - Zwei kurzfristige Ausfälle bei S04
-- Schmidt will seinen Job erledigen, bevor ein neuer Trainer "nass durchwischt"
-- Vigo - Atl. Madrid: Tor zum 0:2 durch Hancko in der 84. Minute
-- Dank Blitzstart beim HSV: Bayern-Frauen gehen makellos in die Winterpause
-- Fürths Sport-Geschäftsführer Meyer vermeidet klares Bekenntnis zu Vogel
-- Llorente zieht aus 16 Metern ab: Atletico führt gegen Celta Vigo
-- Joker Goto köpft ein: Freiburg überwintert nach Last-Minute-Sieg auf Rang 2
-- Zwischenziel erreicht: Wagners versöhnlicher Jahres-Abschluss
-- Traumtor und besser als Giggs: Groß lässt Brighton jubeln
-- Für Tapsoba: Xabi Alonso kehrt in die BayArena zurück
-- LIVE! Rasantes Duell: ManUnited lässt sich bei Arsenal nicht abschütteln
+- LIVE! Doppelpack und Assist zum Geburtstag: Mbappé führt Real Richtung Auswärtssieg
+- A Coruna - Real Madrid: Tor zum 0:3 durch Bellingham in der 78. Minute
+- A Coruna - Real Madrid: Tor zum 0:2 durch Mbappé in der 65. Minute
+- Atalanta - Neapel: Tor zum 2:2 durch Krstovic in der 65. Minute
+- Batz nach Last-Minute-K.-o.: "Wir haben uns verdammt nochmal den Arsch für diesen Klub aufzureißen"
+- Herkulesaufgabe Klassenerhalt: "Fans müssen sich deutliche Sorgen machen"
+- Atalanta - Neapel: Tor in der 49. Minute
+- Doppelpack Schleusener: Essens Siegesserie reißt in Düsseldorf
+- Finale furioso auf Schalke: Ayhan lässt alle Dämme brechen
+- Atalanta - Neapel: Tor zum 1:1 durch Kessié in der 40. Minute
+- "Darf kein bisschen weniger werden": Schuster erklärt Freiburger Erfolg
+- Unter die Latte geschweißt: Geburtstagskind Mbappé souverän zur Real-Führung
 
 **L'Equipe** (40)
-- L'Atlético de Madrid l'emporte à Vigo et met la pression sur le Real en Liga
-- Un parcours exemplaire dans l'arbitrage avant sa mise à pied à cause de la vidéo polémique : Benoît Bastien, au-delà de l'écran
-- « Un rappel à l'exigence » : que reste-t-il du sacre historique de Lens en Coupe de France à l'heure de remettre le trophée en jeu ?
-- Bouabdeli : « On a fait un gros match face à une belle équipe de Lyon »
-- Une victoire écrasante en Coupe de France contre Milizac sans ses cadres : le PSG a montré qu'il avait de la réserve
-- Fribourg, 2e du Championnat d'Allemagne à la trêve hivernale
-- Merah : « Le plus important est de repartir avec la qualification »
-- Brighton écrase Ipswich et remonte à 3e place, Sunderland et Crystal Palace se neutralisent en Premier League
-- Du banditisme dans les années 80-90 au club fashion connu jusqu'aux États-Unis : la folle histoire d'Endoume, l'autreéquipe de Marseille
-- Quand Trémoulinas craque un fumigène pour son grand retour avec les Girondins
-- Ambiance surchauffée attendue, atmosphère digne d'un guêpier : le stade qui accueille Riviera FC-Monaco ressemble à un traquenard
-- Les compos d'Arsenal - Manchester United en Premier League : William Saliba remplaçant, Marcus Rashford titulaire
+- « Mise au point » avec Davide Ancelotti, titularisation et doublé contre Valenciennes : Olivier Giroud, un tour de Coupe de France fructueux
+- Koum : « Une récompense pour moi »
+- Laborde : « Ils ont pris le match très au sérieux »
+- Deux victoires 6-0 en Ligue Conférence et en Coupe de France : la semaine parfaite de Monaco
+- Parti de Strasbourg l'été dernier, Gary O'Neil n'est plus l'entraîneur d'Ipswich Town
+- Schalke arrache sa première victoire à domicile de la saison face à Mönchengladbach, Hoffenheim corrige lourdement l'Union Berlin
+- Une ouverture du score avant « un excès de confiance, frôlant l'arrogance » : les ambitions du Paris FC refroidies par Sochaux
+- Le Red Star conteste son élimination face à Clermont en Coupe de France
+- PSG, Bleues, affaire Diallo-Hamraoui... César Mavacala, le mauvais génie du football féminin français devenu fantôme
+- Genesio : « Le bilan est positif »
+- Le PSG pour Concarneau, l'OM pour Thaon et l'OL pour Endoume : le tirage au sort complet des 16es de finale de la Coupe de France
+- « Un grand attaquant ne prend pas de jour off » : en Coupe de France comme en Ligue 1, Estéban Lepaul et Amine Gouiri empilent les buts avec
 
 **Foot Mercato** (40)
-- Bordeaux : les images de Trémoulinas qui craque un fumigène en tribune
-- Que devient Matt Turner, le gardien porté disparu à l’OL exilé en MLS ?
-- JT Foot Mercato : le PSG se retire d’un gros dossier
-- Arsenal : l’incroyable pétard de Tzolis contre Manchester United
-- OL : la statistique très inquiétante de Carlos Vicens
-- Gonzalo García, le flop à 40 millions que Fulham n’avait pas vu venir
-- AC Milan : fin de saison confirmée pour Mario Gila
-- OM : la banderole explosive des ultras du Standard de Liège contre l’UEFA !
-- Coupe de France : l’OM surclasse Castanet, l’OL évite le pire contre Nancy, Sochaux élimine le Paris FC
-- Arsenal - Manchester United : les compositions officielles
-- Devant Dembélé et Olise… l’incroyable performance d’Estéban Lepaul en 2026
-- OM : le premier but en professionnel d’Alexi Koum contre l’US Castanet
+- Serie A : l’Atalanta et le Napoli se quittent dos à dos
+- OM : la joie immense d’Alexi Koum après son tout premier but
+- Mamelodi Sundonws : l’attaquant Arthur Sales hospitalisé en soins intensifs
+- PSG : un dirigeant sort du silence dans l’affaire de l’armée numérique
+- Coupe de France : le Red Star dépose une réclamation à la FFF !
+- OM : Bruno Genesio efface Roberto De Zerbi des tablettes
+- L’ancien entraîneur de Strasbourg Gary O’Neil viré d’Ipswich Town
+- OL : l’année 2027 s’annonce déjà inquiétante
+- Rennes : Regragui n’est pas rassasié malgré la victoire en Coupe de France
+- FC Barcelone : João Cancelo est dans le viseur de la Fédération espagnole
+- Coupe de France : Nancy crie au scandale après son élimination face à l’OL
+- Deportivo la Corogne-Real Madrid : les compositions officielles
 
 **Record** (20)
-- <![CDATA[ Arsenal-Man. United, em direto ]]>
-- <![CDATA[ Al Nassr-Al Kholood, em direto ]]>
-- <![CDATA[ Agente de Martin Turk sem dúvidas: «João Gião deu-lhe ainda mais confiança» ]]>
-- <![CDATA[ Nacional e Moreirense empatam na Choupana ]]>
-- <![CDATA[ Leixões-Farense, 1-0: autogolo de Gonçalo Silva dita vitória nos 'descontos' ]]>
-- <![CDATA[ «Isto não é desporto»: o momento em que mulheres seminuas interrompem programa desportivo na Alemanha ]]>
-- <![CDATA[ E. Amadora-Marítimo, em direto ]]>
-- <![CDATA[ Dahl a um passo de atingir os 100 jogos pelo Benfica ]]>
-- <![CDATA[ Mario Gila já foi operado e só volta aos relvados na próxima época ]]>
-- <![CDATA[ Fernando Pimenta junta-se à causa de Maria Mendes que sofreu grave lesão medular em 2022 ]]>
-- <![CDATA[ Silas Andersen recusa ser o 'novo Hjulmand': «Estou a tentar construir a minha reputação» ]]>
-- <![CDATA[ Milwaukee Bucks com punição pesadíssima por acordo ilegal com Gary Trent Jr. ]]>
+- <![CDATA[ Do presépio ao manto vermelho e branco: a coreografia monumental da claque do Légia Varsóvia ]]>
+- <![CDATA[ Santa Clara-V. Guimarães, 0-0 (2.ª parte) ]]>
+- <![CDATA[ Critérios diferentes para Farioli e Marco Silva? Queixa do Conselho de Arbitragem em discussão no 'Record na Hora' ]]>
+- <![CDATA[ Deportivo-Real Madrid, em direto ]]>
+- <![CDATA[ Gary O'Neil demitido do comando técnico do Ipswich ]]>
+- <![CDATA[ Micael Sequeira reage ao empate do Sporting: «Inadmissível isto acontecer» ]]>
+- <![CDATA[ Um amigo daqueles: Otamendi foi campeão pelo River e chegou ao casamento de De Paul às... 4 da manhã ]]>
+- <![CDATA[ Críticas à arbitragem: «Não percebo que haja queixa contra Farioli e não contra Marco Silva» ]]>
+- <![CDATA[ Imagem curiosa no Nacional-Moreirense: adepto apanhado a... dormir nas bancadas da Choupana ]]>
+- <![CDATA[ Benfica bate Valadares Gaia e mantém pleno de vitórias na Liga BPI ]]>
+- <![CDATA[ Feyenoord continua em crise na Holanda ]]>
+- <![CDATA[ Imagens insólitas no Benim: jogadores e árbitros a rebolarem no relvado para fugirem... a um enxame de abelhas ]]>
 
 **Ole** (10)
-- Inédito: Dybala fue silbado por los hinchas de la Roma a seis meses del vencimiento de su contrato
-- Video: el festejo folklórico del River campeón que se repitió en el Kempes
-- El campeón descansa: vacaciones y el plan de Ponzio para el inicio de la pretemporada de River
-- Mercado de pases 2027: los primeros refuerzos y todas las bajas en la Liga Profesional
-- Oficial: Cristian Pavón es refuerzo de Talleres de Córdoba
-- Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo
-- Acaba de jugar la final de la Intercontinental contra el PSG y ahora su estado de salud es grave
-- Cuándo vuelve a jugar River tras los dos títulos en el cierre de este 2026
-- Arsenal vs. Manchester United, EN VIVO, por la Premier League: los de Pochettino descontaron de penal justo antes del entretiempo
-- Con Mastantuono otra vez como suplente, y un gol de Mateo Pellegrino, Fiorentina cayó 3-1 ante Bologna
+- El backstage del quiebre Otamendi-Tapia
+- La despedida de Carlos Tevez, EN VIVO: horario, quiénes son los invitados y cómo ver el partido
+- Qué dijo Paredes sobre las dos finales de Boca con River en 2027: "Siempre digo que..."
+- El uno x uno de los saludos de Messi en la llegada a la despedida de Tevez
+- Corrió en la Fórmula 1, estafó a Zverev y Hulkenberg y atraviesa un juicio en su país
+- El ex jugador que no pudo estar en la despedida de Tevez por el que Carlitos se lamentó
+- Los emblemáticos botines que utilizará Tevez en su despedida
+- Bianchi, listo para la despedida de Tevez: "Con tantos grandes jugadores, me pregunto qué hago con ellos"
+- El susto del Cuti Romero: los motivos de su cambio en el partido del Atlético y qué dijo Simeone
+- La dura historia de Thiago Martínez, el juvenil de San Lorenzo que sufrió las graves inundaciones en Chaco
 
 **Infobae** (40)
+- La escalofriante lesión en la rodilla que sufrió un jugador del Milan: el alentador mensaje de Lautaro Martínez
+- Carlos Tevez tendrá su partido despedida plagado de estrellas en La Bombonera: llegó Lionel Messi al estadio
+- El dato que ubica a Franco Colapinto por encima de Max Verstappen y de Alpine en la Fórmula 1
+- La contundente frase de Pochettino tras la derrota del Manchester United con el Arsenal que dejó último a su equipo en la Premier League
+- Un jugador de Colón quedó en el centro de la polémica por su expulsión en la final ante Deportivo Madryn: la drástica decisión que tomó
+- Una de las leyendas que participará de la despedida de Tevez defendió a la Argentina de las acusaciones por racismo: “Basta de hipocresía”
+- Una estrella de la NBA quedó envuelta en una investigación por trata de personas: la policía encontró 75 mensajes con una escort
+- El espectacular nocaut a los 8 segundos de la pelea que se convirtió en el más rápido de la historia en una plataforma de MMA
 - El video viral de un jugador de River y su novia que fue Miss Universo durante los festejos tras ganar el Trofeo de Campeones
 - Jugó la final Intercontinental contra PSG, sufrió un accidente en una práctica, tuvo que ser operado y está en grave estado
 - El escándalo amoroso que involucra a una figura de la Premier League: la ex pareja de un hermano del futbolista lo acusó de intentar seducir
 - Explosivas declaraciones de una figura de Belgrano contra Zielinski tras la abultada derrota ante River: "Se equivocó bastante"
-- “Prefiero a tu hermana”: salió a la luz el diálogo entre Materazzi y Zidane en la final del Mundial 2006 que terminó en una histórica agresi
-- El sorprendente pedido por Mauro Icardi en medio de los festejos por el título de River Plate: “Yo tendría una charla con él”
-- Una increíble maniobra de Franco Colapinto fue elegida como la mejor del año para la Fórmula 1
-- Impactante video: un arquero le salvó la vida a un rival tras un choque entre ambos que dejó inconsciente al jugador
-- Nadia Podoroska analizó su regreso al tenis tras las lesiones que sufrió y la nueva manera de vivir el deporte: “Dejé de exigirme tanto”
-- Otamendi y Montiel sorprendieron al revelar las lesiones con las que ganaron el Trofeo de Campeones con River: “Intentamos dar todo”
-- Internacional Santa Tecla: el equipo más joven en ganar una copa en el fútbol salvadoreño
-- ¡Olimpia es campeón de Honduras! La atajada que definió el título 41 de los albos en el último segundo de la final del Apertura 2026
 
 **Google News AR** (40)
-- Así quedó el mapa del fútbol argentino: los títulos que se definirán en 2027 diciembre 2026
-- ¡El Trofeo de Campeones es de River!
-- Conmoción en el fútbol: jugó la final de la Copa Intercontinental contra el PSG y hoy está en estado crítico por un golpe
-- La derrota de Belgrano no opaca el año histórico del fútbol cordobés | 20 de diciembre de 2026
-- Deportivo Madryn: el nuevo integrante de la Liga Profesional que llevará el fútbol de primera a la Patagonia
-- Jugó un Mundial, fue figura del fútbol argentino y vuelve al club que lo vio nacer
-- Sin Juniors. El fútbol del interior busca a sus cuatro nuevos representantes en el Federal A
-- Hora, datos y TV: Carlos Tévez se despide del fútbol ante una Bombonera repleta de figuras
-- Partidos de HOY, domingo 20 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO :: Olé - ole.com.ar
+- Una noche de fútbol reunió a figuras de Gimnasia y Estudiantes en un amistoso especial
+- Resultados de Fútbol
+- El Independiente 2027 y un nuevo mapa del fútbol argentino
+- Fútbol libre de riesgo, EN VIVO: dónde ver la Despedida de Tevez, por TV y ONLINE
+- El fútbol despide a Carlos Tevez
 - Carlos Tévez se despide del fútbol en La Bombonera con un partido homenaje plagado de estrellas
-- ¡Teo Gutiérrez se despidió del fútbol en una jornada emotiva en el Supermetro!
-- Fin de la novela: Cristian Pavón vuelve al fútbol argentino y ya tiene equipo
+- Conmoción en el fútbol: un jugador del Mamelodi, subcampeón de la Copa Intercontinental, está grave tras un golpe en la cabeza
+- “Se lo dedico a la gente de Talleres”: el tierno archivo de Pavón en Fútbol Infantil de El Doce
+- La mirada de River más allá de los dos títulos: volvió a sentirse orgulloso de su fútbol
+- Así quedó el mapa del fútbol argentino: los títulos que se definirán en 2027 diciembre 2026
+- El fútbol argentino en 2026: los campeones, los ascensos, descensos y clasificados a las copas
+- Conmoción en el fútbol: hace días jugó la Intercontinental ante PSG y hoy está internado en grave estado
 
 **ge.globo** (40)
-- Arsenal x Manchester United - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com
-- Al-Nassr x Al-Kholood - Supercopa da Arábia Saudita 2026 - Ao vivo - globoesporte.com
-- São Paulo faz consulta por Baralhas ao Vitória, que descarta venda
-- Milan segue interessado em Endrick, mas evita nova proposta por respeito ao Real Madrid
-- Bruno Rodrigues desabafa em saída do Palmeiras: "Momentos mais difíceis da minha carreira"
-- Pendência para 2027: veja de quanto tempo o Botafogo precisa para contratar técnicos na era SAF
-- Jornal espanhol chama joia do Fluminense de "novo Marcelo" e aponta interesse de gigantes europeus
-- Ex-Grêmio e Atlético-MG é anunciado por clube da Argentina
-- Deportivo La Coruña x Real Madrid - Campeonato Espanhol 2026/27 - globoesporte.com
-- Barra anuncia atacante ex-Vasco e destaque no futebol chinês para 2027
-- Volante que chegou como aposta na Chapecoense rescinde contrato com apenas três jogos
-- Willian Bigode disputará a Série C pela primeira vez e explica desafio no Londrina: "Futebol exige muito"
+- Jaguars vencem Texans com quarterback reserva e conquistam bicampeonato da AFC Sul
+- Deportivo La Coruña x Real Madrid - Campeonato Espanhol 2026/27 - Ao vivo - globoesporte.com
+- Palmeiras leva prêmio milionário por título do Paulistão Feminino; veja valor
+- Palmeiras se torna maior campeão do Paulistão Feminino; veja lista
+- Arsenal vence o clássico e afunda o Manchester United na Premier League
+- Corinthians anuncia saída de maior artilheira do clube e de outras três jogadoras
+- Thiago Silva revela que mobilização no Fluminense o fez desistir de aposentadoria: "Feliz que voltei atrás"
+- NFL ao vivo: Dallas Cowboys x Los Angeles Rams
+- Corinthians e Yuri Alberto fecham acordo para encerrar briga judicial
+- Caso Nike: MP pede condenação de Armando Mendonça por irregularidades no Corinthians
+- Palmeiras no Brasileirão 2027: veja quando o time estreia, as datas dos clássicos e a reta final
+- Corinthians no Brasileirão 2027: veja quando o time estreia, as datas dos clássicos e a reta final
 
 Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)
