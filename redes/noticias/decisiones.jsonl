@@ -359,3 +359,8 @@
 {"t": "2026-12-19T21:37+00:00", "estado": "revisar", "temas": ["Brentford", "Newcastle"], "clave": "brentford-newcastle-match", "motivo": "sin foto buena con cara visible"}
 {"t": "2026-12-19T21:37+00:00", "estado": "descartar", "temas": ["Donnarumma"], "clave": "donnarumma-hull-error", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-20T12:47+00:00", "estado": "revisar", "temas": ["Madrid"], "clave": "jj-gabriel-madrid-transfer", "motivo": "datos que no salen en los titulares: 7, Manchester"}
+{"t": "2026-12-21T16:00+00:00", "estado": "descartar", "temas": ["Ipswich", "Brighton"], "clave": "brighton-crush-ipswich", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-21T16:00+00:00", "estado": "descartar", "temas": ["Arsenal", "Man"], "clave": "arteta-reveals-pochettino-gesture", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-21T16:00+00:00", "estado": "descartar", "temas": ["Man"], "clave": "beckham-united-takeover", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-21T16:00+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "nusa-record-transfer", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-21T16:00+00:00", "estado": "descartar", "temas": ["Chelsea"], "clave": "chelsea-roma-juventus-links", "motivo": "repetida (ya publicada/decidida)"}
