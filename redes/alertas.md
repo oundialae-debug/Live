@@ -1,27 +1,26 @@
-# Alertas de noticias (2026-12-21 16:00 UTC)
+# Alertas de noticias (2026-12-22 14:30 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Arsenal** (14 medios): Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
-- **Chelsea** (12 medios): Man City put five past Everton to keep pressure on leaders Chelsea
-- **Madrid** (11 medios): European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri
-- **Manchester** (11 medios): Merry Christos! Arsenal top of the tree, Manchester United hit bottom
-- **Tottenham** (10 medios): Tottenham agree to sell Richarlison to Trabzonspor
-- **Messi** (10 medios): Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell ma
-- **Man** (9 medios): Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan
-- **Ipswich** (9 medios): England assistant Barry on Ipswich job shortlist
-- **Richarlison** (9 medios): Tottenham agree to sell Richarlison to Trabzonspor
-- **Christmas** (9 medios): Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
-- **Pochettino** (9 medios): Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
-- **Villa** (9 medios): Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa
-- **Aston** (9 medios): Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa
-- **Mbappé** (8 medios): European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri
-- **Mourinho** (8 medios): Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench
-- **Mauricio** (8 medios): Mauricio Pochettino urged to make one Man United player undroppable to beat relegation
-- **Everton** (7 medios): Forest withstand nervy finish to earn win over Everton
-- **Roberto** (7 medios): Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again
+- **Chelsea** (14 medios): Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run
+- **Aston** (12 medios): One rushed and one overturned - Aston Villa's red-card chaos
+- **Villa** (12 medios): Legia Warsaw fans sentenced over Villa clashes
+- **Manchester** (12 medios): Manchester City’s appeal hearing ‘all finished’ with verdict expected in January
+- **Man** (10 medios): Man Utd target Watkins has 'no interest' in Premier League return
+- **Arsenal** (10 medios): The Arsenal youngster stepping out of his comfort zone to make a name for himself
+- **Watkins** (9 medios): Man Utd target Watkins has 'no interest' in Premier League return
+- **Tottenham** (9 medios): Richarlison agrees to join Trabzonspor from Tottenham
+- **Christmas** (9 medios): Top for Christmas but will 2027 deliver for Boro?
+- **Bruno** (9 medios): Troy Deeney slams Bruno Fernandes&#8217; arrogance over delusional Man United relegation claim
+- **Alonso** (8 medios): 'We could have done better' - Alonso on Chelsea defeat to Villa
+- **Fernandes** (8 medios): Troy Deeney slams Bruno Fernandes&#8217; arrogance over delusional Man United relegation claim
+- **Utd** (7 medios): Man Utd target Watkins has 'no interest' in Premier League return
+- **Richarlison** (7 medios): Richarlison agrees to join Trabzonspor from Tottenham
+- **Ollie** (7 medios): Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return
+- **Yamal** (7 medios): Yamal opts for Boca Juniors shirt while on holiday in Dubai
+- **Lamine** (7 medios): Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer
 
 ## Grandes ya cubiertas
 
