@@ -1611,3 +1611,21 @@
 - Yahoo: Real Madrid defender admits frustration after conceding penalty against Real Avila: ‘Sad about the mistake’
 - Google News EN: Man Utd transfer news: United expected to bank seven-figure transfer fee for JJ Gabriel from Real Madrid
 
+## 22/12 15:31 · Richarlison to Trabzonspor · revisar
+- Motivo: datos que no salen en los titulares: Turkey, Turkish
+- Temas: Tottenham
+- BBC: Tottenham agree to sell Richarlison to Trabzonspor
+- Guardian: Tottenham agree €10m deal with Trabzonspor for sale of Richarlison
+- talkSPORT: Richarlison set to undergo medical for £10m transfer as Tottenham career nears end
+- talkSPORT: Tottenham star labelled most overrated Premier League player in history
+- Daily Mail: Tottenham reach agreement to sell Richarlison for £10m... but Brazilian forward has not said yes to move
+
+## 22/12 15:33 · Chelsea host Aston Villa · revisar
+- Motivo: ninguna foto pasó la comprobación de caras / zona segura
+- Temas: Chelsea
+- Guardian: Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January
+- Sky Sports: WSL latest: Buurman signs new deal at Chelsea
+- Sky Sports: Merson: Chelsea could become Arsenal's closest challengers
+- Mirror: Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed
+- Planet Football: Chelsea vs. Aston Villa: Everybody to have played for both in the Premier League
+
