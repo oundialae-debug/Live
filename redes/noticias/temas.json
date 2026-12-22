@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-22T14:30+00:00",
+ "generado": "2026-12-22T20:31+00:00",
  "temas": [
   {
    "tema": "Chelsea",
-   "medios": 16,
+   "medios": 17,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -15,10 +15,11 @@
     "Guardian",
     "Infobae",
     "Kicker",
-    "L'Equipe",
     "Mirror",
+    "Mundo Deportivo",
     "Planet Football",
     "Sky Sports",
+    "Telegraph",
     "Yahoo",
     "talkSPORT"
    ],
@@ -35,12 +36,6 @@
      "titulo": "WSL latest: Buurman signs new deal at Chelsea",
      "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
      "pub": "2026-12-21T13:30+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Merson: Chelsea could become Arsenal's closest challengers",
-     "url": "https://www.skysports.com/football/news/12040/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
-     "pub": "2026-12-21T08:00+00:00"
     },
     {
      "medio": "Mirror",
@@ -73,12 +68,6 @@
      "pub": "2026-12-21T12:29+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "À quelle heure et sur quelle chaîne voir Chelsea - Aston Villa en Premier League ?",
-     "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-chelsea-aston-villa-en-premier-league/1751570#at_medium=RSS_feeds",
-     "pub": "2026-12-21T07:00+00:00"
-    },
-    {
      "medio": "Foot Mercato",
      "titulo": "Aston Villa : l’éclatante revanche de Nicolas Jackson sur Chelsea",
      "url": "https://www.footmercato.net/a4856831665552235322-aston-villa-leclatante-revanche-de-nicolas-jackson-sur-chelsea",
@@ -95,12 +84,24 @@
      "titulo": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
      "pub": "2026-12-21T22:52+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-21T23:30+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-21T23:11+00:00"
     }
    ]
   },
   {
    "tema": "Villa",
-   "medios": 14,
+   "medios": 15,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -112,19 +113,14 @@
     "Google News EN",
     "Guardian",
     "Infobae",
-    "L'Equipe",
     "Mirror",
     "Planet Football",
+    "Telegraph",
+    "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
-     "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
-     "pub": "2026-12-21T08:00+00:00"
-    },
     {
      "medio": "talkSPORT",
      "titulo": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
@@ -156,12 +152,6 @@
      "pub": "2026-12-21T12:29+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "À quelle heure et sur quelle chaîne voir Chelsea - Aston Villa en Premier League ?",
-     "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-chelsea-aston-villa-en-premier-league/1751570#at_medium=RSS_feeds",
-     "pub": "2026-12-21T07:00+00:00"
-    },
-    {
      "medio": "Foot Mercato",
      "titulo": "Aston Villa : l’éclatante revanche de Nicolas Jackson sur Chelsea",
      "url": "https://www.footmercato.net/a4856831665552235322-aston-villa-leclatante-revanche-de-nicolas-jackson-sur-chelsea",
@@ -190,6 +180,113 @@
      "titulo": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
      "pub": "2026-12-21T23:30+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-21T23:11+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+     "pub": "2026-12-21T23:43+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Arsenal",
+   "medios": 14,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "ESPN",
+    "Football365",
+    "FourFourTwo",
+    "Google News AR",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Planet Football",
+    "Record",
+    "Sky Sports",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
+     "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
+     "pub": "2026-12-21T14:33+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Why 'good guy' Cushing is the perfect tactical fit for Arsenal",
+     "url": "https://www.skysports.com/football/news/12040/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around",
+     "pub": "2026-12-21T12:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Declan Rice has gone missing and unless Arsenal improve, they can FORGET about winning the Champions League - plus, my plan for Bruno Fernandes if I was in charge of United: IAN LADYMAN",
+     "url": "https://www.dailymail.com/sport/football/article-16385173/arsenal-champions-league-bruno-fernandes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-21T15:32+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Man United's five reasons for optimism despite worst Christmas for 90 years - including why club sources believe the starting XI will look totally different after January with La Liga striker on radar and the tactics at Arsenal that can sav",
+     "url": "https://www.dailymail.com/sport/football/article-16385067/Manchester-United-optimism-transfers-tactics.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-21T15:31+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Fragile and nervous Arsenal survived another second-half slump but lacked control and Noni Madueke must find a ruthless streak, writes ISAAN KHAN",
+     "url": "https://www.dailymail.com/sport/football/article-16379479/Arsenal-Man-United-Premier-League-analysis.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-21T12:07+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Mikel Arteta snaps back at reporter after Arsenal jibe with sarcastic response",
+     "url": "https://www.mirror.co.uk/sport/football/news/mikel-arteta-arsenal-manchester-united-37999714",
+     "pub": "2026-12-21T13:47+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd",
+     "url": "https://www.mirror.co.uk/sport/football/news/kai-havertz-arsenal-title-warning-37998922",
+     "pub": "2026-12-21T12:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
+     "pub": "2026-12-21T14:51+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
+     "url": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
+     "pub": "2026-12-21T13:59+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal defender joined by anonymous £50m Man Utd star in Prem weekend’s worst XI",
+     "url": "https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton",
+     "pub": "2026-12-21T10:01+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
+     "url": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
+     "pub": "2026-12-21T09:22+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Revelling in Man Utd’s relegation fight as Arteta is told to drop Arsenal duo",
+     "url": "https://www.football365.com/news/mailbox-arsenal-3-2-man-utd-bottom-at-christmas-everton-liverpool-spurs",
+     "pub": "2026-12-21T08:31+00:00"
     }
    ]
   },
@@ -288,294 +385,14 @@
    ]
   },
   {
-   "tema": "Aston",
-   "medios": 13,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Google News EN",
-    "Guardian",
-    "Infobae",
-    "L'Equipe",
-    "Mirror",
-    "Planet Football",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
-     "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
-     "pub": "2026-12-21T08:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
-     "url": "https://talksport.com/football/4779596/alejandro-garnacho-chelsea-aston-villa-xabi-alonso/",
-     "pub": "2026-12-21T10:52+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-stance-terminating-alejandro-garnachos-37998875",
-     "pub": "2026-12-21T10:32+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Chelsea vs. Aston Villa: Everybody to have played for both in the Premier League",
-     "url": "https://www.planetfootball.com/quizzes/chelsea-aston-villa-played-both-clubs-premier-league",
-     "pub": "2026-12-21T11:51+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Can you name Chelsea’s XI that beat Aston Villa 8-0 in 2012?",
-     "url": "https://www.planetfootball.com/quizzes/chelsea-starting-xi-aston-villa-december-2012",
-     "pub": "2026-12-21T11:50+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "STAR FOOTBALL PREVIEW Mon: Chelsea v Aston Villa",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmtTMWpsTjcwMmdzYkVqN3p0YVlNd1g0Mno4R01wSi04YWJFWEJKclhSU09UZTZkcWd0SjVaOE1fejQ4clQ1YXZXZXE2SHM5UlBpcVBaeTFJNk1UZlQ0amNHRmFOUThQc19OVl9GMVJUazd5OFdzTjZCOC1aQXRyVHFpUE5yWU0?oc=5",
-     "pub": "2026-12-21T12:29+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "À quelle heure et sur quelle chaîne voir Chelsea - Aston Villa en Premier League ?",
-     "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-chelsea-aston-villa-en-premier-league/1751570#at_medium=RSS_feeds",
-     "pub": "2026-12-21T07:00+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Aston Villa : l’éclatante revanche de Nicolas Jackson sur Chelsea",
-     "url": "https://www.footmercato.net/a4856831665552235322-aston-villa-leclatante-revanche-de-nicolas-jackson-sur-chelsea",
-     "pub": "2026-12-21T13:14+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "One rushed and one overturned - Aston Villa's red-card chaos",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-22T00:06+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-     "pub": "2026-12-21T23:43+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as a warning",
-     "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-     "pub": "2026-12-22T13:21+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Unai Emery says sorry to Aston Villa star for furious touchline outburst",
-     "url": "https://talksport.com/football/4782100/unai-emery-aston-villa-furious-apology-joao-gomes/",
-     "pub": "2026-12-22T11:05+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Arsenal",
-   "medios": 13,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "ESPN",
-    "Football365",
-    "FourFourTwo",
-    "Google News AR",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "Planet Football",
-    "Record",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
-     "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
-     "pub": "2026-12-21T14:33+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Why 'good guy' Cushing is the perfect tactical fit for Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around",
-     "pub": "2026-12-21T12:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Declan Rice has gone missing and unless Arsenal improve, they can FORGET about winning the Champions League - plus, my plan for Bruno Fernandes if I was in charge of United: IAN LADYMAN",
-     "url": "https://www.dailymail.com/sport/football/article-16385173/arsenal-champions-league-bruno-fernandes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T15:32+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Man United's five reasons for optimism despite worst Christmas for 90 years - including why club sources believe the starting XI will look totally different after January with La Liga striker on radar and the tactics at Arsenal that can sav",
-     "url": "https://www.dailymail.com/sport/football/article-16385067/Manchester-United-optimism-transfers-tactics.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T15:31+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Fragile and nervous Arsenal survived another second-half slump but lacked control and Noni Madueke must find a ruthless streak, writes ISAAN KHAN",
-     "url": "https://www.dailymail.com/sport/football/article-16379479/Arsenal-Man-United-Premier-League-analysis.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T12:07+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta snaps back at reporter after Arsenal jibe with sarcastic response",
-     "url": "https://www.mirror.co.uk/sport/football/news/mikel-arteta-arsenal-manchester-united-37999714",
-     "pub": "2026-12-21T13:47+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd",
-     "url": "https://www.mirror.co.uk/sport/football/news/kai-havertz-arsenal-title-warning-37998922",
-     "pub": "2026-12-21T12:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
-     "pub": "2026-12-21T14:51+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
-     "url": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
-     "pub": "2026-12-21T13:59+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal defender joined by anonymous £50m Man Utd star in Prem weekend’s worst XI",
-     "url": "https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton",
-     "pub": "2026-12-21T10:01+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
-     "url": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
-     "pub": "2026-12-21T09:22+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Revelling in Man Utd’s relegation fight as Arteta is told to drop Arsenal duo",
-     "url": "https://www.football365.com/news/mailbox-arsenal-3-2-man-utd-bottom-at-christmas-everton-liverpool-spurs",
-     "pub": "2026-12-21T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Manchester",
+   "tema": "Richarlison",
    "medios": 12,
    "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football Italia",
-    "Football365",
-    "FourFourTwo",
-    "Google News EN",
-    "Guardian",
-    "Infobae",
-    "Mundo Deportivo",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
-     "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
-     "pub": "2026-12-21T14:33+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital",
-     "url": "https://www.dailymail.com/sport/football/article-16384889/Its-great-make-kids-happy-Enzo-Maresca-joins-Jeremy-Doku-Phil-Foden-Elliot-Anderson-City-stars-spread-Christmas-cheer-Manchester-quizzes-carol-singing-visit-childrens-hospital.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T07:40+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
-     "pub": "2026-12-21T14:51+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "HENRY WINTER: It's glaringly obvious what Manchester United must do with Marcus Rashford in 2027",
-     "url": "https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027",
-     "pub": "2026-12-21T11:36+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How the Manchester United dressing room made Cristiano Ronaldo a megastar",
-     "url": "https://www.fourfourtwo.com/person/they-were-like-a-rolls-royce-duo-edwin-van-der-sar-on-rio-ferdinand-nemanja-vidic-and-manchester-uniteds-elite-dressing-room",
-     "pub": "2026-12-21T09:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
-     "url": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
-     "pub": "2026-12-21T13:59+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona could have to shell out more than €300 million to sign Manchester City megastar – report",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-could-shell-more-300-152300310.html",
-     "pub": "2026-12-21T15:23+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Why was Myles Lewis-Skelly missing from Arsenal’s squad vs Manchester United?",
-     "url": "https://sports.yahoo.com/soccer/articles/why-myles-lewis-skelly-missing-150100755.html",
-     "pub": "2026-12-21T15:01+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Revealed: Andy Burnham Attacked Premier League in Open Letter After Briefing From Manchester City Bosses",
-     "url": "https://sports.yahoo.com/sports-business/articles/revealed-andy-burnham-attacked-premier-143000466.html",
-     "pub": "2026-12-21T14:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United : ça commence à chauffer pour l’avenir de Mauricio Pochettino",
-     "url": "https://www.footmercato.net/a1470107368383634416-manchester-united-ca-commence-a-chauffer-pour-lavenir-de-mauricio-pochettino",
-     "pub": "2026-12-21T14:59+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United est au fond du trou, Ismaëlo Ganiou dans le viseur de l’AC Milan",
-     "url": "https://www.footmercato.net/a5596326135527750955-manchester-united-est-au-fond-du-trou-ismaelo-ganiou-dans-le-viseur-de-lac-milan",
-     "pub": "2026-12-21T09:27+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Entenda como Manchester United foi de maior potência inglesa a lanterna da Premier League",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/21/entenda-como-manchester-united-foi-de-maior-potencia-inglesa-a-lanterna-da-premier-league.ghtml",
-     "pub": "2026-12-21T04:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Richarlison",
-   "medios": 11,
-   "lista_medios": [
     "BBC",
     "Daily Mail",
     "ESPN",
     "Foot Mercato",
+    "Football365",
     "Guardian",
     "L'Equipe",
     "Mirror",
@@ -661,6 +478,192 @@
    ]
   },
   {
+   "tema": "Manchester",
+   "medios": 12,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Infobae",
+    "Mundo Deportivo",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
+     "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
+     "pub": "2026-12-21T14:33+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
+     "pub": "2026-12-21T14:51+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "HENRY WINTER: It's glaringly obvious what Manchester United must do with Marcus Rashford in 2027",
+     "url": "https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027",
+     "pub": "2026-12-21T11:36+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How the Manchester United dressing room made Cristiano Ronaldo a megastar",
+     "url": "https://www.fourfourtwo.com/person/they-were-like-a-rolls-royce-duo-edwin-van-der-sar-on-rio-ferdinand-nemanja-vidic-and-manchester-uniteds-elite-dressing-room",
+     "pub": "2026-12-21T09:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
+     "url": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
+     "pub": "2026-12-21T13:59+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona could have to shell out more than €300 million to sign Manchester City megastar – report",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-could-shell-more-300-152300310.html",
+     "pub": "2026-12-21T15:23+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Why was Myles Lewis-Skelly missing from Arsenal’s squad vs Manchester United?",
+     "url": "https://sports.yahoo.com/soccer/articles/why-myles-lewis-skelly-missing-150100755.html",
+     "pub": "2026-12-21T15:01+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Revealed: Andy Burnham Attacked Premier League in Open Letter After Briefing From Manchester City Bosses",
+     "url": "https://sports.yahoo.com/sports-business/articles/revealed-andy-burnham-attacked-premier-143000466.html",
+     "pub": "2026-12-21T14:30+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester United : ça commence à chauffer pour l’avenir de Mauricio Pochettino",
+     "url": "https://www.footmercato.net/a1470107368383634416-manchester-united-ca-commence-a-chauffer-pour-lavenir-de-mauricio-pochettino",
+     "pub": "2026-12-21T14:59+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester United est au fond du trou, Ismaëlo Ganiou dans le viseur de l’AC Milan",
+     "url": "https://www.footmercato.net/a5596326135527750955-manchester-united-est-au-fond-du-trou-ismaelo-ganiou-dans-le-viseur-de-lac-milan",
+     "pub": "2026-12-21T09:27+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+     "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
+     "pub": "2026-12-21T22:40+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+     "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+     "pub": "2026-12-21T19:10+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Aston",
+   "medios": 12,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Infobae",
+    "Mirror",
+    "Planet Football",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
+     "url": "https://talksport.com/football/4779596/alejandro-garnacho-chelsea-aston-villa-xabi-alonso/",
+     "pub": "2026-12-21T10:52+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
+     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-stance-terminating-alejandro-garnachos-37998875",
+     "pub": "2026-12-21T10:32+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Chelsea vs. Aston Villa: Everybody to have played for both in the Premier League",
+     "url": "https://www.planetfootball.com/quizzes/chelsea-aston-villa-played-both-clubs-premier-league",
+     "pub": "2026-12-21T11:51+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name Chelsea’s XI that beat Aston Villa 8-0 in 2012?",
+     "url": "https://www.planetfootball.com/quizzes/chelsea-starting-xi-aston-villa-december-2012",
+     "pub": "2026-12-21T11:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "STAR FOOTBALL PREVIEW Mon: Chelsea v Aston Villa",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmtTMWpsTjcwMmdzYkVqN3p0YVlNd1g0Mno4R01wSi04YWJFWEJKclhSU09UZTZkcWd0SjVaOE1fejQ4clQ1YXZXZXE2SHM5UlBpcVBaeTFJNk1UZlQ0amNHRmFOUThQc19OVl9GMVJUazd5OFdzTjZCOC1aQXRyVHFpUE5yWU0?oc=5",
+     "pub": "2026-12-21T12:29+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Aston Villa : l’éclatante revanche de Nicolas Jackson sur Chelsea",
+     "url": "https://www.footmercato.net/a4856831665552235322-aston-villa-leclatante-revanche-de-nicolas-jackson-sur-chelsea",
+     "pub": "2026-12-21T13:14+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "One rushed and one overturned - Aston Villa's red-card chaos",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-22T00:06+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+     "pub": "2026-12-21T23:43+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as a warning",
+     "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
+     "pub": "2026-12-22T13:21+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Unai Emery says sorry to Aston Villa star for furious touchline outburst",
+     "url": "https://talksport.com/football/4782100/unai-emery-aston-villa-furious-apology-joao-gomes/",
+     "pub": "2026-12-22T11:05+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers are FOUR times more efficient with the Brazilian on the pitch",
+     "url": "https://www.dailymail.com/sport/football/article-16387847/chelsea-danny-welbeck-joao-pedro.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-22T12:36+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Chelsea may rue VAR unluckiness against Aston Villa but their two disallowed goals were only a fig leaf - their defence dug its own grave and there was little life in the Blues' attack, writes KIERAN GILL",
+     "url": "https://www.dailymail.com/sport/football/article-16379495/Chelsea-defence-digs-grave-Aston-Villa-stretch-unbeaten-run-Emi-Martinez.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-22T08:27+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Christmas",
    "medios": 11,
    "lista_medios": [
@@ -703,12 +706,6 @@
      "pub": "2026-12-21T12:14+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital",
-     "url": "https://www.dailymail.com/sport/football/article-16384889/Its-great-make-kids-happy-Enzo-Maresca-joins-Jeremy-Doku-Phil-Foden-Elliot-Anderson-City-stars-spread-Christmas-cheer-Manchester-quizzes-carol-singing-visit-childrens-hospital.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T07:40+00:00"
-    },
-    {
      "medio": "Mirror",
      "titulo": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
      "url": "https://www.mirror.co.uk/sport/football/news/man-united-transfers-relegation-christmas-37999287",
@@ -727,12 +724,6 @@
      "pub": "2026-12-21T14:00+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
-     "url": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
-     "pub": "2026-12-21T08:00+00:00"
-    },
-    {
      "medio": "Google News EN",
      "titulo": "Our football wishlist this Christmas",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEQ5dllSYi0xVHMxNHFvQ0R2Vmk3SUFmaTVnamdWTGtnSU84ZmVlSVBsZFRCV3VvaWtSX3VCaE1fbFh3WS13VDJMYjFjMkRyRkgyZlVlcXlyU05weGlLSlFZVWVBQ0lGRFZodVI0WmVEU1lkei1TMFhTelgwbGwzRXFtZ3o?oc=5",
@@ -749,6 +740,18 @@
      "titulo": "Top for Christmas but will 2027 deliver for Boro?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
      "pub": "2026-12-22T08:33+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+     "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+     "pub": "2026-12-21T19:15+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester United and the reality of being bottom at Christmas",
+     "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
+     "pub": "2026-12-21T16:15+00:00"
     }
    ]
   },
@@ -844,6 +847,97 @@
    ]
   },
   {
+   "tema": "Roberto",
+   "medios": 10,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Google News ES",
+    "Guardian",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+     "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
+     "pub": "2026-12-21T14:01+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Roberto Martinez appointed United States manager as Mauricio Pochettino successor",
+     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-appointed-united-states-151935188.html",
+     "pub": "2026-12-21T15:19+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Roberto Martinez named USMNT head coach through 2030 World Cup: Is this the right decision?",
+     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-named-usmnt-head-150124122.html",
+     "pub": "2026-12-21T15:01+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🚨 Roberto Martinez named head coach of the US national team",
+     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-named-head-coach-141400675.html",
+     "pub": "2026-12-21T14:14+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🚨 BREAKING: Roberto Martinez named as USMNT coach",
+     "url": "https://sports.yahoo.com/soccer/articles/breaking-roberto-martinez-named-usmnt-140600334.html",
+     "pub": "2026-12-21T14:06+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Roberto Martínez takes over USMNT, aiming to break the 'psychological barrier' separating it from soccer's elite",
+     "url": "https://sports.yahoo.com/soccer/article/roberto-martinez-takes-over-usmnt-aiming-to-break-the-psychological-barrier-separating-it-from-soccers-elite-140000802.html",
+     "pub": "2026-12-21T14:00+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Roberto Martínez, nuevo entrenador de Estados Unidos",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261221/1004265660/roberto-martinez-nuevo-entrenador-estados-unidos.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Roberto Martínez, nuevo seleccionador de los Estados Unidos",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW1VSzRvbDhNVVVCa2Y0ZTFDdU93czVIY1FDZ2dIVktKUFVTNnVGejZPR1BfUzF5d045c2NPM2JjZ2lwcGxzcTFTbFJIUEpLcE5OZG1aYmlfYnotLXBnYnFyWmpjTTZUb3dpY3ZyT1pTYlVBR3dxN09hZkFDcEs2aFNrZHVtZWxFdUVXZzluSVZHWVl6NXdlbEZXUnB0Z0VDNUNUeWxPbDNxRmdXcGfSAcIBQVVfeXFMUDRSSWEyQlQ2bGhocURHTll0Z0pmSktqZG5Gb1RWLThMcEs3aTJmN2RHQW1kOFBremtUeEJiaVFSVGRNR1BnSzl6Nm5GaFhhRUFWRGF1OUZualA1S0VRSDBpM2pTZXd0NVg1a0UyLXJoOHFpOWIwcFVub2FDOFlSN283ZHZqR3VJaXJsRjBvbVNja0dEU3AxWW1jRzN3RzJMcDN2SXBBd3VLYXFZMWRveW1hUnVlb2V6QTZnOTBKb2pUbVE?oc=5",
+     "pub": "2026-12-21T15:31+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Roberto Martínez sigue ampliando su currículum internacional: será nuevo seleccionador de EEUU",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekhBWXVSNFdMTTRMeEgwejkyaWdpR01rTlU3VEVuZ2pLV1U0SUhOODV4SjZqUkU4T29qMmhfVVpfTEJoVDNqMnhMbndRcUdhdXZaWDEyNUNJMkF5Z0ptd0dUbWpCQzNfdkhyY3hKa2dKeEkzeUFEMUJ4OG1nUEJBc3lmci10MDFoUURtYg?oc=5",
+     "pub": "2026-12-21T14:54+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Roberto Martinez succède à Mauricio Pochettino sur le banc de la sélection américaine",
+     "url": "https://www.lequipe.fr/Football/Actualites/Roberto-martinez-succede-a-mauricio-pochettino-sur-le-banc-de-la-selection-americaine/1752507#at_medium=RSS_feeds",
+     "pub": "2026-12-21T14:51+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Roberto Martinez est le nouveau sélectionneur des États-Unis",
+     "url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis",
+     "pub": "2026-12-21T14:17+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Oficial: Roberto Martínez é o novo selecionador dos Estados Unidos ]]>",
+     "url": "https://www.record.pt/internacional/detalhe/oficial-roberto-martinez-e-o-novo-selecionador-dos-estados-unidos",
+     "pub": "2026-12-21T14:35+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Bruno",
    "medios": 10,
    "lista_medios": [
@@ -925,6 +1019,12 @@
      "titulo": "Anunciado pelo Grêmio, Bruno Rodrigues desabafa: \"Cruzeiro não me quis\"",
      "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/22/anunciado-pelo-gremio-bruno-rodrigues-desabafa-cruzeiro-nao-me-quis.ghtml",
      "pub": "2026-12-22T13:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Bruno Fernandes should listen to Evra and co and leave Man Utd in the sh*t",
+     "url": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
+     "pub": "2026-12-22T15:08+00:00"
     }
    ]
   },
@@ -1067,12 +1167,6 @@
      "pub": "2026-12-21T14:44+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Lionel Messi a régalé tout le monde pour son retour en Argentine !",
-     "url": "https://www.footmercato.net/a6677869117248202380-lionel-messi-a-regale-tout-le-monde-pour-son-retour-en-argentine",
-     "pub": "2026-12-21T07:13+00:00"
-    },
-    {
      "medio": "Infobae",
      "titulo": "La charla íntima entre Tevez y Messi en el vestuario de la Bombonera y podría revelar dónde vivirá “La Pulga” tras su retiro",
      "url": "https://www.infobae.com/deportes/2026/12/21/la-intima-charla-entre-tevez-y-messi-en-el-vestuario-de-la-bombonera-la-respuesta-de-leo-sobre-donde-podria-vivir-tras-su-retiro-que-causo-furor/",
@@ -1098,105 +1192,190 @@
     },
     {
      "medio": "Google News AR",
-     "titulo": "Tevez se despide del fútbol en la Bombonera y Messi le ofrenda una tripleta",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNDZMdzlBQ0dLMEpRcmtjbFNXUGdDa0YweUVnZGh4UmhtRG9PaEVVSWlBc3lXcWRDLVI3V2gzc0x5V0RDZi1Od3NpUEZOaG5GRC13YXBieGM0M1kzWF9rZThiNng4YUctVWtmcWlKM1huS09yTlRtNzNyNXk1YUNTQlhMNEk3RUxXZDRLeGNlOWg5YktDa1R3R0JuR3F5ak9FZGlOaVdQbVZYdGhISmFwMHZJOVF6ZmxOY1dfUG1mUXRDSTNFdnZkc2g1eGh5dzNFSFE?oc=5",
-     "pub": "2026-12-21T03:02+00:00"
-    },
-    {
-     "medio": "Google News AR",
      "titulo": "Con la presencia de Messi, Colapinto y varias leyendas del fútbol mundial, Tevez tuvo en La Bombonera su despedida soñada",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORjVkX0dadU5kSlZFTzFMd0NaWG9NR0o5dm5wU042TjRzV0dlQ2xMU2ZVV09JcWtUZnphdlhoM3lTTTdJQ3hJRXZQUW16UU1TQ3I4eENLMlJSWDFFMEU2Y21tVXI3Z3JLTzBFYURZUmJTLVZmb1JjWl9Cb053dW91Zk1aX0M2bFc0SWo2VnlhaVdDU2g1TkNZUzVCZUIyQThESzN0VkNTSGJjNTducWZsSmJoZUtkTjhMX2xoR1duVmhBY3l5LXl5MnlOMFdhb2NlVVZoUEV2d2NVb0Y3SEQyNDVXTFNjcmJRTzJGUg?oc=5",
      "pub": "2026-12-21T14:47+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Com show de Messi, Tévez se despede do futebol com 55 mil torcedores na Bombonera",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/21/com-show-de-messi-tevez-se-despede-do-futebol-com-55-mil-torcedores-na-bombonera.ghtml",
+     "pub": "2026-12-21T09:43+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Recap Tevez's farewell as Messi leads star-studded tribute at La Bombonera",
+     "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
+     "pub": "2026-12-22T08:11+00:00"
     }
    ]
   },
   {
-   "tema": "Roberto",
-   "medios": 9,
+   "tema": "Rubiales",
+   "medios": 10,
    "lista_medios": [
     "AS",
-    "ESPN",
+    "BBC",
     "Foot Mercato",
-    "Google News ES",
+    "Google News EN",
     "Guardian",
-    "L'Equipe",
+    "Kicker",
     "Mundo Deportivo",
+    "Ole",
     "Record",
-    "Yahoo"
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-22T14:30+00:00",
+   "titulares": [
+    {
+     "medio": "AS",
+     "titulo": "El Supremo confirma la condena a Rubiales por su beso a Jenni Hermoso",
+     "url": "https://as.com/futbol/el-supremo-confirma-la-condena-a-rubiales-por-su-beso-a-jenni-hermoso-f202612-n/",
+     "pub": "2026-12-22T11:35+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "¡Confirmada la condena a Luis Rubiales!",
+     "url": "https://www.mundodeportivo.com/futbol/20261222/1004265968/confirmada-condena-luis-rubiales.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Kuss-Eklat in Spanien: Urteil gegen Rubiales bestätigt",
+     "url": "https://www.kicker.de/kuss-eklat-in-spanien-urteil-gegen-rubiales-bestaetigt-1283640/artikel#omrss",
+     "pub": "2026-12-22T14:07+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "La Cour suprême espagnole confirme la condamnation de Luis Rubiales pour agression sexuelle",
+     "url": "https://www.footmercato.net/a4909974687307367603-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle",
+     "pub": "2026-12-22T12:24+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Se confirmó la condena a Luis Rubiales por el caso Jenni Hermoso",
+     "url": "https://www.ole.com.ar/futbol-internacional/espana/confirma-condena-luisrubiales-jennihermoso_0_sNascXY8ex.html",
+     "pub": "2026-12-22T13:39+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Suprema Corte mantém condenação de Rubiales por beijo sem consentimento na final da Copa Feminina",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/22/supremo-mantem-condenacao-de-rubiales-por-beijo-sem-consentimento-na-final-da-copa.ghtml",
+     "pub": "2026-12-22T12:08+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Court upholds Rubiales conviction over World Cup kiss",
+     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-22T16:41+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+     "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+     "pub": "2026-12-22T15:47+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZrS1puaDVIMDVwcE9vNGlIQ2ZBVkh4dGFua29KWjFpaUpMT1NUdi1CRU9ZWlEyVzcyN1dEMEhsMURsREZjRFU0N1hZNXNJakl0X3llOTZ5OXV1cDRYT0F2dzVKajM1ckE4Smx3OW9NMzA1Um9ueXFfdERLWEFBR0l6TTVWbEYybHdTS3B2X2VFR3NIcGx4NUJ5Qmw0bnJFX0FwbTg5czliaHN1YVI5S1ozbmVqTlhpZG14TdIBwgFBVV95cUxNM2dYcnpjSVlkeUU1N3JwOEhzRFNja1hoTmE4RW8tMlZJTjVwLVhfZWt5Rndjb3JYdS11RVlvLWRyVkl0aFBnRHY3bGpXVGNzWDNvTUxLSGZqQVJjZzRNaDgyRUhwRVJkN0NYNFdCeDNVZnRBbVItNGl2cHVQdm1KRHc5ZFBiZTBPbWY1OU05Ry1DaVd0czZub21yckY4UXM5NVZtSFc5WGFLMlNrdkFrZGwxNWZUb01leEJGTnBfWTZ0Zw?oc=5",
+     "pub": "2026-12-22T15:02+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Preguntas y respuestas sobre la condena del Supremo a Luis Rubiales",
+     "url": "https://as.com/futbol/preguntas-y-respuestas-sobre-la-condena-del-supremo-a-luis-rubiales-f202612-n/",
+     "pub": "2026-12-22T17:33+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Primeras palabras de Jenni Hermoso tras confirmarse la condena a Luis Rubiales",
+     "url": "https://www.mundodeportivo.com/futbol/femenino/20261222/1004266096/primeras-palabras-jenni-hermoso-confirmarse-condena-luis-rubiales.html",
+     "pub": ""
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Jenni Hermoso reage à condenação de Rubiales: «Depois de mais de três anos, posso dizer que acabou» ]]>",
+     "url": "https://www.record.pt/internacional/detalhe/jenni-hermoso-reage-a-condenacao-de-rubiales-depois-de-mais-de-tres-anos-posso-dizer-que-acabou",
+     "pub": "2026-12-22T19:25+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Alonso",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Kicker",
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
     {
+     "medio": "talkSPORT",
+     "titulo": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
+     "url": "https://talksport.com/football/4779596/alejandro-garnacho-chelsea-aston-villa-xabi-alonso/",
+     "pub": "2026-12-21T10:52+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Xabi Alonso on Chelsea's set-piece progress | News | Official Site",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3YtbDVzY0FIXzVnSFNZeW9jcHZ3cXdJeTRrZmNFOWkzcWpQYk9vQ0c1V3YyTm9DcWtaendLQWRVdGRNQ1gxSlRyM1ZaWFgwT2JEOTl2aGVxSkhUeE5MaUphbWpZcW53RnpNNmxvRXFPOGlQaWJiRVlJUDdqU1RocjJPamVsMFRjYkdNZA?oc=5",
+     "pub": "2026-12-21T11:00+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-21T23:11+00:00"
+    },
+    {
      "medio": "Guardian",
-     "titulo": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-     "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
-     "pub": "2026-12-21T14:01+00:00"
+     "titulo": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+     "pub": "2026-12-21T23:43+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martinez appointed United States manager as Mauricio Pochettino successor",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-appointed-united-states-151935188.html",
-     "pub": "2026-12-21T15:19+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Xabi Alonso is being asked a lot of questions and it's not clear he has the answers... erratic Chelsea are stuck in no-man's land, writes OLIVER HOLT",
+     "url": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-22T14:02+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martinez named USMNT head coach through 2030 World Cup: Is this the right decision?",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-named-usmnt-head-150124122.html",
-     "pub": "2026-12-21T15:01+00:00"
+     "medio": "FourFourTwo",
+     "titulo": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
+     "url": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
+     "pub": "2026-12-21T18:00+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "🚨 Roberto Martinez named head coach of the US national team",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-named-head-coach-141400675.html",
-     "pub": "2026-12-21T14:14+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "🚨 BREAKING: Roberto Martinez named as USMNT coach",
-     "url": "https://sports.yahoo.com/soccer/articles/breaking-roberto-martinez-named-usmnt-140600334.html",
-     "pub": "2026-12-21T14:06+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martínez takes over USMNT, aiming to break the 'psychological barrier' separating it from soccer's elite",
-     "url": "https://sports.yahoo.com/soccer/article/roberto-martinez-takes-over-usmnt-aiming-to-break-the-psychological-barrier-separating-it-from-soccers-elite-140000802.html",
-     "pub": "2026-12-21T14:00+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Roberto Martínez, nuevo entrenador de Estados Unidos",
-     "url": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261221/1004265660/roberto-martinez-nuevo-entrenador-estados-unidos.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Roberto Martínez, nuevo seleccionador de los Estados Unidos",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW1VSzRvbDhNVVVCa2Y0ZTFDdU93czVIY1FDZ2dIVktKUFVTNnVGejZPR1BfUzF5d045c2NPM2JjZ2lwcGxzcTFTbFJIUEpLcE5OZG1aYmlfYnotLXBnYnFyWmpjTTZUb3dpY3ZyT1pTYlVBR3dxN09hZkFDcEs2aFNrZHVtZWxFdUVXZzluSVZHWVl6NXdlbEZXUnB0Z0VDNUNUeWxPbDNxRmdXcGfSAcIBQVVfeXFMUDRSSWEyQlQ2bGhocURHTll0Z0pmSktqZG5Gb1RWLThMcEs3aTJmN2RHQW1kOFBremtUeEJiaVFSVGRNR1BnSzl6Nm5GaFhhRUFWRGF1OUZualA1S0VRSDBpM2pTZXd0NVg1a0UyLXJoOHFpOWIwcFVub2FDOFlSN283ZHZqR3VJaXJsRjBvbVNja0dEU3AxWW1jRzN3RzJMcDN2SXBBd3VLYXFZMWRveW1hUnVlb2V6QTZnOTBKb2pUbVE?oc=5",
-     "pub": "2026-12-21T15:31+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Roberto Martínez sigue ampliando su currículum internacional: será nuevo seleccionador de EEUU",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekhBWXVSNFdMTTRMeEgwejkyaWdpR01rTlU3VEVuZ2pLV1U0SUhOODV4SjZqUkU4T29qMmhfVVpfTEJoVDNqMnhMbndRcUdhdXZaWDEyNUNJMkF5Z0ptd0dUbWpCQzNfdkhyY3hKa2dKeEkzeUFEMUJ4OG1nUEJBc3lmci10MDFoUURtYg?oc=5",
-     "pub": "2026-12-21T14:54+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Roberto Martinez succède à Mauricio Pochettino sur le banc de la sélection américaine",
-     "url": "https://www.lequipe.fr/Football/Actualites/Roberto-martinez-succede-a-mauricio-pochettino-sur-le-banc-de-la-selection-americaine/1752507#at_medium=RSS_feeds",
-     "pub": "2026-12-21T14:51+00:00"
+     "medio": "Kicker",
+     "titulo": "Chelsea zu naiv? Xabi Alonso: \"Die Mannschaft versucht es\"",
+     "url": "https://www.kicker.de/chelsea-zu-naiv-xabi-alonso-die-mannschaft-versucht-es-1283523/video#omrss",
+     "pub": "2026-12-22T08:15+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Roberto Martinez est le nouveau sélectionneur des États-Unis",
-     "url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis",
-     "pub": "2026-12-21T14:17+00:00"
+     "titulo": "Chelsea : la statistique terrible qui enfonce Xabi Alonso",
+     "url": "https://www.footmercato.net/a6663290382030264069-chelsea-la-statistique-terrible-qui-enfonce-xabi-alonso",
+     "pub": "2026-12-22T08:12+00:00"
     },
     {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Oficial: Roberto Martínez é o novo selecionador dos Estados Unidos ]]>",
-     "url": "https://www.record.pt/internacional/detalhe/oficial-roberto-martinez-e-o-novo-selecionador-dos-estados-unidos",
-     "pub": "2026-12-21T14:35+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Xabi Alonso urged to immediately bench new summer signing amid Chelsea struggles",
+     "url": "https://talksport.com/football/4782977/xabi-alonso-bench-emi-martinez-chelsea-struggles/",
+     "pub": "2026-12-22T16:59+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Premier League sack race: O’Neil takes bronze to leave Alonso among a new leading pack",
+     "url": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
+     "pub": "2026-12-22T09:58+00:00"
     }
    ]
   },
@@ -1209,10 +1388,10 @@
     "Football Italia",
     "Football365",
     "Google News ES",
-    "L'Equipe",
     "Mundo Deportivo",
     "Ole",
-    "Yahoo"
+    "Yahoo",
+    "ge.globo"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
@@ -1265,12 +1444,6 @@
      "pub": "2026-12-21T14:04+00:00"
     },
     {
-     "medio": "AS",
-     "titulo": "¿Crees que ha habido una mano negra contra el Madrid?",
-     "url": "https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n/",
-     "pub": "2026-12-21T06:56+00:00"
-    },
-    {
      "medio": "Mundo Deportivo",
      "titulo": "El Real Madrid realiza el sorteo de las entradas para el entrenamiento de Navidad",
      "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261221/1004265663/real-madrid-realiza-sorteo-entradas-entrenamiento-navidad.html",
@@ -1287,6 +1460,12 @@
      "titulo": "“Jugaba en el Madrid, pero era del Atleti y del Estu, ¿qué pasa?”",
      "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261221/1004265552/jugaba-madrid-atleti-estu-pasa.html",
      "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "El alcalde inaugura el renovado campo de fútbol Jaime Mata junto al presidente de la Real Federación de Fútbol de Madrid, Paco Díez – Revista 360y5",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOenpobzJBVjVQZ2RmenBjUklmTW1vbFBiU2xYdXpPblM0YzNIRFNpWUFzUGFKdE5tTmczSy1iR3FueXpiVnNfUTRHRy1NUXdDRDZPdl9PTGctaEVmVUZSSUNJNmZHWG1BMGh3dzJtNWw3MEVtTXQtMVBrVXQ0N1o4YUpjN256dkszRjdDaHlyTm56Mm5sV3d4bGRMNXJncWE3emNBYU9NODhpSU82aHNlQTBQU0hxb2xueEZhS1pFcjJiNFdPR3pha0txaXpYTjZKVGVyZkZwS2x2TGNVZEhISjln?oc=5",
+     "pub": "2026-12-21T12:21+00:00"
     }
    ]
   },
@@ -1381,245 +1560,8 @@
    ]
   },
   {
-   "tema": "Fernandes",
-   "medios": 8,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Mirror",
-    "Mundo Deportivo",
-    "Planet Football",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Troy Deeney slams Bruno Fernandes’ arrogance over delusional Man United relegation claim",
-     "url": "https://talksport.com/football/4779839/man-united-troy-deeney-slams-bruno-fernandes-relegation-claim/",
-     "pub": "2026-12-21T11:19+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Declan Rice has gone missing and unless Arsenal improve, they can FORGET about winning the Champions League - plus, my plan for Bruno Fernandes if I was in charge of United: IAN LADYMAN",
-     "url": "https://www.dailymail.com/sport/football/article-16385173/arsenal-champions-league-bruno-fernandes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T15:32+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
-     "pub": "2026-12-21T14:51+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
-     "url": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
-     "pub": "2026-12-21T15:33+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
-     "url": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
-     "pub": "2026-12-21T15:02+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Patrice Evra savages Bruno Fernandes and tells Man United captain to 'go in January' and claims the Red Devils would be better without him as 'he is not a leader'",
-     "url": "https://www.dailymail.com/sport/football/article-16386427/Patrice-Evra-Bruno-Fernandes-Man-United-captain-January-better-without-not-leader.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T21:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Patrice Evra urges Bruno Fernandes to QUIT Man Utd in January in brutal rant",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-transfer-38002187",
-     "pub": "2026-12-22T09:59+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "The top 10 Premier League goalscorers of the 2020s: Haaland close to Salah; Fernandes overtakes Kane",
-     "url": "https://www.planetfootball.com/premier-league/premier-league-top-goalscorers-2020s-decade-so-far-salah-haaland-kane",
-     "pub": "2026-12-22T13:40+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Fernandes one of five reasons Man Utd will be too good to go down this season",
-     "url": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
-     "pub": "2026-12-22T08:13+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "\"A Madrid, al Barcelona, donde sea, pero que se vaya Bruno Fernandes\"",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261222/1004265985/madrid-barcelona-sea-bruno-fernandes.html",
-     "pub": ""
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United : Patrice Evra dézingue Bruno Fernandes",
-     "url": "https://www.footmercato.net/a8778486218351938128-manchester-united-patrice-evra-dezingue-bruno-fernandes",
-     "pub": "2026-12-22T09:34+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Alonso",
-   "medios": 8,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "FourFourTwo",
-    "Google News EN",
-    "Guardian",
-    "Kicker",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
-     "url": "https://talksport.com/football/4779596/alejandro-garnacho-chelsea-aston-villa-xabi-alonso/",
-     "pub": "2026-12-21T10:52+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Xabi Alonso on Chelsea's set-piece progress | News | Official Site",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3YtbDVzY0FIXzVnSFNZeW9jcHZ3cXdJeTRrZmNFOWkzcWpQYk9vQ0c1V3YyTm9DcWtaendLQWRVdGRNQ1gxSlRyM1ZaWFgwT2JEOTl2aGVxSkhUeE5MaUphbWpZcW53RnpNNmxvRXFPOGlQaWJiRVlJUDdqU1RocjJPamVsMFRjYkdNZA?oc=5",
-     "pub": "2026-12-21T11:00+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "'We could have done better' - Alonso on Chelsea defeat to Villa",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-21T23:11+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-     "pub": "2026-12-21T23:43+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso is being asked a lot of questions and it's not clear he has the answers... erratic Chelsea are stuck in no-man's land, writes OLIVER HOLT",
-     "url": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-22T14:02+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
-     "url": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
-     "pub": "2026-12-21T18:00+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Chelsea zu naiv? Xabi Alonso: \"Die Mannschaft versucht es\"",
-     "url": "https://www.kicker.de/chelsea-zu-naiv-xabi-alonso-die-mannschaft-versucht-es-1283523/video#omrss",
-     "pub": "2026-12-22T08:15+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea : la statistique terrible qui enfonce Xabi Alonso",
-     "url": "https://www.footmercato.net/a6663290382030264069-chelsea-la-statistique-terrible-qui-enfonce-xabi-alonso",
-     "pub": "2026-12-22T08:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Pochettino",
-   "medios": 8,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Football365",
-    "L'Equipe",
-    "Mirror",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Mauricio Pochettino urged to make one Man United player undroppable to beat relegation",
-     "url": "https://talksport.com/football/4779591/man-united-mauricio-pochettino-marcus-rashford-undroppable-avoid-relegation/",
-     "pub": "2026-12-21T10:23+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Glazers ‘consider brutal Mauricio Pochettino sack plan’ as Man Utd crisis worsens",
-     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-mauricio-pochettino-sack-37998408",
-     "pub": "2026-12-21T08:42+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
-     "url": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
-     "pub": "2026-12-21T14:17+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd eye ‘shock January swoop’ as Mauricio Pochettino faces ‘extreme’ sack after ‘classy gesture’",
-     "url": "https://www.football365.com/news/man-utd-shock-january-swoop-pochettino-sack-classy-gesture-mediawatch",
-     "pub": "2026-12-21T12:08+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
-     "url": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
-     "pub": "2026-12-21T07:22+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martinez appointed United States manager as Mauricio Pochettino successor",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-appointed-united-states-151935188.html",
-     "pub": "2026-12-21T15:19+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Roberto Martinez succède à Mauricio Pochettino sur le banc de la sélection américaine",
-     "url": "https://www.lequipe.fr/Football/Actualites/Roberto-martinez-succede-a-mauricio-pochettino-sur-le-banc-de-la-selection-americaine/1752507#at_medium=RSS_feeds",
-     "pub": "2026-12-21T14:51+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United : ça commence à chauffer pour l’avenir de Mauricio Pochettino",
-     "url": "https://www.footmercato.net/a1470107368383634416-manchester-united-ca-commence-a-chauffer-pour-lavenir-de-mauricio-pochettino",
-     "pub": "2026-12-21T14:59+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
-     "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
-     "pub": "2026-12-22T14:15+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
-     "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
-     "pub": "2026-12-22T08:10+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Roy Keane is wrong - this is why Mauricio Pochettino must make Marcus Rashford his main man to rescue Man United from relegation, writes OLIVER HOLT",
-     "url": "https://www.dailymail.com/sport/football/article-16385055/Rashford-Keane-Pochettino-Manchester-United-Holt.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-21T18:07+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd reach decision on SACKING Mauricio Pochettino with board ‘unhappy’ and successor chosen – reports",
-     "url": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen",
-     "pub": "2026-12-22T09:36+00:00"
-    }
-   ]
-  },
-  {
    "tema": "Barcelona",
-   "medios": 8,
+   "medios": 9,
    "lista_medios": [
     "AS",
     "Football365",
@@ -1628,7 +1570,8 @@
     "Infobae",
     "Mundo Deportivo",
     "Ole",
-    "Yahoo"
+    "Yahoo",
+    "ge.globo"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
@@ -1708,11 +1651,12 @@
   },
   {
    "tema": "Trabzonspor",
-   "medios": 7,
+   "medios": 8,
    "lista_medios": [
     "BBC",
     "ESPN",
     "Foot Mercato",
+    "Football365",
     "Guardian",
     "L'Equipe",
     "Yahoo",
@@ -1767,456 +1711,27 @@
      "titulo": "Tottenham : Richarlison passe sa visite médicale avec Trabzonspor",
      "url": "https://www.footmercato.net/a2503439341071121180-tottenham-richarlison-passe-sa-visite-medicale-avec-trabzonspor",
      "pub": "2026-12-22T12:51+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Martínez",
-   "medios": 7,
-   "lista_medios": [
-    "ESPN",
-    "Google News ES",
-    "Guardian",
-    "Infobae",
-    "Mundo Deportivo",
-    "Record",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-     "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
-     "pub": "2026-12-21T14:01+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martínez takes over USMNT, aiming to break the 'psychological barrier' separating it from soccer's elite",
-     "url": "https://sports.yahoo.com/soccer/article/roberto-martinez-takes-over-usmnt-aiming-to-break-the-psychological-barrier-separating-it-from-soccers-elite-140000802.html",
-     "pub": "2026-12-21T14:00+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Roberto Martínez, nuevo entrenador de Estados Unidos",
-     "url": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261221/1004265660/roberto-martinez-nuevo-entrenador-estados-unidos.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Roberto Martínez, nuevo seleccionador de los Estados Unidos",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW1VSzRvbDhNVVVCa2Y0ZTFDdU93czVIY1FDZ2dIVktKUFVTNnVGejZPR1BfUzF5d045c2NPM2JjZ2lwcGxzcTFTbFJIUEpLcE5OZG1aYmlfYnotLXBnYnFyWmpjTTZUb3dpY3ZyT1pTYlVBR3dxN09hZkFDcEs2aFNrZHVtZWxFdUVXZzluSVZHWVl6NXdlbEZXUnB0Z0VDNUNUeWxPbDNxRmdXcGfSAcIBQVVfeXFMUDRSSWEyQlQ2bGhocURHTll0Z0pmSktqZG5Gb1RWLThMcEs3aTJmN2RHQW1kOFBremtUeEJiaVFSVGRNR1BnSzl6Nm5GaFhhRUFWRGF1OUZualA1S0VRSDBpM2pTZXd0NVg1a0UyLXJoOHFpOWIwcFVub2FDOFlSN283ZHZqR3VJaXJsRjBvbVNja0dEU3AxWW1jRzN3RzJMcDN2SXBBd3VLYXFZMWRveW1hUnVlb2V6QTZnOTBKb2pUbVE?oc=5",
-     "pub": "2026-12-21T15:31+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Roberto Martínez sigue ampliando su currículum internacional: será nuevo seleccionador de EEUU",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekhBWXVSNFdMTTRMeEgwejkyaWdpR01rTlU3VEVuZ2pLV1U0SUhOODV4SjZqUkU4T29qMmhfVVpfTEJoVDNqMnhMbndRcUdhdXZaWDEyNUNJMkF5Z0ptd0dUbWpCQzNfdkhyY3hKa2dKeEkzeUFEMUJ4OG1nUEJBc3lmci10MDFoUURtYg?oc=5",
-     "pub": "2026-12-21T14:54+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Oficial: Roberto Martínez é o novo selecionador dos Estados Unidos ]]>",
-     "url": "https://www.record.pt/internacional/detalhe/oficial-roberto-martinez-e-o-novo-selecionador-dos-estados-unidos",
-     "pub": "2026-12-21T14:35+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-     "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-     "pub": "2026-12-21T17:20+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
-     "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
-     "pub": "2026-12-22T14:15+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
-     "url": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
-     "pub": "2026-12-22T00:32+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Mourinho",
-   "medios": 7,
-   "lista_medios": [
-    "ESPN",
-    "Football365",
-    "FourFourTwo",
-    "L'Equipe",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench",
-     "url": "https://talksport.com/football/4780389/jose-mourinho-vinicius-junior-transfer-update-real-madrid-arsenal/",
-     "pub": "2026-12-21T12:49+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Andoni Iraola can solve the Dominik Szoboszlai problem by taking the Jose Mourinho approach",
-     "url": "https://www.fourfourtwo.com/person/player/andoni-iraola-can-solve-the-dominik-szoboszlai-problem-by-taking-the-jose-mourinho-approach",
-     "pub": "2026-12-21T14:30+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Liverpool ‘submit offer’ for Real Madrid star as Jose Mourinho reacts to potential exit",
-     "url": "https://www.football365.com/news/liverpool-submit-offer-real-madrid-endrick-mourinho-reacts",
-     "pub": "2026-12-21T12:31+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
-     "url": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
-     "pub": "2026-12-21T09:22+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "José Mourinho évoque une « main noire » qui expliquerait le retard du Real Madrid au classement de La Liga",
-     "url": "https://www.lequipe.fr/Football/Actualites/Jose-mourinho-evoque-une-main-noire-qui-expliquerait-le-retard-du-real-madrid-au-classement-de-la-liga/1752446#at_medium=RSS_feeds",
-     "pub": "2026-12-21T08:15+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Mourinho, sobre deixar Vini Jr. na reserva: \"Deixar um dos melhores do mundo no banco dói o coração\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/21/mourinho-sobre-deixar-vini-jr-na-reserva-deixar-um-dos-melhores-do-mundo-no-banco-doi-o-coracao.ghtml",
-     "pub": "2026-12-21T03:00+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "LaLiga 2026-27 midseason awards: Mourinho, Yamal stars of season so far",
-     "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
-     "pub": "2026-12-22T08:20+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Mourinho changes Real Madrid’s pressing approach with new demands on forwards",
-     "url": "https://sports.yahoo.com/soccer/articles/mourinho-changes-real-madrid-pressing-140500596.html",
-     "pub": "2026-12-22T14:05+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Ollie",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-22T14:30+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-     "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-     "pub": "2026-12-21T19:10+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Ollie Watkins confirms Manchester United and Tottenham interest and reveals January transfer stance",
-     "url": "https://talksport.com/football/4781671/man-united-ollie-watkins-al-hilal-transfer/",
-     "pub": "2026-12-21T17:24+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "'I have no interest in going back to the Premier League': Ollie Watkins insists he is 'very happy' at Al-Hilal despite his wife seeking sanctuary in the UK - in January transfer blow to Arsenal, Man United, Tottenham and Everton",
-     "url": "https://www.dailymail.com/sport/football/article-16386727/I-no-going-Premier-League-Ollie-Watkins-insists-happy-Al-Hilal-despite-wife-seeking-sanctuary-UK-January-transfer-blow-Arsenal-Man-United-Tottenham-Everton.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-22T09:27+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Ollie Watkins sends clear message to Man Utd over January transfer interest",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-ollie-watkins-38001337",
-     "pub": "2026-12-21T19:07+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Jean-Philippe Mateta's stance on Man Utd transfer as Ollie Watkins issue emerges",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/mateta-manchester-united-watkins-january-38000503",
-     "pub": "2026-12-21T16:10+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd get ‘serious’ for ‘more attainable’ striker after Ollie Watkins rejection",
-     "url": "https://www.football365.com/news/man-utd-get-serious-more-attainable-striker-ivan-toney-ollie-watkins-rejection",
-     "pub": "2026-12-22T12:47+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Ollie Watkins makes Man Utd transfer decision and explains why",
-     "url": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
-     "pub": "2026-12-21T19:20+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "England striker Ollie Watkins has 'no interest' in Premier League return",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbjFwNUotSzFMUkRvdmxHNXpKZXBBV083aUpZdWpHaHdHazRuUWZGOUNBTnBBemNfRmRCYm1aV1VQTTFianA2RWtQSlhrLWVXNVBoZXc4QVpoVUY4dlBlVVFXR0tNcEE5?oc=5",
-     "pub": "2026-12-22T10:12+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Ollie Watkins recale Manchester United !",
-     "url": "https://www.footmercato.net/a4536728944416425393-ollie-watkins-recale-manchester-united",
-     "pub": "2026-12-22T08:35+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Yamal",
-   "medios": 7,
-   "lista_medios": [
-    "ESPN",
-    "Google News EN",
-    "Google News ES",
-    "Infobae",
-    "Mundo Deportivo",
-    "Ole",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-22T14:30+00:00",
-   "titulares": [
-    {
-     "medio": "ESPN",
-     "titulo": "Yamal opts for Boca Juniors shirt while on holiday in Dubai",
-     "url": "https://www.espn.com/soccer/story/_/id/50857006/barcelona-lamine-yamal-sports-boca-juniors-dubai",
-     "pub": "2026-12-22T14:15+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "LaLiga 2026-27 midseason awards: Mourinho, Yamal stars of season so far",
-     "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
-     "pub": "2026-12-22T08:20+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Picture: Lamine Yamal steps up recovery in Dubai ahead of Espanyol return",
-     "url": "https://sports.yahoo.com/soccer/articles/picture-lamine-yamal-steps-recovery-141000797.html",
-     "pub": "2026-12-22T14:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona-linked La Liga striker reveals heartwarming exchange with Lamine Yamal: ‘Spoke to me a little’",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-linked-la-liga-striker-135000241.html",
-     "pub": "2026-12-22T13:50+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "LEGO 43036 Lamine Yamal Football Highlights sees Spanish star score his own Editions set",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOG9kelQ4cHZWZVBBR2ctSjV3VzlvVHhHckpoOVp5TTYtdGdtazgwVkFib0RwenNkaWpiM2FicFhyMUhuUWZlTG5kNkxNQW1JM1czZVU2T3VqcTJJVDYzcEVyMXZsbkFWTERsejJ4X3NIVlc1bkRwUGU2bkVrb0tFN2FSVVRfZ2tMTFE?oc=5",
-     "pub": "2026-12-22T13:05+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Lamine Yamal Is Mystery Star in LEGO’s Football Campaign — LBB - LBB",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnZKOEQteklFUllIcGtpQUtZX1VYTHhGWFcxcVMzOUtvQm9ldDI4MmJCTnRuRTJ3Z24zd2VOdEFXYnppMkRtdl91MmRmeVpKZ0ZEcXA3ZWhzRFBTZ3gyUUJ1WFZ0ajFDQlY4c2JPeHByWmRkYlhtTjM1MlV3V2hucE9DZmVmSW01M2U0?oc=5",
-     "pub": "2026-12-22T14:15+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "New LEGO Editions Football Highlights build for Lamine Yamal announced",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTJCWm5tSjc3TTE2QnhKNWVGNWxLSGNOdDN0SlZHMEt6ejZRSkVsUHdMVXBYN1d1dS1JN0t2bE1yelN0eHdITE1OUDBlMVNpU3d5cHcwUThzdXF2ODJ6ZmVReGd0by1NZmZMVzN3Y092eGRSRTR4Ul9FNXJFSHR0Ulc1UXZ3QTA?oc=5",
-     "pub": "2026-12-22T13:27+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Lamine Yamal, en forma en Dubai y con la camiseta de Boca Juniors",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265928/lamine-yamal-forma-dubai-camiseta-boca-juniors.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Lamine Yamal se une a los 'Fenómenos del Fútbol'",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXkyZUNTSVJHMHVRbWppTWx0RFJBRTUzVHJCdUI4bXBNT3hpQk5laWhzeXpmWEpfSWVua1Bod0NycmQ1aDNpMW5LVHJaaS1EOG44ZXZSNVZQcXF1RXdKc21Kdnd5dDNFSWRiQmxUVWNlMDdPckFEbElUWnFjNzRvdWNmaFNWclFzVENxaHNIYTZtQdIBkgFBVV95cUxObWRadDNNT21CWVJYVUxFbE80SFdZRmRmVXN6NnRHbm10UEgyTDJXSV9ESFVoV1E0QnJ3aUd4NC1jSVlmNEtFSHMwWDdXTkJESDk1bXlaSG81UElnbzY4YUFBcnVFcWdSUk8zeTdBNEEzTS1vaVlXN1N4RXE3WEVyTldUX09nQVFoWk9KT1FTRTd3Zw?oc=5",
-     "pub": "2026-12-22T13:03+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "Lamine Yamal, con la camiseta de Boca: la lista de figuras mundiales seducida por el azul y oro",
-     "url": "https://www.ole.com.ar/boca-juniors/boca-camiseta-foto-viral-tendencia-lamine-yamal-barcelona-redes-sociales_0_bd7uS60DXj.html",
-     "pub": "2026-12-22T13:43+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Quiénes son los 10 futbolistas argentinos más cotizados al cierre de 2026: la distancia con Lamine Yamal, el jugador más caro del mundo",
-     "url": "https://www.infobae.com/deportes/2026/12/21/quienes-son-los-10-futbolistas-argentinos-mas-cotizados-al-cierre-de-2026-la-distancia-con-lamine-yamal-el-jugador-mas-caro-del-mundo/",
-     "pub": "2026-12-21T22:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Lamine",
-   "medios": 7,
-   "lista_medios": [
-    "Football365",
-    "Google News EN",
-    "Google News ES",
-    "Infobae",
-    "Mundo Deportivo",
-    "Ole",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-22T14:30+00:00",
-   "titulares": [
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
-     "url": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
-     "pub": "2026-12-22T11:28+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Picture: Lamine Yamal steps up recovery in Dubai ahead of Espanyol return",
-     "url": "https://sports.yahoo.com/soccer/articles/picture-lamine-yamal-steps-recovery-141000797.html",
-     "pub": "2026-12-22T14:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona-linked La Liga striker reveals heartwarming exchange with Lamine Yamal: ‘Spoke to me a little’",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-linked-la-liga-striker-135000241.html",
-     "pub": "2026-12-22T13:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Fabrizio Romano confirms huge twist in Lamine Camara to Liverpool saga",
-     "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-confirms-huge-twist-135000642.html",
-     "pub": "2026-12-22T13:50+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "LEGO 43036 Lamine Yamal Football Highlights sees Spanish star score his own Editions set",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOG9kelQ4cHZWZVBBR2ctSjV3VzlvVHhHckpoOVp5TTYtdGdtazgwVkFib0RwenNkaWpiM2FicFhyMUhuUWZlTG5kNkxNQW1JM1czZVU2T3VqcTJJVDYzcEVyMXZsbkFWTERsejJ4X3NIVlc1bkRwUGU2bkVrb0tFN2FSVVRfZ2tMTFE?oc=5",
-     "pub": "2026-12-22T13:05+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Lamine Yamal Is Mystery Star in LEGO’s Football Campaign — LBB - LBB",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnZKOEQteklFUllIcGtpQUtZX1VYTHhGWFcxcVMzOUtvQm9ldDI4MmJCTnRuRTJ3Z24zd2VOdEFXYnppMkRtdl91MmRmeVpKZ0ZEcXA3ZWhzRFBTZ3gyUUJ1WFZ0ajFDQlY4c2JPeHByWmRkYlhtTjM1MlV3V2hucE9DZmVmSW01M2U0?oc=5",
-     "pub": "2026-12-22T14:15+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "New LEGO Editions Football Highlights build for Lamine Yamal announced",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTJCWm5tSjc3TTE2QnhKNWVGNWxLSGNOdDN0SlZHMEt6ejZRSkVsUHdMVXBYN1d1dS1JN0t2bE1yelN0eHdITE1OUDBlMVNpU3d5cHcwUThzdXF2ODJ6ZmVReGd0by1NZmZMVzN3Y092eGRSRTR4Ul9FNXJFSHR0Ulc1UXZ3QTA?oc=5",
-     "pub": "2026-12-22T13:27+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Lamine Yamal, en forma en Dubai y con la camiseta de Boca Juniors",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265928/lamine-yamal-forma-dubai-camiseta-boca-juniors.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Lamine Yamal se une a los 'Fenómenos del Fútbol'",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXkyZUNTSVJHMHVRbWppTWx0RFJBRTUzVHJCdUI4bXBNT3hpQk5laWhzeXpmWEpfSWVua1Bod0NycmQ1aDNpMW5LVHJaaS1EOG44ZXZSNVZQcXF1RXdKc21Kdnd5dDNFSWRiQmxUVWNlMDdPckFEbElUWnFjNzRvdWNmaFNWclFzVENxaHNIYTZtQdIBkgFBVV95cUxObWRadDNNT21CWVJYVUxFbE80SFdZRmRmVXN6NnRHbm10UEgyTDJXSV9ESFVoV1E0QnJ3aUd4NC1jSVlmNEtFSHMwWDdXTkJESDk1bXlaSG81UElnbzY4YUFBcnVFcWdSUk8zeTdBNEEzTS1vaVlXN1N4RXE3WEVyTldUX09nQVFoWk9KT1FTRTd3Zw?oc=5",
-     "pub": "2026-12-22T13:03+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "Lamine Yamal, con la camiseta de Boca: la lista de figuras mundiales seducida por el azul y oro",
-     "url": "https://www.ole.com.ar/boca-juniors/boca-camiseta-foto-viral-tendencia-lamine-yamal-barcelona-redes-sociales_0_bd7uS60DXj.html",
-     "pub": "2026-12-22T13:43+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Quiénes son los 10 futbolistas argentinos más cotizados al cierre de 2026: la distancia con Lamine Yamal, el jugador más caro del mundo",
-     "url": "https://www.infobae.com/deportes/2026/12/21/quienes-son-los-10-futbolistas-argentinos-mas-cotizados-al-cierre-de-2026-la-distancia-con-lamine-yamal-el-jugador-mas-caro-del-mundo/",
-     "pub": "2026-12-21T22:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Martinez",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "ESPN",
-    "Foot Mercato",
-    "Kicker",
-    "L'Equipe",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-21T15:59+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Martinez confirmed as new USA manager",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-21T14:52+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martinez appointed United States manager as Mauricio Pochettino successor",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-appointed-united-states-151935188.html",
-     "pub": "2026-12-21T15:19+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Roberto Martinez named USMNT head coach through 2030 World Cup: Is this the right decision?",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-named-usmnt-head-150124122.html",
-     "pub": "2026-12-21T15:01+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "🚨 Roberto Martinez named head coach of the US national team",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-named-head-coach-141400675.html",
-     "pub": "2026-12-21T14:14+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "🚨 BREAKING: Roberto Martinez named as USMNT coach",
-     "url": "https://sports.yahoo.com/soccer/articles/breaking-roberto-martinez-named-usmnt-140600334.html",
-     "pub": "2026-12-21T14:06+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Pochettino-Nachfolge geklärt: Martinez wird neuer US-Nationaltrainer",
-     "url": "https://www.kicker.de/pochettino-nachfolge-geklaert-martinez-wird-neuer-us-nationaltrainer-1282346/artikel#omrss",
-     "pub": "2026-12-21T14:20+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Roberto Martinez succède à Mauricio Pochettino sur le banc de la sélection américaine",
-     "url": "https://www.lequipe.fr/Football/Actualites/Roberto-martinez-succede-a-mauricio-pochettino-sur-le-banc-de-la-selection-americaine/1752507#at_medium=RSS_feeds",
-     "pub": "2026-12-21T14:51+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Roberto Martinez est le nouveau sélectionneur des États-Unis",
-     "url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis",
-     "pub": "2026-12-21T14:17+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
-     "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
-     "pub": "2026-12-22T08:10+00:00"
+     "titulo": "Sky Sports confirm decision Man Utd just made on hijacking Richarlison transfer to Trabzonspor",
+     "url": "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer",
+     "pub": "2026-12-22T15:19+00:00"
     }
    ]
   },
   {
    "tema": "Liverpool",
-   "medios": 6,
+   "medios": 8,
    "lista_medios": [
     "Daily Mail",
     "ESPN",
     "Football365",
+    "Google News EN",
     "Mirror",
     "Sky Sports",
-    "Yahoo"
+    "Yahoo",
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
@@ -2295,15 +1810,352 @@
    ]
   },
   {
+   "tema": "Fernandes",
+   "medios": 8,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
+    "Mirror",
+    "Mundo Deportivo",
+    "Planet Football",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Troy Deeney slams Bruno Fernandes’ arrogance over delusional Man United relegation claim",
+     "url": "https://talksport.com/football/4779839/man-united-troy-deeney-slams-bruno-fernandes-relegation-claim/",
+     "pub": "2026-12-21T11:19+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Declan Rice has gone missing and unless Arsenal improve, they can FORGET about winning the Champions League - plus, my plan for Bruno Fernandes if I was in charge of United: IAN LADYMAN",
+     "url": "https://www.dailymail.com/sport/football/article-16385173/arsenal-champions-league-bruno-fernandes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-21T15:32+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
+     "pub": "2026-12-21T14:51+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
+     "url": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
+     "pub": "2026-12-21T15:33+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
+     "url": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
+     "pub": "2026-12-21T15:02+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Patrice Evra savages Bruno Fernandes and tells Man United captain to 'go in January' and claims the Red Devils would be better without him as 'he is not a leader'",
+     "url": "https://www.dailymail.com/sport/football/article-16386427/Patrice-Evra-Bruno-Fernandes-Man-United-captain-January-better-without-not-leader.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-21T21:00+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Patrice Evra urges Bruno Fernandes to QUIT Man Utd in January in brutal rant",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-transfer-38002187",
+     "pub": "2026-12-22T09:59+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "The top 10 Premier League goalscorers of the 2020s: Haaland close to Salah; Fernandes overtakes Kane",
+     "url": "https://www.planetfootball.com/premier-league/premier-league-top-goalscorers-2020s-decade-so-far-salah-haaland-kane",
+     "pub": "2026-12-22T13:40+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Fernandes one of five reasons Man Utd will be too good to go down this season",
+     "url": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
+     "pub": "2026-12-22T08:13+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "\"A Madrid, al Barcelona, donde sea, pero que se vaya Bruno Fernandes\"",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261222/1004265985/madrid-barcelona-sea-bruno-fernandes.html",
+     "pub": ""
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester United : Patrice Evra dézingue Bruno Fernandes",
+     "url": "https://www.footmercato.net/a8778486218351938128-manchester-united-patrice-evra-dezingue-bruno-fernandes",
+     "pub": "2026-12-22T09:34+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Bruno Fernandes should listen to Evra and co and leave Man Utd in the sh*t",
+     "url": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
+     "pub": "2026-12-22T15:08+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Pochettino",
+   "medios": 8,
+   "lista_medios": [
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football365",
+    "L'Equipe",
+    "Mirror",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Mauricio Pochettino urged to make one Man United player undroppable to beat relegation",
+     "url": "https://talksport.com/football/4779591/man-united-mauricio-pochettino-marcus-rashford-undroppable-avoid-relegation/",
+     "pub": "2026-12-21T10:23+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Glazers ‘consider brutal Mauricio Pochettino sack plan’ as Man Utd crisis worsens",
+     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-mauricio-pochettino-sack-37998408",
+     "pub": "2026-12-21T08:42+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
+     "url": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
+     "pub": "2026-12-21T14:17+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd eye ‘shock January swoop’ as Mauricio Pochettino faces ‘extreme’ sack after ‘classy gesture’",
+     "url": "https://www.football365.com/news/man-utd-shock-january-swoop-pochettino-sack-classy-gesture-mediawatch",
+     "pub": "2026-12-21T12:08+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Roberto Martinez appointed United States manager as Mauricio Pochettino successor",
+     "url": "https://sports.yahoo.com/soccer/articles/roberto-martinez-appointed-united-states-151935188.html",
+     "pub": "2026-12-21T15:19+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Roberto Martinez succède à Mauricio Pochettino sur le banc de la sélection américaine",
+     "url": "https://www.lequipe.fr/Football/Actualites/Roberto-martinez-succede-a-mauricio-pochettino-sur-le-banc-de-la-selection-americaine/1752507#at_medium=RSS_feeds",
+     "pub": "2026-12-21T14:51+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester United : ça commence à chauffer pour l’avenir de Mauricio Pochettino",
+     "url": "https://www.footmercato.net/a1470107368383634416-manchester-united-ca-commence-a-chauffer-pour-lavenir-de-mauricio-pochettino",
+     "pub": "2026-12-21T14:59+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
+     "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
+     "pub": "2026-12-22T14:15+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
+     "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+     "pub": "2026-12-22T08:10+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Roy Keane is wrong - this is why Mauricio Pochettino must make Marcus Rashford his main man to rescue Man United from relegation, writes OLIVER HOLT",
+     "url": "https://www.dailymail.com/sport/football/article-16385055/Rashford-Keane-Pochettino-Manchester-United-Holt.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-21T18:07+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach decision on SACKING Mauricio Pochettino with board ‘unhappy’ and successor chosen – reports",
+     "url": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen",
+     "pub": "2026-12-22T09:36+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
+     "url": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
+     "pub": "2026-12-22T08:14+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "England",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Google News EN",
+    "Mirror",
+    "Sky Sports",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "England assistant Barry on Ipswich job shortlist",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-21T12:35+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Stick or twist? The selection headaches facing England for second Test",
+     "url": "https://www.skysports.com/cricket/news/12040/13626484/england-selection-dilemma-with-jamie-smith-available-for-second-test-against-south-africa-analysed-by-michael-atherton-and-james-anderson",
+     "pub": "2026-12-21T15:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Ipswich Town: England assistant Anthony Barry on next manager shortlist",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oamp6bmRsZmg1aE81cVp2a0d0MlZmU1duR1pFUkNTeENqdEZlRWk0Tm5RSkhWYTJkUy1Jb1JlVGFrVHJmOVNBdWJDOUNORTRiMWMzY2pDcFBaMGVWcXRNYXVGdG5hVUxp?oc=5",
+     "pub": "2026-12-21T12:35+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "England superstar Bellingham honoured by hometown",
+     "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-22T14:03+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Ipswich eye England assistant Anthony Barry for first-ever senior head coach job",
+     "url": "https://talksport.com/football/4782287/england-assistant-anthony-barry-next-ipswich-manager/",
+     "pub": "2026-12-22T10:47+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Brazil legend reveals pride as son plays for England U16s",
+     "url": "https://talksport.com/football/4781760/england-under-16-brazil-thiago-silva-son-iago/",
+     "pub": "2026-12-21T19:11+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Craig Bellamy desperately trying to convince England U21 star to switch allegiance to Wales",
+     "url": "https://talksport.com/football/4781335/craig-bellamy-wales-mikey-moore-switch-allegiance-england/",
+     "pub": "2026-12-21T17:57+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "From England: Gasperini keen on Hamza Abdelkarim",
+     "url": "https://sports.yahoo.com/soccer/articles/england-gasperini-keen-hamza-abdelkarim-134100635.html",
+     "pub": "2026-12-22T13:41+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "England striker Ollie Watkins has 'no interest' in Premier League return",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbjFwNUotSzFMUkRvdmxHNXpKZXBBV083aUpZdWpHaHdHazRuUWZGOUNBTnBBemNfRmRCYm1aV1VQTTFianA2RWtQSlhrLWVXNVBoZXc4QVpoVUY4dlBlVVFXR0tNcEE5?oc=5",
+     "pub": "2026-12-22T10:12+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Man Utd consider move for England striker Toney",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-22T19:46+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Ipswich close to appointing England assistant Barry",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-22T20:19+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Hussain: Why I'd keep Tribe in England side for second Test",
+     "url": "https://www.skysports.com/cricket/news/12040/13626890/nasser-hussain-would-keep-asa-tribe-in-england-side-for-second-south-africa-test-after-debut-reminiscent-of-michael-vaughans",
+     "pub": "2026-12-22T18:30+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Martínez",
+   "medios": 7,
+   "lista_medios": [
+    "ESPN",
+    "Google News ES",
+    "Guardian",
+    "Infobae",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+     "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
+     "pub": "2026-12-21T14:01+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Roberto Martínez takes over USMNT, aiming to break the 'psychological barrier' separating it from soccer's elite",
+     "url": "https://sports.yahoo.com/soccer/article/roberto-martinez-takes-over-usmnt-aiming-to-break-the-psychological-barrier-separating-it-from-soccers-elite-140000802.html",
+     "pub": "2026-12-21T14:00+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Roberto Martínez, nuevo entrenador de Estados Unidos",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261221/1004265660/roberto-martinez-nuevo-entrenador-estados-unidos.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Roberto Martínez, nuevo seleccionador de los Estados Unidos",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW1VSzRvbDhNVVVCa2Y0ZTFDdU93czVIY1FDZ2dIVktKUFVTNnVGejZPR1BfUzF5d045c2NPM2JjZ2lwcGxzcTFTbFJIUEpLcE5OZG1aYmlfYnotLXBnYnFyWmpjTTZUb3dpY3ZyT1pTYlVBR3dxN09hZkFDcEs2aFNrZHVtZWxFdUVXZzluSVZHWVl6NXdlbEZXUnB0Z0VDNUNUeWxPbDNxRmdXcGfSAcIBQVVfeXFMUDRSSWEyQlQ2bGhocURHTll0Z0pmSktqZG5Gb1RWLThMcEs3aTJmN2RHQW1kOFBremtUeEJiaVFSVGRNR1BnSzl6Nm5GaFhhRUFWRGF1OUZualA1S0VRSDBpM2pTZXd0NVg1a0UyLXJoOHFpOWIwcFVub2FDOFlSN283ZHZqR3VJaXJsRjBvbVNja0dEU3AxWW1jRzN3RzJMcDN2SXBBd3VLYXFZMWRveW1hUnVlb2V6QTZnOTBKb2pUbVE?oc=5",
+     "pub": "2026-12-21T15:31+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Roberto Martínez sigue ampliando su currículum internacional: será nuevo seleccionador de EEUU",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekhBWXVSNFdMTTRMeEgwejkyaWdpR01rTlU3VEVuZ2pLV1U0SUhOODV4SjZqUkU4T29qMmhfVVpfTEJoVDNqMnhMbndRcUdhdXZaWDEyNUNJMkF5Z0ptd0dUbWpCQzNfdkhyY3hKa2dKeEkzeUFEMUJ4OG1nUEJBc3lmci10MDFoUURtYg?oc=5",
+     "pub": "2026-12-21T14:54+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Oficial: Roberto Martínez é o novo selecionador dos Estados Unidos ]]>",
+     "url": "https://www.record.pt/internacional/detalhe/oficial-roberto-martinez-e-o-novo-selecionador-dos-estados-unidos",
+     "pub": "2026-12-21T14:35+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+     "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+     "pub": "2026-12-21T17:20+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
+     "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
+     "pub": "2026-12-22T14:15+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
+     "url": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
+     "pub": "2026-12-22T00:32+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Bayern",
-   "medios": 6,
+   "medios": 7,
    "lista_medios": [
     "Foot Mercato",
     "Football Italia",
     "Football365",
     "Ole",
     "Sky Sports",
-    "ge.globo"
+    "ge.globo",
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
@@ -2332,12 +2184,6 @@
      "pub": "2026-12-21T09:22+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Elogios de Sepp Maier e dilúvio: as memórias dos 50 anos de Cruzeiro x Bayern no Mineirão",
-     "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/21/elogios-de-sepp-maier-e-diluvio-as-memorias-dos-50-anos-de-cruzeiro-x-bayern-no-mineirao.ghtml",
-     "pub": "2026-12-21T06:00+00:00"
-    },
-    {
      "medio": "Foot Mercato",
      "titulo": "Trezeguet conseille à Olise de rester au Bayern",
      "url": "https://www.footmercato.net/a4391376600886695507-trezeguet-conseille-a-olise-de-rester-au-bayern",
@@ -2360,132 +2206,392 @@
      "titulo": "Homem que invadiu CT do Bayern para falar com Kimmich foge de clínica e vai à casa do jogador",
      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/homem-que-invadiu-ct-do-bayern-para-falar-com-kimmich-foge-de-clinica-e-vai-a-casa-do-jogador.ghtml",
      "pub": "2026-12-22T04:34+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Ally McCoist points out key reason Rio Ngumoha would be crazy to swap Liverpool for Bayern Munich",
+     "url": "https://talksport.com/football/4782611/ally-mccoist-rio-ngumoha-liverpool-bayern-munich/",
+     "pub": "2026-12-22T14:31+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Rio Ngumoha drops huge hint on Liverpool future amid Bayern Munich links – ‘It’s the start…’",
+     "url": "https://www.football365.com/news/rio-ngumoha-hint-liverpool-bayern-munich",
+     "pub": "2026-12-22T18:59+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "JT Foot Mercato : le Bayern fonce sur Rio Ngumoha",
+     "url": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
+     "pub": "2026-12-22T16:58+00:00"
     }
    ]
   },
   {
-   "tema": "Vinicius",
-   "medios": 6,
+   "tema": "Milan",
+   "medios": 7,
    "lista_medios": [
     "AS",
     "Foot Mercato",
-    "Football365",
+    "Football Italia",
+    "FourFourTwo",
+    "L'Equipe",
     "Mundo Deportivo",
-    "Yahoo",
-    "talkSPORT"
+    "Yahoo"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
     {
-     "medio": "talkSPORT",
-     "titulo": "Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench",
-     "url": "https://talksport.com/football/4780389/jose-mourinho-vinicius-junior-transfer-update-real-madrid-arsenal/",
-     "pub": "2026-12-21T12:49+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
-     "url": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
-     "pub": "2026-12-21T12:41+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
-     "url": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
-     "pub": "2026-12-21T09:22+00:00"
-    },
-    {
      "medio": "Yahoo",
-     "titulo": "Numbers reveal Vinicius’ uncomfortable reality at Real Madrid despite Mourinho’s continued defence of him",
-     "url": "https://sports.yahoo.com/soccer/articles/numbers-reveal-vinicius-uncomfortable-reality-143000524.html",
-     "pub": "2026-12-21T14:30+00:00"
+     "titulo": "Lens defender Ismaelo Ganiou emerges as possible replacement for Milan centre-back Mario Gila",
+     "url": "https://sports.yahoo.com/soccer/articles/lens-defender-ismaelo-ganiou-emerges-154300816.html",
+     "pub": "2026-12-21T15:43+00:00"
     },
     {
-     "medio": "AS",
-     "titulo": "Es difícil ser Vinicius",
-     "url": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n/",
-     "pub": "2026-12-21T08:18+00:00"
+     "medio": "Football Italia",
+     "titulo": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
+     "url": "https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan/",
+     "pub": "2026-12-21T08:39+00:00"
     },
     {
-     "medio": "Mundo Deportivo",
-     "titulo": "Vinicius se va de vacaciones en mitad del huracán: \"Una semana en paz\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261221/1004265542/vinicius-vacaciones-mitad-huracan-semana-paz.html",
-     "pub": ""
+     "medio": "L'Equipe",
+     "titulo": "Gonçalo Ramos à l'arrêt à l'AC Milan : les premiers mois ratés du plus gros transfert du club",
+     "url": "https://www.lequipe.fr/Football/Article/Goncalo-ramos-a-l-arret-a-l-ac-milan-les-premiers-mois-rates-du-plus-gros-transfert-du-club/1752357#at_medium=RSS_feeds",
+     "pub": "2026-12-21T15:28+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Real Madrid : la petite pique de Vinicius Jr en story",
-     "url": "https://www.footmercato.net/a6906023975465187587-real-madrid-la-petite-pique-de-vinicius-jr-en-story",
-     "pub": "2026-12-21T10:29+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid summer signing backs Vinicius amid recent struggles: ‘A big-game player’",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-summer-signing-backs-131000844.html",
-     "pub": "2026-12-22T13:10+00:00"
+     "titulo": "Manchester United est au fond du trou, Ismaëlo Ganiou dans le viseur de l’AC Milan",
+     "url": "https://www.footmercato.net/a5596326135527750955-manchester-united-est-au-fond-du-trou-ismaelo-ganiou-dans-le-viseur-de-lac-milan",
+     "pub": "2026-12-21T09:27+00:00"
     },
     {
      "medio": "AS",
-     "titulo": "La confesión de Bernardo Silva sobre Vinicius que no va a dejar indiferente a nadie",
-     "url": "https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v/",
-     "pub": "2026-12-22T12:58+00:00"
+     "titulo": "Roberto, alternativa del Milan a Endrick y apuesta firme de la Premier",
+     "url": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n/",
+     "pub": "2026-12-22T08:59+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
+     "url": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit/",
+     "pub": "2026-12-22T09:42+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
+     "url": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent/",
+     "pub": "2026-12-21T20:23+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "L’AC Milan va calmer le jeu pour Endrick",
+     "url": "https://www.footmercato.net/a4767397763902211924-lac-milan-va-calmer-le-jeu-pour-endrick",
+     "pub": "2026-12-22T08:59+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Inter Milan vs Lazio: Free Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-inter-milan-vs-lazio-supercoppa-italiana-2026",
+     "pub": "2026-12-22T17:00+00:00"
     },
     {
      "medio": "Mundo Deportivo",
-     "titulo": "Bernardo Silva defiende a Vinicius: \"Es para partidos grandes\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261222/1004265986/bernardo-silva-defiende-vinicius-partidos-grandes.html",
+     "titulo": "El Milan, a la espera y el Galatasaray no pierde de vista a Endrick para enero",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261222/1004266003/milan-espera-galatasaray-no-pierde-vista-endrick-enero.html",
      "pub": ""
     }
    ]
   },
   {
-   "tema": "Xabi",
-   "medios": 6,
+   "tema": "Lazio",
+   "medios": 7,
    "lista_medios": [
-    "Daily Mail",
+    "AS",
     "Foot Mercato",
+    "Football Italia",
     "FourFourTwo",
-    "Google News EN",
-    "Kicker",
-    "talkSPORT"
+    "Mundo Deportivo",
+    "Yahoo",
+    "ge.globo"
    ],
    "primera_vez": "2026-12-21T15:59+00:00",
    "titulares": [
     {
-     "medio": "talkSPORT",
-     "titulo": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
-     "url": "https://talksport.com/football/4779596/alejandro-garnacho-chelsea-aston-villa-xabi-alonso/",
-     "pub": "2026-12-21T10:52+00:00"
+     "medio": "Yahoo",
+     "titulo": "Lazio assure they will avoid transfer restrictions in January 2027 window",
+     "url": "https://sports.yahoo.com/sports-business/articles/lazio-assure-avoid-transfer-restrictions-152600514.html",
+     "pub": "2026-12-21T15:26+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "Xabi Alonso on Chelsea's set-piece progress | News | Official Site",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3YtbDVzY0FIXzVnSFNZeW9jcHZ3cXdJeTRrZmNFOWkzcWpQYk9vQ0c1V3YyTm9DcWtaendLQWRVdGRNQ1gxSlRyM1ZaWFgwT2JEOTl2aGVxSkhUeE5MaUphbWpZcW53RnpNNmxvRXFPOGlQaWJiRVlJUDdqU1RocjJPamVsMFRjYkdNZA?oc=5",
-     "pub": "2026-12-21T11:00+00:00"
+     "medio": "Football Italia",
+     "titulo": "Commission decides Lazio and Monza unable to spend in January transfer window",
+     "url": "https://football-italia.net/commission-lazio-and-monza-unable-to-spend-jan/",
+     "pub": "2026-12-21T13:46+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Xabi Alonso is being asked a lot of questions and it's not clear he has the answers... erratic Chelsea are stuck in no-man's land, writes OLIVER HOLT",
-     "url": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-22T14:02+00:00"
+     "medio": "Football Italia",
+     "titulo": "Supercoppa Italiana: Why Inter vs Lazio is at San Siro, extra time and penalty rules",
+     "url": "https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules/",
+     "pub": "2026-12-21T13:16+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
-     "url": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
-     "pub": "2026-12-21T18:00+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Chelsea zu naiv? Xabi Alonso: \"Die Mannschaft versucht es\"",
-     "url": "https://www.kicker.de/chelsea-zu-naiv-xabi-alonso-die-mannschaft-versucht-es-1283523/video#omrss",
-     "pub": "2026-12-22T08:15+00:00"
+     "medio": "Football Italia",
+     "titulo": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
+     "url": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost/",
+     "pub": "2026-12-21T12:50+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Chelsea : la statistique terrible qui enfonce Xabi Alonso",
-     "url": "https://www.footmercato.net/a6663290382030264069-chelsea-la-statistique-terrible-qui-enfonce-xabi-alonso",
-     "pub": "2026-12-22T08:12+00:00"
+     "titulo": "200 pantettoni, 400 bouteilles de vin… les cadeaux de Gattuso aux employés de la Lazio",
+     "url": "https://www.footmercato.net/a7056116419378364948-200-pantettoni-400-bouteilles-de-vin-les-cadeaux-de-gattuso-aux-employes-de-la-lazio",
+     "pub": "2026-12-21T13:44+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
+     "url": "https://football-italia.net/how-much-supercoppa-italiana-victory-is-worth/",
+     "pub": "2026-12-22T11:32+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Supercoppa Italiana: Inter vs. Lazio probable line-ups, where to watch on TV",
+     "url": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable/",
+     "pub": "2026-12-22T08:50+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
+     "url": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap/",
+     "pub": "2026-12-22T08:33+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Lotito: ‘Not the first time Lazio have been the team to beat’",
+     "url": "https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat/",
+     "pub": "2026-12-21T20:05+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Lazio : l’hommage de Gattuso à Sarri avant la Supercoupe",
+     "url": "https://www.footmercato.net/a886476415035764162-lazio-lhommage-de-gattuso-a-sarri-avant-la-supercoupe",
+     "pub": "2026-12-21T22:00+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Redenção de Gattuso, boicote da torcida e bisneto de Mussolini: a curiosa liderança da Lazio",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/22/redencao-de-gattuso-boicote-da-torcida-e-bisneto-de-mussolini-a-curiosa-lideranca-da-lazio.ghtml",
+     "pub": "2026-12-22T07:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Inter Milan vs Lazio: Free Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-inter-milan-vs-lazio-supercoppa-italiana-2026",
+     "pub": "2026-12-22T17:00+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Inter",
+   "medios": 7,
+   "lista_medios": [
+    "AS",
+    "ESPN",
+    "Football Italia",
+    "FourFourTwo",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "Football Italia",
+     "titulo": "Supercoppa Italiana: Why Inter vs Lazio is at San Siro, extra time and penalty rules",
+     "url": "https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules/",
+     "pub": "2026-12-21T13:16+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
+     "url": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost/",
+     "pub": "2026-12-21T12:50+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Inter Miami to face Cartaginés in Concacaf Champions Cup, with Cruz Azul awaiting",
+     "url": "https://www.espn.com/soccer/story/_/id/50853586/inter-miami-face-cartagines-2027-concacaf-champions-cup",
+     "pub": "2026-12-22T14:15+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
+     "url": "https://football-italia.net/how-much-supercoppa-italiana-victory-is-worth/",
+     "pub": "2026-12-22T11:32+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Supercoppa Italiana: Inter vs. Lazio probable line-ups, where to watch on TV",
+     "url": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable/",
+     "pub": "2026-12-22T08:50+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
+     "url": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap/",
+     "pub": "2026-12-22T08:33+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Inter Milan vs Lazio: Free Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-inter-milan-vs-lazio-supercoppa-italiana-2026",
+     "pub": "2026-12-22T17:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
+     "url": "https://sports.yahoo.com/soccer/articles/marotta-inter-want-italian-core-194000245.html",
+     "pub": "2026-12-22T19:40+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Gattuso: ‘Lazio will make Inter run back and suffer too’ in Supercoppa Italiana",
+     "url": "https://sports.yahoo.com/soccer/articles/gattuso-lazio-inter-run-back-192400438.html",
+     "pub": "2026-12-22T19:24+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Supercoppa Italiana: Inter vs. Lazio official line-ups",
+     "url": "https://sports.yahoo.com/soccer/articles/supercoppa-italiana-inter-vs-lazio-185600299.html",
+     "pub": "2026-12-22T18:56+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
+     "url": "https://sports.yahoo.com/soccer/articles/supercoppa-italiana-liveblog-inter-vs-181700214.html",
+     "pub": "2026-12-22T18:17+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Inter - Lazio, en vivo: Supercopa de Italia, en directo hoy",
+     "url": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/",
+     "pub": "2026-12-22T20:23+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Diego",
+   "medios": 7,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Guardian",
+    "Infobae",
+    "Mirror",
+    "Mundo Deportivo",
+    "Ole"
+   ],
+   "primera_vez": "2026-12-21T15:59+00:00",
+   "titulares": [
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Carlos Tévez rend un vibrant hommage à Diego Maradona à la Bombonera",
+     "url": "https://www.footmercato.net/a5113717302725926220-carlos-tevez-rend-un-vibrant-hommage-a-diego-maradona-a-la-bombonera",
+     "pub": "2026-12-21T09:02+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Hitos del caso judicial por la muerte de Diego Armando Maradona",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20261222/1004265992/hitos-caso-judicial-muerte-diego-armando-maradona.html",
+     "pub": ""
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Juicio por la muerte de Diego Maradona, hoy EN VIVO: la lectura del fallo y cómo ver",
+     "url": "https://www.ole.com.ar/informacion-general/juicio-muerte-diego-maradona-vivo-lectura-fallo-veredicto-acusados-luque-cosachov-forlini-penas_0_Yr5Xk2jbQt.html",
+     "pub": "2026-12-22T12:42+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+     "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+     "pub": "2026-12-22T15:57+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Diego Maradona's doctor is jailed for 10 years after he was left to die by 'criminally responsible' aides in 'house of horrors'",
+     "url": "https://www.dailymail.com/sport/football/article-16388757/Diego-Maradonas-medical-team-guilty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-22T17:58+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Six members of Diego Maradona's medical team jailed after football legend's death",
+     "url": "https://www.mirror.co.uk/news/world-news/diego-maradona-death-medical-team-38004558",
+     "pub": "2026-12-22T16:06+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La historia de las 200 margaritas que se repartieron durante el juicio por la muerte de Diego Maradona",
+     "url": "https://www.infobae.com/deportes/rugby/2026/12/22/las-historia-de-las-200-margaritas-que-se-repartieron-durante-el-juicio-por-la-muerte-de-diego-maradona/",
+     "pub": "2026-12-22T16:43+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Neymar",
+   "medios": 7,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "ESPN",
+    "Foot Mercato",
+    "Google News EN",
+    "Infobae",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-22T14:30+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Neymar extends contract with Santos",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-22T08:34+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Neymar 'stays home,' signs contract extension with Santos through 2027",
+     "url": "https://www.espn.com/soccer/story/_/id/50854876/neymar-stays-home-extends-santos-deal-2027",
+     "pub": "2026-12-22T14:15+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Neymar extends contract with Santos until December 2027",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbzB2eE5ySXRNVU1hQ3F2VWtVdWw3MDRmekZ6S0pQZ0RaU1EwNHFVYXhtWjd4VW00c2h4bHV5QzJmRTBfRk5VanVrSW5HYk01RjlxaFFtV3JhNGVlckNtWEVlV2pxSllj?oc=5",
+     "pub": "2026-12-22T08:34+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Neymar es eterno",
+     "url": "https://as.com/futbol/internacional/neymar-es-eterno-f202612-n/",
+     "pub": "2026-12-22T09:42+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Neymar prolonge à Santos !",
+     "url": "https://www.footmercato.net/a6706693387483511947-neymar-prolonge-a-santos",
+     "pub": "2026-12-22T06:38+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La reacción de Leandro Paredes cuando le preguntaron si puede convencer a Neymar para que sea refuerzo de Boca Juniors",
+     "url": "https://www.infobae.com/deportes/2026/12/21/la-reaccion-de-leandro-paredes-cuando-le-preguntaron-si-puede-convencer-a-neymar-para-que-sea-refuerzo-de-boca-juniors/",
+     "pub": "2026-12-21T21:28+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Reforço do Avaí já teve multa rescisória maior que a de Neymar no Santos e foi interesse de Barcelona",
+     "url": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/22/reforco-do-avai-ja-teve-multa-rescisoria-maior-que-a-de-neymar-no-santos-e-foi-interesse-de-barcelona.ghtml",
+     "pub": "2026-12-22T17:00+00:00"
     }
    ]
   }
