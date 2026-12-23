@@ -1,4 +1,4 @@
-# Titulares de fútbol (2026-12-23 14:13 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-23 20:07 UTC, últimas 36 h)
 
 Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 medios; fuentes en `redes/fuentes.md`.
 
@@ -6,123 +6,124 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Chelsea | 13 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, L'Equipe, Mir | Palmer's mansion burgled as Chelsea played Villa |
-| Manchester | 11 | Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Google News | Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’ |
-| Man | 10 | BBC, Daily Mail, Football Italia, Football365, Google News EN, Mirror, Record, S | 'What happened to us can happen today' -  Man Utd's relegation warning |
-| Villa | 10 | BBC, Daily Mail, Football365, Google News AR, Google News EN, L'Equipe, Mundo De | Palmer's mansion burgled as Chelsea played Villa |
-| Arsenal | 9 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Google News EN, Mirror, | Arsenal and Palace last U21 sides to exit EFL Trophy |
-| Inter | 9 | Foot Mercato, Football Italia, FourFourTwo, Google News ES, Infobae, Kicker, L'E | How to watch Inter Milan vs Lazio: Free Streams |
+| Ronaldo | 14 | BBC, Foot Mercato, Google News AR, Google News EN, Infobae, Kicker, L'Equipe, Mu | Ronaldo scores 992nd goal as Al-Nassr win Super Cup |
+| Cristiano | 12 | AS, Foot Mercato, Google News AR, Google News EN, Infobae, Kicker, L'Equipe, Mun | Cristiano Ronaldo moves a step closer to 1,000 goals and wins trophy he&#8217;s never won before |
+| Madrid | 12 | AS, Foot Mercato, Football Italia, Football365, FourFourTwo, Google News AR, Goo | Wrexham announce major $8.2m boost after beating Real Madrid and Liverpool to global award |
+| Liverpool | 11 | Foot Mercato, Football Italia, Football365, Google News EN, Guardian, L'Equipe,  | Cody Gakpo divides opinion but he is a very effective player for Liverpool |
+| Chelsea | 10 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, Mirror, Sky S | Palmer's mansion burgled as Chelsea played Villa |
+| Man | 9 | BBC, Daily Mail, Football Italia, Football365, Google News EN, Mirror, Sky Sport | 'What happened to us can happen today' -  Man Utd's relegation warning |
+| Iraola | 9 | BBC, Foot Mercato, Football Italia, Google News EN, Guardian, L'Equipe, Mundo De | Ekitike, Bradley recovery 'slower than expected' - Iraola |
+| Manchester | 9 | Foot Mercato, Football Italia, Football365, FourFourTwo, Guardian, L'Equipe, Mun | Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’ |
+| Arsenal | 8 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, L'Equipe, Mirror, talkS | Arsenal must 'minimise risk' to Saka - Arteta |
 | Ipswich | 8 | BBC, Daily Mail, Football365, Guardian, L'Equipe, Mirror, Planet Football, talkS | Ipswich close to appointing England assistant Barry |
-| Lazio | 8 | Foot Mercato, Football Italia, FourFourTwo, Guardian, Infobae, Kicker, L'Equipe, | ‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini |
-| Aston | 8 | Daily Mail, Football365, Google News EN, L'Equipe, Mundo Deportivo, Ole, Yahoo,  | Unai Emery says sorry to Aston Villa star for furious touchline outburst |
-| Maresca | 7 | BBC, Foot Mercato, Google News EN, Guardian, Mirror, Mundo Deportivo, Yahoo | Maresca happy with Donnarumma despite mistakes |
-| Christmas | 7 | BBC, FourFourTwo, Google News EN, Planet Football, Sky Sports, Yahoo, talkSPORT | Ex-midfielder Barton in prison for Christmas as bail refused |
-| Barry | 7 | BBC, Daily Mail, Football365, Guardian, L'Equipe, Mirror, talkSPORT | Ipswich close to appointing England assistant Barry |
+| England | 7 | BBC, Daily Mail, Google News EN, Guardian, Mirror, Sky Sports, talkSPORT | Ipswich close to appointing England assistant Barry |
 | Toney | 7 | BBC, Daily Mail, Foot Mercato, Football365, Mirror, Sky Sports, talkSPORT | Man Utd consider move for England striker Toney |
-| Bellingham | 7 | BBC, Daily Mail, Foot Mercato, Google News EN, L'Equipe, Mirror, talkSPORT | Bellingham takes nan as he is honoured by hometown |
-| Anthony | 7 | Daily Mail, Football365, Guardian, L'Equipe, Mirror, Planet Football, talkSPORT | England assistant Anthony Barry in talks to become Ipswich manager |
-| Madrid | 7 | AS, Foot Mercato, FourFourTwo, Mundo Deportivo, Ole, Yahoo, ge.globo | “It’s like putting Real Madrid into the Albanian third division” How football video games lost their soul |
-| England | 6 | BBC, Daily Mail, Guardian, Mirror, Sky Sports, talkSPORT | Ipswich close to appointing England assistant Barry |
-| Six | 6 | BBC, Football365, Guardian, L'Equipe, Mirror, Planet Football | Six members of Maradona's medical team guilty of contributing to his death |
-| Liverpool | 6 | Foot Mercato, Football365, Mirror, Sky Sports, Yahoo, talkSPORT | Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February |
-| Cole | 6 | Daily Mail, Mirror, Mundo Deportivo, Yahoo, ge.globo, talkSPORT | Cole Palmer&#8217;s mansion raided by thieves during Chelsea match while girlfriend was in house |
-| Gattuso | 6 | AS, Foot Mercato, Football Italia, L'Equipe, Mundo Deportivo, ge.globo | Revancha de Gattuso |
-| Utd | 5 | BBC, Football365, Mirror, Sky Sports, Yahoo | Man Utd consider move for England striker Toney |
-| Tottenham | 5 | BBC, Daily Mail, Football Italia, Football365, talkSPORT | Richarlison agrees to join Trabzonspor from Tottenham |
-| Trafford | 5 | Football365, Google News EN, Guardian, Mirror, Yahoo | Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’ |
-| Diego | 5 | Daily Mail, Guardian, Infobae, L'Equipe, Mirror | Six members of Diego Maradona’s medical team convicted over footballer’s death |
+| Mourinho | 7 | AS, Foot Mercato, Football365, Google News ES, Mundo Deportivo, Yahoo, ge.globo | Man Utd: Romano delivers shock Mourinho &#8216;message&#8217; on signing &#8216;perfect&#8217; Real Madrid sta |
+| Arteta | 6 | BBC, Football365, FourFourTwo, Guardian, Mirror, Mundo Deportivo | Arsenal must 'minimise risk' to Saka - Arteta |
+| Al-Nassr | 6 | BBC, Foot Mercato, Google News EN, L'Equipe, Yahoo, ge.globo | Ronaldo scores 992nd goal as Al-Nassr win Super Cup |
+| Christmas | 6 | BBC, Daily Mail, Google News EN, Planet Football, Yahoo, talkSPORT | Ex-midfielder Barton in prison for Christmas as bail refused |
+| Maresca | 6 | BBC, Foot Mercato, Guardian, L'Equipe, Mirror, Yahoo | Maresca happy with Donnarumma despite mistakes |
+| Villa | 6 | BBC, Daily Mail, Football365, Google News EN, Guardian, L'Equipe | Palmer's mansion burgled as Chelsea played Villa |
+| Barry | 6 | BBC, Daily Mail, Football365, Guardian, L'Equipe, Mirror | Ipswich close to appointing England assistant Barry |
+| Bellingham | 6 | BBC, Daily Mail, Guardian, L'Equipe, Record, talkSPORT | Bellingham takes nan as he is honoured by hometown |
+| Lazio | 6 | Football Italia, FourFourTwo, Guardian, Infobae, L'Equipe, Yahoo | ‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini |
+| Anthony | 6 | Daily Mail, Football365, Guardian, L'Equipe, Mirror, Planet Football | England assistant Anthony Barry in talks to become Ipswich manager |
+| Day | 6 | Daily Mail, FourFourTwo, Google News EN, Mundo Deportivo, Ole, talkSPORT | What time is Newcastle vs Man City and where to watch Boxing Day clash as fans angered by schedule |
+| Boxing | 6 | Daily Mail, FourFourTwo, Google News EN, Mundo Deportivo, Ole, talkSPORT | What time is Newcastle vs Man City and where to watch Boxing Day clash as fans angered by schedule |
+| Messi | 6 | AS, Google News AR, Infobae, Mundo Deportivo, Ole, Planet Football | Can you name all 28 players who have played alongside both Messi & Ronaldo? |
 
 ## Titulares por medio
 
-**BBC** (30)
+**BBC** (31)
+- Who is in Ballon d'Or contention at halfway point?
+- Arsenal must 'minimise risk' to Saka - Arteta
+- Ronaldo scores 992nd goal as Al-Nassr win Super Cup
 - The lost art of nicknames, and why Brazilians are dropping them
-- Maresca happy with Donnarumma despite mistakes
 - 'What happened to us can happen today' -  Man Utd's relegation warning
-- Palmer's mansion burgled as Chelsea played Villa
-- McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks
-- Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge
 - Ex-midfielder Barton in prison for Christmas as bail refused
-- 'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?
-- Ipswich close to appointing England assistant Barry
-- Bolton defender Taylor charged with rape
-- Kerr to rejoin Chelsea - just six months after leaving
-- Sunderland want Amad return - Wednesday's gossip
+- Ekitike, Bradley recovery 'slower than expected' - Iraola
+- Promes drug smuggling sentence extended
+- Maresca happy with Donnarumma despite mistakes
+- Palmer's mansion burgled as Chelsea played Villa
+- Sunderland's Brobbey suffers 'significant' injury setback
+- Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge
 
-**Guardian** (16)
-- The 100 best male footballers in the world 2026 – Nos 100-11
-- ‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini
+**Guardian** (17)
+- Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk
 - Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’
-- Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing
+- Cody Gakpo divides opinion but he is a very effective player for Liverpool
 - Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’
+- Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing
+- ‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini
+- England assistant Anthony Barry in talks to become Ipswich manager
 - Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr
 - After review: a clear and obvious history of football’s first decade with VAR
-- England assistant Anthony Barry in talks to become Ipswich manager
-- The 100 best footballers of 2026: put your questions to our football team
-- The intense FA camps turning young ‘hobby referees’ into future professionals
-- Miles better? The running data that could help Premier League teams go the distance
-- Six members of Diego Maradona’s medical team convicted over footballer’s death
+- New York Cosmos to cease operations amid unpaid wages and ownership breakdown
+- Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony
+- Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa
 
 **Sky Sports** (20)
-- World Darts Championship LIVE! Kumar a set down to Joyce with Soutar to come
+- Audition time - can 'matured' Richardson revive NFL career?
+- World Darts Championship LIVE! Searle plays Crabtree after Hopp stuns Nijman
+- VOTE: Best Premier League goal of 2026
+- Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest
+- Paul shoves Doumbe as security separate them in weigh-in scuffle
 - O'Reilly agrees contract extension as Man City appeal verdict looms
 - Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ
 - Hussain: Why I'd keep Tribe in England side for second Test
 - Cameron: I've earned my spot as one of the pound-for-pound best
+- Robinson: I nearly quit cricket but topping ICC rankings is surreal
+- Hitchens to fight Rodriguez on February 5 live on Sky Sports
 - Club legend Kerr to rejoin Chelsea Women
-- Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February
-- Doumbe vows to end Jake Paul's boxing career
-- Man Utd consider Toney move as January striker search intensifies
-- Yafai fighting back from nightmare year to start world title charge
-- Carse avoids England ban following nightclub incident
-- Japanese tennis player Santillan handed longest-ever doping ban
 
-**talkSPORT** (33)
-- Championship player charged with rape and placed under immediate suspension
-- What time is Newcastle vs Man City and where to watch Boxing Day clash as fans angered by schedule
-- Alex Ferguson and David Beckham left bitterly disappointed about Man United at Christmas bash
-- EFL lifts transfer embargo in huge survival boost for struggling club
-- Lionel Messi’s MLS Cup absence exposes harsh US football reality despite epic World Cup summer
-- What time is Hull City vs Liverpool and where to watch Boxing Day clash as Tigers top scorer ruled out
-- Man City to suggest their own punishment in any potential sanctions hearing
-- talkSPORT tips – Best football bets and expert advice for Wednesday 23 December
-- Cole Palmer&#8217;s mansion raided by thieves during Chelsea match while girlfriend was in house
-- Paul Scholes tells Man United to make shock move for striker, 38, as Ivan Toney deal ruled out
-- Cole Palmer will never play for England again &#8211; there are eight players in front of him
-- Chelsea told to re-sign former player who made one Premier League appearance for them
+**talkSPORT** (40)
+- Cristiano Ronaldo moves a step closer to 1,000 goals and wins trophy he&#8217;s never won before
+- Erling Haaland transfer would ruin Premier League and expose brutal reality
+- Jake Paul vs Cedric Doumbe betting tips and predictions plus talkSPORT BET free bet offer
+- EFL club banned from signing players for a fee in January
+- New Premier League star requests mask for celebration if he scores against Chelsea
+- Wrexham announce major $8.2m boost after beating Real Madrid and Liverpool to global award
+- Jeff Stelling fumes at horror National League schedule over Christmas
+- England trio given damning review by Italian football expert after blockbuster moves
+- Premier League urged not to ever consider deeply controversial schedule change
+- Huge mystery donation lands for Merry Guffmas after David Beckham pledge
+- Team of the season: Arsenal and Brighton the only clubs with two players
+- Everton defender Michael Keane eyed up for Premier League switch next month
 
 **Daily Mail** (39)
+- Man United's January striker targets RANKED: Why Ivan Toney fits the profile, reasons for avoiding Jean-Philippe Mateta - and is Paul Schole
+- Liverpool's Christmas crisis: FOUR top stars could miss Boxing Day trip to Hull with Virgil van Dijk an injury doubt and Victor Munoz missin
+- Cole Palmer back in training after being shaken up by break-in at £4.5m mansion... as Newcastle boss Matthias Jaissle hits back at Sven Botm
+- Senne Lammens reveals Mauricio Pochettino's training regime came as a 'big shock' - and admits Man United's players used to 'do what they wa
+- 'Everyone knows I've had my hair and teeth fixed': Ex-Liverpool boss Jurgen Klopp reveals secrets of his transformation - and three-stone we
+- EFL footballer Richard Taylor charged with rape - and is recalled from his loan move and suspended immediately
 - Premier League's festive fixture difficulty rankings: Rock-bottom Man United must capitalise on relegation rivals' tricky matches, Spurs fac
 - Inside the criminal killing of Diego Maradona: How prosecutors disgusted court with graphic photos, his 'House of Horrors' deathbed scene - 
-- 'When's the penny going to drop? Almost giving two fingers to the club and fans': Roy Keane slates nightclub-partying Marcus Rashford and su
 - Paul Scholes tells Man United to sign Robert Lewandowski, 38, on loan to save them from relegation - after his wife raised concerns about ne
 - Behind the scenes of Nottingham Forest's academy: We spent two days with the workaholics turbocharging the club's production line - these ar
 - Who are the new names on Man United transfer shortlist? Is Roberto Fernandez joining? Will Amad Diallo and Joshua Zirkzee leave? NATHAN SALT
 - Chelsea and England star Cole Palmer's '£4.5m mansion is ROBBED during Blues' 2-0 defeat by Aston Villa with his girlfriend Olivia Holder in
-- Anthony Barry now leading contender to take Ipswich job - and leave role with England as Thomas Tuchel's No 2 ahead of Euro 2028
-- Man United add Ivan Toney to their January transfer targets as they look to avoid relegation - but Red Devils would have to pay striker £1.2
-- The curious case of Roberto De Zerbi's Tottenham: Jury is out on £400m-worth of signings, results vary wildly but the mood has lifted - and 
-- Think of the fans! Now Manchester City supporter groups beg Premier League to consider the impact of severe sanctions on paying public and o
-- Diego Maradona's doctor is jailed for 10 years after he was left to die by 'criminally responsible' aides in 'house of horrors'
 
 **Mirror** (25)
+- Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration
+- Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'
+- Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window
+- Man Utd's new approach under Mauricio Pochettino could force coach into new job
+- Buy Women’s Football News - January 2027 edition
+- Mikel Arteta issues challenge to Arsenal upon return to their happy place at Crystal Palace
+- Arsenal injury update as Mikel Arteta admits he needs Bukayo Saka to overcome 'last step'
+- Liverpool injury update with Virgil van Dijk blow as two stars endure 'slow' recovery
+- Cole Palmer update given after Chelsea star's home burgled with girlfriend inside
+- Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip
+- Paul Scholes urges Man Utd to sign Robert Lewandowski in desperate bid to avoid relegation
 - Bolton Wanderers player Richard Taylor charged with rape after police investigation
-- Transfer news LIVE: Toney linked with shock Man Utd move, Arsenal scout defender, Liverpool latest
-- Man Utd see ANOTHER transfer target ruled out after Mauricio Pochettino admission
-- Enzo Maresca makes defiant 114 charges claim as Man City star agrees new deal despite appeal
-- Man Utd player ratings: Four players handed 2/10 with just one 7/10 after dreadful 2026/27
-- Ivan Toney on Man Utd's January radar but astronomical wages could prove stumbling block
-- Arsenal’s stunning starting XI after January window with £335m approved
-- Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home
-- Man Utd braced for another protest at Old Trafford with demands made over new stadium plans
-- Anthony Barry poised to join Ipswich in blow to Thomas Tuchel and England before Euro 2028
-- Man Utd January transfers: State of play with three stars targeted and six ready to leave
-- 8 moments that defined Man Utd's 2026 as brief highs turn to the ultimate low
 
 **Telegraph** (0)
 
 **90min** (0)
 
 **Planet Football** (10)
+- Which Premier League team has dropped the most points from winning positions in 2026-27?
 - Can you name the 30 most expensive transfers between Premier League clubs?
 - Six footballers who got suspiciously suspended for Christmas: Parlour, Nolan…
 - Can you name the top scorer from every Champions League season?
@@ -132,9 +133,9 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - Can you name the top 20 German goalscorers in the Premier League?
 - Can you name the top Premier League appearance maker for every nation N-Z?
 - Zinedine Zidane’s Euro 2004 backheel was humanity’s crowning achievement
-- The 10 Premier League stars who’ve lost the most market value in 2026
 
-**FourFourTwo** (14)
+**FourFourTwo** (12)
+- 'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pu
 - “They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nema
 - "PSG’s now-iconic colour palette of blue, white, red, white, blue came about after their fashion designer president saw a Ford Mustang that 
 - “It’s like putting Real Madrid into the Albanian third division” How football video games lost their soul
@@ -146,216 +147,215 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 me
 - “I invited my family and friends to watch me on Boxing Day, then Dick Advocaat subbed me in the first half. I felt humiliated” Former Ranger
 - "Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance" Loch Ness F
 - “Why did we believe we could beat them? Were we stupid?" - Trevor Sinclair on Brazil's brilliant 2002 squad
-- Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?
 
-**Football365** (39)
+**Football365** (33)
+- Lammens says Man Utd players &#8216;did what they wanted&#8217; under Carrick before Pochettino &#8216;shock&#8217; to the system
+- Newcastle vs Man City prediction: Barnes and Doku to shine in score draw
+- Man Utd: Romano delivers shock Mourinho &#8216;message&#8217; on signing &#8216;perfect&#8217; Real Madrid star in January
+- Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet
+- Arsenal in attendance to watch USA star impress with entourage aware of interest
+- Shearer, Richards name Man Utd star who must not play during relegation fight &#8211; &#8216;I don&#8217;t think it&#8217;s good&#8217;
+- Aston Villa v Leeds prediction: Euro hopefuls to play out low-scoring draw
+- Roberto Fernandez: Man Utd told Espanyol won&#8217;t consider 10-goal striker&#8217;s sale
+- Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment
 - Man Utd choose Bruno Fernandes replacement with decision reached on selling in January
 - Aston Villa star drops &#8216;didn&#8217;t know&#8217; claim as PSG and Barcelona look to steal in
 - Man City FFP: Expert makes &#8216;appropriate punishment&#8217; claim after appeal hearing with settlement off
-- Man Utd &#8216;green light for five £229m January transfers&#8217; revealed as two deals TERMINATED
-- Tottenham reach agreement with Man Utd target as Spurs &#8216;accelerate&#8217; priority first 2027 signing
-- Alan Shearer claims Man Utd &#8216;going down&#8217; on one condition as he makes &#8216;hugely embarrassing&#8217; claim
-- Man Utd tipped to sign Jarrad Branthwaite in January on one condition
-- Liverpool choose FOUR top priority signings as £59m January arrival set to &#8216;advance&#8217; on one condition
-- Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January
-- Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool
-- Man City FFP: City backed for breaching &#8216;unjust rules&#8217; as real reason for &#8216;hysterical outrage&#8217; revealed
-- Ipswich Town&#8217;s Anthony Barry appointment is no surprise to anyone in Ipswich
 
 **Yahoo** (40)
-- THE ROSSONERE SET THEIR SIGHTS ON 2027
-- Julian Ward faces major recruitment decisions as Liverpool assess summer targets
-- Celtic to &#39;robustly&#39; defend O&#39;Neill over SFA charge
-- 🚨 Jesús Vázquez suffers a muscle tear in his right thigh
-- &#39;I won&#39;t be a Grinch&#39; - will struggling sides be able to enjoy Christmas?
-- Inter postpone Dimarco tests after Supercoppa Italiana injury withdrawal
-- Match Officials: Stuart Attwell to referee Newcastle vs Manchester City (Premier League)
-- Report Roma want Gittens and Dorgu with Kone the key
-- Sheff Utd striker One extends contract
-- Bolton suspend Richard Taylor as footballer charged with rape
-- A key pillar of the future for Manchester City is going nowhere
-- Luis Enrique rules out potential Barcelona return, names former players as future coaches for club: &#8216;The years have passed&#8217;
+- Real Madrid congratulate Cristiano Ronaldo on Saudi Super Cup win
+- Mastantuono frustration not reflected in Fiorentina playing time
+- Real Madrid set for talks with Serie A outfit to review teenage prodigy&#8217;s loan spell
+- Newcastle vs Manchester City (Premier League): Match Preview, Team News, Head to Head, How to Watch
+- Rangers Handed Transfer Verdict On 22-Year-Old Defender: Should They Cash In Next Summer?
+- Ronaldo scores 992nd goal as Al-Nassr win Super Cup
+- Manchester United make inquiry for Juventus star defender Gleison Bremer
+- Barcelona resume efforts to sign Moroccan talent; player ready to snub Man City, Chelsea for Catalonia
+- Newcastle United Act On A 15-Year-Old Midfielder: Can They Keep Manchester City At Bay?
+- Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting
+- Confirmed: Real Madrid trio nominated for La Liga awards for December
+- 🏅 Ballon D&#39;OneFootball 2026: the knockout king ranks 2nd on the list
 
 **Google News EN** (40)
 - Fantasy Football Scout: Gameweek 17 hints, tips and advice
+- Football for a Fiver again v Stevenage!
+- Mario on his first taste of festive football
+- Supporter Information: Kilmarnock (A)
+- Who scored the best Premier League goal of 2026?
+- Next Royal Shrovetide Football turners up chosen
+- Faith, Football and Festive Spirit | Foundation | Latest News
 - Celebrating family, football and festive traditions across the EFL
-- Gillingham Football Club brings Christmas cheer to children’s wards
-- Transfer Centre LIVE! Football transfer news, updates and rumours
-- McInnes Keen To Build On Impressive Run
-- Inside the Legia Warsaw football violence at Aston Villa stadium
-- Cedwyn Scott departs for Heed return
-- Preview: Hornchurch FC (H)
-- Fantasy football matchup ranks: Tucker in favorable spot; Corum faces tough test
-- What can Brazilian football teach us about government innovation?
-- Ports successful in appeal against Chapman red card
-- KONSILEO BECOME ASSOCIATE PARTNER
+- Invermen earn late Limavady win
+- Football pitches: cities’ allies in the fight against climate change
+- Birmingham City Football Club
+- Match Preview: Salford City (A)
 
 **AS** (27)
+- Gloria para Cristiano
+- Laporta se lo pide todo
 - Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando”
-- Sorpresas en el vestuario culé
 - El Madrid también cierra la puerta a Militao
 - Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...
-- Arthur: “Estaba en la playa jugando con Messi y Suárez, pensé que era el mejor día de mi vida”
-- Revancha de Gattuso
-- Le preguntan a Luis Enrique si entrenaría al Madrid y deja una respuesta que se va a hacer viral
-- Roberto, alternativa del Milan a Endrick y apuesta firme de la Premier
-- El Cádiz, en situación crítica
-- Supermán Diomande
-- Beñat Prados se rompe el cruzado, adiós a la temporada
-- Preguntas y respuestas sobre la condena del Supremo a Luis Rubiales
+- Aspas extrae el lado positivo de la crisis: “Esto nos viene bien para el futuro”
+- La aparición de Mourinho en el mensaje de Navidad del Real Madrid con una promesa que encantará al madridismo
+- Las Navidades de Paco López
+- Messi felicita las Navidades con la camiseta del Eldense
+- Sorpresas en el vestuario culé
+- No basta con mirar al frente
+- El Betis impulsa una iniciativa de restauración forestal en Almonte
 
 **Mundo Deportivo** (40)
-- 'No' del Real Madrid al Manchester United por Militao
-- La razón por la que el PSG ha descartado el fichaje de Julián Alvarez
-- El 'recado' de Luis Enrique a Mourinho por las críticas arbitrales
-- Desmond 5.0, el último spot navideño del Atlético deja un recado a la inteligencia artificial
-- La historia de Yussif Saidu: el corazón de África que late en el Real Zaragoza
-- El ex jugador del Manchester City que pasará la Navidad en la cárcel
-- La imagen más navideña de Huijsen
-- Anoeta roza los 30.500 espectadores de media en 2026 pero la asistencia cae en el tramo final
-- Szczesny ve cerca su despedida del Barça
-- Luis Enrique elogia al Barça de Flick pero 'se pide' al Madrid: "Me gustaría jugar contra Mourinho"
-- Más lío en el Bayern por el trato del club a Musiala: "Lamentable, deberían pedirle perdón"
-- Las vacaciones de Diomande: una camiseta de Vinicius y haciéndose fotos con aficionados del Barça
+- El regalo de Vinicius a los canteranos del Alverca
+- Así vivió el árbitro el Deportivo-Real Madrid
+- Problemas para Iraola de cara al Boxing Day
+- La charla entre Patri y Rodri, los dos cerebros del Barça
+- Blancas Navidades para Camavinga
+- Cristiano Ronaldo, título y otro gol más hacia los 1.000
+- Barçaland ilumina la Navidad culé
+- Araujo, del enorme elogio de Gary Neville a su amor al Barça: "No me he ido del todo"
+- El Liverpool vuelve a la carga y prepara una oferta de casi 60 millones de euros
+- El Real Madrid, el club europeo más afectado económicamente por las lesiones la temporada pasada
+- Iñaki Williams se pierde el primer partido del Athletic de 2027 por sanción
+- Messi felicita la Navidad al Eldense y apela a la unidad
 
 **Google News ES** (40)
 - El futuro del fútbol se cita en Zubieta
+- Selección Española Femenina de fútbol hoy en el Mundial de Brasil 2027: cuándo juega España su próximo partido, canal, TV y dónde ver online
 - El Campo de Fútbol Municipal Las Veredillas acoge este sábado, 26 de diciembre, un partido a beneficio de los enfermos de Esclerosis Lateral
-- Rafael Louzán felicita la Navidad en nombre del fútbol español: "Hemos unido a un país entero"
+- Vídeo | Así es la CS League, la liga de moda del fútbol amateur en Castellón
+- Los campos de fútbol, aliados de las ciudades frente al cambio climático
+- La Liga Benjamín de Fútbol-sala se despidió con la última jornada del año
+- La Almunia recuperará con 2027 la Liga Local de Fútbol Sala y la Gala del Deporte
+- Sí hay fútbol hoy 23 de diciembre, así puedes ver a la Hormiga González en el Olympiacos vs AEK: Horario y can
+- El XXV Torneo de Navidad 4x4 de fútbol sala de Alcázar reunirá a 66 equipos
+- El balance del 2026 del fútbol cordobés en Tercera RFEF: el Egabrense acompaña a Córdoba B y Pozoblanco
 - Clinic de Navidad de Fútbol Sala (hasta el 5 enero)
-- Duro golpe policial a las camisetas falsas de fútbol antes de las Navidades
-- El Constitucional corrige al Supremo por la discriminación en el fútbol femenino
-- Torneo de Navidad: el fútbol base llega a Santa Quiteria
-- El 27 de diciembre tendrá lugar la segunda edición del Torneo de Navidad de Fútbol Sala dedicado a David Luque Torres
-- Golpe al negocio de las camisetas falsas de fútbol: siete detenidos y más de 130.000 equipaciones incautadas
-- El boleto del desaparecido club de fútbol
-- Tamara Falcó comparte en vídeo el partido de fútbol que ha enfrentado a los Onieva y los Verdasco antes de Navidad: Ana Boyer y los niños, e
-- La Policía intercepta en Valencia y Alicante 131.071 camisetas de fútbol falsas y detiene a un chino y 6 se...
+- Un nuevo barrio del tamaño de 29 campos de fútbol para Pontevedra
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
-- Inter postpone Dimarco tests after Supercoppa Italiana injury withdrawal
-- Report Roma want Gittens and Dorgu with Kone the key
-- Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub
-- Malen could become Roma’s highest-paid player with new contract to fend off Man United
-- What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter
-- Lazio win Supercoppa Italiana but Gattuso has another trend to reverse in Serie A
-- Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter
-- Chivu not at immediate risk despite Supercoppa disappointment against Lazio
-- How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed
-- Today’s Papers: Super Lazio, Inter disappoint, Gattuso masterpiece
-- Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’
-- Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam
+- Tchatchoua Wolverhampton situation a problem for Udinese
+- Mastantuono frustration not reflected in Fiorentina playing time
+- Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting
+- Report Maxi Araujo back on Milan radar for under €40m
+- Lotito lashes out at Lazio fans, Sarri and media after Supercoppa success
+- Galliani message for Mancini: ‘Italy must go for victory in EURO 2028’
+- Premier League clubs want Thuram, but Inter discussing new contract
+- Report Bremer targeted by Manchester United as Juventus set €50m asking price
+- Report Mandas targeted by Real Madrid and Atletico Madrid after heroic Lazio displays
+- Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence
+- Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo
+- Lazio fans welcome team back home after Supercoppa triumph
 
 **Kicker** (20)
-- Als Fink für den KSC die Bayern aus dem Pokal schoss
-- Mexikanisches Finale stellt Zuschauer-Weltrekord auf
-- Hürzelers Lobeshymne auf Vuskovic: "Mentalität eines Champions"
-- Trier befördert Wilde offiziell zum Cheftrainer
-- Das sind die Zweitliga-Trainer der Saison 2026/27
-- Die 1:0-Mannschaft spielt plötzlich 5:6
-- Früherer Eintracht-Präsident Ohms ist tot
-- Neuer KSC-Trainer bestätigt: Fink folgt auf Senft
-- "Haben sich sehr um mich bemüht": Porath geht nach Osnabrück
-- Die Winter-Neuzugänge der Zweitligisten im Überblick
-- Die Trainer in der 3. Liga für die Saison 2026/27
-- Zweikampf-Ass beim HSV und Mahmutovic zweimal vorn: Top-Werte der Bundesliga-Hinrunde
+- Auch dank 992. Karrieretor: Cristiano Ronaldo feiert Titel Nummer 38
+- New York Cosmos verschwindet vorerst wieder von der Bildfläche
+- Auch Maschmeyer hilft: "Wichtige Schritte" für Rettung des TSV Havelse unternommen
+- Verrückte Ergebnisse und ein neuer alter Meister: Das internationale Jahresquiz
+- Alle Infos zum Winter-Transferfenster - und was im Europapokal gilt
+- Wer in Europa seinen Tabellenplatz am stärksten verbesserte - und verschlechterte
+- Die Winter-Zugänge der Drittligisten im Überblick
+- Die Winter-Neuzugänge der Frauen-Bundesliga im Überblick
+- Grüll und Werder: Im Gleichschritt aus dem Tritt geraten
+- "Einer der besten Trainer der Bundesliga": Wehrle kündigt Vertragsgespräche mit Hoeneß an
+- Vereinslos seit Sommer: Bell Bell unterschreibt in Regensburg
+- Vollspann, Fallrückzieher, Glanzparade: Die Top 10 des Jahres 2026
 
 **L'Equipe** (40)
-- Le recours du Red Star rejeté, Clermont déclaré vainqueur par la FFF et qualifié pour les 16es de finale de la Coupe de France
-- 543 matches à Lyon : après avoir dépassé Serge Chiesa, Wendie Renard est devenue la joueuse la plus capée de l'histoire de l'OL
-- Vinicius Junior sur la question du racisme : « Ce que j'ai enduré sur le terrain est insignifiant comparé à ce que vivent les gens en dehors
-- La bascule, une saison pour devenir pro
-- Quincy Promes condamné à huit ans de prison pour trafic de drogue et agression au couteau
-- Bellingham nommé citoyen d’honneur de sa ville natale
-- Le PSG et Concarneau s'affronteront finalement à Guingamp en 16es de finale de la Coupe de France
-- Pourquoi il faut regarder « La bascule », notre première série documentaire
-- Le bilan de la première partie de saison en chiffres
-- Nico O'Reilly proche d'une prolongation avec Manchester City
-- Le communiqué poétique d'Endoume, qui recevra l'OL à Martigues en Coupe de France : « Nous irons avec la force d'un quartier défendre tout c
-- Le « père Noël » Raphinha a organisé une distribution de cadeaux de Noël aux familles défavorisées de son quartier d'origine au Brésil
+- Diego Simeone, 15 ans sur le banc des Colchoneros !
+- L'affaire personnelle entre Philippe Diallo et Gianni Infantino qui avive l'affrontement pour la présidence de la FIFA
+- Face au PSG en 16es de finale de Coupe de France, Concarneau évoluera en terrain connu au Roudourou de Guingamp
+- Djebril Cornitte, l'ancien directeur sportif de Châteauroux, recruté par Anderlecht
+- Cristiano Ronaldo frappe encore en finale de Supercoupe d'Arabie saoudite avec Al-Nassr contre Al-Ahli et n'est plus qu'à huit unités des 10
+- Faites votre onze de l'année
+- Série « Les esthètes oubliés » (3/5) : Bernd Schuster, « l'Ange blond » qui avait un caractère noir
+- Luis Enrique ne se voit pas entraîner un autre club pour le moment : « Le PSG est le club où je passerai le plus grand nombre d'années »
+- La convalescence d'Hugo Ekitike « plus lente que prévu » selon son entraîneur à Liverpool, Andoni Iraola
+- « Un autre football est possible » : le « Players' Council », ce projet porté par Varane, Flamini et Hegerberg et qui veut faire entendre la
+- Le défenseur équatorien Piero Hincapié prolonge à Arsenal jusqu'en 2032
+- Richard Taylor, le défenseur de Bolton prêté à Bromley, a été inculpé pour viol
 
 **Foot Mercato** (40)
-- PSG : Luis Enrique juge la concurrence en Ligue des champions
-- Chelsea : le terrible double fiasco à plus de 100 M€ des Blues
-- Karim Adeyemi devrait encore coûter cher au FC Barcelone
-- Coupe de France : on connait enfin l’affiche du dernier 16e de finale
-- PSG : Luis Enrique lâche ses vérités sur son retour rêvé au FC Barcelone
-- Strasbourg : Jacobo Ortega pense déjà à Chelsea
-- La Premier League a reçu une curieuse lettre dans l’affaire Manchester City
-- Piero Hincapié prolonge à Arsenal
-- Quincy Promes condamné à 8 ans de prison
-- Coupe de France : on sait où se jouera Concarneau - PSG
-- Le Barça blinde Marc Bernal
-- Manchester United déjà refroidi pour Ivan Toney
+- Ajax Amsterdam : Rayane Bounida, la star des réseaux sociaux qui a déjoué les pronostics
+- FIFA : Gianni Infantino cherche à venger Noël Le Graët avec Philippe Diallo
+- Côme réclame une fortune pour l’une de ses révélations
+- Benfica blinde Gianluca Prestianni jusqu’en 2031
+- Jean-Claude Abeddou, directeur sportif de Marseille Endoume : « ça aurait été un plaisir de jouer au Vélodrome »
+- PSG : Fernando Hierro dévoile la recette gagnante de Luis Enrique
+- Manchester City : deux nouveaux prétendants pour Rayan Aït-Nouri
+- Al-Nassr : nouveau titre pour Cristiano Ronaldo
+- L’OL fonce sur l’un des meilleurs buteurs de Liga !
+- Barça : Luis Enrique aurait pu faire son retour
+- Tottenham prépare un joli cadeau à 35 M€ pour Roberto De Zerbi
+- Les propos cash d’Adrien Rabiot sur ses passages au PSG et à l’OM
 
 **Record** (20)
-- <![CDATA[ Dragões voltam às críticas: «Queriam mais amarelos ao FC Porto e tiveram-nos. Também nos queriam fora do 1.º lugar...» ]]>
-- <![CDATA[ Figura do basquetebol italiano sofreu com problemas psiquiátricos: «Queria voltar a ficar triste e chorar» ]]>
-- <![CDATA[ Antigo internacional holandês Quincy Promes condenado a oito anos de prisão ]]>
-- <![CDATA[ Sporting volta ao trabalho em Alcochete: o plano para o Natal e a situação da dupla que surgiu com ligaduras ]]>
-- <![CDATA[ Renato Sanches pode rumar ao  Nacional de Montevideo: 'vice' promete fazer "todos os esforços" ]]>
-- <![CDATA[ Prenda no sapatinho: Prestianni renova pelo Benfica e sobe cláusula ]]>
-- <![CDATA[ Filipa Patão admite sonho de assumir a Seleção Nacional... um dia ]]>
-- <![CDATA[ Jogador do Manresa denuncia ter sido vítima de assédio sexual no aeroporto de Barcelona ]]>
-- <![CDATA[ Leões de Portugal criticam arbitragem no Sporting-Estoril: «Aconteceram coisas completamente sem sentido» ]]>
-- <![CDATA[ Apito Record: a importância da TV, contactos na área, mãos e leis que se ensinaram ]]>
-- <![CDATA[ Rodrigo Zalazar cresce e aparece: do trabalho com a psicóloga à meta de golos no Sporting ]]>
-- <![CDATA[ Lammens e as diferenças no Man. United com Pochettino: «Cada um fazia o que queria para se preparar para o jogo» ]]>
+- <![CDATA[ Uma responsabilidade coletiva ]]>
+- <![CDATA[ O declínio da Federação Portuguesa de Futebol ]]>
+- <![CDATA[ «Estou tão chateado contigo. A quantidade de insónias...»: Guardiola lembra dores de cabeça com Klopp ]]>
+- <![CDATA[ Benfica vence no Azerbaijão e assegura segunda fase da Taça Europeia de basquetebol ]]>
+- <![CDATA[ Ninguém gosta de Boobie: ator de GTA 6 recebe ameaças de morte ]]>
+- <![CDATA[ Real Madrid prepara renovação de Bellingham ]]>
+- <![CDATA[ FC Porto fecha fase de grupos da Champions com derrota e enfrenta Alba Berlin no play in ]]>
+- <![CDATA[ Estrela da Amadora distribui sorrisos na ala pediátrica do Hospital Amadora-Sintra ]]>
+- <![CDATA[ Petro de Alexandre Santos perde com Wiliete no Girabola ]]>
+- <![CDATA[ Treinador e jogadoras da equipa feminina do Benfica visitam instituição de acolhimento ]]>
+- <![CDATA[ Golos portugueses na Taça da Turquia ]]>
+- <![CDATA[ Treino do Benfica com companhia especial e muitos sorrisos ]]>
 
 **Ole** (10)
-- Conmebol hizo oficial cuánto recaudó Boca por la Sudamericana: la comparación con Palmeiras
-- Cómo hace Di Carlo para no nombrar a Boca: chicanas por los hinchas, el rating y "las donas"
-- Video: el gesto de Nico Paz con un hincha del Como
-- El gran gesto de Raphinha: envió un camión cargado de regalos para las familias de su ciudad natal
-- Boca defiende la corona: cómo le fue cada vez que debutó ante un rival del Interior
-- Asaltaron la casa de una estrella del Chelsea mientras enfrentaban al Aston Villa: su pareja estaba dentro
-- El Cholo Simeone cumple 15 años al frente del Atlético Madrid: récord absoluto y renovación en puerta
-- Arde la Fiorentina de Mastantuono: los hinchas dijeron basta y convocaron a una protesta
-- River, hoy EN VIVO: Ponzio 2028, Di Carlo, el rival en la Copa Argentina y más noticias del miércoles 23 de diciembre
-- Cómo está la pelea por la Bota de Oro en Europa
+- Rodri y el empujón para que el Barsa levante "la Champions que se le resiste"
+- Polémica en los Premios Olimpia: el oro también va para Faustino Oro
+- Aldo Osorio confirmó que tuvo una relación con la vice Victoria Villarruel
+- De figura del fútbol europeo a ocho años de prisión: el derrumbe de Quincy Jones
+- NBA en Navidad 2026: cuáles son los partidos, los horarios y por dónde verlos en Argentina
+- Todas las definiciones de Diego Milito: de la autocrítica por el mal 2026 al mensaje optimista para lo que viene
+- Cómo está Aníbal Moreno a un mes de su operación y ¿llega a la pretemporada de River?
+- El mensaje navideño de Messi para Eldense, club de su propiedad
+- Premier League: qué es el Boxing Day y cuáles partidos se juegan
+- Messi vs Cristiano Ronaldo: ¿cómo está la pelea por llegar a los 1.000 goles?
 
 **Infobae** (40)
-- River Plate busca dar otro golpe en el mercado de pases : inició gestiones por un goleador que disputó el Mundial 2026
+- Tras la polémica, Faustino Oro recibirá el Olimpia de Oro: “Fue un lamentable error”
+- Cristiano Ronaldo llegó al gol 992 y fue clave para la consagración del Al Nassr en la Supercopa de Arabia Saudita: cuántos títulos suma
+- “El partido estuvo arreglado”: las duras acusaciones del técnico de Egipto contra Argentina y la FIFA tras la eliminación del Mundial
+- Tras la polémica, el Círculo de Periodistas Deportivos evalúa otorgarle el Olimpia de Oro a Faustino Oro
+- El misterio detrás de la vuelta de Jannik Sinner al circuito: una ruptura médica y la disputa por la rehabilitación
+- La sorprendente decisión que tomó Kimi Antonelli con el número de su dorsal tras salir campeón de la Fórmula 1
+- “El partido era de 4-0″: la filosa opinión del periodista amigo de Cristiano Ronaldo tras la final del Mundial entre Argentina y España
 - Independiente confirmó la salida de una de sus figuras luego de cuatro años en el club: “Hemos decidido no renovar su contrato”
-- El dramático robo que sufrió una estrella de la Premier League en su mansión de 5 millones de dólares
-- Un informe reveló cuál fue el problema que puso en jaque la temporada de Alpine en la Fórmula 1: “El coche no era rápido”
-- El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda
-- Rodrigo De Paul subió nuevas fotos de su casamiento con Tini Stoessel: de su preparación para la boda a la reunión de amigos con Messi
-- Challenger 2026: Argentina logró 24 títulos y Facundo Díaz Acosta hizo historia con seis trofeos
-- Sancionaron a siete hinchas de Boca Juniors por amenazar a un chofer de un micro en la final de la Copa Argentina
-- La inédita historia de Martín Demichelis con Diego Maradona que provocó el enojo del astro en un restaurante: “No lo podía creer”
-- Franco Colapinto sorprendió con una particular visita en medio de sus vacaciones de la Fórmula 1
-- Paulo Dybala contó cómo son sus charlas con Leandro Paredes y se refirió a los rumores que lo vinculan con Boca Juniors
-- Vinícius habló sin filtros del racismo, la presión y cómo esconde su tristeza: “A veces me canso de ser Vini”
+- Las imágenes de la fiesta en modo “cowboy” de Carlos Tevez y Vanesa Mansilla para celebrar el 10° aniversario de su casamiento: los invitado
+- Racing presentó a Guillermo Barros Schelotto como nuevo entrenador: la figura del equipo que podría marcharse
+- La negociación que mantiene en vilo a la Fórmula 1: la condición que Christian Horner le puso a Ferrari para asumir como nuevo jefe
+- Boca Juniors cerró la renovación de Rodrigo Battaglia: qué otras cuatro figuras están cerca de firmar
 
 **Google News AR** (40)
+- Todos los campeones del fútbol juvenil 2026
+- El Mundial de Fútbol Amateur de Río: un éxito total :: Olé - ole.com.ar
+- "Racing es un desafío grande que cualquier entrenador quisiera asumir" - Racing Club
 - Pinamar abre la inscripción al Torneo de Fútbol Infantil Verano 2027
+- Fernando Ruiz se convirtió en el nuevo Coordinador del Fútbol Juvenil
+- River insiste por un delantero del fútbol argentino: cómo está la negociación
+- Quiénes fueron los máximos goleadores del fútbol argentino en 2026: el ranking completo de AFA
 - Los 10 goleadores del año en todo el fútbol argentino
-- Nueve campeones en tres años: no siempre ganan los mismos en el fútbol argentino
-- El ranking de los 10 goleadores del año en todo el fútbol argentino
-- "¿Desde cuándo hablan de fútbol?": la chicana de Dybala ante la consulta por Boca
-- El fútbol barrial de Godoy Cruz cerró el año con una gran celebración - Godoy Cruz
-- El "kilometraje" del fútbol argentino en 2027: cuáles son los equipos de Primera más y menos perjudicados por el fixture
-- Boca y River dominaron el fútbol argentino: todos los campeones que dejó el 2026
-- Humahuaca fue sede de una capacitación para entrenadores de fútbol de la región
-- Nacional de Baby Fútbol 2027: quedaron definidas las diez zonas y el fixture de la primera fase
-- El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda
-- Se conoce al campeón del fútbol Femenino: Huracán vs. Colegiales
+- El misionero Maximiliano Santa Cruz llevará su fútbol a México
+- Artilleros. Los 10 goleadores del año en todo el fútbol argentino, con un cordobés en lo más alto
+- El contrato de ESPN y TNT Sports por el fútbol bajo la lupa: qué dicen Malaspina y Russo
+- Los equipos del fútbol argentino que más puntos sumaron en 2026
 
 **ge.globo** (40)
-- Multicampeão na base, Zuccarello mira profissional do Vasco em 2027: "Vou batalhar para ganhar mais espaço"
-- Palmeiras trará atacante da Tanzânia para período de testes no início de 2027; saiba detalhes
-- Mercado da Bola 2027
-- Diante de 74 mil pessoas, Geyse, Isa Haas e Priscila conquistam o Mexicano com o América
-- Barra anuncia a contratação de meia cria do Corinthians e ex-Figueirense
-- Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians
-- Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica em 2026
-- Rabat, no Marrocos, será a sede da fase final da repescagem para a Copa do Mundo Feminina 2027
-- Seleção brasileira feminina jogará torneio com quatro seleções em abril de 2027
-- Flamengo projeta janela discreta e prioriza renovações de Pedro e Léo Pereira
-- Com seca de pênaltis a favor na Premier League, De Zerbi desabafa: "Prefiro perder a ser desonesto"
-- Ídolo do United pede saída de Bruno Fernandes para Real Madrid ou Barcelona: "Não é um líder"
+- Anresf considera conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na SAF
+- Estádio sede da Copinha alaga, e FPF muda local de jogos da primeira fase
+- Cristiano Ronaldo marca, e Al-Nassr conquista a Supercopa saudita em cima do Al-Ahli
+- Amigo de Ronaldo e três acessos: quem é Paulo Pezzolano, novo técnico do Botafogo
+- América-MG anuncia contratação de meia-atacante do Vitória por empréstimo até o fim da Série C de 2027
+- Três clubes procuram Pedro Lima, mas lateral quer seguir no São Paulo
+- CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto
+- Fluminense renova contrato de Patrícia Sochor, artilheira da equipe em 2026
+- Cristiano Ronaldo marca 992º gol e sai sentindo dores na coxa esquerda
+- Portuguesa anuncia a contratação do atacante Echaporã
+- Conmebol divulga premiação de R$ 193 milhões ao Palmeiras por título da Libertadores
+- Ex-galático do Real Madrid elogia joia do Atlético-MG e brinca sobre contratação: "Pago um dinheiro"
 
 Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)
