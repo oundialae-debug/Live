@@ -1647,3 +1647,30 @@
 - Daily Mail: Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers are FOUR times more efficient with the Brazilian on the pitch
 - Daily Mail: Chelsea may rue VAR unluckiness against Aston Villa but their two disallowed goals were only a fig leaf - their defence dug its own grave and there was little life in the Blues' attack, writes KIERAN GILL
 
+## 23/12 21:08 · Ronaldo hits 992nd goal · revisar
+- Motivo: datos que no salen en los titulares: Portuguese
+- Temas: Ronaldo, Cristiano
+- Planet Football: Lionel Messi vs. Cristiano Ronaldo: Who has the better stats in 2026-27?
+- Infobae: El debate sobre los “mil goles” de Cristiano Ronaldo que se desató por la marca de Pelé validada en los Récord Guinness
+- Record: <![CDATA[ Ronaldo à procura do 3.º título no Al Nassr: «Ninguém está mais determinado do que ele» ]]>
+- Planet Football: Can you name all 28 players who have played alongside both Messi & Ronaldo?
+- Infobae: Con dos goles de Cristiano Ronaldo, Portugal arrolló 5-0 a Uzbekistán y consiguió su primera victoria en el Mundial 2026
+
+## 23/12 21:08 · Bellingham gets Freedom · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Bellingham
+- BBC: England superstar Bellingham honoured by hometown
+- Mundo Deportivo: Día muy especial para Jude Bellingham
+- Guardian: Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony
+- talkSPORT: Jude Bellingham in tears as he’s given rarely awarded honour
+- Daily Mail: The people's player! Jude Bellingham breaks down in tears as he makes moving tribute to his grandmother after being awarded the Freedom of Dudley - and jokes that answering questions from Black Country accents is 'refreshing'!
+
+## 23/12 21:08 · Madrid eye big contract · revisar
+- Motivo: palabra sensible en los titulares: racism
+- Temas: Madrid
+- Yahoo: Serie A standout emerges as potential long-term successor for Real Madrid veteran – report
+- Yahoo: Real Madrid summer signing backs Vinicius amid recent struggles: ‘A big-game player’
+- Yahoo: Real Madrid will open talks for superstar’s renewal next year; aim to extend contract until 2031 or 2032
+- Yahoo: Real Madrid lead Europe for injury costs in 2025-26 with €52 million spends
+- AS: Evra: “Que se vaya Bruno, que se marche en enero al Barcelona o al Real Madrid”
+
