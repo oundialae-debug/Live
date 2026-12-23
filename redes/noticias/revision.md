@@ -1629,3 +1629,21 @@
 - Mirror: Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed
 - Planet Football: Chelsea vs. Aston Villa: Everybody to have played for both in the Premier League
 
+## 23/12 15:14 · United face relegation nightmare · revisar
+- Motivo: palabra sensible en los titulares: bombe
+- Temas: Manchester, Man
+- Football365: Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’
+- Yahoo: Manchester United to recall former Gunner from disappointing loan in January
+- Google News EN: Jamie O'Hara: Manchester United relegation would be biggest story ever!
+- Mundo Deportivo: Los cuatro partidos que afronta el Manchester United en 12 días para intentar salir del pozo
+- Foot Mercato: Manchester United : c’est déjà cuit pour Roberto Fernandez ?
+
+## 23/12 15:14 · Villa clashes and VAR woes · revisar
+- Motivo: palabra sensible en los titulares: sentenced
+- Temas: Villa
+- BBC: Legia Warsaw fans sentenced over Villa clashes
+- ESPN: Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as a warning
+- talkSPORT: Unai Emery says sorry to Aston Villa star for furious touchline outburst
+- Daily Mail: Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers are FOUR times more efficient with the Brazilian on the pitch
+- Daily Mail: Chelsea may rue VAR unluckiness against Aston Villa but their two disallowed goals were only a fig leaf - their defence dug its own grave and there was little life in the Blues' attack, writes KIERAN GILL
+

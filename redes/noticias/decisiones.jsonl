@@ -370,3 +370,5 @@
 {"t": "2026-12-22T14:33+00:00", "estado": "descartar", "temas": ["Chelsea"], "clave": "sam-kerr-re-sign", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-23T14:14+00:00", "estado": "revisar", "temas": ["Manchester", "Man"], "clave": "man-utd-relegation-fight", "motivo": "palabra sensible en los titulares: bombe"}
 {"t": "2026-12-23T14:14+00:00", "estado": "publicado", "temas": ["Inter", "Lazio"], "clave": "supercoppa-inter-lazio", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-23_1514_supercoppa-inter-lazio.mp4"}
+{"t": "2026-12-23T14:14+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arsenal-transfer-watkins", "motivo": "calidad 6 < 7"}
+{"t": "2026-12-23T14:14+00:00", "estado": "revisar", "temas": ["Villa"], "clave": "astonvilla-chelsea-issues", "motivo": "palabra sensible en los titulares: sentenced"}
