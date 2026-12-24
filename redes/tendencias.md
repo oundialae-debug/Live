@@ -1,16 +1,18 @@
-# Tendencias de fútbol (2026-12-23 20:07 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-24 14:15 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | ayr vs greenock morton | 500+ | Ayr United vs Greenock Morton: Championship stats & head-to-head |
-| Spain | mercado de fichajes | 200+ | Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo |
-| Spain | unicaja - juventus | 1000+ | La previa del Unicaja-Juventus Utena de la BCL, en 10 apuntes |
-| Italy | brindisi - ruvo di puglia basket | 200+ | Il derby di Puglia, Brindisi-Ruvo. Brienza: "Il momento giusto per aiutare e spingere i ragazzi oltr |
-| Italy | mastantuono | 2000+ | Mastantuono-Fiorentina, è già finita? Esplode il caso e il Real Madrid... |
-| USA | joel huiqui | 500+ | Rechazan al Bicampeon de la Liga MX, golpe al Cruz Azul y a Joel Huiqui |
-| USA | lunch winfield | 1000+ | Lunch time: How Louisiana football's Lunch Winfield got his name |
-| Argentina | kevin castaño | 200+ | El borrado de River que recuperó su nivel en Brasil y está a seis partidos de dejar un importante in |
-| Mexico | pyramids fc | 100+ | Mokwena Opens Up On Touchline Growth |
-| Mexico | joel huiqui | 5000+ | Rechazan al Bicampeon de la Liga MX, golpe al Cruz Azul y a Joel Huiqui |
+| UK | stoke city f.c. | 100+ | Middlesbrough plotting double raid on MLS club as stunning free transfer opportunity emerges |
+| UK | kyle sinckler | 100+ | Saracens sign England and Lions prop Sinckler |
+| Spain | marcos llorente | 500+ | Marcos Llorente tenía razón |
+| Spain | juan del val | 100+ | La vieja historia de la saturación navideña de las urgencias en Madrid se cuela en ‘prime time’: “Lo |
+| Spain | ferran torres | 1000+ | Palo a Ferran Torres en Francia: "Es un jugador menor dentro de una plantilla" |
+| Germany | lovis bierschenk | 100+ | SV Waldhof Mannheim: Bierschenk vor Abschied im Winter? |
+| France | yan diomandé | 200+ | Real Madrid : l’incroyable coup de fil à 5h du matin de José Mourinho pour détourner Yan Diomande du |
+| France | russell hoult | 100+ | West Brom 'great escape' hero Hoult dies aged 54 |
+| USA | oklahoma sooners football | 200+ | OU football could target these players in transfer portal for Sooners' 2027 season |
+| USA | oklahoma vs wisconsin bowl opt-outs | 200+ | OU football Citrus Bowl opt outs: Who's in, who's out vs Wisconsin |
+| Argentina | murió georgina melatini | 1000+ | Dolor en el deporte argentino: murió a los 27 años Georgina Melatini, referente del surf adaptado |
+| Brazil | são paulo | 2000+ | São Paulo encaminha a contratação do zagueiro Kanu, do Bahia; veja detalhes do acordo |
