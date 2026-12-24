@@ -1674,3 +1674,30 @@
 - Yahoo: Real Madrid lead Europe for injury costs in 2025-26 with €52 million spends
 - AS: Evra: “Que se vaya Bruno, que se marche en enero al Barcelona o al Real Madrid”
 
+## 24/12 21:20 · Boxing Day fixtures announced · revisar
+- Motivo: palabra sensible en los titulares: prison
+- Temas: Day, Boxing, Christmas
+- talkSPORT: What time is Newcastle vs Man City and where to watch Boxing Day clash as fans angered by schedule
+- talkSPORT: What time is Hull City vs Liverpool and where to watch Boxing Day clash as Tigers top scorer ruled out
+- Google News EN: Sky Bet League Two: Boxing Day stat pack
+- Google News EN: Get your tickets for Boxing Day football at The Mem
+- Google News EN: Away Day Guide: Salford City
+
+## 24/12 21:20 · Cole Palmer's mansion burgled · revisar
+- Motivo: categoría sensible: crime
+- Temas: Chelsea
+- BBC: Palmer's mansion burgled as Chelsea played Villa
+- Guardian: Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr
+- FourFourTwo: “They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries
+- Football365: Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January
+- Yahoo: Cole Palmer’s mansion burgled during Chelsea match against Aston Villa
+
+## 24/12 21:20 · Barton remains in prison · revisar
+- Motivo: categoría sensible: legal
+- Temas: Christmas
+- BBC: Ex-midfielder Barton in prison for Christmas as bail refused
+- BBC: 'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?
+- Sky Sports: Barton to remain in prison for Christmas as bail application refused
+- talkSPORT: Alex Ferguson and David Beckham left bitterly disappointed about Man United at Christmas bash
+- Planet Football: Six footballers who got suspiciously suspended for Christmas: Parlour, Nolan…
+

@@ -377,3 +377,8 @@
 {"t": "2026-12-23T20:08+00:00", "estado": "revisar", "temas": ["Madrid"], "clave": "real-madrid-renewal-talks", "motivo": "palabra sensible en los titulares: racism"}
 {"t": "2026-12-23T20:08+00:00", "estado": "descartar", "temas": ["Liverpool"], "clave": "liverpool-camara-saga", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-23T20:08+00:00", "estado": "descartar", "temas": ["Aston"], "clave": "astonvilla-chelsea-issues", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-24T20:20+00:00", "estado": "revisar", "temas": ["Day", "Boxing", "Christmas"], "clave": "boxing-day-fixtures", "motivo": "palabra sensible en los titulares: prison"}
+{"t": "2026-12-24T20:20+00:00", "estado": "descartar", "temas": ["Liverpool"], "clave": "liverpool-injury-crisis", "motivo": "calidad 6 < 7"}
+{"t": "2026-12-24T20:20+00:00", "estado": "revisar", "temas": ["Chelsea"], "clave": "chelsea-burglary", "motivo": "categoría sensible: crime"}
+{"t": "2026-12-24T20:20+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arsenal-hincapie-contract", "motivo": "importancia 5 < 7"}
+{"t": "2026-12-24T20:20+00:00", "estado": "revisar", "temas": ["Christmas"], "clave": "barton-legal-issue", "motivo": "categoría sensible: legal"}
