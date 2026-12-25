@@ -1701,3 +1701,12 @@
 - talkSPORT: Alex Ferguson and David Beckham left bitterly disappointed about Man United at Christmas bash
 - Planet Football: Six footballers who got suspiciously suspended for Christmas: Parlour, Nolan…
 
+## 25/12 21:04 · Pochettino demands warriors for United · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Pochettino, Mauricio
+- talkSPORT: Sam Allardyce to Man United? Red Devils warned Mauricio Pochettino could walk
+- Daily Mail: Mauricio Pochettino demands signing 'WARRIORS' to save Man United: New boss outlines his transfer plan - but admits 'we don't have time' with just £50m to spend in relegation battle
+- Football365: Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach
+- Ole: "Es solo cuestión de tiempo": Pochettino y su plan para que el Manchester United salga de la crisis
+- Mirror: Mauricio Pochettino confirms the players he wants Man Utd to sign in January
+
