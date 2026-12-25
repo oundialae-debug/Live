@@ -1,13 +1,13 @@
-# Tendencias de fútbol (2026-12-24 20:11 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-25 14:12 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| Spain | ceramica cleopatra fc - al-ahly | 200+ | Ceramica Cleopatra vs Al Ahly LIVE, Score and Egyptian Premier League Updates (2-2) |
-| Spain | afonso figueiredo | 500+ | Afonso Figueiredo em coma induzido após paragem cardíaca durante treino |
-| Germany | ceramica cleopatra fc – al ahly | 100+ | Ceramica Cleopatra vs Al Ahly LIVE, Score and Egyptian Premier League Updates (2-2) |
-| Argentina | copa de turquía | 100+ | Gaziantep FK - Balikesirspor en directo - Copa de Turquía: Resultados y resúmenes de Fútbol - 24/12/ |
-| Mexico | juan brunetta | 100+ | 'Me da miedo salir', Brunetta confiesa la razón por la que se queda en Tigres |
-| Mexico | al ahly | 200+ | Ceramica Cleopatra vs Al Ahly SC prediction and betting tips 24 December 2026 |
-| Mexico | éder militão | 100+ | ¿Por qué Real Madrid rechaza oferta del Manchester United por Militão? |
+| Spain | lamine yamal | 500+ | Lamine Yamal se pone a punto para el derbi en Dubái |
+| Germany | cinestar dortmund | 100+ | Kinoprogramm Dortmund: Nicht verpassen! Das sind die Kino-Highlights am 24.12.2026 |
+| Germany | schneechaos alpen | 10000+ | Weihnachtschaos in den Alpen: 2 Meter Neuschnee und Lawinengefahr! |
+| France | mohamed salah noel | 500+ | Fidèle à sa tradition, Mohamed Salah a publié sa photo de Noël qui fait souvent polémique |
+| Brazil | sergio rochet | 200+ | De saída do Inter, Rochet poderá ter destino surpreendente |
+| Portugal | real madrid club de fútbol | 200+ | Matteo Moretto: "La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuon |
+| Portugal | lotaria de natal | 200+ | Pai de Lamine Yamal ganha prémio na Lotaria de Natal |
