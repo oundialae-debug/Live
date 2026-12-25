@@ -383,3 +383,5 @@
 {"t": "2026-12-24T20:20+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arsenal-hincapie-contract", "motivo": "importancia 5 < 7"}
 {"t": "2026-12-24T20:20+00:00", "estado": "revisar", "temas": ["Christmas"], "clave": "barton-legal-issue", "motivo": "categoría sensible: legal"}
 {"t": "2026-12-25T14:14+00:00", "estado": "publicado", "temas": ["Arsenal", "Liverpool"], "clave": "arsenal-liverpool-transfer", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-25_1513_arsenal-liverpool-transfer.mp4"}
+{"t": "2026-12-25T14:14+00:00", "estado": "descartar", "temas": ["Tottenham"], "clave": "tottenham-richarlison-exit", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-25T14:14+00:00", "estado": "descartar", "temas": ["Luis"], "clave": "everton-suarez-bid", "motivo": "importancia 5 < 7"}
