@@ -392,3 +392,7 @@
 {"t": "2026-12-26T13:38+00:00", "estado": "descartar", "temas": ["Manchester", "Madrid"], "clave": "real-madrid-jj-gabriel-deal", "motivo": "calidad 6 < 7"}
 {"t": "2026-12-26T13:38+00:00", "estado": "descartar", "temas": ["Aston", "Villa"], "clave": "aston-villa-transfer-issues", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-26T13:38+00:00", "estado": "descartar", "temas": ["Leeds", "Villa"], "clave": "leeds-own-goal-villa", "motivo": "importancia 5 < 7"}
+{"t": "2026-12-26T19:02+00:00", "estado": "revisar", "temas": ["Emery", "Garnacho"], "clave": "garnacho-emery-january-exit", "motivo": "sin foto buena con cara visible"}
+{"t": "2026-12-26T19:02+00:00", "estado": "revisar", "temas": ["Brighton"], "clave": "brighton-fulham-thrash", "motivo": "datos que no salen en los titulares: Seagulls"}
+{"t": "2026-12-26T19:02+00:00", "estado": "descartar", "temas": ["Everton"], "clave": "everton-teenage-striker", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-26T19:02+00:00", "estado": "revisar", "temas": ["Hull"], "clave": "hull-boss-ill", "motivo": "categoría sensible: injury"}

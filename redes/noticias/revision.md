@@ -1719,3 +1719,30 @@
 - Mirror: Man Utd sign off on £46m defender and Mateta transfer in dream January window
 - Football365: Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past
 
+## 26/12 20:02 · Garnacho wants January exit · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Emery, Garnacho
+- Yahoo: Unai Emery explains Alysson absence against Leeds in Aston Villa blow
+- BBC: Garnacho wants to leave Villa in January - Emery
+- talkSPORT: Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains
+- Daily Mail: Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier
+- Mirror: Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update
+
+## 26/12 20:02 · Brighton thrash Fulham 4-0 · revisar
+- Motivo: datos que no salen en los titulares: Seagulls
+- Temas: Brighton
+- Sky Sports: Fulham vs Brighton LIVE!
+- Mirror: Premier League team of the season so far as Brighton dominate but Arsenal and Man City represented
+- FourFourTwo: Watch Fulham vs Brighton: Live Streams and TV Channels
+- Guardian: Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin
+- Sky Sports: Fulham thrashed by Brighton as fans turn on Arbeloa
+
+## 26/12 20:02 · Hull boss collapses on bench · revisar
+- Motivo: categoría sensible: injury
+- Temas: Hull
+- Football365: Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions
+- Yahoo: Liverpool star set to hit club milestone against Hull City
+- Yahoo: Liverpool Starting XI vs Hull City: Confirmed Team News and Predicted Lineup
+- L'Equipe: À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?
+- Guardian: Hull City v Liverpool: Premier League – live
+
