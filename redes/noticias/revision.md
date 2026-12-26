@@ -1710,3 +1710,12 @@
 - Ole: "Es solo cuestión de tiempo": Pochettino y su plan para que el Manchester United salga de la crisis
 - Mirror: Mauricio Pochettino confirms the players he wants Man Utd to sign in January
 
+## 26/12 14:38 · Man United eye Balogun · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Man
+- Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
+- Daily Mail: Centre back NOT left back is the January priority, Mauricio Pochettino is NOT to blame and here's where Man United will finish: Daily Mail Sport readers reveal how they'd fix the Reds
+- Mirror: Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window
+- Mirror: Man Utd sign off on £46m defender and Mateta transfer in dream January window
+- Football365: Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past
+
