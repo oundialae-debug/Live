@@ -1,33 +1,27 @@
-# Tendencias de fútbol (2026-12-26 13:37 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-26 19:01 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | jarell quansah | 100+ | Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling |
-| UK | roberto de zerbi | 200+ | De Zerbi says Tottenham must spend in January to keep up with competition |
-| UK | zion suzuki | 200+ | Emery calls Suzuki indispensable as Japanese goalkeeper starts 15 straight Premier League games |
-| UK | lewis hall | 500+ | Lewis Hall to Man Utd from Newcastle update has just dropped |
-| Spain | trent alexander-arnold | 200+ | Trent slams door shut on Real Madrid exit |
-| Spain | neymar | 500+ | Neymar (34 años), sobre su patrimonio: "Cuando gané tanto dinero con el fútbol que pude comprar una  |
-| Spain | aston villa - leeds | 5000+ | Aston Villa vs Leeds United: Premier League preview, team news, stats & head-to-head |
-| Italy | ben guerdene - espérance | 200+ | Ligue 1 26-27/J12 : Historique des confrontations prévues ce samedi |
-| Germany | ana ivanović | 500+ | Ana Ivanovic spricht Klartext über Kinder: "Gehen den falschen Weg" |
-| Germany | sepp maier | 200+ | Maier über Kompany: "Da hilft dir auch kein Meisterpokal" |
-| Germany | nicolas jackson | 200+ | Premier League: Nicolas Jackson erzielt nächsten Treffer |
-| France | lassine sinayoko | 200+ | Paris FC : Les Arnault ont fait l'affaire du siècle pour 7,5ME |
-| France | vinicius junior | 100+ | Arsenal pourrait réactiver la piste Vinicius Jr en janvier |
-| France | ludovic ajorque | 200+ | Stabilité espérée et prêts de jeunes joueurs envisagés : le mercato hivernal de Brest s'annonce sobr |
-| France | boxing day 2026 | 200+ | Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats eur |
-| France | bradley barcola | 2000+ | La grande promesse de José Mourinho à Yan Diomandé, les coulisses du début de saison mitigé de Bradl |
-| USA | penn state football | 200+ | Penn State vs. Kentucky: Music City Bowl Expert Score Predictions From Lions247 |
-| USA | nicolas jackson | 200+ | Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa |
-| Argentina | aston villa contra leeds | 500+ | ¡EN VIVO! Aston Villa vs. Leeds por la Premier League: equipo, fecha, hora y TV en vivo |
-| Argentina | championship | 100+ | STRAIGHT FROM THE STANDS | Wanderers' wing dilemma for Burnley Boxing Day clash |
-| Brazil | sheffield united | 100+ | Sheffield United vs Middlesbrough LIVE! Championship match updates, score, stream and free highlight |
-| Brazil | nicolas jackson | 200+ | Chelsea’s £65m summer transfer proving Palmer right ahead of reunion |
-| Brazil | bolton wanderers x burnley | 200+ | Bolton Wanderers x Burnley ao Vivo – Onde Assistir Online e Grátis em HD (Championship) | All Footba |
-| Portugal | aston villa - leeds | 1000+ | Aston Villa vs Leeds United: Premier League preview, team news, stats & head-to-head |
-| Mexico | aston villa vs | 500+ | Sheffield United vs Middlesbrough LIVE! Championship match updates, score, stream and free highlight |
-| Mexico | aston villa - leeds | 5000+ | Aston Villa vs Leeds United: Premier League preview, team news, stats & head-to-head |
-| Mexico | leeds vs. fulham | 100+ | Follow Boxing Day's Premier League games live |
+| UK | garnacho | 500+ | Alejandro Garnacho: Unai Emery says Argentina forward wants to leave Aston Villa in January |
+| UK | szoboszlai | 200+ | ‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield |
+| Spain | kilmarnock vs rangers | 200+ | Kilmarnock v Rangers: Team news |
+| Spain | everton fc contra sunderland afc | 200+ | Resumen y goles del Everton vs Sunderland, jornada 17 de Premier League |
+| Spain | ferrán torres | 500+ | Ferran Torres, fenómeno mundial |
+| Italy | virtus bologna - derthona | 1000+ | Virtus Bologna-Tortona LIVE su Sky dalle 20 |
+| France | erwan colas | 200+ | « Papin et Videira m’ont sauvé du chômage » : de recalé des clubs pros à héros contre l’OM… le desti |
+| France | elon musk om | 500+ | Un ancien dirigeant de l’Inter Milan conseille à Elon Musk de racheter l’OM ! |
+| France | hull city | 1000+ | CANLI İZLE || Hull City - Liverpool maçı ne zaman, saat kaçta, hangi kanalda? Premier Lig Hull City  |
+| USA | alexis mac allister | 500+ | Alexis Mac Allister es titular en su partido número 175 con Liverpool |
+| Argentina | maximiliano zalazar | 100+ | Boca rechazó una oferta de Europa y acordó la salida de Maximiliano Zalazar a Atlético Tucumán |
+| Brazil | lucas pratto | 100+ | Ex-Atlético, Lucas Pratto é anunciado por 16º clube da carreira |
+| Brazil | rio ngumoha | 100+ | Liverpool told Rio Ngumoha contract decision 'has to happen' amid exit links |
+| Portugal | antónio silva | 200+ | Breve momento de inspiração de Maddison bate complicado Bournemouth |
+| Portugal | hull city - liverpool | 2000+ | Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich |
+| Mexico | horario liverpool 25 de diciembre | 1000+ | Mientras Liverpool cierra sus tiendas este 25 de diciembre, lanza su Gran Barata 2026-2027 con descu |
+| Mexico | germán berterame | 200+ | Atlas podría fichar a compañero de Lionel Messi en el Inter Miami: sorpresa en la Liga MX |
+| Mexico | posiciones de everton fc contra sunderland afc | 5000+ | Everton's problems mount with loss to Sunderland |
+| Mexico | union saint-gilloise | 100+ | Standard Liege vs Union St. Gilloise - Prediction, where to watch, kick-off time and line-ups 26-12- |
+| Mexico | manchester city vs. hull city | 200+ | Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head |
+| Mexico | hull city | 500+ | Premier League: Hull City menajeri: Florian Wirtz tehlikeli ve Liverpool'un onu neden aldığını kanıt |
