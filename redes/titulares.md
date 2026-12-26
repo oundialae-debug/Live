@@ -1,232 +1,243 @@
-# Titulares de fútbol (2026-12-25 20:03 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-26 13:37 UTC, últimas 36 h)
 
-Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 25 de 34 medios; fuentes en `redes/fuentes.md`.
+Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 26 de 34 medios; fuentes en `redes/fuentes.md`.
 
 ## Temas que salen en más medios (la noticia del día está arriba)
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Liverpool | 9 | BBC, Daily Mail, Foot Mercato, Google News ES, Kicker, L'Equipe, Mirror, Mundo D | Liverpool favour Fajardo as new technical director |
-| Manchester | 9 | AS, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe, Mundo Deporti | Manchester United are in a tough spot in battle against drop – but history shows it is not over yet |
-| Christmas | 9 | Daily Mail, Football Italia, Football365, FourFourTwo, Google News EN, Guardian, | How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge |
-| Day | 9 | Daily Mail, FourFourTwo, Google News EN, Google News ES, Guardian, L'Equipe, Mir | How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge |
-| Man | 9 | AS, Daily Mail, Foot Mercato, Football Italia, Football365, Mirror, Sky Sports,  | Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining |
-| Madrid | 9 | AS, Daily Mail, Foot Mercato, Football Italia, Infobae, Mirror, Mundo Deportivo, | Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Mus |
-| Arsenal | 8 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, Mirror, Yahoo | Arsenal back in for Vinicius Jr - Friday's gossip |
-| Barry | 7 | BBC, Daily Mail, Guardian, L'Equipe, Mirror, Sky Sports, talkSPORT | Barry to remain with England as Ipswich move off |
-| Boxing | 7 | Daily Mail, FourFourTwo, Google News EN, Google News ES, L'Equipe, Mundo Deporti | Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Mus |
-| Ipswich | 6 | BBC, Guardian, L'Equipe, Mirror, Sky Sports, talkSPORT | Barry to remain with England as Ipswich move off |
-| Pochettino | 6 | Daily Mail, Foot Mercato, L'Equipe, Mirror, Record, talkSPORT | Sam Allardyce to Man United? Red Devils warned Mauricio Pochettino could walk |
-| Mauricio | 6 | Daily Mail, Foot Mercato, L'Equipe, Mirror, Record, talkSPORT | Sam Allardyce to Man United? Red Devils warned Mauricio Pochettino could walk |
-| Cristiano | 6 | AS, Foot Mercato, L'Equipe, Mirror, Mundo Deportivo, talkSPORT | Cristiano Ronaldo and the best players available for free in transfer window with expiring contracts |
-| Messi | 6 | Foot Mercato, Google News AR, Infobae, L'Equipe, Mundo Deportivo, Ole | "Con Messi no, pero con Cristiano, no tenía nada que envidiarle en cuanto a calidad" |
-| England | 5 | BBC, Daily Mail, Mirror, Sky Sports, talkSPORT | Barry to remain with England as Ipswich move off |
-| Richarlison | 5 | BBC, Foot Mercato, Kicker, L'Equipe, Sky Sports | 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal |
-| Championship | 5 | BBC, Foot Mercato, L'Equipe, Mirror, talkSPORT | Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report |
-| Moyes | 5 | Daily Mail, Guardian, L'Equipe, Yahoo, talkSPORT | David Moyes grapples with dysfunctional club as dark clouds gather at Everton |
-| Everton | 5 | Daily Mail, Guardian, L'Equipe, Yahoo, talkSPORT | David Moyes grapples with dysfunctional club as dark clouds gather at Everton |
-| Tottenham | 5 | Daily Mail, Foot Mercato, Football Italia, L'Equipe, talkSPORT | Xavi Simons takes big step towards Tottenham comeback after 243 days out with injury |
-| Navidad | 5 | Google News AR, Google News ES, Infobae, Mundo Deportivo, Ole | Haaland presume de regalo de Navidad en el que se convierte en 'protagonista' del GTA VI |
-| Fajardo | 4 | BBC, Daily Mail, Google News ES, Mundo Deportivo | Liverpool favour Fajardo as new technical director |
-| Vinicius | 4 | AS, BBC, Mirror, Yahoo | Arsenal back in for Vinicius Jr - Friday's gossip |
-| Rangers | 4 | BBC, Daily Mail, Foot Mercato, Yahoo | 'Right place for me' - winger Gassama extends Rangers stay |
-| David | 4 | Daily Mail, Guardian, L'Equipe, talkSPORT | David Moyes grapples with dysfunctional club as dark clouds gather at Everton |
+| Day | 17 | AS, Daily Mail, Football Italia, FourFourTwo, Google News AR, Google News EN, Go | How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge |
+| Boxing | 15 | AS, Daily Mail, Football Italia, FourFourTwo, Google News AR, Google News EN, Go | Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day ac |
+| Man | 13 | BBC, Daily Mail, ESPN, Foot Mercato, Football365, Google News EN, Kicker, Mirror | Why Donnarumma is struggling - and what Man City should do |
+| Aston | 12 | Daily Mail, Foot Mercato, FourFourTwo, Google News EN, Guardian, L'Equipe, Mundo | Aston Villa v Leeds United: Premier League – live |
+| Liverpool | 11 | Daily Mail, ESPN, Foot Mercato, Football365, Google News EN, Kicker, L'Equipe, M | ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer? |
+| Villa | 9 | Daily Mail, Foot Mercato, FourFourTwo, Guardian, Mundo Deportivo, Ole, Planet Fo | Aston Villa v Leeds United: Premier League – live |
+| Leeds | 9 | Daily Mail, Foot Mercato, FourFourTwo, Guardian, Mundo Deportivo, Ole, Planet Fo | Aston Villa v Leeds United: Premier League – live |
+| Manchester | 8 | AS, Foot Mercato, FourFourTwo, Google News AR, Google News ES, L'Equipe, Yahoo,  | Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day ac |
+| Madrid | 7 | AS, Daily Mail, Foot Mercato, Football365, Google News ES, Mundo Deportivo, Yaho | Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho r |
+| Tottenham | 6 | Daily Mail, FourFourTwo, Guardian, Record, Yahoo, talkSPORT | De Zerbi says Tottenham must spend in January to keep up with competition |
+| Christmas | 6 | Daily Mail, ESPN, Football Italia, Google News EN, Guardian, Mirror | How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge |
+| Utd | 6 | Football365, Google News EN, Mirror, Planet Football, Sky Sports, Yahoo | Brereton Diaz strikes! Sheff Utd lead Boro LIVE! |
+| Championship | 6 | Foot Mercato, Google News EN, L'Equipe, Mirror, Yahoo, talkSPORT | Oxford face nervous wait after Aaron Ramsey approached by Championship side over vacancy |
+| Arsenal | 6 | Daily Mail, Football365, FourFourTwo, Mirror, Planet Football, Yahoo | Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho r |
+| Ramsey | 5 | BBC, Guardian, Mirror, Yahoo, talkSPORT | Bristol City hold talks with Oxford boss Ramsey |
+| LIVE | 5 | Daily Mail, Kicker, Mirror, Sky Sports, talkSPORT | Everton vs Sunderland team news LIVE! |
+| Chelsea | 5 | Daily Mail, ESPN, Mirror, Planet Football, Sky Sports | Lampard offers Alonso backing ahead of Chelsea reunion |
+| Pochettino | 5 | Daily Mail, ESPN, Foot Mercato, Football365, Google News EN | Pochettino demands 'warriors' in Man United January transfer push |
+| Gruev | 5 | Kicker, Planet Football, Record, Yahoo, talkSPORT | Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day ac |
+| Vinicius | 5 | AS, Foot Mercato, Football365, Mirror, Mundo Deportivo | Transfer news LIVE: Mateta wants Man Utd move, Liverpool ready for signing, Vinicius to Arsenal |
+| Cristiano | 5 | Foot Mercato, L'Equipe, Mirror, Record, ge.globo | World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo |
+| Feyenoord | 5 | Foot Mercato, Kicker, L'Equipe, Mundo Deportivo, Yahoo | Feyenoord announce Pascal Jansen as new boss with 18-month contract |
+| Barça | 5 | AS, Foot Mercato, Google News ES, L'Equipe, Mundo Deportivo | Los fichajes de Deco tienen mucho peso en el Barça de Flick |
+| Navidad | 5 | Google News AR, Google News ES, Infobae, Mundo Deportivo, Ole | Vinicius no descansa ni en Navidad: entrenamiento intenso para recuperar su mejor versión |
+| Messi | 5 | Google News AR, Infobae, L'Equipe, Ole, ge.globo | Raphinha estime qu'atteindre la barre des 50 buts en Liga comme Lionel Messi en 2011-2012 « ne serait pas fou  |
 
 ## Titulares por medio
 
-**BBC** (12)
+**BBC** (9)
+- Why Donnarumma is struggling - and what Man City should do
+- The reasons behind Liverpool's curious running stats
+- Bristol City hold talks with Oxford boss Ramsey
+- Alexander-Arnold linked with Bayern move - Saturday's gossip
 - 66 goals in 10 games - the most remarkable day in English football history?
-- Who will be football's winners and losers in 2027? BBC Sport predictions
-- Barry to remain with England as Ipswich move off
-- Sutton's predictions v Everything Everything drummer Michael Spearman
-- 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal
-- Norwich appoint Tomasson head coach in Clement's absence
-- Liverpool favour Fajardo as new technical director
-- Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report
-- EFL preview: Boro going up? McClaren going down?
-- Arsenal back in for Vinicius Jr - Friday's gossip
-- 'Right place for me' - winger Gassama extends Rangers stay
-- Quiz: Can you guess our EFL festive footballers XI?
+- Unlicensed betting sponsors to be banned from Premier League
+- Who am I? Plus today's other quizzes
+- 'Now it looks a bit spicy' - Hart on keepers, tears and trophies
+- How to follow the Premier League on the BBC this weekend
 
-**Guardian** (14)
-- Manchester United are in a tough spot in battle against drop – but history shows it is not over yet
-- ‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far
+**Guardian** (8)
+- Aston Villa v Leeds United: Premier League – live
+- Unregulated gambling firms to be banned from sponsoring Premier League clubs
+- De Zerbi says Tottenham must spend in January to keep up with competition
+- United in struggle: how Lausanne, another Ineos club, also sit rock bottom
 - ‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield
+- ‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far
 - How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge
 - Aaron Ramsey is Bristol City’s top target after impressive start to managerial career
-- Premier League: 10 things to look out for this weekend
-- David Moyes grapples with dysfunctional club as dark clouds gather at Everton
-- Ipswich pull plug on Anthony Barry move and resume search for new manager
-- Harry Kane and the gamble that paid off to make him the best in the world
-- Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’
-- Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis
-- Brazil dream turns to nightmare for crisis-hit Indian football
 
-**Sky Sports** (19)
-- Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining
-- Aston Villa latest: Buendia pens new Villa deal
-- England's Tribe ruled out of Test series after emergency eye surgery
-- Archer 'up for the challenge' of new bowling role
-- Highlights: Jake Paul suffers HUGE KO loss on return to the ring!
-- 'Very dangerous' Van Veen 'confident' of denying Littler three-peat
-- Texans sink Eagles in final seconds on Christmas Eve
-- Britain's Cameron beats Mayer to retain world titles
-- Draper to skip Australian Open as comeback delayed
-- Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing
-- Sinckler eligible for England at 2027 World Cup after joining Saracens
-- Disciplined England target statement series win to end year of chaos
+**Sky Sports** (20)
+- Everton vs Sunderland team news LIVE!
+- Spurs vs Bournemouth team news LIVE!
+- 'Sorry Daddy!' - Jake Paul suffers ultimate boxing karma in KO loss
+- Fulham vs Brighton LIVE!
+- Ipswich vs Brentford team news LIVE!
+- Brereton Diaz strikes! Sheff Utd lead Boro LIVE!
+- Doumbe: KSI face-off shows Paul really underestimated me
+- Australia reach 81-3 as rain affects third Test against New Zealand
+- Howler! Comical Leeds own goal puts Villa two up LIVE!
+- History! LeBron and Bronny James become first father-son duo to face each other in NBA
+- Seahawks pounce on Rams' costly gamble to strengthen playoff position
+- Lampard offers Alonso backing ahead of Chelsea reunion
 
-**talkSPORT** (14)
-- Wrexham boss warned about Ryan Reynolds and Rob Mac expectation amid topsy-turvy season
-- Patrick Dorgu eyed up for Serie A return two years after £30m Man United move
-- Everton thwarted in bid to sign Luis Suarez as David Moyes reveals Thierno Barry talks
-- EFL club get final green light to build £150m new stadium despite protest
-- January transfer window: What every Premier League club needs
-- The top five football documentaries to watch this Christmas from Maradona to Sunderland
-- Anthony Barry to Ipswich off: England assistant misses out on Premier League job
-- Manchester United will win the 2027/28 Premier League if bottom at Christmas history repeats itself
-- Sam Allardyce to Man United? Red Devils warned Mauricio Pochettino could walk
-- Xavi Simons takes big step towards Tottenham comeback after 243 days out with injury
-- Studs Up acca tips boosted: Cundy, Jennings and Scott-Douglas Premier League picks
-- Ex-Blackburn manager Jon Dahl Tomasson to make imminent Championship return
+**ESPN** (17)
+- ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?
+- Transfer rumors, news: Liverpool make move for Barcelona's Balde
+- USWNT star Wilson leaving Portland after 7 years: Time to say goodbye
+- Lammens insists Man United vs. Forest is 'most important of our lives'
+- Pochettino demands 'warriors' in Man United January transfer push
+- Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'
+- Gerrard on ex-Liverpool boss Slot: 'Respectfully, don't speak'
+- Chelsea re-sign goalkeeper Penders through to 2033
+- Lightning strike kills 6, injures 11 at South Africa soccer tournament
+- Morocco confirms 2023 WWC champion Jorge Vilda's exit two months after replacement
+- 🎖️Ranking USWNT players: The top 50 Americans in the player pool for the 2027 World Cup
+- How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub
 
-**Daily Mail** (40)
-- Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Muslim Mohamed Salah poses with f
+**talkSPORT** (5)
+- Thomas Tuchel backed to hand in-form Premier League star an England call-up
+- Oxford face nervous wait after Aaron Ramsey approached by Championship side over vacancy
+- Man City appeal verdict faces delay amid pressure on January deadline
+- Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action
+- Boxing day football tips – Best football bets and expert advice for Saturday 26 December
+
+**Daily Mail** (37)
+- Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the re
+- Liverpool legend Mohamed Salah is defended against 'abandoning Islam' claims over his Christmas family photo by best friend in football, Dej
+- How football's once most in-demand striker became unrecognisable and burnt out: Klaas-Jan Huntelaar returns to public life and is 'slowly im
+- CRAIG HOPE: Leaving St James' Park will hurt... here's the Boxing Day story of how a friend and I snuck in via hospitality - in my dad's wed
+- Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what do
 - Man United target Roberto Fernandez opens door for move to 'spectacular' Premier League - as Red Devils eye attacking reinforcements next mo
 - BEST OF 2026: 'Disgraced and hairy... that's all you lot ever call me!' - RICHARD KEYS and ANDY GRAY on fleeing bombs, lasering Keys' hairy 
-- Dominik Szoboszlai 'has never demanded' to play set position, reveals Andoni Iraola, after Liverpool boss used him at right-back - as manage
 - Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of Europ
 - Joey Barton's life in prison as he spends Christmas Day in a windowless segregated cell: 'Not good enough' conditions, drugs being dropped i
 - BEST OF 2026: 'He forgoes any fact-checking': How Fabrizio Romano's transfer machine broke down - 'excessive spam', public spats, Saudi deal
-- Dodgy Fire Stick users handed 'hack' Christmas warning: High risk of losing hundreds of pounds in cyber attacks - and police are cracking do
 - Centre back NOT left back is the January priority, Mauricio Pochettino is NOT to blame and here's where Man United will finish: Daily Mail S
 - The 15 BEST signings of the Premier League season: From the unknown free agent who's dominating midfield to Aston Villa's 'joy to watch', th
-- BEST OF 2026: Insiders reveal the real reasons why football sceptic Jeff Bezos has bought into Liverpool, his plans for his 'new toy', why R
-- Pick YOUR club's January TRANSFER WISHLIST: Use our brilliant new tool to sign three stars with teams' real-life budgets. Will you save Man 
 
-**Mirror** (24)
+**Mirror** (17)
+- Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer
+- Transfer news LIVE: Mateta wants Man Utd move, Liverpool ready for signing, Vinicius to Arsenal
+- Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost
+- Dejan Lovren leaps to Mohamed Salah's defence after backlash to Christmas photo
+- Premier League team of the season so far as Brighton dominate but Arsenal and Man City represented
+- Premier League clubs will be hit by major law change from next season
 - Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027
 - Best moment, biggest scandal, best transfer: John Cross's 2026 Mirror Football awards
 - Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer
 - Ex-Arsenal star Aaron Ramsey holds talks over Championship job in huge move
-- Transfer news LIVE: Man Utd target Balogun, Vinicius to Arsenal, Liverpool star wants move
 - Adam Johnson's new life after prison with £1.75m mansion gone and wife's business bust
 - England legend died skint selling clothes from one-bedroom flat
-- Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window
-- World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo
-- Man Utd sign off on £46m defender and Mateta transfer in dream January window
-- BBC Match of the Day pundit disappeared from TV for shock new career
-- Dream Liverpool transfer window as Alex Scott decision made and £33m signing arrives
-
-**Telegraph** (0)
 
 **90min** (0)
 
 **Planet Football** (10)
-- Can you name the 19 goalkeepers with 100+ Premier League clean sheets?
-- Can you name every player to win the Champions League & World Cup?
-- Remembering when Brazil’s Socrates played for a non-league club in Leeds
-- Can you name the top 50 goalscorers across Europe’s major leagues since 2000?
-- Ronaldinho at PSG: The ‘low key’ transfer that forged a legend
+- 28 of football’s most memorable own goals: Gruev joins Traore, Brass, Dixon…
+- Can you name every player to play for both Leeds United and Aston Villa?
+- Can you name the top 10 Premier League goalscorers on Boxing Day?
+- Who leads the 2026 Premier League calendar year table? Man Utd 8th, Aston Villa 9th…
+- Thierry Henry’s first Arsenal hat-trick distilled all that made him great
+- The day David Batty shocked the world with his only goal for Blackburn Rovers
+- Ultimate Forgotten Premier League Footballers Part Two: Can you name these 25 players?
 - Sportword: Play daily football word game on Planet Sport
-- 9 players we can’t believe The Guardian snubbed in their best 100 players in the world list
-- Guess The Wikipedia Footballer: Can you name these 10 Ballon d’Or winners?
-- The hardest Premier League quiz ever: 20 questions that only experts will know
-- Was the Premier League better or worse five years ago? A totally objective, forensic analysis
+- The Premier League all-time table: Man Utd 1st, Liverpool ahead of Chelsea…
+- Can you name the 19 goalkeepers with 100+ Premier League clean sheets?
 
-**FourFourTwo** (13)
+**FourFourTwo** (19)
+- Cenk Tosun on how he almost made his Crystal Palace move sooner
+- Watch Tottenham Hotspur vs Bournemouth: Free Streams
+- Watch Everton vs Sunderland: Free Streams and TV Channels
+- Watch Fulham vs Brighton: Live Streams and TV Channels
+- Watch Ipswich Town vs Brentford: Live Streams and TV Details
+- "William Morris' legacy has rarely looked as beautiful or had more of a wider impact than on the sublimated polyester of the non-league foot
+- Bubista on achieving his World Cup dream with Cape Verde
+- Watch Aston Villa vs Leeds United for FREE: Live streams
+- Gianluigi Lentini on his extraordinary Milan story following his world record transfer
+- FourFourTwo’s Weekend Crossword 85: Right-backs, left-backs and centre-backs
+- RANKED! The best Boxing Day matches in Premier League history
 - “I would love to have stayed at Manchester United, I had a five-year contract but wasn’t getting the opportunities I wanted. I made the righ
-- How to watch Boxing Day Football 2026: The 7 matches you can't miss
-- “I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts th
-- Ranked! The 100 best players in the world, 2026
-- Friday Football Quiz, episode 147: Can you get 20 correct answers?
-- "Templates are not necessarily a bad thing for the football kit industry" The story behind Christiania Home 2016 and the Hummel template – T
-- “Those three or four seconds were the best feeling”: Van der Sar the save that won the Champions League
-- Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?
-- “Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view 
-- 'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects
-- "This shirt is like a favourite film – each time you watch it or take a look you notice something you hadn’t seen before" Luton Town Home 19
-- Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures
 
-**Football365** (4)
-- Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past
-- Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions
-- Man City appeal successful and 19 other PL manager Xmas presents
-- Euro 2028 could be catalyst for travel change after groundbreaking UEFA report
+**Football365** (12)
+- Man Utd ignoring Pochettino&#8217;s five-word January demand in push for £25m striker
+- Man City FFP: Punishment will be &#8216;nuclear option&#8217; on two conditions as points deduction &#8216;not enough&#8217;
+- Arsenal leading star tipped to leave in 2027 on one condition amid Real Madrid claim &#8211; &#8216;perfect time&#8217;
+- Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January
+- Liverpool star&#8217;s contract talks hit deadlock as Reds decide to accept offer in January on one condition
+- Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining
+- Vinicius Junior to Arsenal BACK ON as Real Madrid set terms for Gunners to seal January transfer
+- Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling
+- Man City FFP: Expert makes &#8216;very severe&#8217; punishment prediction with huge appeal verdict tipped
+- Liverpool receive immediate response on signing Man Utd target in Barcelona double deal
+- Man Utd choose &#8216;TWO top priorities&#8217; in January as Romano reveals Pochettino starter will be released
+- Arsenal transfer record among five that could be broken in January
 
 **Yahoo** (40)
-- Real Madrid fringe defender continues to train during Christmas break
-- Everton Eye £8.5m Teenage Striker In January: Should Moyes Take The Gamble?
-- Serie A club set €50 million price tag on 25-year-old Real Madrid target &#8211; report
-- Barcelona could face difficulty in permanent sale of out-of-favour loanee &#8211; report
-- Leeds United And A £33m January Question: Is This The Spark Calvert-Lewin Needs?
-- Celtic Boss Makes His Feelings Clear On This £6m Man: What Should O’Neill Do Here?
-- Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne
-- Barcelona captain Raphinha on track to break several historical records at his current scoring rate
-- Rangers Make Christmas Call On £2.2m Winger: Can It Get Even Better For The Gers?
-- Aston Villa Hit With £92m Problem Over 20-Year-Old Winger: Should They Still Chase Him?
-- Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard
-- Real Madrid veteran answers fitness doubts with outstanding Champions League numbers
+- Bristol City hold talks with Oxford boss Ramsey
+- European clubs monitoring Barcelona defensive prospect as he nears comeback from injury
+- Sheffield United v Middlesbrough
+- Bolton Wanderers v Burnley
+- 📸 This week’s kit news 👕
+- Premier League: Leeds&#39; Gruev scores comedy own goal to double Aston Villa&#39;s lead
+- Six of the best: My favourite Serie A players of 2026
+- PROFILE | Switzerland&#8217;s Yvon Mvogo still improving at 32
+- Manchester City have an uncomfortable dilemma with no obvious solution
+- Liverpool hold &#8216;strong interest&#8217; in January move for 22-year-old star
+- Man United receive injury boost as star returns to training
+- How to watch Premier League Boxing Day games live: Stream links, TV channels, full schedule
 
 **Google News EN** (40)
-- Boxing Day football 2026: all seven Premier League fixtures, kick-off times and TV channels
-- It was the day that 66 goals were scored in Division One
+- All 108 EFL matches from three festive rounds exclusively live on Sky Sports | Football News
+- Football accumulator tips: This Week's Acca from Sporting Life for Boxing Day 2026
+- English Football Needs A Winter Break For Players’ Health, Family Life – And For The Three Lions
+- Boxing day football tips – Best football bets and expert advice for Saturday 26 December
+- My 10 Christmas wishes for football
+- Liverpool tactics: Are Andoni Iraola's side working smarter - not harder?
+- Who am I? Plus today's other quizzes
+- Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season
+- Is the Saturday 3pm blackout lifted on Boxing Day? Premier League and EFL TV rules explained
+- Christmas Day Football: A Leicester City Tradition
+- Scottish football in 2026: A year of drama on the pitch and disorder off it
 - Sky Sports' big quiz of the year: Test your 2026 knowledge and see how much you can remember!
-- Nigerian football needs saving, so here are five ways the NFF can do that
-- Global football quiz of 2026: World Cups, guess the scorer, sensational stats and ‘finals’
-- European football giants to meet in London for NBA basketball talks
-- Premier League and World Cup icon quit football and now runs a coffee shop instead
-- Christmas Day football
-- Como - Lecce Live - Serie A: Football Scores & Highlights - 03/01/2027
-- The day the City vs United power balance shifted and Manchester football changed forever
-- Best moment, biggest scandal, best transfer: John Cross's 2026 Mirror Football awards
-- Merry Christmas from Fantasy Football Scout
 
 **AS** (27)
-- Vinicius, entre los elegidos de Mourinho
-- Manchester United: retrato de una crisis anunciada
-- La afición está con Mou
-- El Madrid no contempla el regreso de Mastantuono
-- El renacer de Yeray Lancha: “El Madrid me pagó un año de psicólogos y el año de contrato que me quedaba, eso me liberó”
+- Los seis mandamientos de Mou
+- Dumfries: “Juego menos de lo que me gustaría”
+- El precio de un sueño
+- Vinicius está en alerta por si le llegan ofertas en invierno
 - Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...
-- El cambio de look de Vincius Junior que ya es viral en redes
-- Marruecos 2030: reunión clave
-- Garcés, aniversario en el ojo del huracán
-- Caso Negreira, fase clave
-- El Mundial preocupa en Génova
-- Pelotazo de Samu
+- Huntelaar empieza a salir del pozo
+- ¿Qué ha pasado? El gol en propia del Boxing Day con el que en Inglaterra no dan crédito
+- Julián Alvarez pierde el colmillo
+- El laberinto de Rachad
+- Hermoso, giro de guion
+- De tunear bambas con típex a diseñarlas para Lamine, Vicky López y más estrellas
+- Chile quiere pescar a Pellegrini en el río revuelto del Betis
 
 **Mundo Deportivo** (40)
-- Haaland presume de regalo de Navidad en el que se convierte en 'protagonista' del GTA VI
-- Brindis en el Sevilla por un gran 2027
-- "Con Messi no, pero con Cristiano, no tenía nada que envidiarle en cuanto a calidad"
-- Marruecos examina el avance de los preparativos del Mundial de fútbol de 2030
-- Derbi Atlético-Real Madrid por la sensación de la portería de la Serie A
-- Rakan Al-Thani, hijo del máximo accionista del Málaga, seguirá en prisión
-- Emiliano Buendía, 'villano' hasta 2029
-- El Superordenador da estos campeones en las ligas europeas y ve un final de infarto para el United
-- Lamine Yamal, estrella en el combate de boxeo de Jake Paul
-- Los cinco retos de la Real Sociedad para 2027
-- ¿El mejor Boxing Day de la historia?: 66 goles en 10 partidos y de mal recuerdo para el Manchester United
-- Un grande de Italia interfiere en uno de los objetivos del Atlético
+- Este es el gol más rocambolesco del año y llega en el Boxing Day
+- Oficial: Gio van Bronckhorst ya tiene sucesor en el Feyenoord
+- "Guardiola es un pesado"
+- Aviso a Mourinho: "Juego menos en el Real Madrid de lo que me gustaría"
+- Marotta reitera los contactos culés por Lautaro: "El Barça fue respetuoso"
+- Balde y Roony, de vacaciones en Dubái entre leones y chimpancés
+- El Eldense apuesta por reforzar su ataque con el argentino Martín Pino
+- El Betis, tercero en goles marcados a balón parado y el que más encaja así de LaLiga
+- Rolfö confiesa que sufrió dos abortos en su etapa en el Barça
+- Los dos movimientos de mercado que quiere hacer el Villarreal
+- El 'otro' Boxing Day: el día que 53.000 espectadores vieron a las Dick Kerr Ladies
+- Trent no pierde el tiempo en vacaciones
 
 **Google News ES** (40)
-- Los invictos del fútbol sala español
-- ¿Cómo ve Europa los escándalos que sacuden al fútbol español?
-- Red de Ciudades LaLiga: cuando el fútbol cohesiona a la sociedad
-- Marruecos examina el avance de los preparativos del Mundial de fútbol de 2030
-- Motril proyecta un centro de alto rendimiento con cinco campos de fútbol para atraer equipos internacionales
-- Así celebran la Navidad las estrellas del fútbol mundial
-- Fútbol: LaLiga FC Futures 2026, en directo | 28/12
-- El balance del 2026 del fútbol sala cordobés: año de cambios para Córdoba Patrimonio, Bujalance, Deportivo Córdoba y Cabra FS
-- La Premier también ficha a los arquitectos del fútbol español: Txiki inició el camino que seguirá Fajardo
-- Los dos clubes de fútbol que han decidido vetar a influencers
-- El XI Torneo de Navidad de fútbol sala arranca este sábado con una intensa programación entre Sargal y San Fernando
-- Munuera Montero, Claudio Vázquez y Adrián San Miguel acercan el fútbol de élite a Jaén
+- Antonio Pérez, mejor jugador del mundo: ''Que el mundo sepa que el fútbol sala español vuelve a estar en la cima''
+- Mañana de fútbol solidario en el Enrique Roca
+- Un futuro lleno de ilusión
+- Boxing Day. El fútbol inglés también se escucha
+- Playa Granada se lanza a captar fútbol de élite mundial con el futuro complejo de alto rendimiento para concentraciones
+- Los abuelos (y la abuela) del fútbol catalán
+- La "falta de mantenimiento durante años" castiga a un campo de fútbol del Port de Sagunt
+- Fútbol: EFB Pinatar - AD Vistalegre
+- El equipo de fútbol de un pueblo de Navarra que cumple 100 años el 30 de diciembre: así lo va a celebrar
+- ¡Acción muy polémica en la NFL! Un jugador de los Bears acaba lesionado tras la acción de un rival
+- Partidos de hoy de fútbol: horario y dónde ver por TV
+- Un valle entre montañas para jugar a fútbol: el proyecto que cambia la vida de las chicas en Pakistán
 
 **Gazzetta** (0)
 
-**Football Italia** (20)
+**Football Italia** (13)
+- Six of the best: My favourite Serie A players of 2026
+- Serie A’s 2026 coaching merry-go-round: Every sacking and appointment
+- Five standout Italy internationals of 2026: Esposito leads the way
+- Why doesn’t Serie A play on Boxing Day?
+- Serie A standings for the 2026 calendar year: Juventus and Milan out of top 4
 - Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne
 - Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard
 - Enjoy your Panettone: The Serie A coaches still under pressure
@@ -234,106 +245,115 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 25 de 34 me
 - Serie A clean sheets: Who leads the race at the Winter break?
 - Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen
 - Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto
-- The Christmas transfer gifts needed in Serie A’s title and European races
-- Merry Christmas from Football Italia!
-- Tottenham linked with Varela, but two Serie A clubs lead race
-- Atalanta set asking price for Juventus target Bernasconi
-- Mancini’s Italy assistant Bonucci offered Lecce job
 
 **Kicker** (20)
-- Kehrt Ducksch in die Bundesliga zurück? - Richarlison wechselt in die Türkei
+- LIVE! Gruev macht den Villans am Boxing Day ein Geschenk
+- Neun Torhüter und sechs Feldspieler: Die 15 notenbesten Zweitliga-Profis 2026
+- Die ältesten Regionalliga-Kader: Die "Opas" aus dem Südwesten
+- Füllkrug: "Das war schon immer eine meiner großen Stärken"
+- Kehrt Ducksch in die Bundesliga zurück? - Neuer Coach bei Feyenoord
+- Die Trainer in der 3. Liga für die Saison 2026/27
+- "Bewusste Lösung aus dem eigenen Verein": Herdling übernimmt beim SV Waldhof
+- Angriff auf die Meisterschaft: Ristic übernimmt Heilbronn-Freiberg
+- Wirtz' enthaltsame Weihnachten: "Man kann nicht abschalten"
+- Diese 19 Partien erhielten 2026 die kicker-Spielnote 1
 - Elliotts nächstes Leih-Debakel: Was macht Liverpool?
 - Flick setzt Priorität: "Wenn ich mich für einen Titel entscheiden muss ..."
-- Schwarz-Weiß-Denken bei Karl hilft niemandem
-- Imposant, aufwendig, kreativ: Die Choreos des Jahres 2026
-- Brand über neue Position: "Als der Trainer mich rief, war mir erst etwas mulmig"
-- Kritik am Bayer-Kader? Rolfes: "Erinnert mich ein wenig an den Herbst 2022"
-- Diese 20 Bundesliga-Spieler hatten 2026 den besten kicker-Notenschnitt
-- Vier Wechsel möglich: Jetzt dein Managerspiel-Team optimieren
-- Die jüngsten RL-Kader: U-20-Teams in Hamburg und München - Stahnsdorf scheitert knapp
-- Tor geklaut, Elfmeterpunkt verschwunden: Die kuriosesten Schnee-Spiele in Deutschland
-- Raphinha, Mbappé und Co.: Die Top-Torschützen in den europäischen Ligen
 
-**L'Equipe** (40)
-- Pourquoi le Boxing Day fait son retour cette année ?
-- Série « Les esthètes oubliés » (5/5) : Fernando Redondo, un prince et des principes
-- Marin, Moscardo, El Hannach, Ayari, Zague : quel premier bilan pour les joueurs du PSG prêtés cette saison ?
-- Contrairement aux rumeurs venues d'Espagne, Ferran Torres est heureux et bien en place au PSG
-- Une tenue inadéquate portée pour Noël : la maladresse de Bruno Rodrigues, la nouvelle recrue de Grêmio
-- Série noire à domicile et spectre d'une nouvelle descente : les fêtes plombées de Burnley, au bord du précipice en Championship
-- « C'est bien plus que du foot, c'est une question de famille, de communauté » : les fans de Sheffield Wednesday, Huddersfield, Bolton et Bla
-- Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? « Je sers à manger, je sers à boire »
-- « S'il faut en choisir un... » : la Ligue des champions plutôt que la Liga, Hansi Flick a fait son choix pour le Barça
-- Finition, création, défense : que disent les statistiques du début de saison de Bradley Barcola avec Liverpool ?
-- Le bilan avant le Boxing Day
-- 7 matches en 48 heures : le film de notre marathon de Charléty à Bollaert
+**L'Equipe** (32)
+- Le Lorientais Noah Cadiou, joueur qui a parcouru le plus de kilomètres en Ligue 1
+- Jadon Sancho, Paul Pogba, Anthony Martial... Les joueurs libres de tout contrat qui pourraient animer le mercato d'hiver
+- Le détail des votes de l'équipe type de Ligue 1 2026 : le PSG à un joueur du Grand Chelem
+- United dernier du Championnat, City sous la menace de sanctions : à Manchester, le Boxing Day de l'angoisse
+- Les sociétés de jeux non autorisées ne pourront plus sponsoriser des clubs de Premier League à partir d'août 2027
+- Pourquoi le Boxing Day fait-il son retour cette année ?
+- Pascal Jansen remplace Giovanni Van Bronckhorst au poste d'entraîneur du Feyenoord Rotterdam
+- Comparez votre équipe type de la Ligue 1 de l'année 2026 avec celle de « L'Équipe »
+- 66 buts en 10 matches... Le Boxing Day qui fait date
+- À quelle heure et sur quelle chaîne voir Newcastle-Manchester City en Premier League ?
+- À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?
+- À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?
 
 **Foot Mercato** (40)
-- « L’Algérie doit avoir un coach algérien » : Adam Ounas prend position pour le futur de la sélection
-- Iñigo Martínez va déjà quitter l’Arabie saoudite
-- Liverpool : Andoni Iraola justifie le repositionnement de Dominik Szoboszlai
-- De héros des Glasgow Rangers à joueur sans club, la triste trajectoire de Ryan Kent
-- Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim
-- Manchester City : le plan des Cityzens pour leur pépite américaine Cavan Sullivan
-- Ferran Torres a fait un choix clair pour son avenir au PSG !
-- Mercato : le Celtic Glasgow veut devancer l’OM pour Simon Ebonog
-- Équipe de France U17 : Shaï Nkeng Etamé, la révélation tricolore qui plaît en France et à l’étranger
-- Middlesbrough : Will Lankshear, le nouvel "Harry Kane" du football anglais qui maltraite le Championship
-- Feyenoord annonce l’arrivée de son nouvel entraîneur
-- JT Foot Mercato : le plan de Mauricio Pochettino pour sauver Man United
+- Premier League : le CSC ubuesque de Leeds contre Aston Villa
+- Un cador de Ligue 1 a tenté le coup Raul Asencio !
+- FC Barcelone : Alejandro Balde est chaud pour rejoindre Liverpool
+- Real Madrid : Denzel Dumfries sort du silence sur sa situation
+- Le Bayer Leverkusen annonce qu’Eliesse Ben Seghir va être prêté !
+- Mercato : la short-list XXL de Manchester United
+- Deux clubs de Liga pistent Romelu Lukaku
+- L’OL fonce sur une piste de l’OM en attaque
+- Mondial 2030 : Fernando Hierro recadre l’Espagne dans le dossier de la finale
+- Un ancien dirigeant de l’Inter Milan conseille à Elon Musk de racheter l’OM !
+- Le Barça force dans le dossier d’une pépite marocaine
+- La grande promesse de José Mourinho à Yan Diomandé, les coulisses du début de saison mitigé de Bradley Barcola
 
 **Record** (20)
-- <![CDATA[ Pavlidis quer mostrar a melhor versão diante de adversário que tem sido duro de roer ]]>
-- <![CDATA[ Boston Celtics-Miami Heat em direto: Neemias Queta em ação ]]>
-- <![CDATA[ Holanda: Pascal Jansen é o novo treinador do Feyenoord ]]>
-- <![CDATA[ Estoril deixa mensagem de Natal: «Não deixes ninguém para trás!» ]]>
-- <![CDATA[ FUS Rabat de Ricardo Formosinho empata em casa do líder Kawkab ]]>
-- <![CDATA[ Santos está impedido de inscrever jogadores devido a dívidas ]]>
-- <![CDATA[ Presidente do Estrela agradece "apoio todo o ano" em mensagem de Natal em português ]]>
-- <![CDATA[ Regresso de Leandro Silva cada vez mais próximo ]]>
-- <![CDATA[ Abel Ferreira já acelera no kart cross no circuito de Lousada ]]>
-- <![CDATA[ E o vencedor do Prémio Artur Agostinho 2026 é... ]]>
-- <![CDATA[ Renato Paiva e a aventura no Santos Laguna: «Quando andamos pela cidade o que mais ouvimos dos adeptos é obrigado» ]]>
-- <![CDATA[ Santa Clara faz treino natalício debaixo de chuva ]]>
+- <![CDATA[ Boxing Day abriu com autogolo inacreditável no Aston Villa-Leeds: Gruev quis atrasar a bola... e fez isto ]]>
+- <![CDATA[ José Manuel Freitas: «Diogo Costa continua a olhar para o Sporting como um potencial candidato ao título» ]]>
+- <![CDATA[ Andreeva defronta Sabalenka na final do torneio de exibição 'The Six' ]]>
+- <![CDATA[ Oito mortos e vários desaparecidos após inundações no Equador ]]>
+- <![CDATA[ Man. United procura reforços: um dos alvos joga no Sporting e outro passou pelo Sp. Braga ]]>
+- <![CDATA[ A complicada renovação de Schjelderup em debate: «O Benfica adormeceu um bocado...» ]]>
+- <![CDATA[ De Zerbi não esquece João Palhinha: «É o meu maior arrependimento no Tottenham...» ]]>
+- <![CDATA[ Pérola de Moçambique brilhou no Mundial de sub-17 e pode estar a caminho da Europa ]]>
+- <![CDATA[ Diogo Costa e a “inconsistência frustrante” da arbitragem que “dá mais gasolina” ao FC Porto ]]>
+- <![CDATA[ A impressionante fortuna deixada por Clint Eastwood que pode vir a ter divisão complexa ]]>
+- <![CDATA[ Diogo Costa não fecha portas ao regresso de Cristiano: «Acho que seria muito bem recebido pelo grupo» ]]>
+- <![CDATA[ Arthur Cabral foi o mais votado pelos adeptos do Botafogo... para deixar o clube ]]>
 
 **Ole** (10)
-- Los Manseros con Olé: por qué River festejó con Eterno Amor
-- Racing hará una nueva oferta a San Lorenzo por Alexis Cuello
-- ¿Messi se lleva al goleador del año en la Argentina?
-- Evra a puro Boca: camiseta y "Román, llamame seis meses"
-- El jugador de Boca que llevó una banda de cumbia a su casa para celebrar la Navidad
-- El curioso regalo navideño de la novia de Haaland
-- El campeón con River en Madrid que se lanza como DT en el club de su pueblo
-- Premier League: qué es el Boxing Day y cuáles partidos se juegan
-- Comenzó el sueño de la Ciudad Deportiva de Independiente: cómo será el proyecto
-- La función de Belasteguín en el equipo de Colapinto: qué hace cuando Franco se baja del Fórmula 1 y qué destaca de él
+- Video: el insólito gol en contra que ayudó al Aston Villa de Buendía en el Boxing Day
+- El picante video viral de Equi Fernández en sus vacaciones: no se olvida de Boca ni de River
+- El Jokic de Navidad: triunfazo con Denver frente a los Warriors de Curry y un récord que no se rompía hace más de 60 años
+- Laburantes Episodio 3: La vida de Federico y Lorena, los hermanos cocineros de Defensa y Justicia
+- Aston Villa vs. Leeds United, por el Boxing Day de la Premier League, hoy EN VIVO: con Buendía y un insólito gol en contra, los villanos est
+- La conmovedora carta de una niña de 11 años a Messi por las inundaciones en Corrientes
+- ¡A pura copa! La Navidad soñada de los nueve campeones del Ascenso
+- Traigan copas: todos los campeones del fútbol argentino en 2026
+- Calendario de la Fórmula 1: la agenda de Franco Colapinto para el 2027
+- Partidos de HOY, sábado 26 de diciembre: horario y por dónde ver fútbol en vivo
 
-**Infobae** (35)
-- Nico Paz y su novia Emma Ramírez pasaron Navidad en Finlandia: el álbum con las espectaculares fotos
-- La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes
-- Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración
-- La particular coreografía del ex River Ramiro Funes Mori al ritmo de BTS: el video que es furor en redes sociales
-- Los cuatro jugadores de la Selección que recibieron juntos la Navidad: las fotos de todas las figuras de Argentina en Nochebuena
-- Detuvieron a un ex deportista olímpico argentino en una causa por narcotráfico: la policía interceptó una avioneta con 480 kilos de cocaína
+**Infobae** (20)
+- El día en el que un perro intentó morder al árbitro en pleno San Lorenzo-Independiente y después “habló”: “Le tiré a los tobillos”
+- Llegó al país como invitado a la despedida de Tevez, se fascinó con Argentina y le hizo un pedido a Riquelme que revolucionó a los hinchas d
+- LeBron James hizo historia en la NBA al enfrentar a su hijo: el tiro que falló ante la marca de Bronny
+- Tras varios años, el plantel de River Plate tendrá un nuevo centro de operaciones: dónde está ubicado y cuáles son los motivos del cambio
+- Fue el máximo goleador del fútbol argentino en 2026 y sería vendido a uno de los equipos de Lionel Messi
+- El ex campeón de UFC que se retiró hace 17 meses y realizó una impactante confesión: “Tengo un daño cerebral irreversible”
+- Polémica en Unión por la salida de Ignacio Malcorra: "Le dijeron que era muy caro para ser suplente"
 - Llegó en Batimovil, terminó en el hospital: el brutal KO que sufrió Jake Paul en su regreso al ring tras sufrir una fractura de mandíbula
-- Un estudio identificó las tres zonas del área que concentran más peligro en los córners
-- Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oport
-- Surgido en Argentinos Juniors y ex entrenador de selecciones: el elegido por River Plate para coordinar sus divisiones inferiores
-- Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad
-- Las piezas clave de River Plate que Matías Biscay se llevó a Huracán tras dejar el cuerpo técnico de Marcelo Gallardo
+- Chocó cabezas con su rival y peleó ocho rounds con una inflamación escalofriante en su rostro: la dramática pelea por el título mundial en l
+- River Plate busca dar otro golpe en el mercado de pases: inició gestiones por un goleador que disputó el Mundial 2026
+- Yaz Jaureguy mostró el regalo de Valentín Barco a su hija en Navidad tras confirmar que serán padres otra vez
+- Nico Paz y su novia Emma Ramírez pasaron Navidad en Finlandia: el álbum con las espectaculares fotos
 
 **Google News AR** (40)
-- Entre pesca y fútbol infantil, así disfrutan de sus vacaciones dos pibes de River
-- Franco Fagúndez, el mejor extranjero del fútbol colombiano en el remate de 2026
-- Votá: ¿quién fue el mejor mediapunta del año en el fútbol argentino?
-- Los mensajes en redes sociales de los clubes del fútbol argentino por Navidad
-- Leandro Paredes, el único jugador del fútbol sudamericano entre los 100 mejores del mundo según The Guardian
-- Mercado de entrenadores en el fútbol argentino: 13 equipos cambiaron de técnico para la próxima temporada
-- El fútbol chaqueño ya definió su calendario 2027
-- La agenda del fútbol post-Navidad: los partidos que se jugarán el fin de semana
-- Navidad de 1914: cuando el fútbol le ganó un rato a la guerra
-- La AFA aumentó las entradas del fútbol argentino: cuánto costará ir a la cancha en 2027
-- Los efectos de El Niño: una laguna del tamaño de 15 canchas de fútbol se secó por completo en el norte de Brasil
-- Todas las veces que Boca y River jugaron en Navidad y el curioso invicto del Xeneize
+- Traigan copas: todos los campeones del fútbol argentino en 2026
+- Votá: ¿quiénes fueron los mejores delanteros del año en el fútbol argentino?
+- Mauro Arambarri deja River: qué falta para cerrar su pase al Osasuna
+- Martín Pino, el goleador del fútbol argentino que está a un paso de jugar en uno de los clubes de Lionel Messi en España
+- Movimientos en el mercado de pases del fútbol argentino: seguí el minuto a minuto
+- La supertabla del fútbol argentino 2026: quiénes mandaron en partidos, goles, titularidades, recambios y minutos
+- Los 10 goleadores del fútbol argentino en 2026: el primero juega en el Ascenso
+- El mapa de las finanzas en el fútbol argentino
+- Mercado de pases: cómo se mueve el fútbol argentino - Diario El Norte
+- Un torneo de fútbol en Sudáfrica terminó con 6 muertos: la tragedia de Limpopo
+- Macri, el poder del fútbol y La Dolce Vita
+- Fue el máximo goleador del fútbol argentino en 2026 y sería vendido a uno de los equipos de Lionel Messi
 
-Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), ge.globo (ParseError), r/soccer (top día) (HTTPError)
+**ge.globo** (40)
+- Carlos Vinícius é o mais votado pela torcida para assumir a camisa 10 do Vasco
+- Goleiro de Portugal lamenta saída de Cristiano Ronaldo: "Impensável dizer que ficamos melhores"
+- Vitória encaminha contratação de Samuel Xavier, que deve deixar o Fluminense
+- Emprestado pelo Atlético-MG, volante teve primeira passagem no Criciúma interrompida por lesão
+- De "muito cru" no Cruzeiro ao sonho da Seleção: Igor Thiago conta bastidores com Ancelotti na Copa
+- Retrospectiva 2026: demissão de Filipe Luís, quedas em mata-matas e título brasileiro marcam o ano do Flamengo
+- Como funciona a transição da base ao profissional que causou polêmica no São Paulo
+- Com investimento de R$ 200 milhões, ataque tem piores médias de gols do Atlético-MG no século
+- Joia 2027: Caramico jogou tênis com Nadal e passou por rival antes de virar promessa do Corinthians
+- Provável saída de Samuel Xavier abre espaço para Júlio Fidelis no Fluminense
+- De Gerson a Viña: veja como foi o desempenho dos reforços do Cruzeiro em 2026
+- Reunião com Pezzolano definirá planejamento do Botafogo no mercado; entenda
+
+Fallaron: Goal (HTTPError), Independent (ParseError), Telegraph (HTTPError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)
