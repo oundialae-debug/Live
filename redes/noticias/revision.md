@@ -1746,3 +1746,21 @@
 - L'Equipe: À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?
 - Guardian: Hull City v Liverpool: Premier League – live
 
+## 27/12 20:03 · Boxing Day football frenzy · revisar
+- Motivo: datos que no salen en los titulares: 2026
+- Temas: Day, Boxing
+- talkSPORT: Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action
+- Daily Mail: Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League
+- Daily Mail: CRAIG HOPE: Leaving St James' Park will hurt... here's the Boxing Day story of how a friend and I snuck in via hospitality - in my dad's wedding suit!
+- Planet Football: Can you name the top 10 Premier League goalscorers on Boxing Day?
+- Yahoo: How to watch Premier League Boxing Day games live: Stream links, TV channels, full schedule
+
+## 27/12 20:03 · Villa lead after Leeds own goal · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Villa
+- Guardian: Aston Villa v Leeds United: Premier League – live
+- Sky Sports: Howler! Comical Leeds own goal puts Villa two up LIVE!
+- Daily Mail: Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League
+- Planet Football: Can you name every player to play for both Leeds United and Aston Villa?
+- Planet Football: Who leads the 2026 Premier League calendar year table? Man Utd 8th, Aston Villa 9th…
+
