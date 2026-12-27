@@ -1,29 +1,34 @@
-# Alertas de noticias (2026-12-26 19:02 UTC)
+# Alertas de noticias (2026-12-27 13:51 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Liverpool** (16 medios): Hull City v Liverpool: Premier League – live
-- **Villa** (14 medios): Garnacho wants to leave Villa in January - Emery
-- **Day** (13 medios): How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge
-- **Hull** (12 medios): Hull City v Liverpool: Premier League – live
-- **Aston** (12 medios): Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run
-- **Boxing** (12 medios): Boxing day football tips – Best football bets and expert advice for Saturday 26 December
-- **Garnacho** (11 medios): Garnacho wants to leave Villa in January - Emery
-- **Leeds** (11 medios): Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run
-- **Emery** (10 medios): Garnacho wants to leave Villa in January - Emery
-- **Everton** (10 medios): Everton need to find way out of run we're in - Moyes
-- **Brighton** (10 medios): Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin
-- **Man** (9 medios): Pochettino wants Man Utd players to ignore transfer rumours
-- **Tottenham** (9 medios): Tottenham summer signing told his physical condition is not good enough in brutal put-down
-- **Pochettino** (8 medios): Pochettino wants Man Utd players to ignore transfer rumours
-- **Fulham** (8 medios): Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin
-- **Manchester** (7 medios): Newcastle United v Manchester City: Premier League – live
-- **Sunderland** (7 medios): Everton fans pile misery on Moyes as Sadiki ensures Sunderland win
-- **Bournemouth** (7 medios): Bournemouth latest: Rose ready to move on from Evanilson incident
-- **Alejandro** (7 medios): Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains
-- **Unai** (7 medios): Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains
+- **Donnarumma** (15 medios): Another 'huge mistake' - even Maresca says Donnarumma may need rest
+- **Chelsea** (15 medios): Coventry City v Chelsea: Premier League – live
+- **Hull** (13 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
+- **Liverpool** (12 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
+- **Man** (12 medios): Doku spares Donnarumma's blushes as Man City beat Newcastle
+- **Coventry** (11 medios): Coventry City v Chelsea: Premier League – live
+- **Newcastle** (10 medios): Doku spares Donnarumma's blushes as Man City beat Newcastle
+- **Villa** (10 medios): Gruev howler condemns Leeds to defeat at Villa
+- **Manchester** (10 medios): Doku earns Manchester City win at Newcastle after another Donnarumma howler
+- **Day** (9 medios): Will Rangers motor on after contrasting Boxing Day in title race?
+- **Boxing** (9 medios): Will Rangers motor on after contrasting Boxing Day in title race?
+- **Fulham** (9 medios): Hinshelwood stars as Brighton dominate struggling Fulham
+- **Everton** (9 medios): Sunderland win at Everton as pressure mounts on Moyes
+- **Iraola** (9 medios): The referee 'panicked' - Iraola critical over Hull equaliser
+- **Garnacho** (9 medios): Garnacho wants to leave Villa in January - Emery
+- **Arsenal** (9 medios): Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence
+- **Rashford** (9 medios): Marcus Rashford could make shock January transfer from Man United to European giants
+- **Maresca** (8 medios): Another 'huge mistake' - even Maresca says Donnarumma may need rest
+- **Emery** (8 medios): Garnacho wants to leave Villa in January - Emery
+- **Forest** (8 medios): Manchester United’s tussle with Forest a ‘must-win’, says Pochettino
+- **Aston** (8 medios): Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run
+- **Tottenham** (8 medios): Tottenham summer signing told his physical condition is not good enough in brutal put-down
+- **Brighton** (7 medios): Hinshelwood stars as Brighton dominate struggling Fulham
+- **Sunderland** (7 medios): Sunderland win at Everton as pressure mounts on Moyes
+- **Haaland** (7 medios): Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings
 
 ## Grandes ya cubiertas
 

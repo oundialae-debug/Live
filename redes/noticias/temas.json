@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-26T19:01+00:00",
+ "generado": "2026-12-27T13:51+00:00",
  "temas": [
   {
    "tema": "Day",
-   "medios": 18,
+   "medios": 19,
    "lista_medios": [
     "AS",
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football Italia",
@@ -13,7 +14,6 @@
     "Google News AR",
     "Google News EN",
     "Google News ES",
-    "Guardian",
     "Kicker",
     "L'Equipe",
     "Mirror",
@@ -22,81 +22,82 @@
     "Planet Football",
     "Record",
     "Yahoo",
+    "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "Guardian",
-     "titulo": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-     "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-     "pub": "2026-12-25T11:00+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
+     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
+     "pub": "2026-12-26T09:16+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Muslim Mohamed Salah poses with family by a tree again - and which Real Madrid player was in disguise as the Grinch at Ally Pally dar",
-     "url": "https://www.dailymail.com/sport/football/article-16392891/footballers-wags-christmas-celebration-games.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T10:31+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "BBC Match of the Day pundit disappeared from TV for shock new career",
-     "url": "https://www.mirror.co.uk/sport/football/news/match-of-the-day-pastor-37999829",
-     "pub": "2026-12-25T07:30+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "When Arsenal played their first Christmas Day match",
-     "url": "https://sports.yahoo.com/soccer/articles/arsenal-played-first-christmas-day-100100089.html",
-     "pub": "2026-12-25T10:01+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Christmas Day football",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc01YeDl2UGdMVDZyR1Utbl85bGs3NUtnWnFiV3Q0YkRhblNGRllwUkY0TWdzcVhXb3hzT0FQX1A5TFN1bjlEc2V2a19fV1NMcDBuZXlOQlBpWGJQZzd1VU9n?oc=5",
-     "pub": "2026-12-25T09:54+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "WATCH: Classic EFL Boxing Day Thrillers",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10VEo1LVFPb0hrQnV1OXdTNTN5Z0VOVWZjM3NxUndraVdxRlJvMGQtZ2JoYVJvdjIwR21XdUpjZVRZandmUklhS3F3WFlwU1llUF9adnA3eGpwZl9oVVgwNUszbUg4WWJFcE5EYUg1cldVSWxDbElwdEZ5OHM?oc=5",
-     "pub": "2026-12-25T14:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Football best bets and tips: 5 goalscorers to back this Boxing Day",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2s3UDdjTE9CNHBLMVNnSlNKSWUwbnZ6M3FmMEdTeUN2Rll6ZWVjNUJIOTlsZjBUOVptMzYyTGstYlFKZGdvY2N1Ui10cUJvTy1ZUDN1Yl93MmRYcHM2U2xNdXg3X3BfWm81c3QtVXNlUjZmYnllN2U2UVBpTU40Ull2Vk1YVVlRWmc2VVN1Qmc0NktoYUEwV1RrekNqYlJ0OXNCN0tVdl9kQmlhU1VjMkx5TzNYNU5WMVF3dVp6Mk9jWVpCR1l3?oc=5",
-     "pub": "2026-12-25T10:50+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Christmas Day football: 1965’s remarkable finale explained",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41ZjlXMWc2R0JPU0UxQV9ITjlWTkxDaWxfdVBJa1ZVME1LTnE5WUw4eldFdjY4ZFVvWU1EQ18yZ2Q2cFRFTUIwNHpKVW1oMnM0MzczNjVnX0FXUGQ5ZXFVOHdaVWpvQQ?oc=5",
-     "pub": "2026-12-25T09:00+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Guía del Boxing Day más duro para Manchester",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261225/1004266686/guia-boxing-day-duro-manchester.html",
-     "pub": ""
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Le bilan avant le Boxing Day",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-le-bilan-avant-le-boxing-day/20248250#at_medium=RSS_feeds",
-     "pub": "2026-12-25T10:00+00:00"
+     "titulo": "Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League",
+     "url": "https://www.dailymail.com/sport/football/article-16388161/premier-league-boxing-day-football-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T13:34+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Joey Barton's life in prison as he spends Christmas Day in a windowless segregated cell: 'Not good enough' conditions, drugs being dropped in by drones and a lonely turkey dinner while facing losing his £15-a-week job",
-     "url": "https://www.dailymail.com/sport/football/article-16390801/Inside-Joey-Bartons-Christmas-prison.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T16:05+00:00"
+     "titulo": "CRAIG HOPE: Leaving St James' Park will hurt... here's the Boxing Day story of how a friend and I snuck in via hospitality - in my dad's wedding suit!",
+     "url": "https://www.dailymail.com/sport/football/article-16390851/CRAIG-HOPE-Leaving-St-James-Park-hurt-Ill-never-forget-Operation-Derby-Dodge-friend-snuck-way-hospitality-sat-Newcastle-legend-despite-Sixth-Form-wearing-Dads-wedding-suit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T08:39+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name the top 10 Premier League goalscorers on Boxing Day?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-top-premier-league-goalscorers-boxing-day",
+     "pub": "2026-12-26T09:25+00:00"
     },
     {
      "medio": "FourFourTwo",
-     "titulo": "How to watch Boxing Day Football 2026: The 7 matches you can't miss",
-     "url": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
-     "pub": "2026-12-25T17:00+00:00"
+     "titulo": "RANKED! The best Boxing Day matches in Premier League history",
+     "url": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
+     "pub": "2026-12-26T07:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "How to watch Premier League Boxing Day games live: Stream links, TV channels, full schedule",
+     "url": "https://sports.yahoo.com/soccer/articles/watch-premier-league-boxing-day-122926500.html",
+     "pub": "2026-12-26T12:29+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🎥 PL: the best Boxing Day goals 🚀🔥",
+     "url": "https://sports.yahoo.com/soccer/articles/pl-best-boxing-day-goals-105700339.html",
+     "pub": "2026-12-26T10:57+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Is the Saturday 3pm blackout lifted on Boxing Day? Premier League and EFL TV rules explained",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51eFNET3NpS2c3V1k0R2N5dzFSd2lrUDJzWEdoM2p6Tk5HYjVyWVlSSVc0REJzT1l3MklmMlFNcHpKQmdTNENuZGpYVG9HWmRUWmtNOEJXbDh1b2dKelo5SHhkRUwzbnpPV2ZaMVBvSjN2Z29qUW45M1BB?oc=5",
+     "pub": "2026-12-26T08:11+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Christmas Day Football: A Leicester City Tradition",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzJJZVd3QktPZkNJYjExdDZtcUM1eWlyV1J2dzJGTnR2R095NHA0dGxVWlNWUW9SYlJVVmxLRk9aYVdfcldScklSVU1BOGc3VF9HMEZ1dEpjSC0tYV9FMkRuQ09WYVMyREV1QzhjUWxfTTNsVU9sZEJFbHRPSTFNd2J5YlVVOGJpbTFHQXo0X2IycDNyV3c?oc=5",
+     "pub": "2026-12-26T09:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "S&B Electrical named match sponsors for Boxing Day",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWW5EZFdabVF4ZUtndHAtOFBZTk1KZnU2LWdzZ2t2Z0xGVDBtV2dkWUl3a3VEa1p3Y2JGS2tIY0hzcXdsR1J2eFRvRkRNY2Nxb3VUdXpjUGpXNFFKUkgybVoybzVEdDRxODR1a1BtR1lSQTBmWEstdEx0SHh5UVNZOHhKRWFVSHdDZlE?oc=5",
+     "pub": "2026-12-26T11:52+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "The 3pm blackout has ruined Boxing Day football",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXZyeVl6eXZqM3BtdEV5bHZUVVVGNEdfNnQ2UVBOY3BCTml2S050UWZTV3NiT3ZRbF9renhSOW9YZjQ4TTR4eUpzeExoRTZnNTRLaUNCOTN1QnZEQkxEM0tEUjZ3N09jejB3X1ctYUJ4RzdGNFZESlB5eVhFeUFPVDUyOTE?oc=5",
+     "pub": "2026-12-26T07:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "EFL Football Tips: 18/1 Accumulator Tips for Boxing Day",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRUxIQWIwcXhqaDRTZ1hXc1lhRW5STTlMWjhuYjJaZnllci0wNlpJVEEwVEVRa2U0UG9uakphd2otQ2ItWTNBUy15cmlkNG9lTkUtRV9BdjRnaUpIbDNMa1ZVbDFNeXU1ZzhzcFRmbHRvUjM5d0p0WXNOaEljbG92Y1hhTEFJV05MWlFQRkVreFB2aUdiLW9DSVRYTTRjdkZ5M0Q4WTNrU0c?oc=5",
+     "pub": "2026-12-26T12:21+00:00"
     }
    ]
   },
@@ -105,6 +106,7 @@
    "medios": 18,
    "lista_medios": [
     "AS",
+    "BBC",
     "Daily Mail",
     "ESPN",
     "Foot Mercato",
@@ -112,98 +114,98 @@
     "FourFourTwo",
     "Google News AR",
     "Google News EN",
-    "Google News ES",
     "Guardian",
+    "Infobae",
     "Kicker",
     "L'Equipe",
     "Mirror",
     "Mundo Deportivo",
     "Ole",
-    "Planet Football",
     "Yahoo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "Yahoo",
-     "titulo": "Aston Villa receive injury boost ahead of Liverpool clash",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-receive-injury-boost-125000996.html",
-     "pub": "2026-12-25T12:50+00:00"
+     "medio": "ESPN",
+     "titulo": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?",
+     "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+     "pub": "2026-12-26T09:06+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Barcelona join Liverpool, Man United in race for Arsenal defender – report",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-join-liverpool-man-united-111800667.html",
-     "pub": "2026-12-25T11:18+00:00"
+     "medio": "ESPN",
+     "titulo": "Transfer rumors, news: Liverpool make move for Barcelona's Balde",
+     "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+     "pub": "2026-12-26T09:11+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Andoni Iraola praises Liverpool star despite transfer rumours",
-     "url": "https://sports.yahoo.com/soccer/articles/andoni-iraola-praises-liverpool-star-105000360.html",
-     "pub": "2026-12-25T10:50+00:00"
+     "medio": "ESPN",
+     "titulo": "Gerrard on ex-Liverpool boss Slot: 'Respectfully, don't speak'",
+     "url": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
+     "pub": "2026-12-26T10:03+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Liverpool star set to hit club milestone against Hull City",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-set-hit-club-085000814.html",
-     "pub": "2026-12-25T08:50+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Fajardo encarrila su salida del Betis rumbo al Liverpool",
-     "url": "https://www.mundodeportivo.com/futbol/betis/20261225/1004266759/fajardo-encarrila-salida-betis-rumbo-liverpool.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "fútbol: El director deportivo del Betis, tentado por el Liverpool",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQlVOUjZUWEJ0dThORmttVlczM1RON1phOVhaY2l2NWxxVEtIMlFsZkNQZGtrY0pkRXBnVVI5eDZDdkxnNzVHeXV0ZnJFUFRhV19OVUlUazNxSTMwSDZIZnIyamZKTGhMZkxWSGtKUWk4M3lfQm1sTml5c2Q2ajdudWozOXVRTEdfaGdkUlVSeE5JOXU2WVA5X3U0amNyaldtSGVGQTlpQ1ZfQQ?oc=5",
-     "pub": "2026-12-25T12:10+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Finition, création, défense : que disent les statistiques du début de saison de Bradley Barcola avec Liverpool ?",
-     "url": "https://www.lequipe.fr/Football/Article/Finition-creation-defense-que-disent-les-statistiques-du-debut-de-saison-de-bradley-barcola-avec-liverpool/1753057#at_medium=RSS_feeds",
-     "pub": "2026-12-25T10:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Liverpool : Harvey Elliott veut casser son prêt à Valence",
-     "url": "https://www.footmercato.net/a6476279865895965590-liverpool-harvey-elliott-veut-casser-son-pret-a-valence",
-     "pub": "2026-12-25T11:50+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
+     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
+     "pub": "2026-12-26T09:16+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Dominik Szoboszlai 'has never demanded' to play set position, reveals Andoni Iraola, after Liverpool boss used him at right-back - as manager insists criticised star is still crucial",
-     "url": "https://www.dailymail.com/sport/football/article-16393227/Dominik-Szoboszlai-Liverpool-Andoni-Iraola.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T17:09+00:00"
+     "titulo": "Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League",
+     "url": "https://www.dailymail.com/sport/football/article-16388161/premier-league-boxing-day-football-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T13:34+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Liverpool legend Mohamed Salah is defended against 'abandoning Islam' claims over his Christmas family photo by best friend in football, Dejan Lovren",
+     "url": "https://www.dailymail.com/sport/football/article-16394627/mohamed-salah-dejan-lovren-christmas-photo.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T10:51+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-can-exploit-liverpool-38014176",
+     "pub": "2026-12-26T13:16+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+     "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+     "pub": "2026-12-26T11:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
+     "url": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
+     "pub": "2026-12-26T11:19+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling",
+     "url": "https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling",
+     "pub": "2026-12-26T09:22+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
+     "url": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
+     "pub": "2026-12-26T08:14+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Barcelona outcast’s agent to meet Laporta as decision over future imminent amid Liverpool interest",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-outcast-agent-meet-laporta-145500275.html",
-     "pub": "2026-12-25T14:55+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "Elliotts nächstes Leih-Debakel: Was macht Liverpool?",
-     "url": "https://www.kicker.de/elliotts-naechstes-leih-debakel-was-macht-liverpool-1284157/artikel#omrss",
-     "pub": "2026-12-25T18:18+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Liverpool : Andoni Iraola justifie le repositionnement de Dominik Szoboszlai",
-     "url": "https://www.footmercato.net/a9061013407681644484-liverpool-andoni-iraola-justifie-le-repositionnement-de-dominik-szoboszlai",
-     "pub": "2026-12-25T19:25+00:00"
+     "titulo": "Liverpool hold ‘strong interest’ in January move for 22-year-old star",
+     "url": "https://sports.yahoo.com/soccer/articles/liverpool-hold-strong-interest-january-125000517.html",
+     "pub": "2026-12-26T12:50+00:00"
     }
    ]
   },
   {
    "tema": "Boxing",
-   "medios": 16,
+   "medios": 18,
    "lista_medios": [
     "AS",
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football Italia",
@@ -218,87 +220,88 @@
     "Planet Football",
     "Record",
     "Yahoo",
+    "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Muslim Mohamed Salah poses with family by a tree again - and which Real Madrid player was in disguise as the Grinch at Ally Pally dar",
-     "url": "https://www.dailymail.com/sport/football/article-16392891/footballers-wags-christmas-celebration-games.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T10:31+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "WATCH: Classic EFL Boxing Day Thrillers",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10VEo1LVFPb0hrQnV1OXdTNTN5Z0VOVWZjM3NxUndraVdxRlJvMGQtZ2JoYVJvdjIwR21XdUpjZVRZandmUklhS3F3WFlwU1llUF9adnA3eGpwZl9oVVgwNUszbUg4WWJFcE5EYUg1cldVSWxDbElwdEZ5OHM?oc=5",
-     "pub": "2026-12-25T14:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Football best bets and tips: 5 goalscorers to back this Boxing Day",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2s3UDdjTE9CNHBLMVNnSlNKSWUwbnZ6M3FmMEdTeUN2Rll6ZWVjNUJIOTlsZjBUOVptMzYyTGstYlFKZGdvY2N1Ui10cUJvTy1ZUDN1Yl93MmRYcHM2U2xNdXg3X3BfWm81c3QtVXNlUjZmYnllN2U2UVBpTU40Ull2Vk1YVVlRWmc2VVN1Qmc0NktoYUEwV1RrekNqYlJ0OXNCN0tVdl9kQmlhU1VjMkx5TzNYNU5WMVF3dVp6Mk9jWVpCR1l3?oc=5",
-     "pub": "2026-12-25T10:50+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Guía del Boxing Day más duro para Manchester",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261225/1004266686/guia-boxing-day-duro-manchester.html",
-     "pub": ""
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Le bilan avant le Boxing Day",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-le-bilan-avant-le-boxing-day/20248250#at_medium=RSS_feeds",
-     "pub": "2026-12-25T10:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How to watch Boxing Day Football 2026: The 7 matches you can't miss",
-     "url": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
-     "pub": "2026-12-25T17:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Boxing Day football 2026: all seven Premier League fixtures, kick-off times and TV channels",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeDhiVjVPR3BEaWM5R2lWTVE2ZVV0ckFGOF9mV3FVRTZfU0VfSFhhcy14QjctYUVxdXI1YjF5SnFad0V3NWV0cVVEZzZ3ZjR6aHNWYnZmTTRIZGxNRWZiSDdkRi1RbXdobEJ1NVlzNnppVU1hTHBvNkJjZk9LVko1a1lIdlc3c2szRlN2cGJYOWtjYXExOHBGX1NQVDBlYktpQ1RrMk5ZQ1B1RTY2c1FBdjQ1Tlg2NEpBSmdTN05xc0w3N1R2UHBKaQ?oc=5",
-     "pub": "2026-12-25T18:04+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Boxing Day football is a sacred tradition – Premier League must NEVER cave to soft winter break calls",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODRXaVV6VjJpNXM1NjZzTG5Mb242Z280MzNiNXNCSVJoMjRnOEItRnU2U1Nta2IxZ19pSHZ0VEhFWEZlX2hmbFR0OC03eUs3RWtYNDllTmpQX0ZfYkNmWWh0ei0tRWpUcHROUV96MkRMUDdxc2ZMNHFmeTU3UVFEdk9vVUdBVGVoM29DUnRR?oc=5",
-     "pub": "2026-12-25T18:59+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "¿El mejor Boxing Day de la historia?: 66 goles en 10 partidos y de mal recuerdo para el Manchester United",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261225/1004266797/mejor-boxing-day-historia-66-goles-10-partidos.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "El Boxing Day y las diferencias entre el fútbol español y el inglés",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWRMWHZUV3prVkxhdFdkOFhUU3F5UjY3QTRtOGo2aUlnXzFYVnM4QXRYOFVTUjRtMjI2ZDVEbWFVRVQxZWFXNEpmRk9KSnJYaURzd2lVNzVseUlaRW40XzZBeU1ObGRXRUI2RlpHYm5ZRVFPaENhSm1lUEYzSTd2SHNfQ1FFT3pmaWJOLXNfQjdfTVlHNmJSWWxCZ3NQUdIBowFBVV95cUxQT2w3T2xTMS05SmtlYkpNcE8tNXNweW5HWjVkMlFKTVkxMjJodDNXemhSRXZqNUVXaVJpZFlBbk1hUklhbjhKekZObmlpLUJQb1RvWVhDY0RaYnMtWGZ5ZU9xZlpSRjY3Ykg0d2RTRzYxaDlZVHhTOEZTak9Ma29LOUNTb0lJN0NRcGFCb0xHSE1IaXpPaEN2dE51SklCOE10MEVn?oc=5",
-     "pub": "2026-12-25T18:17+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Pourquoi le Boxing Day fait son retour cette année ?",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-pourquoi-le-boxing-day-fait-son-retour-cette-annee/20248267#at_medium=RSS_feeds",
-     "pub": "2026-12-25T18:40+00:00"
-    },
     {
      "medio": "talkSPORT",
      "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
      "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
      "pub": "2026-12-26T09:16+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Boxing day football tips – Best football bets and expert advice for Saturday 26 December",
+     "url": "https://talksport.com/football/4785843/talksport-tips-best-football-bets-saturday-26-december/",
+     "pub": "2026-12-26T07:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League",
+     "url": "https://www.dailymail.com/sport/football/article-16388161/premier-league-boxing-day-football-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T13:34+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "CRAIG HOPE: Leaving St James' Park will hurt... here's the Boxing Day story of how a friend and I snuck in via hospitality - in my dad's wedding suit!",
+     "url": "https://www.dailymail.com/sport/football/article-16390851/CRAIG-HOPE-Leaving-St-James-Park-hurt-Ill-never-forget-Operation-Derby-Dodge-friend-snuck-way-hospitality-sat-Newcastle-legend-despite-Sixth-Form-wearing-Dads-wedding-suit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T08:39+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name the top 10 Premier League goalscorers on Boxing Day?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-top-premier-league-goalscorers-boxing-day",
+     "pub": "2026-12-26T09:25+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "RANKED! The best Boxing Day matches in Premier League history",
+     "url": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
+     "pub": "2026-12-26T07:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "How to watch Premier League Boxing Day games live: Stream links, TV channels, full schedule",
+     "url": "https://sports.yahoo.com/soccer/articles/watch-premier-league-boxing-day-122926500.html",
+     "pub": "2026-12-26T12:29+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Follow Boxing Day's Premier League games live",
+     "url": "https://sports.yahoo.com/soccer/articles/boxing-days-premier-league-games-113008468.html",
+     "pub": "2026-12-26T11:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🎥 PL: the best Boxing Day goals 🚀🔥",
+     "url": "https://sports.yahoo.com/soccer/articles/pl-best-boxing-day-goals-105700339.html",
+     "pub": "2026-12-26T10:57+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Is the Saturday 3pm blackout lifted on Boxing Day? Premier League and EFL TV rules explained",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51eFNET3NpS2c3V1k0R2N5dzFSd2lrUDJzWEdoM2p6Tk5HYjVyWVlSSVc0REJzT1l3MklmMlFNcHpKQmdTNENuZGpYVG9HWmRUWmtNOEJXbDh1b2dKelo5SHhkRUwzbnpPV2ZaMVBvSjN2Z29qUW45M1BB?oc=5",
+     "pub": "2026-12-26T08:11+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "S&B Electrical named match sponsors for Boxing Day",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWW5EZFdabVF4ZUtndHAtOFBZTk1KZnU2LWdzZ2t2Z0xGVDBtV2dkWUl3a3VEa1p3Y2JGS2tIY0hzcXdsR1J2eFRvRkRNY2Nxb3VUdXpjUGpXNFFKUkgybVoybzVEdDRxODR1a1BtR1lSQTBmWEstdEx0SHh5UVNZOHhKRWFVSHdDZlE?oc=5",
+     "pub": "2026-12-26T11:52+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "The 3pm blackout has ruined Boxing Day football",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXZyeVl6eXZqM3BtdEV5bHZUVVVGNEdfNnQ2UVBOY3BCTml2S050UWZTV3NiT3ZRbF9renhSOW9YZjQ4TTR4eUpzeExoRTZnNTRLaUNCOTN1QnZEQkxEM0tEUjZ3N09jejB3X1ctYUJ4RzdGNFZESlB5eVhFeUFPVDUyOTE?oc=5",
+     "pub": "2026-12-26T07:00+00:00"
     }
    ]
   },
   {
    "tema": "Villa",
-   "medios": 16,
+   "medios": 17,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -307,6 +310,7 @@
     "FourFourTwo",
     "Google News EN",
     "Guardian",
+    "Infobae",
     "L'Equipe",
     "Mundo Deportivo",
     "Ole",
@@ -317,26 +321,8 @@
     "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Aston Villa receive injury boost ahead of Liverpool clash",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-receive-injury-boost-125000996.html",
-     "pub": "2026-12-25T12:50+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Emiliano Buendia prolonge à Aston Villa",
-     "url": "https://www.footmercato.net/a412724239128132835-emiliano-buendia-prolonge-a-aston-villa",
-     "pub": "2026-12-25T11:17+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Aston Villa Hit With £92m Problem Over 20-Year-Old Winger: Should They Still Chase Him?",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-hit-92m-problem-183000521.html",
-     "pub": "2026-12-25T18:30+00:00"
-    },
     {
      "medio": "Guardian",
      "titulo": "Aston Villa v Leeds United: Premier League – live",
@@ -390,107 +376,127 @@
      "titulo": "Premier League : le CSC ubuesque de Leeds contre Aston Villa",
      "url": "https://www.footmercato.net/a685185066150298716-pl-le-csc-ubuesque-de-leeds-contre-aston-villa",
      "pub": "2026-12-26T13:16+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Video: el insólito gol en contra que ayudó al Aston Villa de Buendía en el Boxing Day",
+     "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/video-insolito-gol-ayuda-emiliano-buendia-aston-villa-boxing-day-gruev_0_dFKuNyjBEI.html",
+     "pub": "2026-12-26T13:23+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Aston Villa vs. Leeds United, por el Boxing Day de la Premier League, hoy EN VIVO: con Buendía y un insólito gol en contra, los villanos están en ventaja",
+     "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/emiliano-buendia-titular-aston-villa-boxing-day-premier-league-primer-partido_0_FqceNPF5kf.html",
+     "pub": "2026-12-26T11:54+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Garnacho wants to leave Villa in January - Emery",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T16:51+00:00"
     }
    ]
   },
   {
-   "tema": "Man",
-   "medios": 14,
+   "tema": "Hull",
+   "medios": 16,
    "lista_medios": [
     "AS",
     "BBC",
     "Daily Mail",
-    "ESPN",
     "Foot Mercato",
     "Football365",
+    "FourFourTwo",
     "Google News EN",
-    "Kicker",
+    "Guardian",
+    "L'Equipe",
     "Mirror",
-    "Planet Football",
-    "Record",
+    "Mundo Deportivo",
+    "Ole",
     "Sky Sports",
+    "Telegraph",
     "Yahoo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "Daily Mail",
-     "titulo": "Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say",
-     "url": "https://www.dailymail.com/sport/football/article-16388139/Christmas-crystal-ball-Man-United-Arsenal-Mourinho-Real-Madrid.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T12:29+00:00"
+     "medio": "Yahoo",
+     "titulo": "Liverpool Starting XI vs Hull City: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/liverpool-starting-xi-vs-hull-115000034.html",
+     "pub": "2026-12-26T11:50+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-arsenal-folarin-balogun-38012372",
-     "pub": "2026-12-25T10:42+00:00"
+     "medio": "L'Equipe",
+     "titulo": "À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?",
+     "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-hull-city-liverpool-en-premier-league/1752715#at_medium=RSS_feeds",
+     "pub": "2026-12-26T07:25+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Man Utd sign off on £46m defender and Mateta transfer in dream January window",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-37998893",
-     "pub": "2026-12-25T08:00+00:00"
+     "medio": "Guardian",
+     "titulo": "Hull City v Liverpool: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+     "pub": "2026-12-26T18:49+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Hull boss Sergej Jakirovic leaves dugout during game after being taken ill",
+     "url": "https://talksport.com/football/4790033/hull-boss-sergej-jakirovic-leaves-game-ill/",
+     "pub": "2026-12-26T18:15+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Hull City vs Liverpool for FREE: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
+     "pub": "2026-12-26T14:30+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past",
-     "url": "https://www.football365.com/news/man-utd-title-cruise-arsenal-bottle-jobs-ghosts-christmas-tables-past",
-     "pub": "2026-12-25T08:11+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions",
-     "url": "https://www.football365.com/news/man-utd-win-league-hull-doomed-26-27-premier-league-pre-season-predictions-revisited",
-     "pub": "2026-12-25T08:10+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man City appeal successful and 19 other PL manager Xmas presents",
-     "url": "https://www.football365.com/news/christmas-present-every-premier-league-manager",
-     "pub": "2026-12-25T08:09+00:00"
+     "titulo": "Arsenal should be ashamed of January interest in £1m Hull City target",
+     "url": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+     "pub": "2026-12-26T15:08+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Barcelona join Liverpool, Man United in race for Arsenal defender – report",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-join-liverpool-man-united-111800667.html",
-     "pub": "2026-12-25T11:18+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Mauricio Pochettino makes Man United transfer demand ahead of January window",
-     "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-makes-man-united-090600003.html",
-     "pub": "2026-12-25T09:06+00:00"
+     "titulo": "Hull boss Sergej Jakirovic vacates touchline against Liverpool due to illness",
+     "url": "https://sports.yahoo.com/soccer/articles/hull-boss-sergej-jakirovic-vacates-181708153.html",
+     "pub": "2026-12-26T18:47+00:00"
     },
     {
      "medio": "Google News EN",
-     "titulo": "Man Utd can hand Mauricio Pochettino extra £145m in stunning Christmas present",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajdCRmk3c09IeWtTM3JEMnZkY2k0SC10QXlLVC1fTTBkNXY1eDJrQVM5aU84akpSY3U1SWJXVlNtVWtQNjNBSWlsUWwwdk10Q2otQmMzQkJOdjJSUlV4YU5GaWQ1enFuTjNDclpuZ1czQS1QYW9kQ3JNOFhCdjJLMkN6aG1qS0sz0gGOAUFVX3lxTE1oX2NQNHpXaUtNOWU1ZW5NR3RZVjRDeHItSXhzUXBPaHdDTWxpZTlsMXktdlkyQXhlakd0VHRjTUczSHZPZDZpWUhXUDhncjB0RUotQ0NMQWNrUURnRHAzc19Gb2JZVlpxMXJwQ3RKNDBKdmlsN0VvS2VZX1BGTWdIVE02OWRnRDZ2V19TS1E?oc=5",
-     "pub": "2026-12-25T11:30+00:00"
+     "titulo": "Alexis Mac Allister scores Liverpool opener at Hull.",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzBkNmw0UkFvRzZHU1BLN05VX3VmVi1fNUpJelVuNlZ3aDhNZHBuSHdUZ3FmVnB0RmpCRV9xTGRZWHhUWE9BY3JFUWxQYXJJTUk5T19SdlNDcDU2ZTRjdXpTXzVaOVp5eGVrM2JtR1pZdkdZeXVGeUNFUl9FampOenY5VDVpZ2I3VHpvRjVWZVFUbk91VG1VZzFKTzB5aGNxTDdv?oc=5",
+     "pub": "2026-12-26T18:26+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Lucas Gourna-Douath goes close for Hull against Liverpool.",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlctUHZTUXltM2FqQkx4eFBabThYSEd6TndrOEpVMFU3UjdockRDX3BEbm9EMEJKNlRtSkNsU3pqTG1naGxNMTg2aDNGQkw0MTFpRGVaUHpwOTF2SDI0emJPVVQ0MnRLNHVRMHRxMV84TFlVcDg2c2lNXzhTNlNwclZsMUpiM012X0pqZ1FYWjl6djM1RVU1RzRkcHQ2eHJtNDUyWmtkRkhUREE?oc=5",
+     "pub": "2026-12-26T18:03+00:00"
     },
     {
      "medio": "AS",
-     "titulo": "‘One Club Man’: ¿en peligro o realidad?",
-     "url": "https://as.com/futbol/primera/one-club-man-en-peligro-o-realidad-f202612-n/",
-     "pub": "2026-12-25T09:57+00:00"
+     "titulo": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
+     "url": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+     "pub": "2026-12-26T18:53+00:00"
     },
     {
-     "medio": "Sky Sports",
-     "titulo": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-     "url": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-     "pub": "2026-12-25T16:35+00:00"
+     "medio": "Mundo Deportivo",
+     "titulo": "1-1: Hull City - Liverpool, en directo",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265834/hull-city-liverpool-directo-partido-futbol-boxing-day-premier-league.html",
+     "pub": ""
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Man United target Roberto Fernandez opens door for move to 'spectacular' Premier League - as Red Devils eye attacking reinforcements next month",
-     "url": "https://www.dailymail.com/sport/football/article-16394203/Man-United-target-Roberto-Fernandez-opens-door-spectacular-Premier-League-Red-Devils-eye-attacking-reinforcements-month.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T19:32+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Hull City - Liverpool : Barcola, Gakpo et Van Dijk absents de la feuille de match, Wirtz sur le banc des Reds",
+     "url": "https://www.lequipe.fr/Football/Actualites/Hull-city-liverpool-barcola-gakpo-et-van-dijk-absents-de-la-feuille-de-match-wirtz-sur-le-banc-des-reds/1753286#at_medium=RSS_feeds",
+     "pub": "2026-12-26T17:02+00:00"
     }
    ]
   },
   {
    "tema": "Aston",
-   "medios": 14,
+   "medios": 15,
    "lista_medios": [
     "Daily Mail",
     "Foot Mercato",
@@ -498,6 +504,7 @@
     "FourFourTwo",
     "Google News EN",
     "Guardian",
+    "Infobae",
     "L'Equipe",
     "Mundo Deportivo",
     "Ole",
@@ -507,26 +514,8 @@
     "ge.globo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Aston Villa receive injury boost ahead of Liverpool clash",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-receive-injury-boost-125000996.html",
-     "pub": "2026-12-25T12:50+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Emiliano Buendia prolonge à Aston Villa",
-     "url": "https://www.footmercato.net/a412724239128132835-emiliano-buendia-prolonge-a-aston-villa",
-     "pub": "2026-12-25T11:17+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Aston Villa Hit With £92m Problem Over 20-Year-Old Winger: Should They Still Chase Him?",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-hit-92m-problem-183000521.html",
-     "pub": "2026-12-25T18:30+00:00"
-    },
     {
      "medio": "Guardian",
      "titulo": "Aston Villa v Leeds United: Premier League – live",
@@ -580,13 +569,222 @@
      "titulo": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?",
      "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-leeds-en-premier-league/1752713#at_medium=RSS_feeds",
      "pub": "2026-12-26T07:00+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Premier League : le CSC ubuesque de Leeds contre Aston Villa",
+     "url": "https://www.footmercato.net/a685185066150298716-pl-le-csc-ubuesque-de-leeds-contre-aston-villa",
+     "pub": "2026-12-26T13:16+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Boxing Day abriu com autogolo inacreditável no Aston Villa-Leeds: Gruev quis atrasar a bola... e fez isto ]]>",
+     "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/boxing-day-abriu-com-autogolo-inacreditavel-no-aston-villa-leeds-gruev-quis-atrasar-a-bola-e-fez-isto",
+     "pub": "2026-12-26T13:33+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Video: el insólito gol en contra que ayudó al Aston Villa de Buendía en el Boxing Day",
+     "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/video-insolito-gol-ayuda-emiliano-buendia-aston-villa-boxing-day-gruev_0_dFKuNyjBEI.html",
+     "pub": "2026-12-26T13:23+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Donnarumma",
+   "medios": 14,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "Guardian",
+    "Infobae",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Sky Sports",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Why Donnarumma is struggling - and what Man City should do",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T08:28+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Revealed: What Manchester City Coach Who Left with Pep Guardiola Thought of Gianluigi Donnarumma in Training",
+     "url": "https://sports.yahoo.com/soccer/articles/revealed-manchester-city-coach-left-120000793.html",
+     "pub": "2026-12-26T12:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Burn fit for Newcastle to face Man City, who keep Donnarumma in goal LIVE!",
+     "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+     "pub": "2026-12-26T18:05+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+     "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T23:41+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T22:00+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Donnarumma needs to be taken out of Man City team - Rooney",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-27T00:10+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "'You have to think to change something' - Maresca on Donnarumma error",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T23:02+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+     "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+     "pub": "2026-12-26T22:11+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+     "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+     "pub": "2026-12-27T07:05+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+     "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+     "pub": "2026-12-26T22:15+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Man City tipped to make ruthless £60m transfer decision as Gianluigi Donnarumma drops another clanger",
+     "url": "https://talksport.com/football/4790218/manchester-city-target-gianluigi-donnarumma-trafford-transfer/",
+     "pub": "2026-12-26T23:08+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Enzo Maresca told to make a decision on Gianluigi Donnarumma after ANOTHER Man City mistake",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-city-newcastle-gianluigi-donnarumma-38015116",
+     "pub": "2026-12-26T22:07+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Man",
+   "medios": 14,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "Google News EN",
+    "Mirror",
+    "Planet Football",
+    "Record",
+    "Sky Sports",
+    "Telegraph",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Why Donnarumma is struggling - and what Man City should do",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T08:28+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+     "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+     "pub": "2026-12-26T10:03+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Pochettino demands 'warriors' in Man United January transfer push",
+     "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+     "pub": "2026-12-26T10:03+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Man City appeal verdict faces delay amid pressure on January deadline",
+     "url": "https://talksport.com/football/4788723/man-city-appeal-verdict-delay-january-deadline/",
+     "pub": "2026-12-26T10:57+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-can-exploit-liverpool-38014176",
+     "pub": "2026-12-26T13:16+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-united-mateta-january-transfer-38014064",
+     "pub": "2026-12-26T12:03+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Premier League team of the season so far as Brighton dominate but Arsenal and Man City represented",
+     "url": "https://www.mirror.co.uk/sport/football/news/premier-league-team-of-2026-38007423",
+     "pub": "2026-12-26T09:45+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Who leads the 2026 Premier League calendar year table? Man Utd 8th, Aston Villa 9th…",
+     "url": "https://www.planetfootball.com/premier-league/calendar-year-premier-league-table-2026",
+     "pub": "2026-12-26T09:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
+     "url": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+     "pub": "2026-12-26T13:23+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man City FFP: Punishment will be ‘nuclear option’ on two conditions as points deduction ‘not enough’",
+     "url": "https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough",
+     "pub": "2026-12-26T13:18+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+     "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+     "pub": "2026-12-26T11:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
+     "url": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
+     "pub": "2026-12-26T10:38+00:00"
     }
    ]
   },
   {
    "tema": "Leeds",
-   "medios": 13,
+   "medios": 14,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football365",
@@ -601,20 +799,8 @@
     "Yahoo",
     "ge.globo"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
-    {
-     "medio": "Planet Football",
-     "titulo": "Remembering when Brazil’s Socrates played for a non-league club in Leeds",
-     "url": "https://www.planetfootball.com/nostalgia/remembering-when-brazils-socrates-played-for-a-non-league-club-in-leeds",
-     "pub": "2026-12-25T09:53+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Leeds United And A £33m January Question: Is This The Spark Calvert-Lewin Needs?",
-     "url": "https://sports.yahoo.com/soccer/articles/leeds-united-33m-january-spark-192000820.html",
-     "pub": "2026-12-25T19:20+00:00"
-    },
     {
      "medio": "Guardian",
      "titulo": "Aston Villa v Leeds United: Premier League – live",
@@ -674,297 +860,127 @@
      "titulo": "Aston Villa vs. Leeds United, por el Boxing Day de la Premier League, hoy EN VIVO: con Buendía y un insólito gol en contra, los villanos están en ventaja",
      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/emiliano-buendia-titular-aston-villa-boxing-day-premier-league-primer-partido_0_FqceNPF5kf.html",
      "pub": "2026-12-26T11:54+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+     "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+     "pub": "2026-12-26T14:49+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
+     "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T16:28+00:00"
     }
    ]
   },
   {
-   "tema": "Manchester",
-   "medios": 12,
+   "tema": "Chelsea",
+   "medios": 14,
    "lista_medios": [
-    "AS",
-    "Foot Mercato",
+    "Daily Mail",
+    "ESPN",
+    "Football365",
     "FourFourTwo",
     "Google News AR",
     "Google News EN",
-    "Google News ES",
     "Guardian",
-    "L'Equipe",
+    "Kicker",
     "Mundo Deportivo",
-    "Yahoo",
-    "ge.globo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid accept Manchester United’s two demands to secure JJ Gabriel transfer – report",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-accept-manchester-united-134900235.html",
-     "pub": "2026-12-25T13:49+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Guía del Boxing Day más duro para Manchester",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261225/1004266686/guia-boxing-day-duro-manchester.html",
-     "pub": ""
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-     "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-     "pub": "2026-12-25T17:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "“I would love to have stayed at Manchester United, I had a five-year contract but wasn’t getting the opportunities I wanted. I made the right decision” Diego Forlan reveals why he walked away from Old Trafford",
-     "url": "https://www.fourfourtwo.com/person/player/i-would-love-to-have-stayed-at-manchester-united-i-had-a-five-year-contract-but-wasnt-getting-the-opportunities-i-wanted-i-made-the-right-decision-diego-forlan-reveals-why-he-walked-away-from-old-trafford",
-     "pub": "2026-12-25T17:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "The day the City vs United power balance shifted and Manchester football changed forever",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjJqWlk2UXozNDlWSERqRkdBQkItQTc2bGV4N0lVTlJXWDNoT3RGOE9yckZyT05ia3pVY2g0Y3VwNGtyM2g4ZGtGYkppLTE4bkxLMDc2TFVKOUFnMUFpX3h6b3hoM25sa1VqdVBYd0o5dzJ6SW9YWkplRk93T0VnemhZZFpqaC1FMm1ncDBoekRBT2FyY2F0Sm1OYUhYcFhZRWo3SA?oc=5",
-     "pub": "2026-12-25T16:00+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Manchester United: retrato de una crisis anunciada",
-     "url": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/",
-     "pub": "2026-12-25T16:54+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "¿El mejor Boxing Day de la historia?: 66 goles en 10 partidos y de mal recuerdo para el Manchester United",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261225/1004266797/mejor-boxing-day-historia-66-goles-10-partidos.html",
-     "pub": ""
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester City : le plan des Cityzens pour leur pépite américaine Cavan Sullivan",
-     "url": "https://www.footmercato.net/a3710447519819492712-manchester-city-le-plan-des-cityzens-pour-leur-pepite-americaine-cavan-sullivan",
-     "pub": "2026-12-25T18:20+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
-     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
-     "pub": "2026-12-26T09:16+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester City have an uncomfortable dilemma with no obvious solution",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-uncomfortable-dilemma-no-125300097.html",
-     "pub": "2026-12-26T12:53+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Revealed: What Manchester City Coach Who Left with Pep Guardiola Thought of Gianluigi Donnarumma in Training",
-     "url": "https://sports.yahoo.com/soccer/articles/revealed-manchester-city-coach-left-120000793.html",
-     "pub": "2026-12-26T12:00+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Newcastle vs Manchester City: horario y dónde ver hoy gratis por TV y online el partido de la Premier League 2026/27 a través de DAZN",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQWVjNnNiVTFZU2NZaWFrZWZOeG4xOGJNaUtUTUZKMkx3amx4MmlsbmFaV2ZBR1IxUjBCNTJpT3VFY0RsMElZRGFlRGJIYlYxbDB3b3NjeWFZb19tNUFUSC1wSTJPdFFOekFVUFRSRHRIQUZQOG83bWx4R0h3NDJOQW5sczJKdkl1dktKQnU3SEFHZnhVN3NSMV9uZElUMWFVMTZLYzExQldQR0x3MmJlRFVTTHBkeWJCNFRYNUN4dDVlRXpFb0Q4YWRqREduT3poYlBwSHFPMmE0aGYwTmN4NUh1SEM0MEEtNEdjYVJWdjk5R2ZH?oc=5",
-     "pub": "2026-12-26T13:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Tottenham",
-   "medios": 12,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Record",
+    "Ole",
+    "Planet Football",
+    "Sky Sports",
     "Yahoo",
     "talkSPORT"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "Yahoo",
-     "titulo": "Tottenham in transfer battle with Chelsea for Espanyol striker Roberto Fernandez",
-     "url": "https://sports.yahoo.com/soccer/articles/tottenham-transfer-battle-chelsea-espanyol-114100409.html",
-     "pub": "2026-12-25T11:41+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Tottenham can offer Roberto De Zerbi £60m Christmas present in transfer boost",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTBsVE4yTTNQWDFlNmFYZ1RFRFFyWUZ2OG1KdlFwOG5iQUJtaldLelM4SXBJSUk1RVBEaFUyRTZoUENiaXR5RWNsbjRBbWNXOUJ2dVFnQ2d5YXluM3ppZXE4b3JsNzZjWERIZEVwWThNY3A4U2FNVmJzQXl3VW9yUHpnbkRmc19HanJVc1IwMVMtT2JlZEJFWtIBngFBVV95cUxNSHBIU1B4LWM4d3JDVjVCVHZnTFBYWmJZc01wUWxoQVVpMEctYU1Kb3ZFZGdkOGMtV3E5YXI4VmtyT3ZGc1pTRnYzYTluSGNTT2ZBdlZuMXNRNkg2dHdveWZYdlYxeHdkZHV3Ni1rZF9xX0lmMFF6QzZhY2JkNndvOUx0RF9aejUwc3VMdk1DMWZfOWdzVmNURHEzejgwQQ?oc=5",
-     "pub": "2026-12-25T13:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Tottenham : le message d’adieu de Richarlison",
-     "url": "https://www.footmercato.net/a2525854329363818949-tottenham-le-message-dadieu-de-richarlison",
-     "pub": "2026-12-25T08:51+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "De Zerbi says Tottenham must spend in January to keep up with competition",
-     "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-     "pub": "2026-12-25T22:30+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
-     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
-     "pub": "2026-12-26T09:16+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League",
-     "url": "https://www.dailymail.com/sport/football/article-16388161/premier-league-boxing-day-football-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T13:34+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what does the future hold for Dominic Solanke at Spurs with his eroded self-belief?",
-     "url": "https://www.dailymail.com/sport/football/article-16393969/Tottenham-fans-Dominic-Solanke-Spurs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T22:30+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
-     "pub": "2026-12-26T12:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "How to watch Tottenham Hotspur vs Bournemouth live: Stream, TV, team news, prediction",
-     "url": "https://sports.yahoo.com/soccer/articles/watch-tottenham-hotspur-vs-bournemouth-120000181.html",
-     "pub": "2026-12-26T12:00+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ De Zerbi não esquece João Palhinha: «É o meu maior arrependimento no Tottenham...» ]]>",
-     "url": "https://www.record.pt/internacional/paises/inglaterra/tottenham/detalhe/de-zerbi-nao-esquece-joao-palhinha-e-o-meu-maior-arrependimento-no-tottenham",
-     "pub": "2026-12-26T12:21+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Tottenham summer signing told his physical condition is not good enough in brutal put-down",
-     "url": "https://talksport.com/football/4789717/omar-marmoush-tottenham-physical-condition-squad-bournemouth/",
-     "pub": "2026-12-26T16:01+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Tottenham talisman James Maddison drags Spurs out of their slump - and now it's more important than ever that he stays fit, writes MATT BARLOW",
-     "url": "https://www.dailymail.com/sport/football/article-16388983/tottenham-bournemouth-premier-league-boxing-day-james-maddison.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T18:14+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Pochettino",
-   "medios": 12,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Mundo Deportivo",
-    "Record",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Mauricio Pochettino makes Man United transfer demand ahead of January window",
-     "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-makes-man-united-090600003.html",
-     "pub": "2026-12-25T09:06+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Man Utd can hand Mauricio Pochettino extra £145m in stunning Christmas present",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajdCRmk3c09IeWtTM3JEMnZkY2k0SC10QXlLVC1fTTBkNXY1eDJrQVM5aU84akpSY3U1SWJXVlNtVWtQNjNBSWlsUWwwdk10Q2otQmMzQkJOdjJSUlV4YU5GaWQ1enFuTjNDclpuZ1czQS1QYW9kQ3JNOFhCdjJLMkN6aG1qS0sz0gGOAUFVX3lxTE1oX2NQNHpXaUtNOWU1ZW5NR3RZVjRDeHItSXhzUXBPaHdDTWxpZTlsMXktdlkyQXhlakd0VHRjTUczSHZPZDZpWUhXUDhncjB0RUotQ0NMQWNrUURnRHAzc19Gb2JZVlpxMXJwQ3RKNDBKdmlsN0VvS2VZX1BGTWdIVE02OWRnRDZ2V19TS1E?oc=5",
-     "pub": "2026-12-25T11:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "JT Foot Mercato : le plan de Mauricio Pochettino pour sauver Man United",
-     "url": "https://www.footmercato.net/a4719932686440875743-jt-foot-mercato-le-plan-de-mauricio-pochettino-pour-sauver-man-united",
-     "pub": "2026-12-25T16:35+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Mauricio Pochettino quer contratar \"guerreiros\" que o ajudem a subir a pulso ]]>",
-     "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/mauricio-pochettino-quer-contratar-guerreiros-que-o-ajudem-a-subir-a-pulso",
-     "pub": "2026-12-25T16:39+00:00"
+     "medio": "Sky Sports",
+     "titulo": "Lampard offers Alonso backing ahead of Chelsea reunion",
+     "url": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+     "pub": "2026-12-26T08:00+00:00"
     },
     {
      "medio": "ESPN",
-     "titulo": "Pochettino demands 'warriors' in Man United January transfer push",
-     "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+     "titulo": "Chelsea re-sign goalkeeper Penders through to 2033",
+     "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
      "pub": "2026-12-26T10:03+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
-     "url": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
-     "pub": "2026-12-26T07:46+00:00"
+     "medio": "Daily Mail",
+     "titulo": "The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved Chelsea up next",
+     "url": "https://www.dailymail.com/sport/football/article-16393503/Frank-Lampard-Coventry-City-Chelsea-manager.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T12:00+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very open' to joining - Paper Talk | Football News",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5",
-     "pub": "2026-12-26T11:03+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Chelsea considering loan exit for star just six months after joining club",
+     "url": "https://talksport.com/football/4789637/chelsea-loan-kendry-paez-geovany-quenda-january-transfer-window/",
+     "pub": "2026-12-26T16:14+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Mercato : une cible de Mauricio Pochettino tend la perche à Manchester United",
-     "url": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
-     "pub": "2026-12-26T08:50+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Pochettino wants Man Utd players to ignore transfer rumours",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-26T18:55+00:00"
+     "medio": "Yahoo",
+     "titulo": "Chelsea set for quiet January transfer window with multiple targets ruled out",
+     "url": "https://sports.yahoo.com/soccer/articles/chelsea-set-quiet-january-transfer-175000614.html",
+     "pub": "2026-12-26T17:50+00:00"
     },
     {
      "medio": "Guardian",
-     "titulo": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-     "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-     "pub": "2026-12-26T15:14+00:00"
+     "titulo": "Coventry City v Chelsea: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+     "pub": "2026-12-27T13:44+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+     "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+     "pub": "2026-12-27T12:00+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino sends strong message to any potential Man United signings that they must be ready on DAY ONE as he lays down gauntlet for 'must win' Nottingham Forest clash",
-     "url": "https://www.dailymail.com/sport/football/article-16394755/Mauricio-Pochettino-Manchester-United-January-transfer-window.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T15:09+00:00"
+     "titulo": "Coventry vs Chelsea LIVE: Morgan Rogers 'LEAKS Blues team news as fans discover Fantasy Premier League team' with Xabi Alonso's side aiming to bounce back",
+     "url": "https://www.dailymail.com/sport/football/article-16388165/Coventry-vs-Chelsea-LIVE-Morgan-Rogers-LEAKS-Blues-team-news-fans-discover-Fantasy-Premier-League-team-Xabi-Alonsos-aiming-bounce-back.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-27T13:45+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out",
-     "url": "https://www.mirror.co.uk/sport/football/news/pochettino-manchester-united-deligt-martinez-38014331",
-     "pub": "2026-12-26T15:27+00:00"
+     "medio": "Planet Football",
+     "titulo": "Chelsea quiz: Name the starting XI from Frank Lampard’s debut, 2001",
+     "url": "https://www.planetfootball.com/quizzes/frank-lampard-debut-chelsea-2001-name-starting-xi",
+     "pub": "2026-12-27T13:04+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Coventry City vs Chelsea: FREE streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-chelsea-premier-league-2026-27-free",
+     "pub": "2026-12-27T11:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+     "url": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
+     "pub": "2026-12-27T12:29+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
+     "url": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
+     "pub": "2026-12-27T09:37+00:00"
     }
    ]
   },
   {
    "tema": "Emery",
-   "medios": 11,
+   "medios": 13,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football365",
     "Google News EN",
+    "Infobae",
+    "L'Equipe",
     "Mirror",
     "Mundo Deportivo",
     "Planet Football",
@@ -1050,13 +1066,15 @@
   },
   {
    "tema": "Garnacho",
-   "medios": 11,
+   "medios": 13,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football365",
     "Google News EN",
+    "Infobae",
+    "L'Equipe",
     "Mirror",
     "Mundo Deportivo",
     "Ole",
@@ -1131,289 +1149,24 @@
      "titulo": "El DT del Aston Villa, contundente sobre el futuro de Garnacho: \"Quiere irse, está claro\"",
      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/alejandrogarnacho-astonvilla-unaiemery-futuro-quiere-irse-prestamo-chelsea_0_Oe52SaAglq.html",
      "pub": "2026-12-26T18:23+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Madrid",
-   "medios": 10,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "Google News AR",
-    "Google News ES",
-    "Mundo Deportivo",
-    "Ole",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say",
-     "url": "https://www.dailymail.com/sport/football/article-16388139/Christmas-crystal-ball-Man-United-Arsenal-Mourinho-Real-Madrid.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T12:29+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Muslim Mohamed Salah poses with family by a tree again - and which Real Madrid player was in disguise as the Grinch at Ally Pally dar",
-     "url": "https://www.dailymail.com/sport/football/article-16392891/footballers-wags-christmas-celebration-games.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T10:31+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid accept Manchester United’s two demands to secure JJ Gabriel transfer – report",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-accept-manchester-united-134900235.html",
-     "pub": "2026-12-25T13:49+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Atletico Madrid oppose Lookman’s departure despite Roma links",
-     "url": "https://sports.yahoo.com/soccer/articles/atletico-madrid-oppose-lookman-departure-130700804.html",
-     "pub": "2026-12-25T13:07+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Report: Jose Mourinho’s message to Real Madrid ahead of January transfer window",
-     "url": "https://sports.yahoo.com/soccer/articles/report-jose-mourinho-message-real-124100220.html",
-     "pub": "2026-12-25T12:41+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid monitoring 22-year-old Arsenal defender for 2027 – report",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-monitoring-22-old-115600974.html",
-     "pub": "2026-12-25T11:56+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid counting on struggling superstar for second half of season amid Arsenal rumours",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-counting-struggling-superstar-092700553.html",
-     "pub": "2026-12-25T09:27+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid rule out youngster’s January return despite Serie A loan uncertainty – report",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-rule-youngster-january-082200216.html",
-     "pub": "2026-12-25T08:22+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "El Madrid no contempla el regreso de Mastantuono",
-     "url": "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n/",
-     "pub": "2026-12-25T08:01+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "El renacer de Yeray Lancha: “El Madrid me pagó un año de psicólogos y el año de contrato que me quedaba, eso me liberó”",
-     "url": "https://as.com/futbol/primera/el-renacer-de-yeray-lancha-el-madrid-me-pago-un-ano-de-psicologos-y-el-ano-de-contrato-que-me-quedaba-eso-me-libero-f202612-n/",
-     "pub": "2026-12-25T08:02+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Los posados más navideños del Real Madrid",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261225/1004266714/posados-navidenos-real-madrid.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "De una Navidad a otra: así le ha ido al Real Madrid en un año",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261225/1004266648/navidad-asi-le-ido-real-madrid-ano.html",
-     "pub": ""
-    }
-   ]
-  },
-  {
-   "tema": "Hull",
-   "medios": 10,
-   "lista_medios": [
-    "AS",
-    "Football365",
-    "FourFourTwo",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Ole",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions",
-     "url": "https://www.football365.com/news/man-utd-win-league-hull-doomed-26-27-premier-league-pre-season-predictions-revisited",
-     "pub": "2026-12-25T08:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Liverpool star set to hit club milestone against Hull City",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-set-hit-club-085000814.html",
-     "pub": "2026-12-25T08:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Liverpool Starting XI vs Hull City: Confirmed Team News and Predicted Lineup",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-starting-xi-vs-hull-115000034.html",
-     "pub": "2026-12-26T11:50+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?",
-     "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-hull-city-liverpool-en-premier-league/1752715#at_medium=RSS_feeds",
-     "pub": "2026-12-26T07:25+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Hull City v Liverpool: Premier League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
-     "pub": "2026-12-26T18:49+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Hull boss Sergej Jakirovic leaves dugout during game after being taken ill",
-     "url": "https://talksport.com/football/4790033/hull-boss-sergej-jakirovic-leaves-game-ill/",
-     "pub": "2026-12-26T18:15+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "How to watch Hull City vs Liverpool for FREE: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
-     "pub": "2026-12-26T14:30+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal should be ashamed of January interest in £1m Hull City target",
-     "url": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
-     "pub": "2026-12-26T15:08+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Hull boss Sergej Jakirovic vacates touchline against Liverpool due to illness",
-     "url": "https://sports.yahoo.com/soccer/articles/hull-boss-sergej-jakirovic-vacates-181708153.html",
-     "pub": "2026-12-26T18:47+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Alexis Mac Allister scores Liverpool opener at Hull.",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzBkNmw0UkFvRzZHU1BLN05VX3VmVi1fNUpJelVuNlZ3aDhNZHBuSHdUZ3FmVnB0RmpCRV9xTGRZWHhUWE9BY3JFUWxQYXJJTUk5T19SdlNDcDU2ZTRjdXpTXzVaOVp5eGVrM2JtR1pZdkdZeXVGeUNFUl9FampOenY5VDVpZ2I3VHpvRjVWZVFUbk91VG1VZzFKTzB5aGNxTDdv?oc=5",
-     "pub": "2026-12-26T18:26+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Lucas Gourna-Douath goes close for Hull against Liverpool.",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlctUHZTUXltM2FqQkx4eFBabThYSEd6TndrOEpVMFU3UjdockRDX3BEbm9EMEJKNlRtSkNsU3pqTG1naGxNMTg2aDNGQkw0MTFpRGVaUHpwOTF2SDI0emJPVVQ0MnRLNHVRMHRxMV84TFlVcDg2c2lNXzhTNlNwclZsMUpiM012X0pqZ1FYWjl6djM1RVU1RzRkcHQ2eHJtNDUyWmtkRkhUREE?oc=5",
-     "pub": "2026-12-26T18:03+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
-     "url": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-     "pub": "2026-12-26T18:53+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Everton",
-   "medios": 10,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "FourFourTwo",
-    "Guardian",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Everton favourites to sign Serie A forward",
-     "url": "https://sports.yahoo.com/soccer/articles/everton-favourites-sign-serie-forward-105000127.html",
-     "pub": "2026-12-25T10:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Everton Eye £8.5m Teenage Striker In January: Should Moyes Take The Gamble?",
-     "url": "https://sports.yahoo.com/soccer/articles/everton-eye-8-5m-teenage-194000119.html",
-     "pub": "2026-12-25T19:40+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Everton vs Sunderland team news LIVE!",
-     "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
-     "pub": "2026-12-26T13:29+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Everton vs Sunderland: Free Streams and TV Channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
-     "pub": "2026-12-26T12:00+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Thierno Barry, l'attaquant d'Everton qui rêve des Bleus : « J'aime bien interroger ChatGPT afin de me fixer des objectifs »",
-     "url": "https://www.lequipe.fr/Football/Article/Thierno-barry-l-attaquant-d-everton-qui-reve-des-bleus-j-aime-bien-interroger-chatgpt-afin-de-me-fixer-des-objectifs/1753213#at_medium=RSS_feeds",
-     "pub": "2026-12-25T20:29+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Everton : la drôle de confidence de Thierno Barry avec ChatGPT",
-     "url": "https://www.footmercato.net/a7842057214488834512-everton-la-drole-de-confidence-de-thierno-barry-avec-chatgpt",
-     "pub": "2026-12-25T20:52+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Everton need to find way out of run we're in - Moyes",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-26T17:37+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
-     "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
-     "pub": "2026-12-26T17:11+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Everton booed off the pitch and hurtling towards the relegation zone after 2-0 defeat by Sunderland... but the blame lies with those tying David Moyes' hands behind his back",
-     "url": "https://www.dailymail.com/sport/football/article-16388979/Everton-Sunderland-Premier-League-David-Moyes-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T18:54+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
-     "url": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
-     "pub": "2026-12-26T18:02+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Everton 0-2 Sunderland: What Le Bris said",
-     "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-le-183415723.html",
-     "pub": "2026-12-26T18:34+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Everton 0-2 Sunderland: What Moyes said",
-     "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-moyes-182921438.html",
-     "pub": "2026-12-26T18:29+00:00"
+     "medio": "Mirror",
+     "titulo": "Transfer news LIVE: Garnacho bombshell, Bayern want Rashford, Mateta to Man Utd",
+     "url": "https://www.mirror.co.uk/sport/football/news/transfer-news-live-garnacho-rashford-38015332",
+     "pub": "2026-12-27T08:06+00:00"
     }
    ]
   },
   {
    "tema": "Brighton",
-   "medios": 10,
+   "medios": 12,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
     "FourFourTwo",
+    "Google News EN",
     "Guardian",
     "L'Equipe",
     "Mirror",
@@ -1499,181 +1252,295 @@
    ]
   },
   {
-   "tema": "Arsenal",
-   "medios": 9,
+   "tema": "Fulham",
+   "medios": 12,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
-    "Football365",
     "FourFourTwo",
     "Google News EN",
-    "L'Equipe",
-    "Mirror",
-    "Planet Football",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say",
-     "url": "https://www.dailymail.com/sport/football/article-16388139/Christmas-crystal-ball-Man-United-Arsenal-Mourinho-Real-Madrid.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T12:29+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-arsenal-folarin-balogun-38012372",
-     "pub": "2026-12-25T10:42+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
-     "pub": "2026-12-25T13:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past",
-     "url": "https://www.football365.com/news/man-utd-title-cruise-arsenal-bottle-jobs-ghosts-christmas-tables-past",
-     "pub": "2026-12-25T08:11+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Sky Sports: Arsenal ready to reignite interest in forward",
-     "url": "https://sports.yahoo.com/soccer/articles/sky-sports-arsenal-ready-reignite-125000536.html",
-     "pub": "2026-12-25T12:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid monitoring 22-year-old Arsenal defender for 2027 – report",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-monitoring-22-old-115600974.html",
-     "pub": "2026-12-25T11:56+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona join Liverpool, Man United in race for Arsenal defender – report",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-join-liverpool-man-united-111800667.html",
-     "pub": "2026-12-25T11:18+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "When Arsenal played their first Christmas Day match",
-     "url": "https://sports.yahoo.com/soccer/articles/arsenal-played-first-christmas-day-100100089.html",
-     "pub": "2026-12-25T10:01+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid counting on struggling superstar for second half of season amid Arsenal rumours",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-counting-struggling-superstar-092700553.html",
-     "pub": "2026-12-25T09:27+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Arsenal can now hand Mikel Arteta incredible £137m Christmas present",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWlyOUFzaGliUjZSY202UkUyOFhfZ1B1MlpGQ0UxcmNIUVo2LU5QanNfVklKWmQtcFUyc3poZXAwUEJPQTlBbDJ3MG9OZUNTbG9CYXlXeDVxU2dYNWtsc2FCQ0pjVkpvNFlzY3Rfd3FaX1JDZkxoVlhvOXYybFluZlVCUEI2RzZ4ZUx5R1FUWnHSAZYBQVVfeXFMTWJDejZVZnZqWHZOZVFTMmx4TS1SQXZJR3NlMzJoU2s0ZUJWVkFIdlVMNnNkQ1BHbDYzeTlsdEFQWUFGZDJpUFQ0ZEtraVJ5VEFfeGk4OFZwNHBMX3psZUpHUC1pVHNCenk1Mkx0V2h6SGZlMWZKdUtvWWMxUlNSU0pjNkoxeVdkeWFIYTIyV1BjUWZYUzF3?oc=5",
-     "pub": "2026-12-25T12:15+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal et l’Atlético de Madrid se disputent une nouvelle pépite brésilienne",
-     "url": "https://www.footmercato.net/a1172244558265806074-arsenal-et-latletico-de-madrid-se-disputent-une-nouvelle-pepite-bresilienne",
-     "pub": "2026-12-25T12:24+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal : Mikel Arteta veut encore préserver Bukayo Saka",
-     "url": "https://www.footmercato.net/a8820577872529911217-arsenal-mikel-arteta-veut-encore-preserver-bukayo-saka",
-     "pub": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Zerbi",
-   "medios": 8,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Google News EN",
     "Guardian",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Planet Football",
     "Record",
     "Sky Sports",
     "Yahoo"
    ],
-   "primera_vez": "2026-12-25T14:12+00:00",
+   "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "Google News EN",
-     "titulo": "Tottenham can offer Roberto De Zerbi £60m Christmas present in transfer boost",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTBsVE4yTTNQWDFlNmFYZ1RFRFFyWUZ2OG1KdlFwOG5iQUJtaldLelM4SXBJSUk1RVBEaFUyRTZoUENiaXR5RWNsbjRBbWNXOUJ2dVFnQ2d5YXluM3ppZXE4b3JsNzZjWERIZEVwWThNY3A4U2FNVmJzQXl3VW9yUHpnbkRmc19HanJVc1IwMVMtT2JlZEJFWtIBngFBVV95cUxNSHBIU1B4LWM4d3JDVjVCVHZnTFBYWmJZc01wUWxoQVVpMEctYU1Kb3ZFZGdkOGMtV3E5YXI4VmtyT3ZGc1pTRnYzYTluSGNTT2ZBdlZuMXNRNkg2dHdveWZYdlYxeHdkZHV3Ni1rZF9xX0lmMFF6QzZhY2JkNndvOUx0RF9aejUwc3VMdk1DMWZfOWdzVmNURHEzejgwQQ?oc=5",
-     "pub": "2026-12-25T13:30+00:00"
+     "medio": "Sky Sports",
+     "titulo": "Fulham vs Brighton LIVE!",
+     "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+     "pub": "2026-12-26T12:51+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Fulham vs Brighton: Live Streams and TV Channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+     "pub": "2026-12-26T12:00+00:00"
     },
     {
      "medio": "Guardian",
-     "titulo": "De Zerbi says Tottenham must spend in January to keep up with competition",
-     "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-     "pub": "2026-12-25T22:30+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
-     "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-     "pub": "2026-12-26T10:03+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ De Zerbi não esquece João Palhinha: «É o meu maior arrependimento no Tottenham...» ]]>",
-     "url": "https://www.record.pt/internacional/paises/inglaterra/tottenham/detalhe/de-zerbi-nao-esquece-joao-palhinha-e-o-meu-maior-arrependimento-no-tottenham",
-     "pub": "2026-12-26T12:21+00:00"
+     "titulo": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+     "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+     "pub": "2026-12-26T17:13+00:00"
     },
     {
      "medio": "Sky Sports",
-     "titulo": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-     "url": "https://www.skysports.com/football/news/12040/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-     "pub": "2026-12-26T18:23+00:00"
+     "titulo": "Fulham thrashed by Brighton as fans turn on Arbeloa",
+     "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
+     "pub": "2026-12-26T17:00+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "'Not good enough': Out-of-shape Omar Marmoush is publicly called out for his lack of fitness by Tottenham manager Roberto De Zerbi - while he waits to seal £60m transfer",
-     "url": "https://www.dailymail.com/sport/football/article-16394879/omar-marmoush-tottenham-fitness-zerbi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T15:57+00:00"
+     "titulo": "Furious Fulham fans turn on Alvaro Arbeloa: Little fight, little threat, nine games without a win, a lethargic team devoid of ideas... it's no wonder they lost 4-0 to Brighton",
+     "url": "https://www.dailymail.com/sport/football/article-16388981/Fulham-Brighton-Alvaro-Arbeloa.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T17:56+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Tottenham 1-0 Bournemouth: What De Zerbi and Maddison said",
-     "url": "https://sports.yahoo.com/soccer/articles/tottenham-1-0-bournemouth-zerbi-181013281.html",
-     "pub": "2026-12-26T18:10+00:00"
+     "titulo": "Fulham 0-4 Brighton: What Hurzeler and Hinshelwood said",
+     "url": "https://sports.yahoo.com/soccer/articles/fulham-0-4-brighton-hurzeler-183701762.html",
+     "pub": "2026-12-26T18:37+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Roberto De Zerbi reaction to huge Tottenham Hotspur win against Bournemouth: \"We are happy\"",
-     "url": "https://sports.yahoo.com/soccer/articles/roberto-zerbi-reaction-did-tottenham-165601182.html",
-     "pub": "2026-12-26T17:36+00:00"
+     "titulo": "Fulham 0-4 Brighton: What Arbeloa said",
+     "url": "https://sports.yahoo.com/soccer/articles/fulham-0-4-brighton-arbeloa-182430483.html",
+     "pub": "2026-12-26T18:24+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Fulham - Brighton and Hove Albion, en directo | Premier League",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265682/fulham-brighton-and-hove-albion-directo-premier-league.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Brighton surclasse Fulham et redevient provisoirement dauphin d'Arsenal en Premier League, Sunderland se donne de l'air dans la course au maintien",
+     "url": "https://www.lequipe.fr/Football/Actualites/Brighton-surclasse-fulham-et-redevient-provisoirement-dauphin-d-arsenal-en-premier-league-sunderland-se-donne-de-l-air-dans-la-course-au-maintien/1753285#at_medium=RSS_feeds",
+     "pub": "2026-12-26T17:02+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T22:37+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Fulham: Five managers who’d keep them up as Arbeloa sack decision beckons",
+     "url": "https://www.planetfootball.com/premier-league/fulham-next-manager-alvaro-arbeloa-replacement-relegation",
+     "pub": "2026-12-27T08:15+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Premier League highlights: Fulham 0-4 Brighton & Hove Albion",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GekF0VktuZ09JNmlxSXlaNnpZYjRvYk0wekpsUmJvak15dElyelJfemI2Ml9KZVZPbW0ta2RZaU5WbU0wT3hBZFJDMzJENXViSGN0N0lGTEgwT0lSUzdKS2JwWi1EMG5q?oc=5",
+     "pub": "2026-12-26T22:37+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Manchester",
+   "medios": 12,
+   "lista_medios": [
+    "Foot Mercato",
+    "FourFourTwo",
+    "Google News AR",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Infobae",
+    "L'Equipe",
+    "Record",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
+     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
+     "pub": "2026-12-26T09:16+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester City have an uncomfortable dilemma with no obvious solution",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-uncomfortable-dilemma-no-125300097.html",
+     "pub": "2026-12-26T12:53+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Revealed: What Manchester City Coach Who Left with Pep Guardiola Thought of Gianluigi Donnarumma in Training",
+     "url": "https://sports.yahoo.com/soccer/articles/revealed-manchester-city-coach-left-120000793.html",
+     "pub": "2026-12-26T12:00+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Newcastle vs Manchester City: horario y dónde ver hoy gratis por TV y online el partido de la Premier League 2026/27 a través de DAZN",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQWVjNnNiVTFZU2NZaWFrZWZOeG4xOGJNaUtUTUZKMkx3amx4MmlsbmFaV2ZBR1IxUjBCNTJpT3VFY0RsMElZRGFlRGJIYlYxbDB3b3NjeWFZb19tNUFUSC1wSTJPdFFOekFVUFRSRHRIQUZQOG83bWx4R0h3NDJOQW5sczJKdkl1dktKQnU3SEFHZnhVN3NSMV9uZElUMWFVMTZLYzExQldQR0x3MmJlRFVTTHBkeWJCNFRYNUN4dDVlRXpFb0Q4YWRqREduT3poYlBwSHFPMmE0aGYwTmN4NUh1SEM0MEEtNEdjYVJWdjk5R2ZH?oc=5",
+     "pub": "2026-12-26T13:12+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "United dernier du Championnat, City sous la menace de sanctions : à Manchester, le Boxing Day de l'angoisse",
+     "url": "https://www.lequipe.fr/Football/Article/United-dernier-du-championnat-city-sous-la-menace-de-sanctions-a-manchester-le-boxing-day-de-l-angoisse/1753112#at_medium=RSS_feeds",
+     "pub": "2026-12-26T10:05+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Tottenham : les mots forts de De Zerbi pour relancer Dominic Solanke",
-     "url": "https://www.footmercato.net/a2964109075472520720-tottenham-les-mots-forts-de-de-zerbi-pour-relancer-dominic-solanke",
-     "pub": "2026-12-26T18:35+00:00"
+     "titulo": "Mercato : la short-list XXL de Manchester United",
+     "url": "https://www.footmercato.net/a3085872475286751285-manchester-united-pense-a-un-francais-pour-renforcer-sa-defense",
+     "pub": "2026-12-26T11:52+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "« Il n’est pas assez bon » : Roberto De Zerbi écarte Omar Marmoush de Tottenham !",
-     "url": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
-     "pub": "2026-12-26T16:23+00:00"
+     "titulo": "Mercato : une cible de Mauricio Pochettino tend la perche à Manchester United",
+     "url": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
+     "pub": "2026-12-26T08:50+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "Vuelve el \"Boxing Day\" a la Premier League: un sábado lleno de fútbol, con el Manchester City de Enzo Fernández y más argentinos en acción",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTmdoeTgtb092ZGMxOThTa2J1UzRIUFRmUG5LSUh6czJFNW9qVzl1X09abTI4QVh0Y2FyMUJzOUlqSjBCMThTYXNUMEpOMzQxbFhWSVhaenlsanN6M3dUeUp6NlhWNjhiQ2daMTdNYzZaV3FyY1lLYlowLXd4Z1lCbkVQRWluR1lfd0Jjc3lXNVZPV3dmUFF3aU9vVmFtamtZVGhNZHFUZU9uaTZmNnFwLU9ycWptTG02STJtNXd5bFRaZmNPM3A3UHA1RFJqSG01SlVCVGliajRqdWZGSWtHaXZPM2FPQQ?oc=5",
+     "pub": "2026-12-26T09:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Newcastle United v Manchester City: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+     "pub": "2026-12-26T18:30+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+     "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+     "pub": "2026-12-26T15:14+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Newcastle United vs Manchester City: Free streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-city-premier-league-2026-27-free",
+     "pub": "2026-12-26T17:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "The starting lineups are in as Manchester City face a tough test against Newcastle",
+     "url": "https://sports.yahoo.com/soccer/articles/starting-lineups-manchester-city-face-185100776.html",
+     "pub": "2026-12-26T18:51+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Everton",
+   "medios": 11,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Sky Sports",
+     "titulo": "Everton vs Sunderland team news LIVE!",
+     "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+     "pub": "2026-12-26T13:29+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Everton vs Sunderland: Free Streams and TV Channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
+     "pub": "2026-12-26T12:00+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Everton need to find way out of run we're in - Moyes",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T17:37+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+     "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+     "pub": "2026-12-26T17:11+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Everton booed off the pitch and hurtling towards the relegation zone after 2-0 defeat by Sunderland... but the blame lies with those tying David Moyes' hands behind his back",
+     "url": "https://www.dailymail.com/sport/football/article-16388979/Everton-Sunderland-Premier-League-David-Moyes-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T18:54+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
+     "url": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
+     "pub": "2026-12-26T18:02+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Everton 0-2 Sunderland: What Le Bris said",
+     "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-le-183415723.html",
+     "pub": "2026-12-26T18:34+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Everton 0-2 Sunderland: What Moyes said",
+     "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-moyes-182921438.html",
+     "pub": "2026-12-26T18:29+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Dewsbury-Hall Gets 7.5, Barry With 5 | Everton Players Rated In Painful Defeat Vs Sunderland",
+     "url": "https://sports.yahoo.com/soccer/articles/dewsbury-hall-gets-7-5-175600495.html",
+     "pub": "2026-12-26T17:56+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "0-2: El Sunderland agrava la crisis del Everton",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266980/everton-sunderland.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Boxing Day, en directo | Sigue la jornada de la Premier League con Everton y Tottenham, en vivo",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266953/boxing-day-directo-sigue-jornada-premier-league-everton-tottenham-vivo.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Everton - Sunderland, en directo | Premier League",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265679/everton-sunderland-directo-premier-league.html",
+     "pub": ""
     }
    ]
   },
   {
    "tema": "Sunderland",
-   "medios": 8,
+   "medios": 11,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
     "Foot Mercato",
     "FourFourTwo",
+    "Google News EN",
     "Guardian",
     "L'Equipe",
+    "Mirror",
     "Mundo Deportivo",
     "Sky Sports",
     "Yahoo"
@@ -1755,521 +1622,199 @@
    ]
   },
   {
-   "tema": "Unai",
-   "medios": 8,
+   "tema": "Pochettino",
+   "medios": 11,
    "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football365",
+    "Google News EN",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "ESPN",
+     "titulo": "Pochettino demands 'warriors' in Man United January transfer push",
+     "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+     "pub": "2026-12-26T10:03+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
+     "url": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
+     "pub": "2026-12-26T07:46+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very open' to joining - Paper Talk | Football News",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5",
+     "pub": "2026-12-26T11:03+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Mercato : une cible de Mauricio Pochettino tend la perche à Manchester United",
+     "url": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
+     "pub": "2026-12-26T08:50+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Pochettino wants Man Utd players to ignore transfer rumours",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T18:55+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+     "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+     "pub": "2026-12-26T15:14+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Mauricio Pochettino sends strong message to any potential Man United signings that they must be ready on DAY ONE as he lays down gauntlet for 'must win' Nottingham Forest clash",
+     "url": "https://www.dailymail.com/sport/football/article-16394755/Mauricio-Pochettino-Manchester-United-January-transfer-window.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T15:09+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out",
+     "url": "https://www.mirror.co.uk/sport/football/news/pochettino-manchester-united-deligt-martinez-38014331",
+     "pub": "2026-12-26T15:27+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
+     "url": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
+     "pub": "2026-12-26T18:02+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Pochettino reveals Man Utd ‘reality’ for January transfer window with one priority – ‘we are working’",
+     "url": "https://www.football365.com/news/pochettino-reveals-man-utd-reality-january-transfer-window-one-priority",
+     "pub": "2026-12-26T14:51+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "En el Boxing Day, Pochettino vuelve a recordar su 'milagro' con el Espanyol",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266971/mensaje-pochettino.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Pochettino : «Les attentes sont énormes»",
+     "url": "https://www.lequipe.fr/Football/Video/Premier-league-pochettino-veut-des-joueurs-fort-mentalement-et-performant-des-leur-arrivee/20248295#at_medium=RSS_feeds",
+     "pub": "2026-12-26T18:30+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Tottenham",
+   "medios": 11,
+   "lista_medios": [
+    "AS",
     "Daily Mail",
     "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
     "Google News EN",
-    "Mirror",
+    "L'Equipe",
     "Mundo Deportivo",
-    "Planet Football",
+    "Record",
     "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "Yahoo",
-     "titulo": "Unai Emery explains Alysson absence against Leeds in Aston Villa blow",
-     "url": "https://sports.yahoo.com/soccer/articles/unai-emery-explains-alysson-absence-120758939.html",
-     "pub": "2026-12-26T12:19+00:00"
-    },
-    {
      "medio": "talkSPORT",
-     "titulo": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
-     "url": "https://talksport.com/football/4789830/alejandro-garnacho-wants-early-aston-villa-exit-unai-emery/",
-     "pub": "2026-12-26T15:50+00:00"
+     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
+     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
+     "pub": "2026-12-26T09:16+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
-     "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T16:28+00:00"
+     "titulo": "Boxing Day football LIVE: Worst own goal of the season has Leeds in trouble at Aston Villa, plus build-up to Tottenham, Liverpool and the rest of the Premier League",
+     "url": "https://www.dailymail.com/sport/football/article-16388161/premier-league-boxing-day-football-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T13:34+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/alejandro-garnacho-transfer-villa-emery-38014517",
-     "pub": "2026-12-26T16:25+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "The incredible Premier League table since Aston Villa appointed Unai Emery",
-     "url": "https://www.planetfootball.com/premier-league/aston-villa-unai-emery-results-form-premier-league-table-since-appointed",
-     "pub": "2026-12-26T14:46+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Alejandro Garnacho: Aston Villa manger Unai Emery provides transfer update",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZUtXRHdyN0hMaVZuWDFicm9DQW9Ud3hWbkk5ZFNhaDlTd0d3dDVtY0dSWU8tdnhsbi1nQVdNbjFxTlFva3VFZW9fY2ZTb2lzdGZlclZmamhrcUlPWktsdjc1cjFuWldN?oc=5",
-     "pub": "2026-12-26T17:35+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Confirmación de Unai Emery sobre Garnacho",
-     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261226/1004267016/confirmacion-unai-emery-sobre-garnacho.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "2-0: Manzambi, el primer rey de este Boxing Day y Unai Emery derrota al Leeds",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266962/boxing-day-abre-triunfo-aston-villa-unai-emery-leeds.html",
-     "pub": ""
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Aston Villa : Unai Emery confirme les envies de départ d’Alejandro Garnacho",
-     "url": "https://www.footmercato.net/a6695386872131872700-aston-villa-unai-emery-confirme-les-envies-de-depart-dalejandro-garnacho",
-     "pub": "2026-12-26T15:43+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Utd",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Football365",
-    "Google News EN",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-arsenal-folarin-balogun-38012372",
-     "pub": "2026-12-25T10:42+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd sign off on £46m defender and Mateta transfer in dream January window",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-37998893",
-     "pub": "2026-12-25T08:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past",
-     "url": "https://www.football365.com/news/man-utd-title-cruise-arsenal-bottle-jobs-ghosts-christmas-tables-past",
-     "pub": "2026-12-25T08:11+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions",
-     "url": "https://www.football365.com/news/man-utd-win-league-hull-doomed-26-27-premier-league-pre-season-predictions-revisited",
-     "pub": "2026-12-25T08:10+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Man Utd can hand Mauricio Pochettino extra £145m in stunning Christmas present",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajdCRmk3c09IeWtTM3JEMnZkY2k0SC10QXlLVC1fTTBkNXY1eDJrQVM5aU84akpSY3U1SWJXVlNtVWtQNjNBSWlsUWwwdk10Q2otQmMzQkJOdjJSUlV4YU5GaWQ1enFuTjNDclpuZ1czQS1QYW9kQ3JNOFhCdjJLMkN6aG1qS0sz0gGOAUFVX3lxTE1oX2NQNHpXaUtNOWU1ZW5NR3RZVjRDeHItSXhzUXBPaHdDTWxpZTlsMXktdlkyQXhlakd0VHRjTUczSHZPZDZpWUhXUDhncjB0RUotQ0NMQWNrUURnRHAzc19Gb2JZVlpxMXJwQ3RKNDBKdmlsN0VvS2VZX1BGTWdIVE02OWRnRDZ2V19TS1E?oc=5",
-     "pub": "2026-12-25T11:30+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-     "url": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-     "pub": "2026-12-25T16:35+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
-     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-kai-rooney-wayne-38002181",
-     "pub": "2026-12-25T19:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/roberto-fernandez-man-utd-transfer-38013025",
-     "pub": "2026-12-25T15:59+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Brereton Diaz strikes! Sheff Utd lead Boro LIVE!",
-     "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
-     "pub": "2026-12-26T11:10+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-can-exploit-liverpool-38014176",
-     "pub": "2026-12-26T13:16+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-united-mateta-january-transfer-38014064",
-     "pub": "2026-12-26T12:03+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Who leads the 2026 Premier League calendar year table? Man Utd 8th, Aston Villa 9th…",
-     "url": "https://www.planetfootball.com/premier-league/calendar-year-premier-league-table-2026",
-     "pub": "2026-12-26T09:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Chelsea",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo",
-     "url": "https://www.mirror.co.uk/sport/football/news/worlds-richest-footballer-worth-ronaldo-37979832",
-     "pub": "2026-12-25T10:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Tottenham in transfer battle with Chelsea for Espanyol striker Roberto Fernandez",
-     "url": "https://sports.yahoo.com/soccer/articles/tottenham-transfer-battle-chelsea-espanyol-114100409.html",
-     "pub": "2026-12-25T11:41+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Lampard offers Alonso backing ahead of Chelsea reunion",
-     "url": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-     "pub": "2026-12-26T08:00+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Chelsea re-sign goalkeeper Penders through to 2033",
-     "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-     "pub": "2026-12-26T10:03+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved Chelsea up next",
-     "url": "https://www.dailymail.com/sport/football/article-16393503/Frank-Lampard-Coventry-City-Chelsea-manager.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "medio": "FourFourTwo",
+     "titulo": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
      "pub": "2026-12-26T12:00+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "The Premier League all-time table: Man Utd 1st, Liverpool ahead of Chelsea…",
-     "url": "https://www.planetfootball.com/quick-reads/the-premier-league-all-time-table-every-pl-club-ranked",
-     "pub": "2026-12-25T12:10+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Chelsea considering loan exit for star just six months after joining club",
-     "url": "https://talksport.com/football/4789637/chelsea-loan-kendry-paez-geovany-quenda-january-transfer-window/",
-     "pub": "2026-12-26T16:14+00:00"
-    },
-    {
      "medio": "Yahoo",
-     "titulo": "Chelsea set for quiet January transfer window with multiple targets ruled out",
-     "url": "https://sports.yahoo.com/soccer/articles/chelsea-set-quiet-january-transfer-175000614.html",
-     "pub": "2026-12-26T17:50+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Cristiano",
-   "medios": 7,
-   "lista_medios": [
-    "Foot Mercato",
-    "Google News ES",
-    "L'Equipe",
-    "Mirror",
-    "Mundo Deportivo",
-    "Record",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo",
-     "url": "https://www.mirror.co.uk/sport/football/news/worlds-richest-footballer-worth-ronaldo-37979832",
-     "pub": "2026-12-25T10:00+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "\"Con Messi no, pero con Cristiano, no tenía nada que envidiarle en cuanto a calidad\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261225/1004266830/ex-real-madrid-claro-messi-no-no-tenia-envidiar-cristiano-ronaldo-calidad.html",
-     "pub": ""
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? « Je sers à manger, je sers à boire »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Eden-hazard-a-la-table-de-cristiano-ronaldo-et-lionel-messi-je-sers-a-manger-je-sers-a-boire/1753169#at_medium=RSS_feeds",
-     "pub": "2026-12-25T15:10+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "« Je n’avais rien à lui envier » : la comparaison osée d’Eden Hazard avec Cristiano Ronaldo",
-     "url": "https://www.footmercato.net/a6037721058590731132-je-navais-rien-a-lui-envier-la-comparaison-osee-deden-hazard-avec-cristiano-ronaldo",
-     "pub": "2026-12-25T16:20+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Hazard exalta carreira de Cristiano Ronaldo, mas diz: \"Em futebol, não ficava devendo nada a ele\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/25/hazard-exalta-carreira-de-cristiano-ronaldo-mas-diz-em-futebol-nao-ficava-devendo-nada-a-ele.ghtml",
-     "pub": "2026-12-25T15:11+00:00"
+     "titulo": "How to watch Tottenham Hotspur vs Bournemouth live: Stream, TV, team news, prediction",
+     "url": "https://sports.yahoo.com/soccer/articles/watch-tottenham-hotspur-vs-bournemouth-120000181.html",
+     "pub": "2026-12-26T12:00+00:00"
     },
     {
      "medio": "Record",
-     "titulo": "<![CDATA[ Diogo Costa não fecha portas ao regresso de Cristiano: «Acho que seria muito bem recebido pelo grupo» ]]>",
-     "url": "https://www.record.pt/multimedia/videos/detalhe/diogo-costa-nao-fecha-portas-ao-regresso-de-cristiano-acho-que-seria-muito-bem-recebido-pelo-grupo",
-     "pub": "2026-12-26T11:30+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Goleiro de Portugal lamenta saída de Cristiano Ronaldo: \"Impensável dizer que ficamos melhores\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-da-selecao-portuguesa-lamenta-saida-de-cristiano-ronaldo-impensavel-dizer-que-ficamos-melhores.ghtml",
-     "pub": "2026-12-26T12:40+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Eden Hazard y su sorprendente comparación con Cristiano Ronaldo al recordar su 'prime': \"No tenía nada que envidiarle\"",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbnJQS2FpdWd5YTcycDBpWVNxa0xkODVYeDNFdHpXS0djY2x4a012ckR6ZVhYTHQtRHBXWjlDRy1Hb2VILW0xelBzRllsNVBiNTd6dEk1LVIxVEFOenpsV1FSSUY1QmNYVXJyZ1BwYmlDYWNBWmh3U2pnTk42MDI0eEhzUjA4LW9fYmdvd2dnTlJaRUNoaVpUUjY2Zl9PWUtXNzZlc09JY2xpRW9HX0I2cm5aLWQyQndFMFA0dk9QejNHY2x4Q1Y0QWhfN3QydTg1OFhmTXE3OGlsVUFSakJxV3dFQnBlV1l6VktnZWVqOW16M1FO?oc=5",
-     "pub": "2026-12-26T16:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Messi",
-   "medios": 7,
-   "lista_medios": [
-    "Foot Mercato",
-    "Google News AR",
-    "Infobae",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Ole",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-25T14:12+00:00",
-   "titulares": [
-    {
-     "medio": "Foot Mercato",
-     "titulo": "« Le record de Lionel Messi ? Pas une idée folle » : Raphinha dévoile ses objectifs XXL pour 2027",
-     "url": "https://www.footmercato.net/a5834723193961184200-le-record-de-lionel-messi-pas-une-idee-folle-raphinha-devoile-ses-objectifs-xxl-pour-2027",
-     "pub": "2026-12-25T13:05+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Raphinha não descarta igualar recorde de 50 gols de Messi: \"Se sigo assim, não é uma loucura\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/25/raphinha-nao-descarta-igualar-recorde-de-50-gols-de-messi-se-sigo-assim-nao-e-uma-loucura.ghtml",
-     "pub": "2026-12-25T13:23+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "\"Con Messi no, pero con Cristiano, no tenía nada que envidiarle en cuanto a calidad\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261225/1004266830/ex-real-madrid-claro-messi-no-no-tenia-envidiar-cristiano-ronaldo-calidad.html",
-     "pub": ""
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? « Je sers à manger, je sers à boire »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Eden-hazard-a-la-table-de-cristiano-ronaldo-et-lionel-messi-je-sers-a-manger-je-sers-a-boire/1753169#at_medium=RSS_feeds",
-     "pub": "2026-12-25T15:10+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "¿Messi se lleva al goleador del año en la Argentina?",
-     "url": "https://www.ole.com.ar/godoy-cruz/messi-eldense-compra-pino-godoy-cruz_0_wKA4ySfPeW.html",
-     "pub": "2026-12-25T19:39+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración",
-     "url": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
-     "pub": "2026-12-25T18:05+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "El club que compró Lionel Messi en España está a un paso de incorporar al máximo goleador del fútbol argentino en 2026",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcXc1QUxiOEpiVVpPeDQwTDdBYnduZDhXV09mb1ZKbTFjVzdJU3FYNGFpak10U2ZmcXd3VmR1MzBPRXBFVUZWbl9OdE9vaUJLZy1QU0M1Ynk1VWpJb0QtVkNqSDM2czZwdFBCbWNPeVVaNGlyM0tEQnVwcFU1NXFoaHdrcXo1VWFuU296VE83N0ctRURrZjBEN21kYi02ZkdhVm0wTTFSaG82NF82Z1pRelVNQXFzUWVzaERaS2xHQmQ0SWZjMVFhUGFsb2lTbXpMV3cyS3lIRXkzWGhhemE3amNnejFoVU5WNFRoM3BmeUpKLXVlT2kw0gGLAkFVX3lxTFBTY3R4OG5FWVNKVVdPdmg2dXc1bloxeFlVSkJqaGp1cjdZWlNwS2FhLURiN2ZWc3VFRThydmJxUGREeU9NWXh4RkdlNUpBR0JLcTNta1hZVWhPLWF5QmFIdktwOFlUckFyMEJtZ1kxZmlLRFFuTXNESFFFTGI3T2w1Ty1vVFl4UHNPVHhFWlJ3OVd5TEU0eVJ5TVJ2Y3k3RmdlRVBRX0gzRmxzN1VwRmpKVHoxUENIalExaGRZYnpyZG04ODZuZ1kyRk1LMllEYlVPUzYwWWhEUWpUYTVoRXFiRUNBaGFoX2FPNi00a2VGRjZvZ2l4Ym5rdTBmb09UYlVoVUJhdl9UQXl4RQ?oc=5",
-     "pub": "2026-12-25T19:46+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Raphinha estime qu'atteindre la barre des 50 buts en Liga comme Lionel Messi en 2011-2012 « ne serait pas fou »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Raphinha-estime-qu-atteindre-la-barre-des-50-buts-en-liga-comme-lionel-messi-en-2011-2012-ne-serait-pas-fou/1753229#at_medium=RSS_feeds",
-     "pub": "2026-12-25T22:36+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "La conmovedora carta de una niña de 11 años a Messi por las inundaciones en Corrientes",
-     "url": "https://www.ole.com.ar/informacion-general/lionel-messi-antonella-garcia-nina-chica-corrientes-11-anos-inundaciones-noticias-situacion-rio_0_tZwsGRKVOV.html",
-     "pub": "2026-12-26T11:01+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Fue el máximo goleador del fútbol argentino en 2026 y sería vendido a uno de los equipos de Lionel Messi",
-     "url": "https://www.infobae.com/deportes/2026/12/26/fue-el-maximo-goleador-del-futbol-argentino-en-2026-y-esta-a-un-paso-de-reforzar-a-uno-de-los-equipos-de-lionel-messi/",
-     "pub": "2026-12-26T02:26+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Martín Pino, el goleador del fútbol argentino que está a un paso de jugar en uno de los clubes de Lionel Messi en España",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUU83a1VLbWJDaHRVR2RhTURqQVVoc0lweFNWaFdRcFUzeDBBTXpaZ3VXZ2FRRHN0YmpkZUlXVml3R3pxTmtyd2Zrano5anhhT0huOGhHejdQNDhzYXFHVDFobTVpWjJNc1BDb2ZmeFI4aVFMOXdBT2UxMHhUb0xVQURiekJ6Zk5ZQTB3eDdoQ1RKa2V1Y3VWSkRCUUpHVXpjRG1FV1hSU19WcUc0cWlJbDd1dnE5YkdkQ2RRWlRVOEM5dUk?oc=5",
-     "pub": "2026-12-26T13:21+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Hazard y la lista de ex madridistas que, tras salir del Madrid, ponen a Messi en la cima",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267017/hazard-lista-ex-madridistas-salir-madrid-ponen-messi-cima.html",
-     "pub": ""
-    }
-   ]
-  },
-  {
-   "tema": "Championship",
-   "medios": 7,
-   "lista_medios": [
-    "Foot Mercato",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-25T20:03+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "Ex-Arsenal star Aaron Ramsey holds talks over Championship job in huge move",
-     "url": "https://www.mirror.co.uk/sport/football/news/aaron-ramsey-bristol-city-oxford-38012858",
-     "pub": "2026-12-25T14:12+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Série noire à domicile et spectre d'une nouvelle descente : les fêtes plombées de Burnley, au bord du précipice en Championship",
-     "url": "https://www.lequipe.fr/Football/Actualites/Une-serie-noire-a-domicile-et-le-spectre-d-une-nouvelle-descente-les-fetes-maussades-de-burnley-au-bord-du-precipice-en-championship/1753133#at_medium=RSS_feeds",
-     "pub": "2026-12-25T16:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Middlesbrough : Will Lankshear, le nouvel \"Harry Kane\" du football anglais qui maltraite le Championship",
-     "url": "https://www.footmercato.net/a3593711669007828398-middlesbrough-will-lankshear-le-nouvel-harry-kane-du-football-anglais-qui-maltraite-le-championship",
-     "pub": "2026-12-25T17:00+00:00"
+     "titulo": "<![CDATA[ De Zerbi não esquece João Palhinha: «É o meu maior arrependimento no Tottenham...» ]]>",
+     "url": "https://www.record.pt/internacional/paises/inglaterra/tottenham/detalhe/de-zerbi-nao-esquece-joao-palhinha-e-o-meu-maior-arrependimento-no-tottenham",
+     "pub": "2026-12-26T12:21+00:00"
     },
     {
      "medio": "talkSPORT",
-     "titulo": "Oxford face nervous wait after Aaron Ramsey approached by Championship side over vacancy",
-     "url": "https://talksport.com/football/4789195/oxford-aaron-ramsey-approach-bristol-city-vacancy/",
-     "pub": "2026-12-26T11:57+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Championship: Leaders Boro visit Sheff Utd and Bolton host Burnley in early kick-offs",
-     "url": "https://sports.yahoo.com/soccer/articles/championship-leaders-boro-visit-sheff-111554578.html",
-     "pub": "2026-12-26T11:15+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-     "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-     "pub": "2026-12-26T17:52+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Bolton 2-1 Burnley | Championship highlights",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEQ4cGczTTZLcVByZC00Y21VYkFtX0xaQ1pwUDg5VVJURDNucEVOVWd2RnFVb2tzZ2tBeExoT0YxcVhhQlJwMEh4N01xN3JJRXNfV1hvWTNlNUlKZkptUWI2bThyZ21nMWJ2S2Jfb2NrMDBBZjlpeE1IUzRHQktvTEt0aEVIUUljM2h0X3RtcnNoOFNHbk1z?oc=5",
-     "pub": "2026-12-26T14:40+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Alejandro",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "Google News EN",
-    "Mirror",
-    "Planet Football",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-25T20:03+00:00",
-   "titulares": [
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Barça : Alejandro Baldé veut rejoindre Liverpool",
-     "url": "https://www.footmercato.net/a5605268247005227019-barca-alejandro-balde-veut-rejoindre-liverpool",
-     "pub": "2026-12-25T14:34+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "FC Barcelone : Alejandro Balde est chaud pour rejoindre Liverpool",
-     "url": "https://www.footmercato.net/a6207059457147071933-fc-barcelone-alejandro-balde-est-chaud-pour-rejoindre-liverpool",
-     "pub": "2026-12-26T12:40+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
-     "url": "https://talksport.com/football/4789830/alejandro-garnacho-wants-early-aston-villa-exit-unai-emery/",
-     "pub": "2026-12-26T15:50+00:00"
+     "titulo": "Tottenham summer signing told his physical condition is not good enough in brutal put-down",
+     "url": "https://talksport.com/football/4789717/omar-marmoush-tottenham-physical-condition-squad-bournemouth/",
+     "pub": "2026-12-26T16:01+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
-     "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T16:28+00:00"
+     "titulo": "Tottenham talisman James Maddison drags Spurs out of their slump - and now it's more important than ever that he stays fit, writes MATT BARLOW",
+     "url": "https://www.dailymail.com/sport/football/article-16388983/tottenham-bournemouth-premier-league-boxing-day-james-maddison.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T18:14+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/alejandro-garnacho-transfer-villa-emery-38014517",
-     "pub": "2026-12-26T16:25+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Alejandro Garnacho & 5 more players who desperately need a January move to rebuild their careers",
-     "url": "https://www.planetfootball.com/lists-and-rankings/january-transfer-window-players-desperately-need-move",
-     "pub": "2026-12-26T17:10+00:00"
+     "medio": "Daily Mail",
+     "titulo": "'Not good enough': Out-of-shape Omar Marmoush is publicly called out for his lack of fitness by Tottenham manager Roberto De Zerbi - while he waits to seal £60m transfer",
+     "url": "https://www.dailymail.com/sport/football/article-16394879/omar-marmoush-tottenham-fitness-zerbi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T15:57+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
-     "url": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
-     "pub": "2026-12-26T15:54+00:00"
+     "titulo": "Dr Tottenham not receiving visitors as Bournemouth winless run goes on while Spurs doubts remain",
+     "url": "https://www.football365.com/news/dr-tottenham-bournemouth-winless-doubts-remain",
+     "pub": "2026-12-26T18:18+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
-     "url": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
-     "pub": "2026-12-26T14:23+00:00"
+     "medio": "Yahoo",
+     "titulo": "Tottenham 1-0 Bournemouth: What De Zerbi and Maddison said",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-1-0-bournemouth-zerbi-181013281.html",
+     "pub": "2026-12-26T18:10+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "Alejandro Garnacho: Aston Villa manger Unai Emery provides transfer update",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZUtXRHdyN0hMaVZuWDFicm9DQW9Ud3hWbkk5ZFNhaDlTd0d3dDVtY0dSWU8tdnhsbi1nQVdNbjFxTlFva3VFZW9fY2ZTb2lzdGZlclZmamhrcUlPWktsdjc1cjFuWldN?oc=5",
-     "pub": "2026-12-26T17:35+00:00"
+     "medio": "Yahoo",
+     "titulo": "Tottenham 1-0 Bournemouth: What Rose said",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-1-0-bournemouth-rose-180855018.html",
+     "pub": "2026-12-26T18:08+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Aston Villa : Unai Emery confirme les envies de départ d’Alejandro Garnacho",
-     "url": "https://www.footmercato.net/a6695386872131872700-aston-villa-unai-emery-confirme-les-envies-de-depart-dalejandro-garnacho",
-     "pub": "2026-12-26T15:43+00:00"
+     "medio": "Yahoo",
+     "titulo": "Roberto De Zerbi reaction to huge Tottenham Hotspur win against Bournemouth: \"We are happy\"",
+     "url": "https://sports.yahoo.com/soccer/articles/roberto-zerbi-reaction-did-tottenham-165601182.html",
+     "pub": "2026-12-26T17:36+00:00"
     }
    ]
   },
   {
    "tema": "Bournemouth",
-   "medios": 7,
+   "medios": 10,
    "lista_medios": [
     "AS",
+    "BBC",
+    "Daily Mail",
     "Football365",
     "FourFourTwo",
+    "Google News EN",
     "L'Equipe",
     "Mundo Deportivo",
     "Sky Sports",
@@ -2352,9 +1897,540 @@
    ]
   },
   {
-   "tema": "Spurs",
-   "medios": 7,
+   "tema": "Coventry",
+   "medios": 10,
    "lista_medios": [
+    "Daily Mail",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Ole",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved Chelsea up next",
+     "url": "https://www.dailymail.com/sport/football/article-16393503/Frank-Lampard-Coventry-City-Chelsea-manager.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T12:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Talking Tactics: Sent to Coventry | News | Official Site",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xUDBoY19rUC1RMC1Xc2FVTU9tYkdBS1loYXdjNHpXNzhLVktRaVVGY05KZ204OW8xLWJTdlZOZWxENExwWC16QXlZZWtXVlh2azc0UmlXaUJuNmQ1MDBaN0ZLdk53aGtoSElxU2RVRGExZzM4SmN5SWpfbTRBUms?oc=5",
+     "pub": "2026-12-26T12:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Coventry City v Chelsea: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+     "pub": "2026-12-27T13:44+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+     "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+     "pub": "2026-12-27T12:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Coventry vs Chelsea LIVE: Morgan Rogers 'LEAKS Blues team news as fans discover Fantasy Premier League team' with Xabi Alonso's side aiming to bounce back",
+     "url": "https://www.dailymail.com/sport/football/article-16388165/Coventry-vs-Chelsea-LIVE-Morgan-Rogers-LEAKS-Blues-team-news-fans-discover-Fantasy-Premier-League-team-Xabi-Alonsos-aiming-bounce-back.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-27T13:45+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Coventry City vs Chelsea: FREE streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-chelsea-premier-league-2026-27-free",
+     "pub": "2026-12-27T11:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Chelsea and Coventry kick off early Premier League action",
+     "url": "https://sports.yahoo.com/soccer/articles/chelsea-coventry-kick-off-early-133100076.html",
+     "pub": "2026-12-27T13:31+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Premier League: Joao Pedro starts as Chelsea visit Coventry in first of three games",
+     "url": "https://sports.yahoo.com/soccer/articles/premier-league-estevao-bench-chelsea-120306896.html",
+     "pub": "2026-12-27T13:14+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🚨 Palmer and Joao Pedro return to Chelsea's XI against Coventry",
+     "url": "https://sports.yahoo.com/soccer/articles/palmer-joao-pedro-return-chelseas-125200990.html",
+     "pub": "2026-12-27T12:52+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Confirmed Chelsea line up vs Coventry City | News | Official Site",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVFEcVBqTzV4cTViSmI5OF9qOVRtdklwdmdycTFNRS1lQ3RDdUhRd1B5Uk1GeDlnaXM4WE9aX1lhWjJPVGlEVHA1SjdLVS1VcXhZZjRrcFBEUXJzeVZmT3o5T2FyYjQ2R01PUWhHdi04TXlocEEzWDMtMno2THJzZVE3SGFlNUZtRmhndWZNOWJDa1dBYUE?oc=5",
+     "pub": "2026-12-27T12:45+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Coventry City - Chelsea, en directo | Sigue el partido de la Premier League, en vivo",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261227/1004266032/coventry-city-chelsea-directo-premier-league.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "LIVE! Lampard empfängt die alte Liebe: Chelsea will in Coventry zurück in die Spur",
+     "url": "https://www.kicker.de/coventry-gegen-chelsea-2026-premier-league-5213431/spielbericht#omrss",
+     "pub": "2026-12-27T13:08+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Unai",
+   "medios": 10,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Google News EN",
+    "Infobae",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Yahoo",
+     "titulo": "Unai Emery explains Alysson absence against Leeds in Aston Villa blow",
+     "url": "https://sports.yahoo.com/soccer/articles/unai-emery-explains-alysson-absence-120758939.html",
+     "pub": "2026-12-26T12:19+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
+     "url": "https://talksport.com/football/4789830/alejandro-garnacho-wants-early-aston-villa-exit-unai-emery/",
+     "pub": "2026-12-26T15:50+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
+     "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T16:28+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/alejandro-garnacho-transfer-villa-emery-38014517",
+     "pub": "2026-12-26T16:25+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "The incredible Premier League table since Aston Villa appointed Unai Emery",
+     "url": "https://www.planetfootball.com/premier-league/aston-villa-unai-emery-results-form-premier-league-table-since-appointed",
+     "pub": "2026-12-26T14:46+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Alejandro Garnacho: Aston Villa manger Unai Emery provides transfer update",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZUtXRHdyN0hMaVZuWDFicm9DQW9Ud3hWbkk5ZFNhaDlTd0d3dDVtY0dSWU8tdnhsbi1nQVdNbjFxTlFva3VFZW9fY2ZTb2lzdGZlclZmamhrcUlPWktsdjc1cjFuWldN?oc=5",
+     "pub": "2026-12-26T17:35+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Confirmación de Unai Emery sobre Garnacho",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261226/1004267016/confirmacion-unai-emery-sobre-garnacho.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "2-0: Manzambi, el primer rey de este Boxing Day y Unai Emery derrota al Leeds",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266962/boxing-day-abre-triunfo-aston-villa-unai-emery-leeds.html",
+     "pub": ""
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Aston Villa : Unai Emery confirme les envies de départ d’Alejandro Garnacho",
+     "url": "https://www.footmercato.net/a6695386872131872700-aston-villa-unai-emery-confirme-les-envies-de-depart-dalejandro-garnacho",
+     "pub": "2026-12-26T15:43+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Unai Emery annonce qu'Alejandro Garnacho veut quitter Aston Villa",
+     "url": "https://www.lequipe.fr/Football/Actualites/Unai-emery-annonce-qu-alejandro-garnacho-veut-quitter-aston-villa/1753344#at_medium=RSS_feeds",
+     "pub": "2026-12-26T23:05+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La tajante declaración de Unai Emery sobre el futuro de Alejandro Garnacho en el Aston Villa: “Está claro”",
+     "url": "https://www.infobae.com/deportes/2026/12/26/la-tajante-declaracion-de-unai-emery-sobre-el-futuro-de-alejandro-garnacho-en-el-aston-villa-esta-claro/",
+     "pub": "2026-12-26T19:54+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Arsenal",
+   "medios": 9,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Google News AR",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Planet Football",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "How assist king Ben White wrestled back his Arsenal place: ISAAN KHAN reveals England star's secluded Portugal training camp, a mental reset and how he lights up champions' strength leaderboards",
+     "url": "https://www.dailymail.com/sport/football/article-16390473/Ben-White-Arsenal-England-assists-strength.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T02:00+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Premier League team of the season so far as Brighton dominate but Arsenal and Man City represented",
+     "url": "https://www.mirror.co.uk/sport/football/news/premier-league-team-of-2026-38007423",
+     "pub": "2026-12-26T09:45+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Thierry Henry’s first Arsenal hat-trick distilled all that made him great",
+     "url": "https://www.planetfootball.com/nostalgia/how-thierry-henrys-first-arsenal-hat-trick-signposted-his-legendary-status",
+     "pub": "2026-12-26T08:53+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal leading star tipped to leave in 2027 on one condition amid Real Madrid claim – ‘perfect time’",
+     "url": "https://www.football365.com/news/arsenal-leading-star-tipped-leave-2027-one-condition-real-madrid-claim-perfect-time",
+     "pub": "2026-12-26T12:44+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
+     "url": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
+     "pub": "2026-12-26T10:38+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Vinicius Junior to Arsenal BACK ON as Real Madrid set terms for Gunners to seal January transfer",
+     "url": "https://www.football365.com/news/vinicius-junior-arsenal-back-on-real-madrid-set-terms-for-gunners-seal-january-transfer",
+     "pub": "2026-12-26T10:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal transfer record among five that could be broken in January",
+     "url": "https://www.football365.com/news/transfer-records-could-be-broken-january",
+     "pub": "2026-12-26T06:52+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Arsenal monitoring 10-goal La Liga striker ahead of January window",
+     "url": "https://sports.yahoo.com/soccer/articles/arsenal-monitoring-10-goal-la-120100227.html",
+     "pub": "2026-12-26T12:01+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Crystal Palace match referee has 50/50 record in Arsenal games",
+     "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-match-referee-50-110100878.html",
+     "pub": "2026-12-26T11:01+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal should be ashamed of January interest in £1m Hull City target",
+     "url": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+     "pub": "2026-12-26T15:08+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Brighton surclasse Fulham et redevient provisoirement dauphin d'Arsenal en Premier League, Sunderland se donne de l'air dans la course au maintien",
+     "url": "https://www.lequipe.fr/Football/Actualites/Brighton-surclasse-fulham-et-redevient-provisoirement-dauphin-d-arsenal-en-premier-league-sunderland-se-donne-de-l-air-dans-la-course-au-maintien/1753285#at_medium=RSS_feeds",
+     "pub": "2026-12-26T17:02+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+     "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+     "pub": "2026-12-26T22:30+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Newcastle",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "Foot Mercato",
+    "FourFourTwo",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "L'Equipe",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Google News ES",
+     "titulo": "Newcastle vs Manchester City: horario y dónde ver hoy gratis por TV y online el partido de la Premier League 2026/27 a través de DAZN",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQWVjNnNiVTFZU2NZaWFrZWZOeG4xOGJNaUtUTUZKMkx3amx4MmlsbmFaV2ZBR1IxUjBCNTJpT3VFY0RsMElZRGFlRGJIYlYxbDB3b3NjeWFZb19tNUFUSC1wSTJPdFFOekFVUFRSRHRIQUZQOG83bWx4R0h3NDJOQW5sczJKdkl1dktKQnU3SEFHZnhVN3NSMV9uZElUMWFVMTZLYzExQldQR0x3MmJlRFVTTHBkeWJCNFRYNUN4dDVlRXpFb0Q4YWRqREduT3poYlBwSHFPMmE0aGYwTmN4NUh1SEM0MEEtNEdjYVJWdjk5R2ZH?oc=5",
+     "pub": "2026-12-26T13:12+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Newcastle United v Manchester City: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+     "pub": "2026-12-26T18:30+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Burn fit for Newcastle to face Man City, who keep Donnarumma in goal LIVE!",
+     "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+     "pub": "2026-12-26T18:05+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Newcastle United vs Manchester City: Free streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-city-premier-league-2026-27-free",
+     "pub": "2026-12-26T17:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "The starting lineups are in as Manchester City face a tough test against Newcastle",
+     "url": "https://sports.yahoo.com/soccer/articles/starting-lineups-manchester-city-face-185100776.html",
+     "pub": "2026-12-26T18:51+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "🚨 Newcastle & Man City name XIs for Boxing Day bout",
+     "url": "https://sports.yahoo.com/soccer/articles/newcastle-man-city-name-xis-184600329.html",
+     "pub": "2026-12-26T18:46+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Confirmed Line-Ups: Newcastle United vs Manchester City (Premier League)",
+     "url": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-newcastle-united-184500717.html",
+     "pub": "2026-12-26T18:45+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T22:37+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T22:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+     "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+     "pub": "2026-12-26T22:11+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+     "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+     "pub": "2026-12-26T22:15+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Enzo Maresca Accepts Gianluigi Donnarumma Starting XI Omission Likelihood After Newcastle United Win",
+     "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-accepts-gianluigi-donnarumma-120000678.html",
+     "pub": "2026-12-27T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Alejandro",
+   "medios": 9,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Google News EN",
+    "Infobae",
+    "L'Equipe",
+    "Mirror",
+    "Planet Football",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Foot Mercato",
+     "titulo": "FC Barcelone : Alejandro Balde est chaud pour rejoindre Liverpool",
+     "url": "https://www.footmercato.net/a6207059457147071933-fc-barcelone-alejandro-balde-est-chaud-pour-rejoindre-liverpool",
+     "pub": "2026-12-26T12:40+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
+     "url": "https://talksport.com/football/4789830/alejandro-garnacho-wants-early-aston-villa-exit-unai-emery/",
+     "pub": "2026-12-26T15:50+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
+     "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T16:28+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/alejandro-garnacho-transfer-villa-emery-38014517",
+     "pub": "2026-12-26T16:25+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Alejandro Garnacho & 5 more players who desperately need a January move to rebuild their careers",
+     "url": "https://www.planetfootball.com/lists-and-rankings/january-transfer-window-players-desperately-need-move",
+     "pub": "2026-12-26T17:10+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
+     "url": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
+     "pub": "2026-12-26T15:54+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+     "url": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+     "pub": "2026-12-26T14:23+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Alejandro Garnacho: Aston Villa manger Unai Emery provides transfer update",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZUtXRHdyN0hMaVZuWDFicm9DQW9Ud3hWbkk5ZFNhaDlTd0d3dDVtY0dSWU8tdnhsbi1nQVdNbjFxTlFva3VFZW9fY2ZTb2lzdGZlclZmamhrcUlPWktsdjc1cjFuWldN?oc=5",
+     "pub": "2026-12-26T17:35+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Aston Villa : Unai Emery confirme les envies de départ d’Alejandro Garnacho",
+     "url": "https://www.footmercato.net/a6695386872131872700-aston-villa-unai-emery-confirme-les-envies-de-depart-dalejandro-garnacho",
+     "pub": "2026-12-26T15:43+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Unai Emery annonce qu'Alejandro Garnacho veut quitter Aston Villa",
+     "url": "https://www.lequipe.fr/Football/Actualites/Unai-emery-annonce-qu-alejandro-garnacho-veut-quitter-aston-villa/1753344#at_medium=RSS_feeds",
+     "pub": "2026-12-26T23:05+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "FC Barcelone : énorme retournement de situation dans le dossier Alejandro Baldé !",
+     "url": "https://www.footmercato.net/a3573010659842357993-fc-barcelone-enorme-retournement-de-situation-dans-le-dossier-alejandro-balde",
+     "pub": "2026-12-26T19:04+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La tajante declaración de Unai Emery sobre el futuro de Alejandro Garnacho en el Aston Villa: “Está claro”",
+     "url": "https://www.infobae.com/deportes/2026/12/26/la-tajante-declaracion-de-unai-emery-sobre-el-futuro-de-alejandro-garnacho-en-el-aston-villa-esta-claro/",
+     "pub": "2026-12-26T19:54+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Iraola",
+   "medios": 9,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Guardian",
+    "Kicker",
+    "Mirror",
+    "Telegraph",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-27T13:51+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "The referee 'panicked' - Iraola critical over Hull equaliser",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T20:22+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+     "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+     "pub": "2026-12-26T19:41+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Official issues apology to incensed Liverpool boss Andoni Iraola over Hull goal controversy",
+     "url": "https://talksport.com/football/4790225/official-apology-andoni-iraola-hull-goal-liverpool/",
+     "pub": "2026-12-26T22:55+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Fury and frustration for Liverpool in 1-1 draw with Hull: Andoni Iraola rages at equaliser with Joe Gomez off the pitch, while Alexander Isak looks bereft of confidence, writes LEWIS STEELE",
+     "url": "https://www.dailymail.com/sport/football/article-16388985/hull-city-liverpool-premier-league-isak-shooting-boots.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T21:19+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Andoni Iraola rants about the referee after two mistakes cost Liverpool in Hull controversy",
+     "url": "https://www.mirror.co.uk/sport/football/news/andoni-iraola-liverpool-hull-gomez-38015052",
+     "pub": "2026-12-26T20:33+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Liverpool left fuming at controversial Hull goal as Andoni Iraola makes feelings clear",
+     "url": "https://www.mirror.co.uk/sport/football/match-reports/hull-liverpool-premier-league-highlights-38014894",
+     "pub": "2026-12-26T19:24+00:00"
+    },
+    {
+     "medio": "Telegraph",
+     "titulo": "Iraola livid with referee over controversial Hull equaliser",
+     "url": "https://www.telegraph.co.uk/football/2026/12/26/hull-city-vs-liverpool-live-score-latest-premier-league/",
+     "pub": "2026-12-26T20:08+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "El Hull y el árbitro frustran a Iraola",
+     "url": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
+     "pub": "2026-12-26T19:31+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Iraola: “Encontrarán la manera de justificarlo”",
+     "url": "https://as.com/futbol/internacional/iraola-encontraran-la-manera-de-justificarlo-f202612-n/",
+     "pub": "2026-12-26T20:24+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Fehlendes Fingerspitzengefühl? Iraola hadert mit Schiedsrichter",
+     "url": "https://www.kicker.de/fehlendes-fingerspitzengefuehl-iraola-hadert-mit-schiedsrichter-1284331/video#omrss",
+     "pub": "2026-12-27T09:43+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Liverpool : Andoni Iraola fulmine après l’égalisation polémique de Hull City",
+     "url": "https://www.footmercato.net/a6759405856546264190-liverpool-andoni-iraola-fulmine-apres-legalisation-polemique-de-hull-city",
+     "pub": "2026-12-26T22:42+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Spurs",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
     "Daily Mail",
     "ESPN",
     "Football365",
@@ -2376,12 +2452,6 @@
      "titulo": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
      "pub": "2026-12-26T10:03+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what does the future hold for Dominic Solanke at Spurs with his eroded self-belief?",
-     "url": "https://www.dailymail.com/sport/football/article-16393969/Tottenham-fans-Dominic-Solanke-Spurs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-25T22:30+00:00"
     },
     {
      "medio": "Yahoo",
@@ -2424,18 +2494,31 @@
      "titulo": "Dr Tottenham not receiving visitors as Bournemouth winless run goes on while Spurs doubts remain",
      "url": "https://www.football365.com/news/dr-tottenham-bournemouth-winless-doubts-remain",
      "pub": "2026-12-26T18:18+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-26T22:37+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "De Zerbi rips into Spurs star not at ‘level of Tottenham’ after Bournemouth win",
+     "url": "https://www.football365.com/news/de-zerbi-rips-into-spurs-star-not-at-level-of-tottenham-after-bournemouth-win",
+     "pub": "2026-12-26T20:06+00:00"
     }
    ]
   },
   {
-   "tema": "Fulham",
-   "medios": 7,
+   "tema": "Utd",
+   "medios": 8,
    "lista_medios": [
-    "Daily Mail",
-    "FourFourTwo",
-    "Guardian",
-    "L'Equipe",
-    "Mundo Deportivo",
+    "BBC",
+    "Football Italia",
+    "Football365",
+    "Google News EN",
+    "Mirror",
+    "Planet Football",
     "Sky Sports",
     "Yahoo"
    ],
@@ -2443,121 +2526,247 @@
    "titulares": [
     {
      "medio": "Sky Sports",
-     "titulo": "Fulham vs Brighton LIVE!",
-     "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
-     "pub": "2026-12-26T12:51+00:00"
+     "titulo": "Brereton Diaz strikes! Sheff Utd lead Boro LIVE!",
+     "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
+     "pub": "2026-12-26T11:10+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "Watch Fulham vs Brighton: Live Streams and TV Channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
-     "pub": "2026-12-26T12:00+00:00"
+     "medio": "Mirror",
+     "titulo": "Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-can-exploit-liverpool-38014176",
+     "pub": "2026-12-26T13:16+00:00"
     },
     {
-     "medio": "Guardian",
-     "titulo": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-     "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
-     "pub": "2026-12-26T17:13+00:00"
+     "medio": "Mirror",
+     "titulo": "Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-united-mateta-january-transfer-38014064",
+     "pub": "2026-12-26T12:03+00:00"
     },
     {
-     "medio": "Sky Sports",
-     "titulo": "Fulham thrashed by Brighton as fans turn on Arbeloa",
-     "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
-     "pub": "2026-12-26T17:00+00:00"
+     "medio": "Planet Football",
+     "titulo": "Who leads the 2026 Premier League calendar year table? Man Utd 8th, Aston Villa 9th…",
+     "url": "https://www.planetfootball.com/premier-league/calendar-year-premier-league-table-2026",
+     "pub": "2026-12-26T09:00+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Furious Fulham fans turn on Alvaro Arbeloa: Little fight, little threat, nine games without a win, a lethargic team devoid of ideas... it's no wonder they lost 4-0 to Brighton",
-     "url": "https://www.dailymail.com/sport/football/article-16388981/Fulham-Brighton-Alvaro-Arbeloa.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-26T17:56+00:00"
+     "medio": "Football365",
+     "titulo": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
+     "url": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+     "pub": "2026-12-26T13:23+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+     "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+     "pub": "2026-12-26T11:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
+     "url": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
+     "pub": "2026-12-26T10:38+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling",
+     "url": "https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling",
+     "pub": "2026-12-26T09:22+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
+     "url": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
+     "pub": "2026-12-26T08:14+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
+     "url": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
+     "pub": "2026-12-26T07:46+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Fulham 0-4 Brighton: What Hurzeler and Hinshelwood said",
-     "url": "https://sports.yahoo.com/soccer/articles/fulham-0-4-brighton-hurzeler-183701762.html",
-     "pub": "2026-12-26T18:37+00:00"
+     "titulo": "Championship: Leaders Boro visit Sheff Utd and Bolton host Burnley in early kick-offs",
+     "url": "https://sports.yahoo.com/soccer/articles/championship-leaders-boro-visit-sheff-111554578.html",
+     "pub": "2026-12-26T11:15+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Fulham 0-4 Brighton: What Arbeloa said",
-     "url": "https://sports.yahoo.com/soccer/articles/fulham-0-4-brighton-arbeloa-182430483.html",
-     "pub": "2026-12-26T18:24+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Fulham - Brighton and Hove Albion, en directo | Premier League",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265682/fulham-brighton-and-hove-albion-directo-premier-league.html",
-     "pub": ""
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Brighton surclasse Fulham et redevient provisoirement dauphin d'Arsenal en Premier League, Sunderland se donne de l'air dans la course au maintien",
-     "url": "https://www.lequipe.fr/Football/Actualites/Brighton-surclasse-fulham-et-redevient-provisoirement-dauphin-d-arsenal-en-premier-league-sunderland-se-donne-de-l-air-dans-la-course-au-maintien/1753285#at_medium=RSS_feeds",
-     "pub": "2026-12-26T17:02+00:00"
+     "medio": "Google News EN",
+     "titulo": "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very open' to joining - Paper Talk | Football News",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5",
+     "pub": "2026-12-26T11:03+00:00"
     }
    ]
   },
   {
-   "tema": "Gruev",
-   "medios": 7,
+   "tema": "Forest",
+   "medios": 8,
    "lista_medios": [
-    "BBC",
-    "Kicker",
-    "L'Equipe",
-    "Planet Football",
-    "Record",
-    "Yahoo",
-    "talkSPORT"
+    "Daily Mail",
+    "ESPN",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Yahoo"
    ],
    "primera_vez": "2026-12-26T13:37+00:00",
    "titulares": [
     {
-     "medio": "talkSPORT",
-     "titulo": "Premier League LIVE: Gruev scores dreadful own goal, Tottenham, Liverpool and Manchester City in Boxing Day action",
-     "url": "https://talksport.com/football/4518020/premier-league-live-today-stats-schedule-games-results-winners/",
-     "pub": "2026-12-26T09:16+00:00"
+     "medio": "ESPN",
+     "titulo": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+     "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+     "pub": "2026-12-26T10:03+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "28 of football’s most memorable own goals: Gruev joins Traore, Brass, Dixon…",
-     "url": "https://www.planetfootball.com/quick-reads/19-of-footballs-greatest-own-goals-kompany-bale-dixon-brass",
-     "pub": "2026-12-26T13:12+00:00"
+     "medio": "Guardian",
+     "titulo": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+     "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+     "pub": "2026-12-26T15:14+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Mauricio Pochettino sends strong message to any potential Man United signings that they must be ready on DAY ONE as he lays down gauntlet for 'must win' Nottingham Forest clash",
+     "url": "https://www.dailymail.com/sport/football/article-16394755/Mauricio-Pochettino-Manchester-United-January-transfer-window.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-26T15:09+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd protests: Police confirm extra measures for Nottingham Forest clash",
+     "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-protests-nottingham-forest-38014190",
+     "pub": "2026-12-26T14:13+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd vs Nottingham Forest prediction: Fernandes and Gibbs-White to star at Old Trafford",
+     "url": "https://www.football365.com/match-preview/man-utd-vs-nottingham-forest-prediction-fernandes-and-gibbs-white-to-star-at-old-trafford",
+     "pub": "2026-12-26T16:18+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd make last-minute change ahead of Nottingham Forest clash due to protest fears",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-forest-38015980",
+     "pub": "2026-12-27T13:24+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-united-nottingham-forest-teams-38015601",
+     "pub": "2026-12-27T10:15+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Manchester United vs Nottingham Forest: FREE streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-nottingham-forest-premier-league-2026-27-free",
+     "pub": "2026-12-27T13:30+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Premier League: Leeds' Gruev scores comedy own goal to double Aston Villa's lead",
-     "url": "https://sports.yahoo.com/soccer/articles/premier-league-alysson-missing-aston-115338745.html",
-     "pub": "2026-12-26T13:00+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "LIVE! Gruev macht den Villans am Boxing Day ein Geschenk",
-     "url": "https://www.kicker.de/villa-gegen-leeds-2026-premier-league-5213430/spielbericht#omrss",
-     "pub": "2026-12-26T14:22+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Boxing Day abriu com autogolo inacreditável no Aston Villa-Leeds: Gruev quis atrasar a bola... e fez isto ]]>",
-     "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/boxing-day-abriu-com-autogolo-inacreditavel-no-aston-villa-leeds-gruev-quis-atrasar-a-bola-e-fez-isto",
-     "pub": "2026-12-26T13:33+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-26T16:28+00:00"
+     "titulo": "How to watch Manchester United vs Nottingham Forest live: Stream, TV channel, team news, prediction",
+     "url": "https://sports.yahoo.com/soccer/articles/watch-manchester-united-vs-nottingham-130000204.html",
+     "pub": "2026-12-27T13:00+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Comical Ilia Gruev own goal helps Aston Villa to comfortable win over Leeds",
-     "url": "https://sports.yahoo.com/soccer/articles/comical-ilia-gruev-own-goal-150822592.html",
-     "pub": "2026-12-26T18:11+00:00"
+     "titulo": "Manchester United Starting XI vs Nottingham Forest: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-starting-xi-vs-115000017.html",
+     "pub": "2026-12-27T11:50+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "La vidéo du but gag du milieu de Leeds Ilia Gruev en faveur d'Aston Villa",
-     "url": "https://www.lequipe.fr/Football/Actualites/La-video-du-but-gag-du-milieu-de-leeds-ilia-gruev-en-faveur-d-aston-villa/1753265#at_medium=RSS_feeds",
-     "pub": "2026-12-26T13:41+00:00"
+     "medio": "Google News EN",
+     "titulo": "STAR FOOTBALL PREVIEW Sun: Manchester United v Nottingham Forest",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSk5oNXJXNnJhT3k3RzRlVEF0WUpGM0lIWUI4ZHdmekRrRE8tVG5QUXBtNnlRZktwWm1JRlRSMjNRMnRFaFk1aFRNcldKYzlla1U4MHM3OWZRVFZxdURMaDNOWTMzVWtoTjQ5LWNCc2RuQXV3a095azM1ekNwaG1sWU1ZdnV2Tjgzc0lrQUViekJ0QmhXeXE0Wlh6MU8?oc=5",
+     "pub": "2026-12-27T10:03+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Madrid",
+   "medios": 8,
+   "lista_medios": [
+    "Foot Mercato",
+    "Football365",
+    "Google News AR",
+    "Google News ES",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-26T13:37+00:00",
+   "titulares": [
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal leading star tipped to leave in 2027 on one condition amid Real Madrid claim – ‘perfect time’",
+     "url": "https://www.football365.com/news/arsenal-leading-star-tipped-leave-2027-one-condition-real-madrid-claim-perfect-time",
+     "pub": "2026-12-26T12:44+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Vinicius Junior to Arsenal BACK ON as Real Madrid set terms for Gunners to seal January transfer",
+     "url": "https://www.football365.com/news/vinicius-junior-arsenal-back-on-real-madrid-set-terms-for-gunners-seal-january-transfer",
+     "pub": "2026-12-26T10:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Real Madrid forward decides to stay at club in January amid strong AC Milan interest – report",
+     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-forward-decides-stay-122500125.html",
+     "pub": "2026-12-26T12:25+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Dumfries admits frustration over limited minutes at Real Madrid: ‘I will accept the challenge’",
+     "url": "https://sports.yahoo.com/soccer/articles/dumfries-admits-frustration-over-limited-120000642.html",
+     "pub": "2026-12-26T12:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Real Madrid youngster refuses to give up on January departure",
+     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-youngster-refuses-january-115300841.html",
+     "pub": "2026-12-26T11:53+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Aviso a Mourinho: \"Juego menos en el Real Madrid de lo que me gustaría\"",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261226/1004266944/aviso-dumfries-mourinho-juego-real-madrid-me-gustaria.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Se habla mucho de Olise y el Real Madrid y aparece junto a Camavinga",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261226/1004266920/habla-olise-real-madrid-aparece-camavinga.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Real Madrid felicita la Navidad y mira hacia un 2027 ambicioso: \"Nuestro escudo nos obliga a luchar hasta el final\"",
+     "url": "https://www.mundodeportivo.com/futbol/femenino/20261226/1004266888/real-madrid-felicita-navidad-mira-2027-ambicioso-nuestro-escudo-obliga-luchar-final.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "El Barça pone al Real Madrid ante un reto inédito en LaLiga",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjdyaW9jQUpVOThIRFdtUVRERDdJYm5zN3dLTUF2TENRbG42cFVvSzRWUXByY3hYZXVWS3NwTUhUM3V1VHZhX3pfbWt0V0k5QXFWbUJ3QVltVWQ2SThJZi15Wk5xeG11Q1Y1VkR2aDZuLWRTMjVCcTR5aXZwUExNNl90bF8tTy1yYUotemIyMFNrUjJUVllSMTBhR241Uk0?oc=5",
+     "pub": "2026-12-26T12:10+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Real Madrid : Denzel Dumfries sort du silence sur sa situation",
+     "url": "https://www.footmercato.net/a5290353173186685923-real-madrid-denzel-dumfries-sort-du-silence-sur-sa-situation",
+     "pub": "2026-12-26T12:20+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Le Real Madrid face à un épineux problème avec Mbappé et Bellingham",
+     "url": "https://www.footmercato.net/a9089955336396098222-le-real-madrid-face-a-un-epineux-probleme-avec-mbappe-et-bellingham",
+     "pub": "2026-12-26T09:13+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Real Madrid : Vinicius Jr ouvre aussi la porte à un départ dès cet hiver, le PSG cité !",
+     "url": "https://www.footmercato.net/a4498260279383671009-real-madrid-vinicius-jr-ouvre-aussi-la-porte-a-un-depart-des-cet-hiver-le-psg-cite",
+     "pub": "2026-12-26T08:05+00:00"
     }
    ]
   }
