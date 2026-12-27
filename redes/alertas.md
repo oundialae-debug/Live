@@ -1,34 +1,34 @@
-# Alertas de noticias (2026-12-27 13:51 UTC)
+# Alertas de noticias (2026-12-27 19:02 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Donnarumma** (15 medios): Another 'huge mistake' - even Maresca says Donnarumma may need rest
-- **Chelsea** (15 medios): Coventry City v Chelsea: Premier League – live
-- **Hull** (13 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
-- **Liverpool** (12 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
-- **Man** (12 medios): Doku spares Donnarumma's blushes as Man City beat Newcastle
-- **Coventry** (11 medios): Coventry City v Chelsea: Premier League – live
-- **Newcastle** (10 medios): Doku spares Donnarumma's blushes as Man City beat Newcastle
-- **Villa** (10 medios): Gruev howler condemns Leeds to defeat at Villa
-- **Manchester** (10 medios): Doku earns Manchester City win at Newcastle after another Donnarumma howler
-- **Day** (9 medios): Will Rangers motor on after contrasting Boxing Day in title race?
-- **Boxing** (9 medios): Will Rangers motor on after contrasting Boxing Day in title race?
-- **Fulham** (9 medios): Hinshelwood stars as Brighton dominate struggling Fulham
-- **Everton** (9 medios): Sunderland win at Everton as pressure mounts on Moyes
-- **Iraola** (9 medios): The referee 'panicked' - Iraola critical over Hull equaliser
-- **Garnacho** (9 medios): Garnacho wants to leave Villa in January - Emery
-- **Arsenal** (9 medios): Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence
-- **Rashford** (9 medios): Marcus Rashford could make shock January transfer from Man United to European giants
-- **Maresca** (8 medios): Another 'huge mistake' - even Maresca says Donnarumma may need rest
-- **Emery** (8 medios): Garnacho wants to leave Villa in January - Emery
-- **Forest** (8 medios): Manchester United’s tussle with Forest a ‘must-win’, says Pochettino
-- **Aston** (8 medios): Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run
-- **Tottenham** (8 medios): Tottenham summer signing told his physical condition is not good enough in brutal put-down
-- **Brighton** (7 medios): Hinshelwood stars as Brighton dominate struggling Fulham
+- **Chelsea** (17 medios): João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry
+- **Pedro** (16 medios): 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
+- **Rashford** (16 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
+- **Arsenal** (15 medios): Crystal Palace v Arsenal: Premier League – live
+- **Donnarumma** (14 medios): Another 'huge mistake' - even Maresca says Donnarumma may need rest
+- **Man** (13 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
+- **Liverpool** (13 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
+- **Palace** (13 medios): Crystal Palace v Arsenal: Premier League – live
+- **Crystal** (13 medios): Crystal Palace v Arsenal: Premier League – live
+- **Nottingham** (13 medios): Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
+- **Forest** (13 medios): Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
+- **Manchester** (13 medios): Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
+- **Joao** (12 medios): 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
+- **Coventry** (12 medios): João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry
+- **Hull** (11 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
+- **Villa** (9 medios): Gruev howler condemns Leeds to defeat at Villa
+- **Marcus** (9 medios): Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone
+- **Madrid** (9 medios): Endrick drops January transfer hint amid Arsenal interest in Real Madrid star
+- **Newcastle** (8 medios): Doku spares Donnarumma's blushes as Man City beat Newcastle
+- **Fulham** (8 medios): Hinshelwood stars as Brighton dominate struggling Fulham
+- **Pochettino** (8 medios): Pochettino wants Man Utd players to ignore transfer rumours
+- **Old** (7 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
+- **Trafford** (7 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
+- **Utd** (7 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
 - **Sunderland** (7 medios): Sunderland win at Everton as pressure mounts on Moyes
-- **Haaland** (7 medios): Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings
 
 ## Grandes ya cubiertas
 
