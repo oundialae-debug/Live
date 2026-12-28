@@ -1,34 +1,23 @@
-# Alertas de noticias (2026-12-27 19:02 UTC)
+# Alertas de noticias (2026-12-28 17:09 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Chelsea** (17 medios): João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry
-- **Pedro** (16 medios): 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
-- **Rashford** (16 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
-- **Arsenal** (15 medios): Crystal Palace v Arsenal: Premier League – live
-- **Donnarumma** (14 medios): Another 'huge mistake' - even Maresca says Donnarumma may need rest
-- **Man** (13 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
-- **Liverpool** (13 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
-- **Palace** (13 medios): Crystal Palace v Arsenal: Premier League – live
-- **Crystal** (13 medios): Crystal Palace v Arsenal: Premier League – live
-- **Nottingham** (13 medios): Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
-- **Forest** (13 medios): Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
-- **Manchester** (13 medios): Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
-- **Joao** (12 medios): 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
-- **Coventry** (12 medios): João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry
-- **Hull** (11 medios): Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
-- **Villa** (9 medios): Gruev howler condemns Leeds to defeat at Villa
-- **Marcus** (9 medios): Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone
-- **Madrid** (9 medios): Endrick drops January transfer hint amid Arsenal interest in Real Madrid star
-- **Newcastle** (8 medios): Doku spares Donnarumma's blushes as Man City beat Newcastle
-- **Fulham** (8 medios): Hinshelwood stars as Brighton dominate struggling Fulham
-- **Pochettino** (8 medios): Pochettino wants Man Utd players to ignore transfer rumours
-- **Old** (7 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
-- **Trafford** (7 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
-- **Utd** (7 medios): Rashford on target in vital Man Utd win - how they rated at Old Trafford
-- **Sunderland** (7 medios): Sunderland win at Everton as pressure mounts on Moyes
+- **Arsenal** (18 medios): Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope
+- **Rashford** (12 medios): Rashford ends two-year wait for Man Utd goal - but no corner turned yet
+- **Manchester** (11 medios): Freedom and desire: Pochettino instils new belief in Manchester United attack
+- **Man** (10 medios): Rashford ends two-year wait for Man Utd goal - but no corner turned yet
+- **Palace** (9 medios): Disasi header earns Palace deserved draw against Arsenal
+- **Chelsea** (9 medios): Joao Pedro scores hat-trick as Chelsea win at Coventry
+- **Madrid** (9 medios): Jude Bellingham told he has achieved one thing Cristiano Ronaldo couldn&#8217;t at Real Madrid
+- **Donnarumma** (8 medios): Inter weigh up Donnarumma move  - Monday's gossip
+- **David** (8 medios): David Raya feels Premier League is harder after latest hit to Arsenal’s title defence
+- **Bayern** (8 medios): Bayern Munich told to sign &#8216;perfect&#8217; England star to be Harry Kane&#8217;s next teammate
+- **Forest** (7 medios): Rashford scores stunner as Man Utd beat Forest
+- **Coventry** (7 medios): Joao Pedro scores hat-trick as Chelsea win at Coventry
+- **Pedro** (7 medios): Joao Pedro scores hat-trick as Chelsea win at Coventry
+- **Marcus** (7 medios): Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone
 
 ## Grandes ya cubiertas
 
