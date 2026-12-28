@@ -1764,3 +1764,30 @@
 - Planet Football: Can you name every player to play for both Leeds United and Aston Villa?
 - Planet Football: Who leads the 2026 Premier League calendar year table? Man Utd 8th, Aston Villa 9th…
 
+## 28/12 18:09 · Rashford Powers United · revisar
+- Motivo: palabra sensible en los titulares: bombshell
+- Temas: Rashford, Forest
+- Mirror: Transfer news LIVE: Garnacho bombshell, Bayern want Rashford, Mateta to Man Utd
+- Football365: Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision
+- BBC: Rashford on target in vital Man Utd win - how they rated at Old Trafford
+- Guardian: Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest
+- Sky Sports: Rashford to the rescue as Man Utd win to move out of drop zone
+
+## 28/12 18:09 · Chelsea vs Coventry Live · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Chelsea, Coventry
+- Guardian: Coventry City v Chelsea: Premier League – live
+- Sky Sports: Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!
+- Daily Mail: Coventry vs Chelsea LIVE: Morgan Rogers 'LEAKS Blues team news as fans discover Fantasy Premier League team' with Xabi Alonso's side aiming to bounce back
+- Planet Football: Chelsea quiz: Name the starting XI from Frank Lampard’s debut, 2001
+- FourFourTwo: Watch Coventry City vs Chelsea: FREE streams and TV channels
+
+## 28/12 18:09 · Arsenal vs Palace Preview · revisar
+- Motivo: palabra sensible en los titulares: war
+- Temas: Arsenal, Palace
+- Mirror: Arsenal without four players for Crystal Palace clash with Gunners squad confirmed
+- Mirror: Mikel Arteta drops Arsenal January transfer hint as he issues plea to board
+- Football365: Arsenal ‘formal offer’ claim made as ‘genuine’ interest in Brazilian forward turns into ‘open war’
+- Football365: Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa
+- Football365: Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all
+
