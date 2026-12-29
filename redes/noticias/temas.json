@@ -1,6 +1,200 @@
 {
- "generado": "2026-12-29T15:21+00:00",
+ "generado": "2026-12-29T21:54+00:00",
  "temas": [
+  {
+   "tema": "Everton",
+   "medios": 17,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Sky Sports",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "FourFourTwo",
+     "titulo": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
+     "pub": "2026-12-28T10:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+     "url": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+     "pub": "2026-12-28T16:04+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
+     "url": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
+     "pub": "2026-12-28T11:01+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "\"Is Gigio Going to Play Against Everton?!\" - Enzo Maresca Pre-Empts Gianluigi Donnarumma Selection Question After Newcastle United Error",
+     "url": "https://sports.yahoo.com/soccer/articles/gigio-going-play-against-everton-163000719.html",
+     "pub": "2026-12-28T16:30+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Everton and Aston Villa emerge as Inter set to listen to offers for Stones and Jones",
+     "url": "https://football-italia.net/everton-and-aston-villa-inter-stones-jones/",
+     "pub": "2026-12-28T11:51+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Everton owners at heart of crisis - but Moyes must also take blame",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-28T19:25+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Everton advancing in talks for Spain international as crunch £29m deadline looms",
+     "url": "https://talksport.com/football/4791755/everton-transfer-roberto-fernandez-release-clause-espanyol/",
+     "pub": "2026-12-28T22:25+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
+     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T21:49+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Everton make decision on David Moyes' future after fans turned on Toffees boss",
+     "url": "https://www.mirror.co.uk/sport/football/news/david-moyes-everton-sack-future-38018588",
+     "pub": "2026-12-28T17:49+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Everton vs. Man City: Everybody to play for both in the Premier League",
+     "url": "https://www.planetfootball.com/quizzes/everton-man-city-played-both-clubs-premier-league",
+     "pub": "2026-12-29T14:10+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
+     "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
+     "pub": "2026-12-29T08:41+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Romano reveals chance of Arsenal, Man Utd hijacking Everton deal for Fernandez",
+     "url": "https://www.football365.com/news/everton-romano-chance-arsenal-man-utd-hijack-fernandez",
+     "pub": "2026-12-29T08:40+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Manchester",
+   "medios": 15,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football Italia",
+    "Football365",
+    "FourFourTwo",
+    "Google News AR",
+    "Google News EN",
+    "Guardian",
+    "Infobae",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "talkSPORT",
+     "titulo": "Manchester United star being considered by two European giants",
+     "url": "https://talksport.com/football/4791513/amad-diallo-transfer-rumours-milan-atletico-madrid-manchester-united/",
+     "pub": "2026-12-28T15:35+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
+     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T10:16+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manager reveals Champions League winner will leave Manchester City",
+     "url": "https://sports.yahoo.com/soccer/articles/manager-reveals-champions-league-winner-153916010.html",
+     "pub": "2026-12-28T15:39+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester United reject Dorgu and Zirkzee loan proposals from Juventus and Como",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-reject-dorgu-zirkzee-153200124.html",
+     "pub": "2026-12-28T15:32+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester United consider post-season tour of South Africa - despite possibility of relegation",
+     "url": "https://sports.yahoo.com/sports-business/articles/manchester-united-consider-post-season-150220709.html",
+     "pub": "2026-12-28T15:02+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "La respuesta del Manchester United al Bayern por Rashford",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267595/respuesta-manchester-united-bayern-rashford.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Duras críticas a un crack cedido por el Manchester City",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261228/1004267540/duras-criticas-crack-cedido-manchester-city.html",
+     "pub": ""
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
+     "url": "https://football-italia.net/report-donnarumma-agent-met-inter-man-city/",
+     "pub": "2026-12-28T14:31+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
+     "url": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds",
+     "pub": "2026-12-28T12:10+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester City : Enzo Maresca fait une blague sur Gianluigi Donnarumma",
+     "url": "https://www.footmercato.net/a6867158968610095777-manchester-city-enzo-maresca-fait-une-blague-sur-gianluigi-donnarumma",
+     "pub": "2026-12-28T14:39+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Manchester United fans need to relax, one goal does not change Marcus Rashford",
+     "url": "https://talksport.com/football/4791729/manchester-united-marcus-rashford-darren-bent/",
+     "pub": "2026-12-28T21:45+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Premier League 2026/27 prize money calculated as Manchester United escape bottom three",
+     "url": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
+     "pub": "2026-12-29T09:01+00:00"
+    }
+   ]
+  },
   {
    "tema": "Arsenal",
    "medios": 14,
@@ -53,12 +247,6 @@
      "pub": "2026-12-28T11:14+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta tells Arsenal stars to 'look in the mirror' as he bemoans two major flaws",
-     "url": "https://www.mirror.co.uk/sport/football/news/mikel-arteta-arsenal-premier-league-38016860",
-     "pub": "2026-12-28T07:58+00:00"
-    },
-    {
      "medio": "FourFourTwo",
      "titulo": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
      "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
@@ -83,22 +271,28 @@
      "pub": "2026-12-28T11:58+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Arsenal now ‘actively working’ on signing Tottenham striker target and he wants to join in January",
-     "url": "https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join",
-     "pub": "2026-12-28T09:42+00:00"
+     "medio": "Yahoo",
+     "titulo": "Arsenal set to fall short in move for La Liga star",
+     "url": "https://sports.yahoo.com/soccer/articles/arsenal-set-fall-short-move-165000908.html",
+     "pub": "2026-12-28T16:50+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Bungling Arsenal gift us all a surprise Premier League title race and a last-day decider",
-     "url": "https://www.football365.com/news/mailbox-arsenal-premier-league-title-race-nman-city-donnarumma-liverpool-isak",
-     "pub": "2026-12-28T09:01+00:00"
+     "medio": "Yahoo",
+     "titulo": "Kenan Yildiz given €120m price tag amid PSG and Arsenal interest",
+     "url": "https://sports.yahoo.com/soccer/articles/kenan-yildiz-given-120m-price-162200299.html",
+     "pub": "2026-12-28T16:22+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Talks remain ongoing over Arsenal bid for Brazil 17yo",
+     "url": "https://sports.yahoo.com/soccer/articles/talks-remain-ongoing-over-arsenal-160100359.html",
+     "pub": "2026-12-28T16:01+00:00"
     }
    ]
   },
   {
    "tema": "Chelsea",
-   "medios": 13,
+   "medios": 14,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -109,6 +303,7 @@
     "Guardian",
     "L'Equipe",
     "Mirror",
+    "Record",
     "Sky Sports",
     "Yahoo",
     "ge.globo",
@@ -191,18 +386,20 @@
    ]
   },
   {
-   "tema": "Manchester",
-   "medios": 12,
+   "tema": "Tottenham",
+   "medios": 14,
    "lista_medios": [
+    "AS",
     "Daily Mail",
     "Foot Mercato",
     "Football Italia",
     "Football365",
-    "Google News AR",
+    "FourFourTwo",
     "Google News EN",
-    "Infobae",
+    "Guardian",
+    "Kicker",
     "L'Equipe",
-    "Mundo Deportivo",
+    "Record",
     "Yahoo",
     "ge.globo",
     "talkSPORT"
@@ -210,88 +407,89 @@
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
-     "medio": "talkSPORT",
-     "titulo": "Manchester United star being considered by two European giants",
-     "url": "https://talksport.com/football/4791513/amad-diallo-transfer-rumours-milan-atletico-madrid-manchester-united/",
-     "pub": "2026-12-28T15:35+00:00"
+     "medio": "Football365",
+     "titulo": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+     "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+     "pub": "2026-12-28T14:23+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
+     "url": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+     "pub": "2026-12-28T12:01+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd pushing to sign £35m Tottenham flop – ‘Pochettino wants to take him’",
+     "url": "https://www.football365.com/news/man-utd-pushing-sign-tottenham-flop-conor-gallagher-pochettino-wants-him",
+     "pub": "2026-12-28T10:32+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Omar Marmoush offered route back to Tottenham team",
+     "url": "https://sports.yahoo.com/soccer/articles/omar-marmoush-offered-route-back-160458015.html",
+     "pub": "2026-12-28T16:04+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Marmoushs Tiefschlag bei Tottenham: \"Manchmal muss man ehrlich sein\"",
+     "url": "https://www.kicker.de/marmoushs-tiefschlag-bei-tottenham-manchmal-muss-man-ehrlich-sein-1284642/artikel#omrss",
+     "pub": "2026-12-28T16:01+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
-     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T10:16+00:00"
+     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
+     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T21:49+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "pub": "2026-12-29T13:39+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+     "url": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+     "pub": "2026-12-29T11:09+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Romano gives huge Gallagher to Man Utd transfer update after claims Poch ‘wants’ Tottenham star",
+     "url": "https://www.football365.com/news/man-utd-transfer-romano-gallagher-update-tottenham",
+     "pub": "2026-12-29T08:19+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Manager reveals Champions League winner will leave Manchester City",
-     "url": "https://sports.yahoo.com/soccer/articles/manager-reveals-champions-league-winner-153916010.html",
-     "pub": "2026-12-28T15:39+00:00"
+     "titulo": "Tottenham offered chance to sign Besiktas striker Dusan Vlahovic",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-offered-chance-sign-besiktas-143500301.html",
+     "pub": "2026-12-29T14:35+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Manchester United reject Dorgu and Zirkzee loan proposals from Juventus and Como",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-reject-dorgu-zirkzee-153200124.html",
-     "pub": "2026-12-28T15:32+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester United consider post-season tour of South Africa - despite possibility of relegation",
-     "url": "https://sports.yahoo.com/sports-business/articles/manchester-united-consider-post-season-150220709.html",
-     "pub": "2026-12-28T15:02+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "La respuesta del Manchester United al Bayern por Rashford",
-     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267595/respuesta-manchester-united-bayern-rashford.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Duras críticas a un crack cedido por el Manchester City",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261228/1004267540/duras-criticas-crack-cedido-manchester-city.html",
-     "pub": ""
+     "titulo": "Tottenham Hotspur Starting XI vs Brighton: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-starting-xi-vs-142000061.html",
+     "pub": "2026-12-29T14:20+00:00"
     },
     {
      "medio": "Football Italia",
-     "titulo": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
-     "url": "https://football-italia.net/report-donnarumma-agent-met-inter-man-city/",
-     "pub": "2026-12-28T14:31+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
-     "url": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds",
-     "pub": "2026-12-28T12:10+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Méthode de travail bien ciblée, proximité mais rudesse lorsqu'il n'est pas écouté : malgré le classement catastrophique de Manchester United, Mauricio Pochettino s'est mué en dresseur de Diables",
-     "url": "https://www.lequipe.fr/Football/Article/Methode-de-travail-bien-ciblee-proximite-mais-rudesse-lorsqu-il-n-est-pas-ecoute-malgre-le-classement-catastrophique-de-manchester-united-mauricio-pochettino-s-est-mue-en-dresseur-de-diables/1753434#at_medium=RSS_feeds",
-     "pub": "2026-12-28T08:09+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester City : Enzo Maresca fait une blague sur Gianluigi Donnarumma",
-     "url": "https://www.footmercato.net/a6867158968610095777-manchester-city-enzo-maresca-fait-une-blague-sur-gianluigi-donnarumma",
-     "pub": "2026-12-28T14:39+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United tranche pour l’avenir de Marcus Rashford, le PSG veut finir l’année en beauté",
-     "url": "https://www.footmercato.net/a3823529977184666367-manchester-united-tranche-pour-lavenir-de-marcus-rashford-le-psg-veut-finir-lannee-en-beaute",
-     "pub": "2026-12-28T09:23+00:00"
+     "titulo": "Tottenham have agreement in place with former Inter director Ausilio",
+     "url": "https://football-italia.net/tottenham-have-agreement-in-place-with-ausilio/",
+     "pub": "2026-12-29T11:11+00:00"
     }
    ]
   },
   {
    "tema": "Madrid",
-   "medios": 12,
+   "medios": 13,
    "lista_medios": [
     "AS",
     "Daily Mail",
     "Foot Mercato",
     "Football Italia",
     "Football365",
+    "Google News ES",
     "Infobae",
     "L'Equipe",
     "Mundo Deportivo",
@@ -319,12 +517,6 @@
      "titulo": "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
      "url": "https://as.com/futbol/el-real-madrid-quiere-a-gonzalo-petit-para-reforzar-al-castilla-f202612-n/",
      "pub": "2026-12-28T12:02+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "LaLiga FC Futures, en directo: Madrid, Barça y Atleti, en cuartos",
-     "url": "https://as.com/futbol/videos/laliga-fc-futures-en-directo-el-desenlace-de-la-fase-de-grupos-esta-que-arde-f202612-v/",
-     "pub": "2026-12-28T09:31+00:00"
     },
     {
      "medio": "AS",
@@ -373,51 +565,46 @@
      "titulo": "Real Madrid : le programme de vacances dingue de Kylian Mbappé",
      "url": "https://www.footmercato.net/a6294116073864752886-real-madrid-le-programme-de-vacances-dingue-de-kylian-mbappe",
      "pub": "2026-12-28T14:11+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Le Real Madrid va avoir un nouveau sacré problème avec Vinicius Júnior",
+     "url": "https://www.footmercato.net/a1987280980082074720-le-real-madrid-va-avoir-un-nouveau-sacre-probleme-avec-vinicius-junior",
+     "pub": "2026-12-28T13:53+00:00"
     }
    ]
   },
   {
-   "tema": "Everton",
-   "medios": 12,
+   "tema": "Donnarumma",
+   "medios": 13,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football Italia",
     "Football365",
-    "FourFourTwo",
+    "Google News AR",
     "Google News EN",
+    "Kicker",
+    "L'Equipe",
     "Mirror",
-    "Planet Football",
+    "Mundo Deportivo",
     "Yahoo",
-    "ge.globo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
-     "medio": "Planet Football",
-     "titulo": "Everton: Five potential replacements for David Moyes as discontent grows",
-     "url": "https://www.planetfootball.com/premier-league/everton-next-manager-david-moyes-replacement-candidates",
-     "pub": "2026-12-28T09:15+00:00"
+     "medio": "Daily Mail",
+     "titulo": "'He's calm on the outside, but inside there's a fire': Sources reveal why mentality monster Geronimo Rulli is the perfect replacement for Gianluigi Donnarumma, as Enzo Maresca finally considers axing Man City No1 over high-profile errors",
+     "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T17:00+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
-     "pub": "2026-12-28T10:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
-     "url": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
-     "pub": "2026-12-28T16:04+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
-     "url": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
-     "pub": "2026-12-28T11:01+00:00"
+     "medio": "Yahoo",
+     "titulo": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
+     "url": "https://sports.yahoo.com/soccer/articles/football-italia-show-donnarumma-yildiz-164100780.html",
+     "pub": "2026-12-28T16:41+00:00"
     },
     {
      "medio": "Yahoo",
@@ -427,45 +614,338 @@
     },
     {
      "medio": "Football Italia",
-     "titulo": "Everton and Aston Villa emerge as Inter set to listen to offers for Stones and Jones",
-     "url": "https://football-italia.net/everton-and-aston-villa-inter-stones-jones/",
-     "pub": "2026-12-28T11:51+00:00"
+     "titulo": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
+     "url": "https://football-italia.net/report-donnarumma-agent-met-inter-man-city/",
+     "pub": "2026-12-28T14:31+00:00"
     },
     {
-     "medio": "BBC",
-     "titulo": "Everton owners at heart of crisis - but Moyes must also take blame",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-28T19:25+00:00"
+     "medio": "Football Italia",
+     "titulo": "One potential obstacle in Inter’s pursuit of under-fire Man City star Donnarumma",
+     "url": "https://football-italia.net/1-obstacle-inter-pursuit-donnarumma-man-city/",
+     "pub": "2026-12-28T13:35+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester City : Enzo Maresca fait une blague sur Gianluigi Donnarumma",
+     "url": "https://www.footmercato.net/a6867158968610095777-manchester-city-enzo-maresca-fait-une-blague-sur-gianluigi-donnarumma",
+     "pub": "2026-12-28T14:39+00:00"
     },
     {
      "medio": "talkSPORT",
-     "titulo": "Everton advancing in talks for Spain international as crunch £29m deadline looms",
-     "url": "https://talksport.com/football/4791755/everton-transfer-roberto-fernandez-release-clause-espanyol/",
-     "pub": "2026-12-28T22:25+00:00"
+     "titulo": "Enzo Maresca labelled a tool over bold Gianluigi Donnarumma claim as Man City star faces the axe",
+     "url": "https://talksport.com/football/4791692/enzo-maresca-gianluigi-donnarumma-man-city-troy-deeney/",
+     "pub": "2026-12-28T20:15+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
-     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T21:49+00:00"
+     "titulo": "Inter Milan exploring summer move for under-fire Man City goalkeeper Gianluigi Donnarumma - as shot-stopper faces axe over high profile errors",
+     "url": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T18:35+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Everton make decision on David Moyes' future after fans turned on Toffees boss",
-     "url": "https://www.mirror.co.uk/sport/football/news/david-moyes-everton-sack-future-38018588",
-     "pub": "2026-12-28T17:49+00:00"
+     "titulo": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-city-donnarumma-future-inter-38019846",
+     "pub": "2026-12-29T10:56+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Everton vs. Man City: Everybody to play for both in the Premier League",
-     "url": "https://www.planetfootball.com/quizzes/everton-man-city-played-both-clubs-premier-league",
-     "pub": "2026-12-29T14:10+00:00"
+     "medio": "Football Italia",
+     "titulo": "Report: Donnarumma ‘says yes’ to Inter but January deal remains unlikely",
+     "url": "https://football-italia.net/report-donnarumma-says-yes-to-inter/",
+     "pub": "2026-12-29T10:12+00:00"
+    },
+    {
+     "medio": "Football Italia",
+     "titulo": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
+     "url": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united/",
+     "pub": "2026-12-29T08:42+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Luis Enriques Vorahnung: Was ist nur mit Donnarumma los?",
+     "url": "https://www.kicker.de/luis-enriques-vorahnung-was-ist-nur-mit-donnarumma-los-1284563/artikel#omrss",
+     "pub": "2026-12-29T10:59+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Liverpool",
+   "medios": 13,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Google News AR",
+    "Google News EN",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Football365",
+     "titulo": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
+     "url": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
+     "pub": "2026-12-28T16:39+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
-     "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-     "pub": "2026-12-29T08:41+00:00"
+     "titulo": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+     "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+     "pub": "2026-12-28T14:23+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+     "url": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
+     "pub": "2026-12-28T14:21+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+     "url": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+     "pub": "2026-12-28T13:07+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool given green light to sign Yankuba Minteh in January as real reason for Brighton U-turn revealed",
+     "url": "https://www.football365.com/news/liverpool-green-light-sign-yankuba-minteh-january-brighton-u-turn-sale",
+     "pub": "2026-12-28T11:14+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Liverpool made to wait until summer to move for La Liga star",
+     "url": "https://sports.yahoo.com/soccer/articles/liverpool-made-wait-until-summer-165000442.html",
+     "pub": "2026-12-28T16:50+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Betis confirma la oferta del Liverpool por Manu Fajardo",
+     "url": "https://www.mundodeportivo.com/futbol/betis/20261228/1004267597/betis-confirma-oferta-liverpool-manu-fajardo.html",
+     "pub": ""
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Konate on Liverpool exit and wanting to become best in the world",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-29T10:11+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-28T20:08+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "'Every day someone new at Liverpool has a temperature': Andoni Iraola reveals sickness crisis is worsening as he desperately hopes for fitness boost",
+     "url": "https://www.dailymail.com/sport/football/article-16397335/Every-day-new-temperature-Andoni-Iraola-desperate-fitness-boost-trip-Aston-Villa-Liverpool-camp-ravaged-sickness-bug.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T15:09+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
+     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-apology-alonso-38020531",
+     "pub": "2026-12-29T13:30+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
+     "url": "https://www.mirror.co.uk/sport/football/news/konate-liverpool-exit-real-madrid-38020043",
+     "pub": "2026-12-29T11:53+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Brighton",
+   "medios": 13,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Planet Football",
+    "Record",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool given green light to sign Yankuba Minteh in January as real reason for Brighton U-turn revealed",
+     "url": "https://www.football365.com/news/liverpool-green-light-sign-yankuba-minteh-january-brighton-u-turn-sale",
+     "pub": "2026-12-28T11:14+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name every player to score 10+ Premier League goals for Brighton?",
+     "url": "https://www.planetfootball.com/quizzes/brighton-quiz-name-every-player-premier-league-goals-top-scorers",
+     "pub": "2026-12-29T11:59+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "pub": "2026-12-29T13:39+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Tottenham Hotspur Starting XI vs Brighton: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-starting-xi-vs-142000061.html",
+     "pub": "2026-12-29T14:20+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+     "pub": "2026-12-29T21:39+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Brighton claim point at Spurs as Marmoush scores then misses sitter",
+     "url": "https://www.skysports.com/watch/video/13628436/spurs-1-1-brighton-premier-league-highlights",
+     "pub": "2026-12-29T21:27+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Marmoush scores but wasteful Spurs draw with Brighton",
+     "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+     "pub": "2026-12-29T21:30+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Omar Marmoush answers Roberto De Zerbi's blistering public criticism of Spurs star with standout display as Tottenham are held by high-flying Brighton, writes MATT BARLOW",
+     "url": "https://www.dailymail.com/sport/football/article-16396211/Roberto-Zerbis-scathing-criticism-awakens-Omar-Marmoush-Spurs-hold-form-Brighton-1-1-draw-fail-break-half-bid-good-riddance-2026.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T21:47+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "How to watch Tottenham Hotspur vs Brighton: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
+     "pub": "2026-12-29T16:30+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+     "url": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+     "pub": "2026-12-29T21:33+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Spurs vs Brighton: Antonin Kinsky makes huge save for Tottenham!",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnF1VXZFY0NDYjBfMTZDZVVVelN2YzhrYnRSNURoeXFFMVNtcUJEZVdVNWxyU3NaQ21OVTVMaksweUxSUnZXa2lubWR5dFg5MTByMEFSbEhVZDM2TllNTzBUNUlQeXI3eVNLQk03OC0xWWVyVVFmZ05JUFlBVHdmRC1KTU9KekptbWFYMTgwbE1VM3FrcG10RTRUdGV5QQ?oc=5",
+     "pub": "2026-12-29T20:03+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Spurs vs Brighton: Omar Marmoush hits the crossbar for Tottenham",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkZTOUpIRXVhR21mSGxxRUhsNXkxNjhiZlZDQVJ5eHpTVGxFSjRSd2ZVc011VThEZEpNdHI3S1FqS2gzLWV6dnVaejl4U241WGhuMmw1aFlJT2p5YVJpVmdEZG0zNXpGN3lZZTdwOGx0VmFFODBFWWRzUmtzMGI1WEp3SnJneGFjajQ2SjBBR0lJeDJEWVRzdnZxbnRybHZi?oc=5",
+     "pub": "2026-12-29T20:55+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Fofana",
+   "medios": 12,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Google News EN",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Sky Sports",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-29T15:21+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-29T14:17+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+     "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+     "pub": "2026-12-29T13:30+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
+     "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+     "pub": "2026-12-29T13:30+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
+     "url": "https://talksport.com/football/4792610/wesley-fofana-public-apology-chelsea-interview-xabi-alonso-rift/",
+     "pub": "2026-12-29T14:20+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
+     "url": "https://www.dailymail.com/sport/football/article-16399567/wesley-fofana-chelsea-apology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T13:31+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
+     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-apology-alonso-38020531",
+     "pub": "2026-12-29T13:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview",
+     "url": "https://sports.yahoo.com/general/articles/wesley-fofana-apologises-chelsea-fans-145118165.html",
+     "pub": "2026-12-29T14:51+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "\"Ich liebe die Fans\": Ausgebuhter Fofana entschuldigt sich",
+     "url": "https://www.kicker.de/ich-liebe-die-fans-ausgebuhter-fofana-entschuldigt-sich-1284823/artikel#omrss",
+     "pub": "2026-12-29T14:32+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "« Je n'ai jamais voulu manquer de respect au club » : Wesley Fofana s'excuse auprès des supporters de Chelsea après son interview polémique chez Zack Nani",
+     "url": "https://www.lequipe.fr/Football/Actualites/-je-n-ai-jamais-voulu-manquer-de-respect-au-club-wesley-fofana-s-excuse-aupres-des-supporters-de-chelsea-apres-son-interview-polemique-chez-zack-nani/1753702#at_medium=RSS_feeds",
+     "pub": "2026-12-29T14:16+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Sommé de s'excuser après son interview avec Zack Nani, Wesley Fofana pourrait quitter Chelsea",
+     "url": "https://www.lequipe.fr/Football/Article/Somme-de-s-excuser-apres-son-interview-avec-zack-nani-wesley-fofana-pourrait-quitter-chelsea/1753611#at_medium=RSS_feeds",
+     "pub": "2026-12-29T08:02+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Wesley Fofana présente ses excuses aux supporters de Chelsea !",
+     "url": "https://www.footmercato.net/a4132608002931353535-wesley-fofana-presente-ses-excuses-aux-supporters-de-chelsea",
+     "pub": "2026-12-29T14:27+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Chelsea : les tensions explosent avec Wesley Fofana, poussé vers la sortie cet hiver",
+     "url": "https://www.footmercato.net/a4927390249818181144-chelsea-les-tensions-explosent-avec-wesley-fofana-pousse-vers-la-sortie-cet-hiver",
+     "pub": "2026-12-28T22:01+00:00"
     }
    ]
   },
@@ -563,13 +1043,14 @@
   },
   {
    "tema": "Man",
-   "medios": 10,
+   "medios": 11,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Football Italia",
     "Football365",
     "Mirror",
+    "Mundo Deportivo",
     "Planet Football",
     "Record",
     "Sky Sports",
@@ -578,12 +1059,6 @@
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
-    {
-     "medio": "Sky Sports",
-     "titulo": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-     "url": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-     "pub": "2026-12-28T08:00+00:00"
-    },
     {
      "medio": "Daily Mail",
      "titulo": "Amad Diallo targeted for Man United exit after being axed entirely from squads by Mauricio Pochettino - with Premier League clubs rivalling AC Milan and Atletico Madrid",
@@ -607,12 +1082,6 @@
      "titulo": "'He's calm on the outside, but inside there's a fire': Sources reveal why mentality monster Geronimo Rulli is the perfect replacement for Gianluigi Donnarumma, as Enzo Maresca finally considers axing Man City No1 over high-profile errors",
      "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
      "pub": "2026-12-28T17:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Man United 2-0 Nottingham Forest PLAYER RATINGS: Who put in an 'inspired' display? Which defender redeemed himself? And who proved he CAN thrive in Mauricio Pochettino's system?",
-     "url": "https://www.dailymail.com/sport/football/article-16388997/Man-United-2-0-Nottingham-Forest-PLAYER-RATINGS-inspired-display-defender-redeemed-proved-thrive-Mauricio-Pochettinos-system.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T07:01+00:00"
     },
     {
      "medio": "Mirror",
@@ -639,16 +1108,28 @@
      "pub": "2026-12-28T10:05+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/rashford-man-utd-future-pochettino-38016833",
-     "pub": "2026-12-28T06:39+00:00"
-    },
-    {
      "medio": "Planet Football",
      "titulo": "Man City quiz: Can you name all 5 Italian players in the club’s history?",
      "url": "https://www.planetfootball.com/quizzes/man-city-every-italian-player-club-history",
      "pub": "2026-12-28T11:56+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name every club Marcus Rashford has scored against for Man Utd?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-club-marcus-rashford-scored-against-man-utd",
+     "pub": "2026-12-28T10:30+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
+     "url": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
+     "pub": "2026-12-28T16:39+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Pochettino told to play Man Utd duo out of position to avoid relegation – ‘he was like a beast’",
+     "url": "https://www.football365.com/news/pochettino-told-play-man-utd-duo-out-position-avoid-relegation",
+     "pub": "2026-12-28T14:57+00:00"
     }
    ]
   },
@@ -688,12 +1169,6 @@
      "pub": "2026-12-28T10:35+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Man Utd to accept ‘top offer’ for Rashford as Romano reveals decision reached on joining Bayern",
-     "url": "https://www.football365.com/news/man-utd-accept-top-offer-rashford-romano-reveals-decision-reached-joining-bayern",
-     "pub": "2026-12-28T08:40+00:00"
-    },
-    {
      "medio": "Yahoo",
      "titulo": "Official | Bayern Munich attacking prospect Arijon Ibrahimovic opts to represent Kosovo",
      "url": "https://sports.yahoo.com/soccer/articles/official-bayern-munich-attacking-prospect-150500673.html",
@@ -712,12 +1187,6 @@
      "pub": "2026-12-28T12:14+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Real Madrid : le Bayern Munich a tenté le coup Jude Bellingham",
-     "url": "https://www.footmercato.net/a8089953980959944803-real-madrid-le-bayern-munich-a-tente-le-coup-jude-bellingham",
-     "pub": "2026-12-28T08:53+00:00"
-    },
-    {
      "medio": "Football365",
      "titulo": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
      "url": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
@@ -734,6 +1203,18 @@
      "titulo": "Nacional de Uruguay ofertó por un ex Bayern y PSG que ganó la Euro con Cristiano Ronaldo: “Lo sabíamos cuatro personas y se filtró”",
      "url": "https://www.infobae.com/deportes/2026/12/28/nacional-de-uruguay-oferto-por-un-ex-bayern-y-psg-que-gano-la-euro-con-cristiano-ronaldo-lo-sabiamos-cuatro-personas-y-se-filtro/",
      "pub": "2026-12-28T19:25+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Bayern Munich make pointed Harry Kane post as Cristiano Ronaldo, Kylian Mbappe and Lamine Yamal win awards",
+     "url": "https://talksport.com/football/4792623/bayern-munich-harry-kane-globe-soccer-awards/",
+     "pub": "2026-12-29T16:06+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Bayern : l’anecdote hilarante de James Rodríguez sur ses cours d’allemand avec Thomas Müller",
+     "url": "https://www.footmercato.net/a306993631360503701-bayern-lanecdote-hilarante-de-james-rodriguez-sur-ses-cours-dallemand-avec-thomas-muller",
+     "pub": "2026-12-29T16:03+00:00"
     }
    ]
   },
@@ -829,183 +1310,183 @@
    ]
   },
   {
-   "tema": "Fofana",
+   "tema": "Leeds",
    "medios": 10,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "Guardian",
-    "Kicker",
-    "L'Equipe",
-    "Mirror",
-    "Sky Sports",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-29T15:21+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-29T14:17+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-     "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
-     "pub": "2026-12-29T13:30+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
-     "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-     "pub": "2026-12-29T13:30+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
-     "url": "https://talksport.com/football/4792610/wesley-fofana-public-apology-chelsea-interview-xabi-alonso-rift/",
-     "pub": "2026-12-29T14:20+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
-     "url": "https://www.dailymail.com/sport/football/article-16399567/wesley-fofana-chelsea-apology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T13:31+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-apology-alonso-38020531",
-     "pub": "2026-12-29T13:30+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview",
-     "url": "https://sports.yahoo.com/general/articles/wesley-fofana-apologises-chelsea-fans-145118165.html",
-     "pub": "2026-12-29T14:51+00:00"
-    },
-    {
-     "medio": "Kicker",
-     "titulo": "\"Ich liebe die Fans\": Ausgebuhter Fofana entschuldigt sich",
-     "url": "https://www.kicker.de/ich-liebe-die-fans-ausgebuhter-fofana-entschuldigt-sich-1284823/artikel#omrss",
-     "pub": "2026-12-29T14:32+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "« Je n'ai jamais voulu manquer de respect au club » : Wesley Fofana s'excuse auprès des supporters de Chelsea après son interview polémique chez Zack Nani",
-     "url": "https://www.lequipe.fr/Football/Actualites/-je-n-ai-jamais-voulu-manquer-de-respect-au-club-wesley-fofana-s-excuse-aupres-des-supporters-de-chelsea-apres-son-interview-polemique-chez-zack-nani/1753702#at_medium=RSS_feeds",
-     "pub": "2026-12-29T14:16+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Sommé de s'excuser après son interview avec Zack Nani, Wesley Fofana pourrait quitter Chelsea",
-     "url": "https://www.lequipe.fr/Football/Article/Somme-de-s-excuser-apres-son-interview-avec-zack-nani-wesley-fofana-pourrait-quitter-chelsea/1753611#at_medium=RSS_feeds",
-     "pub": "2026-12-29T08:02+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Wesley Fofana présente ses excuses aux supporters de Chelsea !",
-     "url": "https://www.footmercato.net/a4132608002931353535-wesley-fofana-presente-ses-excuses-aux-supporters-de-chelsea",
-     "pub": "2026-12-29T14:27+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea : les tensions explosent avec Wesley Fofana, poussé vers la sortie cet hiver",
-     "url": "https://www.footmercato.net/a4927390249818181144-chelsea-les-tensions-explosent-avec-wesley-fofana-pousse-vers-la-sortie-cet-hiver",
-     "pub": "2026-12-28T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "David",
-   "medios": 9,
    "lista_medios": [
     "Daily Mail",
     "Foot Mercato",
     "Football365",
     "FourFourTwo",
+    "Google News EN",
     "Guardian",
-    "Mirror",
+    "L'Equipe",
     "Planet Football",
-    "Record",
+    "Sky Sports",
     "Yahoo"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
-     "medio": "Guardian",
-     "titulo": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-     "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
-     "pub": "2026-12-28T13:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'",
-     "url": "https://www.mirror.co.uk/sport/football/news/david-victoria-beckham-wayne-rooney-38016490",
-     "pub": "2026-12-28T05:00+00:00"
+     "medio": "Daily Mail",
+     "titulo": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
+     "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T14:54+00:00"
     },
     {
      "medio": "Planet Football",
-     "titulo": "Everton: Five potential replacements for David Moyes as discontent grows",
-     "url": "https://www.planetfootball.com/premier-league/everton-next-manager-david-moyes-replacement-candidates",
-     "pub": "2026-12-28T09:15+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
-     "pub": "2026-12-28T10:00+00:00"
+     "titulo": "A love letter to Luciano Becchio, Leeds United’s unexpected hero",
+     "url": "https://www.planetfootball.com/nostalgia/love-letter-luciano-becchio-leeds-uniteds-unexpected-hero",
+     "pub": "2026-12-28T14:29+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
-     "url": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
-     "pub": "2026-12-28T16:04+00:00"
+     "titulo": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
+     "url": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
+     "pub": "2026-12-28T11:01+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
-     "url": "https://sports.yahoo.com/soccer/articles/report-david-neres-receives-12m-155300745.html",
-     "pub": "2026-12-28T15:53+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Palmeiras vai tentar resgatar David Neres ]]>",
-     "url": "https://www.record.pt/internacional/paises/brasil/detalhe/palmeiras-vai-tentar-resgatar-david-neres",
-     "pub": "2026-12-28T17:07+00:00"
-    },
-    {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Nuno Gomes: «Ruben Amorim e David Luiz eram uma dupla infernal com as brincadeiras» ]]>",
-     "url": "https://www.record.pt/multimedia/videos/detalhe/nuno-gomes-ruben-amorim-e-david-luiz-eram-uma-dupla-infernal-com-as-brincadeiras",
-     "pub": "2026-12-28T16:03+00:00"
+     "medio": "Football365",
+     "titulo": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+     "url": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+     "pub": "2026-12-28T19:56+00:00"
     },
     {
      "medio": "Guardian",
-     "titulo": "David Squires on … football’s memorable moments and notable people from 2026",
-     "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
-     "pub": "2026-12-29T10:00+00:00"
+     "titulo": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+     "pub": "2026-12-29T21:39+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Calvert-Lewin gets Leeds started as they end Hull run with crushing 5-0 win",
+     "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+     "pub": "2026-12-29T21:37+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Leeds thrash Hull to go fourth in dominant derby display",
+     "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
+     "pub": "2026-12-29T21:30+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Leeds score FIVE at Hull to climb into top four LIVE!",
+     "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
+     "pub": "2026-12-29T18:16+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
-     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T21:49+00:00"
+     "titulo": "Premier League: Man City struggling at Everton, Leeds hit FIVE at Hull, Spurs-Brighton ends level",
+     "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T21:51+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Five-star Leeds go fourth: Daniel Farke's men run amok to reduce Hull's unbeaten home record to rubble - and leave fans dreaming of Europe",
+     "url": "https://www.dailymail.com/sport/football/article-16396209/Five-star-Leeds-fourth-Daniel-Farkes-men-run-amok-reduce-Hulls-unbeaten-home-record-rubble-leave-fans-dreaming-Europe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T21:39+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Hull City vs Leeds United: Live streams and TV details",
+     "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-leeds-united-premier-league-2026-27",
+     "pub": "2026-12-29T16:45+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Premier League signings of the season: Aston Villa and Leeds with two players each",
+     "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+     "pub": "2026-12-29T17:22+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Pochettino",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Football365",
+    "Google News EN",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "Amad Diallo targeted for Man United exit after being axed entirely from squads by Mauricio Pochettino - with Premier League clubs rivalling AC Milan and Atletico Madrid",
+     "url": "https://www.dailymail.com/sport/football/article-16397511/amad-diallo-manchester-united-exit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T14:41+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
+     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T10:16+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Everton make decision on David Moyes' future after fans turned on Toffees boss",
-     "url": "https://www.mirror.co.uk/sport/football/news/david-moyes-everton-sack-future-38018588",
-     "pub": "2026-12-28T17:49+00:00"
+     "titulo": "Man Utd make January transfer U-turn with two targets delayed by Mauricio Pochettino decision",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-dorgu-hall-38018276",
+     "pub": "2026-12-28T15:48+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "David Trezeguet sur l’avenir de Yildiz : « Paris est un club très intéressant »",
-     "url": "https://www.footmercato.net/a1972832567774337123-david-trezeguet-sur-lavenir-de-yildiz-paris-est-un-club-tres-interessant",
-     "pub": "2026-12-29T14:01+00:00"
+     "medio": "Football365",
+     "titulo": "Pochettino told to play Man Utd duo out of position to avoid relegation – ‘he was like a beast’",
+     "url": "https://www.football365.com/news/pochettino-told-play-man-utd-duo-out-position-avoid-relegation",
+     "pub": "2026-12-28T14:57+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd signing ‘loved’ ex-PL striker ON if January ‘domino falls’ as Pochettino chooses top priority",
+     "url": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
+     "pub": "2026-12-28T10:38+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd pushing to sign £35m Tottenham flop – ‘Pochettino wants to take him’",
+     "url": "https://www.football365.com/news/man-utd-pushing-sign-tottenham-flop-conor-gallagher-pochettino-wants-him",
+     "pub": "2026-12-28T10:32+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Balogun World Cup ban row backfired on USA - Pochettino",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-29T14:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+     "pub": "2026-12-29T14:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "'Playing for Man United is a privilege': Mauricio Pochettino vows to get tough with his stars and warns there's 'still a lot to improve' as they go for back-to-back Premier League wins for the first time since May",
+     "url": "https://www.dailymail.com/sport/football/article-16397861/Playing-Man-United-privilege-Mauricio-Pochettino-vows-tough-stars-warns-theres-lot-improve-Premier-League-wins-time-May.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T14:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Inside Marcus Rashford's uneasy Man United reunion: He could yet be their saviour in the fight against relegation - but will Ineos finally cash in on a player whose camp were left bemused by Mauricio Pochettino?",
+     "url": "https://www.dailymail.com/sport/football/article-16397441/marcus-rashford-man-united-bayern-munich.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T02:40+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd transfer warchest 'boosted by £100m' as Mauricio Pochettino targets two players",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-warchest-boosted-38020266",
+     "pub": "2026-12-29T12:28+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd's stance on Amad January transfer as Mauricio Pochettino makes his feelings clear",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-amad-january-38018617",
+     "pub": "2026-12-28T18:53+00:00"
     }
    ]
   },
@@ -1100,126 +1581,466 @@
    ]
   },
   {
-   "tema": "Rashford",
-   "medios": 8,
+   "tema": "Hull",
+   "medios": 9,
    "lista_medios": [
     "Daily Mail",
     "Foot Mercato",
     "Football365",
+    "FourFourTwo",
+    "Google News EN",
     "Guardian",
-    "Mirror",
-    "Mundo Deportivo",
-    "Planet Football",
-    "talkSPORT"
+    "L'Equipe",
+    "Sky Sports",
+    "Yahoo"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
-     "medio": "Guardian",
-     "titulo": "Rashford raising United from the depths would be a fine redemption arc",
-     "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-     "pub": "2026-12-28T12:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
-     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T10:16+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Can you name every club Marcus Rashford has scored against for Man Utd?",
-     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-club-marcus-rashford-scored-against-man-utd",
-     "pub": "2026-12-28T10:30+00:00"
+     "medio": "FourFourTwo",
+     "titulo": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
+     "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+     "pub": "2026-12-28T15:12+00:00"
     },
     {
      "medio": "Football365",
-     "titulo": "Man Utd to accept ‘top offer’ for Rashford as Romano reveals decision reached on joining Bayern",
-     "url": "https://www.football365.com/news/man-utd-accept-top-offer-rashford-romano-reveals-decision-reached-joining-bayern",
-     "pub": "2026-12-28T08:40+00:00"
+     "titulo": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+     "url": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+     "pub": "2026-12-28T19:56+00:00"
     },
     {
-     "medio": "Mundo Deportivo",
-     "titulo": "La respuesta del Manchester United al Bayern por Rashford",
-     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267595/respuesta-manchester-united-bayern-rashford.html",
-     "pub": ""
+     "medio": "Guardian",
+     "titulo": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+     "pub": "2026-12-29T21:39+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Calvert-Lewin gets Leeds started as they end Hull run with crushing 5-0 win",
+     "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+     "pub": "2026-12-29T21:37+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Leeds thrash Hull to go fourth in dominant derby display",
+     "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
+     "pub": "2026-12-29T21:30+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Leeds score FIVE at Hull to climb into top four LIVE!",
+     "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
+     "pub": "2026-12-29T18:16+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Premier League: Man City struggling at Everton, Leeds hit FIVE at Hull, Spurs-Brighton ends level",
+     "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T21:51+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "Watch Hull City vs Leeds United: Live streams and TV details",
+     "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-leeds-united-premier-league-2026-27",
+     "pub": "2026-12-29T16:45+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "How Leeds United ran riot to land statement victory at Hull City",
+     "url": "https://sports.yahoo.com/soccer/articles/leeds-united-ran-riot-land-213812859.html",
+     "pub": "2026-12-29T21:38+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Hull City 0-5 Leeds United | Premier League highlights",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaFl3cWNMdVAxdFB3SW5vVFRyVzQ3am94VS1SSlprSFU3TGVtTHU3eDNCNThLQjZqSUh5eU5vazBDb3FGcWw1NGE4dFVEUG96N1F3VWNUY2YzWm5iZU00VnBGYXBWR1JTZmd3VWZTMnBRODBGaGtrZ1lzSDhGNURrd1JjSHdIaGRXZS0yaW5rSXJfNml5VnZjdFJKQXhaTkNEeTFMLQ?oc=5",
+     "pub": "2026-12-29T21:52+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Leeds fait tomber Hull City pour la première fois de la saison à domicile et s'empare provisoirement de la quatrième place",
+     "url": "https://www.lequipe.fr/Football/Actualites/Leeds-fait-tomber-hull-city-pour-la-premiere-fois-de-la-saison-a-domicile-et-s-empare-provisoirement-de-la-quatrieme-place/1753772#at_medium=RSS_feeds",
+     "pub": "2026-12-29T21:32+00:00"
     },
     {
      "medio": "Foot Mercato",
-     "titulo": "Manchester United tranche pour l’avenir de Marcus Rashford, le PSG veut finir l’année en beauté",
-     "url": "https://www.footmercato.net/a3823529977184666367-manchester-united-tranche-pour-lavenir-de-marcus-rashford-le-psg-veut-finir-lannee-en-beaute",
-     "pub": "2026-12-28T09:23+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Manchester United fans need to relax, one goal does not change Marcus Rashford",
-     "url": "https://talksport.com/football/4791729/manchester-united-marcus-rashford-darren-bent/",
-     "pub": "2026-12-28T21:45+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Marcus Rashford 'doesn't want to be at Man United' - and ALL of their flops should be up for sale in January, says Wayne Rooney - before naming three who are 'very difficult to get out'",
-     "url": "https://www.dailymail.com/sport/football/article-16399095/Marcus-Rashford-doesnt-want-Man-United-flops-sale-January-says-Wayne-Rooney-naming-three-difficult-out.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T12:02+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
-     "url": "https://www.mirror.co.uk/sport/football/news/victor-osimhen-man-utd-swap-38019867",
-     "pub": "2026-12-29T11:09+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
-     "url": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
-     "pub": "2026-12-29T09:53+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
-     "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-     "pub": "2026-12-29T08:41+00:00"
+     "titulo": "Premier League : Leeds colle une manita à Hull City, Tottenham accroche Brighton",
+     "url": "https://www.footmercato.net/a3159627122351000423-premier-league-leeds-colle-une-manita-a-hull-city-tottenham-accroche-brighton",
+     "pub": "2026-12-29T21:23+00:00"
     }
    ]
   },
   {
-   "tema": "Donnarumma",
-   "medios": 8,
+   "tema": "Roberto",
+   "medios": 9,
    "lista_medios": [
     "Daily Mail",
-    "Foot Mercato",
-    "Football Italia",
-    "Kicker",
-    "Mirror",
-    "Sky Sports",
+    "Football365",
+    "Google News EN",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Record",
     "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
-     "medio": "Sky Sports",
-     "titulo": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-     "url": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-     "pub": "2026-12-28T08:00+00:00"
+     "medio": "Google News EN",
+     "titulo": "Spurs latest: Roberto De Zerbi calls for more from Omar Marmoush",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd09nWlFTZktkbzhXUFMteFotUXFoQlhuTFpIanRTWExWUjJhcHkzM0hsWG1MajQxXzQzRU82dEFSVGYxN1pQVjV2Q1M3T0lVSTJJT0xLRWIzT09EcnJ0YmNOckJucUZ4Zm52SVp0d3VVTTBiNkpNMHlMX0p6ME94cDI1RGJBcjJXVGtaOVJrN1RLdzN1U2lXLUZ4ZWg1emxSYXFtUE13V2N6R3p4aW5UTGk3TQ?oc=5",
+     "pub": "2026-12-28T14:25+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
+     "url": "https://talksport.com/football/4792199/roberto-de-zerbi-brutal-omar-marmoush-missing-game-brighton/",
+     "pub": "2026-12-29T12:14+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "'He's calm on the outside, but inside there's a fire': Sources reveal why mentality monster Geronimo Rulli is the perfect replacement for Gianluigi Donnarumma, as Enzo Maresca finally considers axing Man City No1 over high-profile errors",
-     "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T17:00+00:00"
+     "titulo": "'Run more, shoot more, dribble more': Roberto De Zerbi delivers humiliating takedown of £60m striker Omar Marmoush after axing him for being out of shape",
+     "url": "https://www.dailymail.com/sport/football/article-16397781/Roberto-Zerbi-demands-different-Omar-Marmoush-Tottenham-Boxing-Day-axe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T09:25+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
+     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T21:49+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name every team that Roberto De Zerbi has managed?",
+     "url": "https://www.planetfootball.com/quizzes/roberto-de-zerbi-every-team-managed",
+     "pub": "2026-12-29T12:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "pub": "2026-12-29T13:39+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "\"Roberto tiene unas ganas que no se aguanta de jugar ante el Barça\"",
+     "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261229/1004267831/pol-lozano.html",
+     "pub": ""
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "« Tirs, combativité, course, occasions, dribbles et qualité de jeu », la liste de Roberto De Zerbi à propos de ce qu'il manque à Omar Marmoush",
+     "url": "https://www.lequipe.fr/Football/Actualites/-tirs-combativite-course-occasions-dribbles-et-qualite-de-jeu-la-liste-de-roberto-de-zerbi-a-propos-de-ce-qu-il-manque-a-omar-marmoush/1753691#at_medium=RSS_feeds",
+     "pub": "2026-12-29T13:36+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Espanyol adquire a totalidade do passe de Roberto Fernández e Sp. Braga encaixa 12,4 M€ ]]>",
+     "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/espanyol-adquire-a-totalidade-do-passe-de-roberto-fernandez-e-sp-braga-encaixa-12-4-m",
+     "pub": "2026-12-29T12:39+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Omar Marmoush answers Roberto De Zerbi's blistering public criticism of Spurs star with standout display as Tottenham are held by high-flying Brighton, writes MATT BARLOW",
+     "url": "https://www.dailymail.com/sport/football/article-16396211/Roberto-Zerbis-scathing-criticism-awakens-Omar-Marmoush-Spurs-hold-form-Brighton-1-1-draw-fail-break-half-bid-good-riddance-2026.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T21:47+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
-     "url": "https://sports.yahoo.com/soccer/articles/football-italia-show-donnarumma-yildiz-164100780.html",
-     "pub": "2026-12-28T16:41+00:00"
+     "titulo": "Tottenham’s Omar Marmoush has perfect response to Roberto De Zerbi’s criticism",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-omar-marmoush-perfect-response-215032007.html",
+     "pub": "2026-12-29T21:50+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Roberto ya es al 100% propiedad del Espanyol",
+     "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261229/1004268027/roberto-100-propiedad-espanyol.html",
+     "pub": ""
+    }
+   ]
+  },
+  {
+   "tema": "Ipswich",
+   "medios": 8,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Google News EN",
+    "Guardian",
+    "Planet Football",
+    "Yahoo",
+    "ge.globo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+     "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+     "pub": "2026-12-28T12:53+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Ipswich hold advanced talks with ex-Valencia boss as manager hunt continues",
+     "url": "https://talksport.com/football/4791334/ipswich-advanced-talks-valencia-carlos-corberan/",
+     "pub": "2026-12-28T11:35+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Ipswich close in on Carlos Corberan as relegation rivals Fulham monitor Vitor Pereira - while former Arsenal star Aaron Ramsey holds talks over Bristol City job",
+     "url": "https://www.dailymail.com/sport/football/article-16397409/ipswich-carlos-corberan-manager-talks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T11:34+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "\"Is Gigio Going to Play Against Everton?!\" - Enzo Maresca Pre-Empts Gianluigi Donnarumma Selection Question After Newcastle United Error",
-     "url": "https://sports.yahoo.com/soccer/articles/gigio-going-play-against-everton-163000719.html",
-     "pub": "2026-12-28T16:30+00:00"
+     "titulo": "'It will take a firefighter to save Ipswich' - Town's half-term report",
+     "url": "https://sports.yahoo.com/soccer/articles/firefighter-save-ipswich-towns-half-165202185.html",
+     "pub": "2026-12-28T16:52+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Training gallery: Next up is Ipswich",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObU5YcDhDT2NGZHJxU0JJQWxwNWJDZFRRTUpIV3ltcXNGSmJFa090RlFvLWxjMnZBN1dxZG90R1RYODNXU01oWlNDMjdEczI1UC1UYnNTeUx2OUlDMnA1UlgtemNYM3VvUXJzMm9oNzJtWUFKcGdqX2J0cTdYX3hvMWRfYw?oc=5",
+     "pub": "2026-12-28T16:07+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Carlos Corberan’s predicted Ipswich Town XI ahead of expected appointment",
+     "url": "https://www.planetfootball.com/premier-league/ipswich-town-predicted-xi-carlos-corberan-manager",
+     "pub": "2026-12-29T09:55+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Ipswich vs Chelsea: Key statistics and facts | News | Official Site",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2x3NUNTWjg3SzJSSUJqZEUybENRbTVJVWFaMV9BckpwMGhKNFR0b3czZklXSFc4dndGVTM5MUFvYl9aVzA5Y1RfLVRXSnhTWDdFUDhTU1JLSVppSFdLZVVMaGtmS0pJMGtZcGFIVnRZY19rTXBEbG5WelVmNzRGMW9yNXNQM20xTjJxMjhn?oc=5",
+     "pub": "2026-12-29T12:00+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Arsenal x Ipswich - Campeonato Inglês 2026/27 - globoesporte.com",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/02-01-2027/Arsenal-ipswich-town.ghtml",
+     "pub": "2026-12-29T13:35+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Ipswich x Chelsea - Campeonato Inglês 2026/27 - globoesporte.com",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/30-12-2026/ipswich-town-Chelsea.ghtml",
+     "pub": "2026-12-29T13:29+00:00"
+    },
+    {
+     "medio": "BBC",
+     "titulo": "Aluko likely to lead Ipswich in next two games",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-29T17:20+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Colwill, Lavia And Joao Pedro To Start | 4-2-3-1 Chelsea Predicted Lineup Vs Ipswich Town",
+     "url": "https://sports.yahoo.com/soccer/articles/colwill-lavia-joao-pedro-start-210000370.html",
+     "pub": "2026-12-29T21:00+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "David",
+   "medios": 8,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "FourFourTwo",
+    "Guardian",
+    "Mirror",
+    "Record",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+     "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+     "pub": "2026-12-28T13:00+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
+     "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
+     "pub": "2026-12-28T10:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+     "url": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+     "pub": "2026-12-28T16:04+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
+     "url": "https://sports.yahoo.com/soccer/articles/report-david-neres-receives-12m-155300745.html",
+     "pub": "2026-12-28T15:53+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Palmeiras vai tentar resgatar David Neres ]]>",
+     "url": "https://www.record.pt/internacional/paises/brasil/detalhe/palmeiras-vai-tentar-resgatar-david-neres",
+     "pub": "2026-12-28T17:07+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Nuno Gomes: «Ruben Amorim e David Luiz eram uma dupla infernal com as brincadeiras» ]]>",
+     "url": "https://www.record.pt/multimedia/videos/detalhe/nuno-gomes-ruben-amorim-e-david-luiz-eram-uma-dupla-infernal-com-as-brincadeiras",
+     "pub": "2026-12-28T16:03+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "David Squires on … football’s memorable moments and notable people from 2026",
+     "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+     "pub": "2026-12-29T10:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
+     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T21:49+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Everton make decision on David Moyes' future after fans turned on Toffees boss",
+     "url": "https://www.mirror.co.uk/sport/football/news/david-moyes-everton-sack-future-38018588",
+     "pub": "2026-12-28T17:49+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "David Trezeguet sur l’avenir de Yildiz : « Paris est un club très intéressant »",
+     "url": "https://www.footmercato.net/a1972832567774337123-david-trezeguet-sur-lavenir-de-yildiz-paris-est-un-club-tres-interessant",
+     "pub": "2026-12-29T14:01+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Udinese : David Alaba lourdement recadré par son coach",
+     "url": "https://www.footmercato.net/a7825360196138361600-udinese-david-alaba-lourdement-recadre-par-son-coach",
+     "pub": "2026-12-29T09:44+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Zerbi",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "Football365",
+    "Google News EN",
+    "L'Equipe",
+    "Planet Football",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Yahoo",
+     "titulo": "Marmoush's performances 'not enough' - De Zerbi",
+     "url": "https://sports.yahoo.com/soccer/articles/marmoushs-performances-not-enough-zerbi-155652470.html",
+     "pub": "2026-12-28T15:56+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Spurs latest: Roberto De Zerbi calls for more from Omar Marmoush",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd09nWlFTZktkbzhXUFMteFotUXFoQlhuTFpIanRTWExWUjJhcHkzM0hsWG1MajQxXzQzRU82dEFSVGYxN1pQVjV2Q1M3T0lVSTJJT0xLRWIzT09EcnJ0YmNOckJucUZ4Zm52SVp0d3VVTTBiNkpNMHlMX0p6ME94cDI1RGJBcjJXVGtaOVJrN1RLdzN1U2lXLUZ4ZWg1emxSYXFtUE13V2N6R3p4aW5UTGk3TQ?oc=5",
+     "pub": "2026-12-28T14:25+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
+     "url": "https://talksport.com/football/4792199/roberto-de-zerbi-brutal-omar-marmoush-missing-game-brighton/",
+     "pub": "2026-12-29T12:14+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "'Run more, shoot more, dribble more': Roberto De Zerbi delivers humiliating takedown of £60m striker Omar Marmoush after axing him for being out of shape",
+     "url": "https://www.dailymail.com/sport/football/article-16397781/Roberto-Zerbi-demands-different-Omar-Marmoush-Tottenham-Boxing-Day-axe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T09:25+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name every team that Roberto De Zerbi has managed?",
+     "url": "https://www.planetfootball.com/quizzes/roberto-de-zerbi-every-team-managed",
+     "pub": "2026-12-29T12:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "pub": "2026-12-29T13:39+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
+     "url": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
+     "pub": "2026-12-28T19:37+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "« Tirs, combativité, course, occasions, dribbles et qualité de jeu », la liste de Roberto De Zerbi à propos de ce qu'il manque à Omar Marmoush",
+     "url": "https://www.lequipe.fr/Football/Actualites/-tirs-combativite-course-occasions-dribbles-et-qualite-de-jeu-la-liste-de-roberto-de-zerbi-a-propos-de-ce-qu-il-manque-a-omar-marmoush/1753691#at_medium=RSS_feeds",
+     "pub": "2026-12-29T13:36+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+     "url": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+     "pub": "2026-12-29T21:33+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Chitón a De Zerbi",
+     "url": "https://as.com/futbol/internacional/chiton-a-de-zerbi-f202612-n/",
+     "pub": "2026-12-29T21:36+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Critiqué par son coach De Zerbi, Omar Marmoush répond sur le terrain face à Brighton en Premier League",
+     "url": "https://www.lequipe.fr/Football/Actualites/Critique-par-son-entraineur-omar-marmoush-repond-sur-le-terrain-face-a-brighton-en-premier-league/1753759#at_medium=RSS_feeds",
+     "pub": "2026-12-29T20:13+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Inter",
+   "medios": 8,
+   "lista_medios": [
+    "Daily Mail",
+    "Football Italia",
+    "Google News AR",
+    "Google News ES",
+    "Infobae",
+    "Mundo Deportivo",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-28T17:09+00:00",
+   "titulares": [
+    {
+     "medio": "Yahoo",
+     "titulo": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
+     "url": "https://sports.yahoo.com/soccer/articles/report-david-neres-receives-12m-155300745.html",
+     "pub": "2026-12-28T15:53+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Journalist Simone Togna: “Inter are considering both a defender and a defensive minded midfielder”",
+     "url": "https://sports.yahoo.com/soccer/articles/journalist-simone-togna-inter-considering-151800217.html",
+     "pub": "2026-12-28T15:18+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
+     "url": "https://sports.yahoo.com/soccer/articles/report-luis-henrique-targeted-paris-151300244.html",
+     "pub": "2026-12-28T15:13+00:00"
     },
     {
      "medio": "Football Italia",
@@ -1229,27 +2050,15 @@
     },
     {
      "medio": "Football Italia",
-     "titulo": "One potential obstacle in Inter’s pursuit of under-fire Man City star Donnarumma",
-     "url": "https://football-italia.net/1-obstacle-inter-pursuit-donnarumma-man-city/",
-     "pub": "2026-12-28T13:35+00:00"
+     "titulo": "Inter confirm Dimarco injury as defender ruled out of Lazio showdown",
+     "url": "https://football-italia.net/inter-dimarco-injury-ruled-out-lazio/",
+     "pub": "2026-12-28T12:26+00:00"
     },
     {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester City : Enzo Maresca fait une blague sur Gianluigi Donnarumma",
-     "url": "https://www.footmercato.net/a6867158968610095777-manchester-city-enzo-maresca-fait-une-blague-sur-gianluigi-donnarumma",
-     "pub": "2026-12-28T14:39+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "L’Inter Milan a un plan bien précis pour sauver Gianluigi Donnarumma",
-     "url": "https://www.footmercato.net/a3134725465923160209-linter-milan-a-un-plan-bien-precis-pour-sauver-gianluigi-donnarumma",
-     "pub": "2026-12-28T07:45+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Enzo Maresca labelled a tool over bold Gianluigi Donnarumma claim as Man City star faces the axe",
-     "url": "https://talksport.com/football/4791692/enzo-maresca-gianluigi-donnarumma-man-city-troy-deeney/",
-     "pub": "2026-12-28T20:15+00:00"
+     "medio": "Football Italia",
+     "titulo": "Everton and Aston Villa emerge as Inter set to listen to offers for Stones and Jones",
+     "url": "https://football-italia.net/everton-and-aston-villa-inter-stones-jones/",
+     "pub": "2026-12-28T11:51+00:00"
     },
     {
      "medio": "Daily Mail",
@@ -1258,194 +2067,34 @@
      "pub": "2026-12-28T18:35+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-city-donnarumma-future-inter-38019846",
-     "pub": "2026-12-29T10:56+00:00"
+     "medio": "Football Italia",
+     "titulo": "Tottenham have agreement in place with former Inter director Ausilio",
+     "url": "https://football-italia.net/tottenham-have-agreement-in-place-with-ausilio/",
+     "pub": "2026-12-29T11:11+00:00"
     },
     {
      "medio": "Football Italia",
      "titulo": "Report: Donnarumma ‘says yes’ to Inter but January deal remains unlikely",
      "url": "https://football-italia.net/report-donnarumma-says-yes-to-inter/",
      "pub": "2026-12-29T10:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Pochettino",
-   "medios": 8,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Amad Diallo targeted for Man United exit after being axed entirely from squads by Mauricio Pochettino - with Premier League clubs rivalling AC Milan and Atletico Madrid",
-     "url": "https://www.dailymail.com/sport/football/article-16397511/amad-diallo-manchester-united-exit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T14:41+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
-     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T10:16+00:00"
+     "medio": "Football Italia",
+     "titulo": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
+     "url": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united/",
+     "pub": "2026-12-29T08:42+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Man Utd make January transfer U-turn with two targets delayed by Mauricio Pochettino decision",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-dorgu-hall-38018276",
-     "pub": "2026-12-28T15:48+00:00"
+     "medio": "Infobae",
+     "titulo": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
+     "url": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
+     "pub": "2026-12-29T13:44+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/rashford-man-utd-future-pochettino-38016833",
-     "pub": "2026-12-28T06:39+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Pochettino told to play Man Utd duo out of position to avoid relegation – ‘he was like a beast’",
-     "url": "https://www.football365.com/news/pochettino-told-play-man-utd-duo-out-position-avoid-relegation",
-     "pub": "2026-12-28T14:57+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd signing ‘loved’ ex-PL striker ON if January ‘domino falls’ as Pochettino chooses top priority",
-     "url": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
-     "pub": "2026-12-28T10:38+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd pushing to sign £35m Tottenham flop – ‘Pochettino wants to take him’",
-     "url": "https://www.football365.com/news/man-utd-pushing-sign-tottenham-flop-conor-gallagher-pochettino-wants-him",
-     "pub": "2026-12-28T10:32+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
-     "url": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
-     "pub": "2026-12-28T09:18+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Méthode de travail bien ciblée, proximité mais rudesse lorsqu'il n'est pas écouté : malgré le classement catastrophique de Manchester United, Mauricio Pochettino s'est mué en dresseur de Diables",
-     "url": "https://www.lequipe.fr/Football/Article/Methode-de-travail-bien-ciblee-proximite-mais-rudesse-lorsqu-il-n-est-pas-ecoute-malgre-le-classement-catastrophique-de-manchester-united-mauricio-pochettino-s-est-mue-en-dresseur-de-diables/1753434#at_medium=RSS_feeds",
-     "pub": "2026-12-28T08:09+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Balogun World Cup ban row backfired on USA - Pochettino",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-29T14:00+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-     "pub": "2026-12-29T14:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "'Playing for Man United is a privilege': Mauricio Pochettino vows to get tough with his stars and warns there's 'still a lot to improve' as they go for back-to-back Premier League wins for the first time since May",
-     "url": "https://www.dailymail.com/sport/football/article-16397861/Playing-Man-United-privilege-Mauricio-Pochettino-vows-tough-stars-warns-theres-lot-improve-Premier-League-wins-time-May.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Liverpool",
-   "medios": 8,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Football365",
-    "Google News EN",
-    "Kicker",
-    "Mirror",
-    "Mundo Deportivo",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "Mirror",
-     "titulo": "Liverpool youngster eyed by European giants ahead of January transfer window",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/liverpool-jayden-danns-future-loan-38016967",
-     "pub": "2026-12-28T09:03+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
-     "url": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
-     "pub": "2026-12-28T16:39+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
-     "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
-     "pub": "2026-12-28T14:23+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
-     "url": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
-     "pub": "2026-12-28T14:21+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
-     "url": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
-     "pub": "2026-12-28T13:07+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool given green light to sign Yankuba Minteh in January as real reason for Brighton U-turn revealed",
-     "url": "https://www.football365.com/news/liverpool-green-light-sign-yankuba-minteh-january-brighton-u-turn-sale",
-     "pub": "2026-12-28T11:14+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
-     "url": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
-     "pub": "2026-12-28T08:14+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
-     "url": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
-     "pub": "2026-12-28T07:57+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Liverpool made to wait until summer to move for La Liga star",
-     "url": "https://sports.yahoo.com/soccer/articles/liverpool-made-wait-until-summer-165000442.html",
-     "pub": "2026-12-28T16:50+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Betis confirma la oferta del Liverpool por Manu Fajardo",
-     "url": "https://www.mundodeportivo.com/futbol/betis/20261228/1004267597/betis-confirma-oferta-liverpool-manu-fajardo.html",
-     "pub": ""
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Konate on Liverpool exit and wanting to become best in the world",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-29T10:11+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-28T20:08+00:00"
+     "medio": "Infobae",
+     "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
+     "url": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
+     "pub": "2026-12-29T13:42+00:00"
     }
    ]
   },
@@ -1539,207 +2188,218 @@
    ]
   },
   {
-   "tema": "Roberto",
-   "medios": 8,
+   "tema": "Paul",
+   "medios": 7,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
-    "Football365",
+    "Foot Mercato",
     "Google News EN",
+    "Infobae",
     "L'Equipe",
-    "Mundo Deportivo",
-    "Planet Football",
-    "Record",
-    "talkSPORT"
+    "Mirror"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
+     "medio": "BBC",
+     "titulo": "Sutton's predictions v superstar DJ Paul Oakenfold",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-28T16:21+00:00"
+    },
+    {
      "medio": "Google News EN",
-     "titulo": "Spurs latest: Roberto De Zerbi calls for more from Omar Marmoush",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd09nWlFTZktkbzhXUFMteFotUXFoQlhuTFpIanRTWExWUjJhcHkzM0hsWG1MajQxXzQzRU82dEFSVGYxN1pQVjV2Q1M3T0lVSTJJT0xLRWIzT09EcnJ0YmNOckJucUZ4Zm52SVp0d3VVTTBiNkpNMHlMX0p6ME94cDI1RGJBcjJXVGtaOVJrN1RLdzN1U2lXLUZ4ZWg1emxSYXFtUE13V2N6R3p4aW5UTGk3TQ?oc=5",
-     "pub": "2026-12-28T14:25+00:00"
+     "titulo": "Premier League predictions: Chris Sutton v superstar DJ Paul Oakenfold - & AI",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zeFFFaHF4aUxCRTFvYThNVWY4R2VBeUg4bXpVSmJ4Rkp4dVNkYUdmOVNtR3BHU3hfNjFpQ1djanBsZFk5NjJFREVPc1lZVnFNX1BTZDBjZEN2SlJQU3ptb0ttbTZ2NTZD?oc=5",
+     "pub": "2026-12-28T16:21+00:00"
     },
     {
-     "medio": "talkSPORT",
-     "titulo": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
-     "url": "https://talksport.com/football/4792199/roberto-de-zerbi-brutal-omar-marmoush-missing-game-brighton/",
-     "pub": "2026-12-29T12:14+00:00"
+     "medio": "Infobae",
+     "titulo": "La respuesta del padre de Rodrigo De Paul a los que difunden teorías conspirativas por la caída de Argentina en la final del Mundial",
+     "url": "https://www.infobae.com/deportes/2026/07/21/la-respuesta-del-padre-de-rodrigo-de-paul-a-los-que-difunden-teorias-conspirativas-por-la-caida-de-argentina-en-la-final-del-mundial/",
+     "pub": "2026-12-28T14:28+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "'Run more, shoot more, dribble more': Roberto De Zerbi delivers humiliating takedown of £60m striker Omar Marmoush after axing him for being out of shape",
-     "url": "https://www.dailymail.com/sport/football/article-16397781/Roberto-Zerbi-demands-different-Omar-Marmoush-Tottenham-Boxing-Day-axe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T09:25+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
-     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T21:49+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Can you name every team that Roberto De Zerbi has managed?",
-     "url": "https://www.planetfootball.com/quizzes/roberto-de-zerbi-every-team-managed",
-     "pub": "2026-12-29T12:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
-     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
-     "pub": "2026-12-29T13:39+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "\"Roberto tiene unas ganas que no se aguanta de jugar ante el Barça\"",
-     "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261229/1004267831/pol-lozano.html",
-     "pub": ""
+     "medio": "Mirror",
+     "titulo": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
+     "url": "https://www.mirror.co.uk/sport/football/news/paul-pogba-slams-man-utd-38019745",
+     "pub": "2026-12-29T11:07+00:00"
     },
     {
      "medio": "L'Equipe",
-     "titulo": "« Tirs, combativité, course, occasions, dribbles et qualité de jeu », la liste de Roberto De Zerbi à propos de ce qu'il manque à Omar Marmoush",
-     "url": "https://www.lequipe.fr/Football/Actualites/-tirs-combativite-course-occasions-dribbles-et-qualite-de-jeu-la-liste-de-roberto-de-zerbi-a-propos-de-ce-qu-il-manque-a-omar-marmoush/1753691#at_medium=RSS_feeds",
-     "pub": "2026-12-29T13:36+00:00"
+     "titulo": "Paul Pogba appelle les anciennes légendes de Manchester United à ménager les joueurs : « Ne soyons pas trop durs avec eux »",
+     "url": "https://www.lequipe.fr/Football/Actualites/Paul-pogba-appelle-les-anciennes-legendes-de-manchester-united-a-menager-les-joueurs-ne-soyons-pas-trop-durs-avec-eux/1753680#at_medium=RSS_feeds",
+     "pub": "2026-12-29T11:45+00:00"
     },
     {
-     "medio": "Record",
-     "titulo": "<![CDATA[ Espanyol adquire a totalidade do passe de Roberto Fernández e Sp. Braga encaixa 12,4 M€ ]]>",
-     "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/espanyol-adquire-a-totalidade-do-passe-de-roberto-fernandez-e-sp-braga-encaixa-12-4-m",
-     "pub": "2026-12-29T12:39+00:00"
+     "medio": "Foot Mercato",
+     "titulo": "Paul Pogba recadre les légendes de Manchester United !",
+     "url": "https://www.footmercato.net/a7751622720613289364-paul-pogba-recadre-les-legendes-de-manchester-united",
+     "pub": "2026-12-29T11:51+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La tajante sentencia de Jake Paul al hablar de su futuro tras la brutal derrota por KO: “Tiene consecuencias para la salud”",
+     "url": "https://www.infobae.com/deportes/2026/12/28/la-tajante-sentencia-de-jake-paul-al-hablar-de-su-futuro-tras-la-brutal-derrota-por-ko-tiene-consecuencias-para-la-salud/",
+     "pub": "2026-12-28T21:33+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Revelaron los diálogos íntimos que tuvo Lionel Messi con Scaloni, De Paul y Cuti Romero en cancha tras el histórico 2-1 sobre Inglaterra",
+     "url": "https://www.infobae.com/deportes/2026/07/16/revelaron-los-dialogos-intimos-que-tuvo-lionel-messi-con-scaloni-de-paul-y-cuti-romero-en-cancha-tras-el-historico-2-1-sobre-inglaterra/",
+     "pub": "2026-12-28T19:12+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "'Club legends killed us and they're killing players now': Paul Pogba urges Gary Neville, Wayne Rooney and Roy Keane to stop brutal criticism of Man United flops",
+     "url": "https://www.dailymail.com/sport/football/article-16399481/man-united-paul-pogba-gary-neville-roy-keane-wayne-rooney.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T17:15+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Mercato : Paul Pogba dévoile ses plans d’avenir",
+     "url": "https://www.footmercato.net/a6869001349392859356-mercato-paul-pogba-devoile-ses-plans-davenir",
+     "pub": "2026-12-29T15:30+00:00"
     }
    ]
   },
   {
-   "tema": "Ipswich",
+   "tema": "Rashford",
    "medios": 7,
    "lista_medios": [
     "Daily Mail",
-    "Google News EN",
+    "Football365",
     "Guardian",
+    "Mirror",
+    "Mundo Deportivo",
     "Planet Football",
-    "Yahoo",
-    "ge.globo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
      "medio": "Guardian",
-     "titulo": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-     "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-     "pub": "2026-12-28T12:53+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Ipswich hold advanced talks with ex-Valencia boss as manager hunt continues",
-     "url": "https://talksport.com/football/4791334/ipswich-advanced-talks-valencia-carlos-corberan/",
-     "pub": "2026-12-28T11:35+00:00"
+     "titulo": "Rashford raising United from the depths would be a fine redemption arc",
+     "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+     "pub": "2026-12-28T12:00+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Ipswich close in on Carlos Corberan as relegation rivals Fulham monitor Vitor Pereira - while former Arsenal star Aaron Ramsey holds talks over Bristol City job",
-     "url": "https://www.dailymail.com/sport/football/article-16397409/ipswich-carlos-corberan-manager-talks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T11:34+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "'It will take a firefighter to save Ipswich' - Town's half-term report",
-     "url": "https://sports.yahoo.com/soccer/articles/firefighter-save-ipswich-towns-half-165202185.html",
-     "pub": "2026-12-28T16:52+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Training gallery: Next up is Ipswich",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObU5YcDhDT2NGZHJxU0JJQWxwNWJDZFRRTUpIV3ltcXNGSmJFa090RlFvLWxjMnZBN1dxZG90R1RYODNXU01oWlNDMjdEczI1UC1UYnNTeUx2OUlDMnA1UlgtemNYM3VvUXJzMm9oNzJtWUFKcGdqX2J0cTdYX3hvMWRfYw?oc=5",
-     "pub": "2026-12-28T16:07+00:00"
+     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
+     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T10:16+00:00"
     },
     {
      "medio": "Planet Football",
-     "titulo": "Carlos Corberan’s predicted Ipswich Town XI ahead of expected appointment",
-     "url": "https://www.planetfootball.com/premier-league/ipswich-town-predicted-xi-carlos-corberan-manager",
-     "pub": "2026-12-29T09:55+00:00"
+     "titulo": "Can you name every club Marcus Rashford has scored against for Man Utd?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-club-marcus-rashford-scored-against-man-utd",
+     "pub": "2026-12-28T10:30+00:00"
     },
     {
-     "medio": "Google News EN",
-     "titulo": "Ipswich vs Chelsea: Key statistics and facts | News | Official Site",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2x3NUNTWjg3SzJSSUJqZEUybENRbTVJVWFaMV9BckpwMGhKNFR0b3czZklXSFc4dndGVTM5MUFvYl9aVzA5Y1RfLVRXSnhTWDdFUDhTU1JLSVppSFdLZVVMaGtmS0pJMGtZcGFIVnRZY19rTXBEbG5WelVmNzRGMW9yNXNQM20xTjJxMjhn?oc=5",
-     "pub": "2026-12-29T12:00+00:00"
+     "medio": "Mundo Deportivo",
+     "titulo": "La respuesta del Manchester United al Bayern por Rashford",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267595/respuesta-manchester-united-bayern-rashford.html",
+     "pub": ""
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Arsenal x Ipswich - Campeonato Inglês 2026/27 - globoesporte.com",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/02-01-2027/Arsenal-ipswich-town.ghtml",
-     "pub": "2026-12-29T13:35+00:00"
+     "medio": "talkSPORT",
+     "titulo": "Manchester United fans need to relax, one goal does not change Marcus Rashford",
+     "url": "https://talksport.com/football/4791729/manchester-united-marcus-rashford-darren-bent/",
+     "pub": "2026-12-28T21:45+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Ipswich x Chelsea - Campeonato Inglês 2026/27 - globoesporte.com",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/30-12-2026/ipswich-town-Chelsea.ghtml",
-     "pub": "2026-12-29T13:29+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Marcus Rashford 'doesn't want to be at Man United' - and ALL of their flops should be up for sale in January, says Wayne Rooney - before naming three who are 'very difficult to get out'",
+     "url": "https://www.dailymail.com/sport/football/article-16399095/Marcus-Rashford-doesnt-want-Man-United-flops-sale-January-says-Wayne-Rooney-naming-three-difficult-out.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T12:02+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
+     "url": "https://www.mirror.co.uk/sport/football/news/victor-osimhen-man-utd-swap-38019867",
+     "pub": "2026-12-29T11:09+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
+     "url": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
+     "pub": "2026-12-29T09:53+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
+     "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
+     "pub": "2026-12-29T08:41+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El PSG encuentra el jugador que necesita para su ataque en el Manchester United y no es Rashford",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/top/20261229/1004267990/psg-encuentra-jugador-necesita-ataque-manchester-united-no-rashford.html",
+     "pub": ""
     }
    ]
   },
   {
-   "tema": "Moyes",
+   "tema": "Maresca",
    "medios": 7,
    "lista_medios": [
-    "BBC",
     "Daily Mail",
-    "Football365",
-    "FourFourTwo",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports"
+    "Foot Mercato",
+    "Guardian",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Yahoo",
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
     {
-     "medio": "Sky Sports",
-     "titulo": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
-     "url": "https://www.skysports.com/football/news/12040/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-     "pub": "2026-12-28T15:30+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Everton: Five potential replacements for David Moyes as discontent grows",
-     "url": "https://www.planetfootball.com/premier-league/everton-next-manager-david-moyes-replacement-candidates",
-     "pub": "2026-12-28T09:15+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
-     "pub": "2026-12-28T10:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
-     "url": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
-     "pub": "2026-12-28T16:04+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunderland",
-     "url": "https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal",
-     "pub": "2026-12-28T11:58+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Everton owners at heart of crisis - but Moyes must also take blame",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-28T19:25+00:00"
-    },
-    {
      "medio": "Daily Mail",
-     "titulo": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered to Man United",
-     "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T21:49+00:00"
+     "titulo": "'He's calm on the outside, but inside there's a fire': Sources reveal why mentality monster Geronimo Rulli is the perfect replacement for Gianluigi Donnarumma, as Enzo Maresca finally considers axing Man City No1 over high-profile errors",
+     "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-28T17:00+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Everton make decision on David Moyes' future after fans turned on Toffees boss",
-     "url": "https://www.mirror.co.uk/sport/football/news/david-moyes-everton-sack-future-38018588",
-     "pub": "2026-12-28T17:49+00:00"
+     "medio": "Yahoo",
+     "titulo": "\"Is Gigio Going to Play Against Everton?!\" - Enzo Maresca Pre-Empts Gianluigi Donnarumma Selection Question After Newcastle United Error",
+     "url": "https://sports.yahoo.com/soccer/articles/gigio-going-play-against-everton-163000719.html",
+     "pub": "2026-12-28T16:30+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester City : Enzo Maresca fait une blague sur Gianluigi Donnarumma",
+     "url": "https://www.footmercato.net/a6867158968610095777-manchester-city-enzo-maresca-fait-une-blague-sur-gianluigi-donnarumma",
+     "pub": "2026-12-28T14:39+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+     "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+     "pub": "2026-12-29T08:00+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Enzo Maresca labelled a tool over bold Gianluigi Donnarumma claim as Man City star faces the axe",
+     "url": "https://talksport.com/football/4791692/enzo-maresca-gianluigi-donnarumma-man-city-troy-deeney/",
+     "pub": "2026-12-28T20:15+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Devenu second rôle à Manchester City, peu en confiance avec son entraîneur Enzo Maresca, Rayan Cherki s'interroge sur son avenir",
+     "url": "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds",
+     "pub": "2026-12-29T14:13+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Se confirma la decisión de Maresca sobre el criticado Donnarumma",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20261229/1004268054/confirma-decision-maresca-sobre-donnarumma.html",
+     "pub": ""
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Manchester City : Maresca envoie Donnarumma sur le banc et relance Cherki contre Everton",
+     "url": "https://www.footmercato.net/a7558911494200511439-manchester-city-maresca-envoie-donnarumma-sur-le-banc-et-relance-cherki-contre-everton",
+     "pub": "2026-12-29T19:09+00:00"
     }
    ]
   },
@@ -1798,6 +2458,18 @@
      "titulo": "Fulham x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
      "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/30-12-2026/Fulham-Arsenal.ghtml",
      "pub": "2026-12-29T13:28+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Man United Confidential: Michael Carrick in frame for Fulham job, details of this week's transfer summit revealed and the academy star Mauricio Pochettino is most excited about",
+     "url": "https://www.dailymail.com/sport/football/article-16399857/Manchester-United-Carrick-Fulham-transfers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T17:00+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Fulham x Arsenal pela Premier League: onde assistir ao vivo e horário",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/29/fulham-x-arsenal-pela-premier-league-onde-assistir-ao-vivo-e-horario.ghtml",
+     "pub": "2026-12-29T17:56+00:00"
     }
    ]
   },
@@ -1811,7 +2483,7 @@
     "Planet Football",
     "Record",
     "Yahoo",
-    "ge.globo"
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-28T17:09+00:00",
    "titulares": [
@@ -1846,12 +2518,6 @@
      "pub": "2026-12-28T16:19+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Bruxa solta: de Yamal a Harry Kane, veja grandes nomes que terminam o ano lesionados",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/28/bruxa-solta-de-yamal-a-harry-kane-veja-grandes-nomes-que-terminam-o-ano-lesionados.ghtml",
-     "pub": "2026-12-28T05:00+00:00"
-    },
-    {
      "medio": "Yahoo",
      "titulo": "Juventus legend backs Barcelona for Champions League glory and weighs in on Yamal vs Mbappe comparison: ‘There’s no debate’",
      "url": "https://sports.yahoo.com/soccer/articles/juventus-legend-backs-barcelona-champions-141000895.html",
@@ -1862,18 +2528,30 @@
      "titulo": "Blessé début décembre, Lamine Yamal a retrouvé l'entraînement avec le FC Barcelone avant la reprise de la Liga",
      "url": "https://www.lequipe.fr/Football/Actualites/Blesse-debut-decembre-lamine-yamal-a-retrouve-l-entrainement-avec-le-fc-barcelone-avant-la-reprise-de-la-liga/1753706#at_medium=RSS_feeds",
      "pub": "2026-12-29T14:35+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Bayern Munich make pointed Harry Kane post as Cristiano Ronaldo, Kylian Mbappe and Lamine Yamal win awards",
+     "url": "https://talksport.com/football/4792623/bayern-munich-harry-kane-globe-soccer-awards/",
+     "pub": "2026-12-29T16:06+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Barça : Lamine Yamal de retour à l’entraînement",
+     "url": "https://www.footmercato.net/a3593904904796385349-barca-lamine-yamal-de-retour-a-lentrainement",
+     "pub": "2026-12-29T15:39+00:00"
     }
    ]
   },
   {
-   "tema": "Zerbi",
+   "tema": "Marmoush",
    "medios": 7,
    "lista_medios": [
     "Daily Mail",
     "Football365",
     "Google News EN",
     "L'Equipe",
-    "Planet Football",
+    "Sky Sports",
     "Yahoo",
     "talkSPORT"
    ],
@@ -1881,9 +2559,9 @@
    "titulares": [
     {
      "medio": "Yahoo",
-     "titulo": "Marmoush's performances 'not enough' - De Zerbi",
-     "url": "https://sports.yahoo.com/soccer/articles/marmoushs-performances-not-enough-zerbi-155652470.html",
-     "pub": "2026-12-28T15:56+00:00"
+     "titulo": "Omar Marmoush offered route back to Tottenham team",
+     "url": "https://sports.yahoo.com/soccer/articles/omar-marmoush-offered-route-back-160458015.html",
+     "pub": "2026-12-28T16:04+00:00"
     },
     {
      "medio": "Google News EN",
@@ -1904,490 +2582,52 @@
      "pub": "2026-12-29T09:25+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Can you name every team that Roberto De Zerbi has managed?",
-     "url": "https://www.planetfootball.com/quizzes/roberto-de-zerbi-every-team-managed",
-     "pub": "2026-12-29T12:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
-     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
-     "pub": "2026-12-29T13:39+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
-     "url": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
-     "pub": "2026-12-28T19:37+00:00"
-    },
-    {
      "medio": "L'Equipe",
      "titulo": "« Tirs, combativité, course, occasions, dribbles et qualité de jeu », la liste de Roberto De Zerbi à propos de ce qu'il manque à Omar Marmoush",
      "url": "https://www.lequipe.fr/Football/Actualites/-tirs-combativite-course-occasions-dribbles-et-qualite-de-jeu-la-liste-de-roberto-de-zerbi-a-propos-de-ce-qu-il-manque-a-omar-marmoush/1753691#at_medium=RSS_feeds",
      "pub": "2026-12-29T13:36+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Jorge",
-   "medios": 7,
-   "lista_medios": [
-    "AS",
-    "Foot Mercato",
-    "FourFourTwo",
-    "Google News AR",
-    "Mundo Deportivo",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "Yahoo",
-     "titulo": "Just in: Jorge Mendes confirms Liverpool-linked Barcelona defender won’t leave in January",
-     "url": "https://sports.yahoo.com/soccer/articles/just-jorge-mendes-confirms-liverpool-152800745.html",
-     "pub": "2026-12-28T15:28+00:00"
     },
     {
-     "medio": "AS",
-     "titulo": "El cariñoso gesto de Cristiano con Jorge Mendes tras entregarle el premio al mejor agente",
-     "url": "https://as.com/futbol/videos/el-carinoso-gesto-de-cristiano-con-jorge-mendes-tras-entregarle-el-premio-al-mejor-agente-f202612-v/",
-     "pub": "2026-12-28T16:58+00:00"
+     "medio": "Sky Sports",
+     "titulo": "Brighton claim point at Spurs as Marmoush scores then misses sitter",
+     "url": "https://www.skysports.com/watch/video/13628436/spurs-1-1-brighton-premier-league-highlights",
+     "pub": "2026-12-29T21:27+00:00"
     },
     {
-     "medio": "Mundo Deportivo",
-     "titulo": "Jorge Mendes: \"Balde se queda en el Barça\"",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267557/jorge-mendes-balde-queda-barca.html",
-     "pub": ""
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Jorge Mendes : « le Barça ne vendra jamais Lamine Yamal »",
-     "url": "https://www.footmercato.net/a2816577417255278768-jorge-mendes-le-barca-ne-vendra-jamais-lamine-yamal",
-     "pub": "2026-12-28T16:03+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Mercato : Jorge Mendes confirme qu’Alejandro Balde va rester au Barça",
-     "url": "https://www.footmercato.net/a6155239160635556447-mercato-jorge-mendes-confirme-qualejandro-balde-va-rester-au-barca",
-     "pub": "2026-12-28T15:07+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Liga Necochea de Fútbol: Gimnasia se consagró en sexta y Jorge Newbery en reserva",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUZnWm1yT25NZ3BuVUlxd3hlcmVzTUQ1YXRpbkQ4bE12OGxLZFFqeGZUZFBCd0NCc2NtTXlOWmsza2pfajgtTEw4U3ZLLVBRY3FVUTZDYVJnN0ZLX242dzVMUlE0R1laQWx4QWN1WkZhTXg0c1BQY2RNREM4dzFNVnB5RHM1VGlRWkxaNW9LVEpZcXJfZDNJT1lWMWM1TkdyX3I0Zy1jd2ZnVkFZNEFUM2lR?oc=5",
-     "pub": "2026-12-28T12:14+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Artur Jorge repete feito de Mano e mais três técnicos no Cruzeiro; saiba mais",
-     "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/28/artur-jorge-repete-feito-de-mano-e-mais-tres-tecnicos-no-cruzeiro-saiba-mais.ghtml",
-     "pub": "2026-12-28T07:00+00:00"
-    },
-    {
-     "medio": "FourFourTwo",
-     "titulo": "Jorge Campos explains how he defied his height to transform goalkeeping",
-     "url": "https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall",
-     "pub": "2026-12-29T09:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Messi",
-   "medios": 7,
-   "lista_medios": [
-    "Foot Mercato",
-    "Google News EN",
-    "Infobae",
-    "L'Equipe",
-    "Mundo Deportivo",
-    "Ole",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "Google News EN",
-     "titulo": "Playing football with Lionel Messi, rally in Sweden and more: how the F1 drivers celebrated Christmas",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZTdQdFVsV2tfN2RlU3R1bThXVm1GQ2RlOXdDUlQ3WXI1V3VObDJIR1JEYVdaQ1B1ODlzU2xoeEd0bnVhNlU2LUpNZmxJNC1Rd0VHbWsxa0dDQ05IUDQxQ29iVlFzZmVkaXptakNyN1U0dWxUMENSOWZDT1hfcDJncTFtX2RLbnd2WVVPdjFfclFpNG11OVA4T2k0ZVlDR2hNb0Nuem1PSk1BbFRuVHJmLW9GeWRxUUtMS2c?oc=5",
-     "pub": "2026-12-28T14:55+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "« Gagner des titres à nouveau » : malgré une année 2026 intense et exténuante, Lionel Messi n'en a pas fini",
-     "url": "https://www.lequipe.fr/Football/Article/-gagner-des-titres-a-nouveau-malgre-une-annee-2026-intense-et-extenuante-lionel-messi-n-en-a-pas-fini/1753476#at_medium=RSS_feeds",
-     "pub": "2026-12-28T10:24+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Inter Miami : Lionel Messi devrait être élu « Roi d’Amérique »",
-     "url": "https://www.footmercato.net/a4839472977625420351-inter-miami-lionel-messi-devrait-etre-elu-roi-damerique",
-     "pub": "2026-12-28T07:27+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Cinco frases de Messi tras la victoria de Argentina ante Suiza: del elogio a Julián Álvarez a su primera vez frente a Inglaterra",
-     "url": "https://www.infobae.com/deportes/2026/07/12/cinco-frases-de-messi-tras-la-victoria-de-argentina-ante-suiza-del-elogio-a-julian-alvarez-a-su-primera-vez-frente-a-inglaterra/",
-     "pub": "2026-12-28T15:24+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "El llanto de Lionel Messi tras perder la final del Mundial y la ovación que recibió de los hinchas argentinos",
-     "url": "https://www.infobae.com/deportes/2026/07/19/el-llanto-de-messi-despues-de-perder-la-final-del-mundo-ante-espana-y-recibir-la-medalla-de-subcampeon/",
-     "pub": "2026-12-28T15:03+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "“Festejando juntos una vez más”: Antonia Farías, la cocinera de Argentina que comparte cumpleaños con Messi y lo motiva con su mejor plato",
-     "url": "https://www.infobae.com/deportes/2026/06/26/festejando-juntos-una-vez-mas-antonia-farias-la-cocinera-de-argentina-que-comparte-cumpleanos-con-messi-y-lo-motiva-con-su-mejor-plato/",
-     "pub": "2026-12-28T14:47+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "El gesto de Scaloni con Samuel por el gol de pelota parada de Mac Allister y la frase de Messi que lo anticipó",
-     "url": "https://www.infobae.com/deportes/2026/07/12/el-gesto-de-scaloni-con-samuel-por-el-gol-de-pelota-parada-de-mac-allister-y-la-frase-de-messi-que-lo-anticipo/",
-     "pub": "2026-12-28T14:43+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "El día que Messi le hizo 4 goles en 15 minutos a un equipo del entrenador de la selección española con 16 años",
-     "url": "https://www.infobae.com/deportes/2026/07/18/el-dia-que-messi-le-hizo-4-goles-en-15-minutos-a-un-equipo-del-entrenador-de-la-seleccion-espanola-con-16-anos/",
-     "pub": "2026-12-28T14:38+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La predicción de Kylian Mbappé sobre Lionel Messi para la final del Mundial entre Argentina y España",
-     "url": "https://www.infobae.com/deportes/2026/07/19/la-prediccion-de-kylian-mbappe-sobre-lionel-messi-para-la-final-del-mundial-entre-argentina-y-espana/",
-     "pub": "2026-12-28T14:34+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "“Obra de arte”, “historia” y “genio”: así reflejaron los medios del mundo el gol de Messi en el triunfo de Argentina ante Jordania",
-     "url": "https://www.infobae.com/deportes/2026/06/28/obra-de-arte-historia-y-genio-asi-reflejaron-los-medios-del-mundo-el-gol-de-messi-en-el-triunfo-de-argentina-ante-jordania/",
-     "pub": "2026-12-28T14:26+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Messi para la historia: marcó dos goles y se convirtió en el máximo anotador de los mundiales",
-     "url": "https://www.infobae.com/deportes/2026/06/22/messi-para-la-historia-marco-su-17-gol-en-los-mundiales-y-se-convirtio-en-el-maximo-anotador-de-todos-los-tiempos/",
-     "pub": "2026-12-28T14:15+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Messi responde a carta comovente de menina de 11 anos que pediu ajuda para vítimas de enchente",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/28/messi-responde-a-carta-comovente-de-menina-de-11-anos-que-pediu-ajuda-para-vitimas-de-enchente.ghtml",
-     "pub": "2026-12-28T11:35+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Wesley",
-   "medios": 7,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-29T15:21+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-     "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
-     "pub": "2026-12-29T13:30+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
-     "url": "https://talksport.com/football/4792610/wesley-fofana-public-apology-chelsea-interview-xabi-alonso-rift/",
-     "pub": "2026-12-29T14:20+00:00"
+     "medio": "Sky Sports",
+     "titulo": "Marmoush scores but wasteful Spurs draw with Brighton",
+     "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+     "pub": "2026-12-29T21:30+00:00"
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
-     "url": "https://www.dailymail.com/sport/football/article-16399567/wesley-fofana-chelsea-apology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T13:31+00:00"
+     "titulo": "Omar Marmoush answers Roberto De Zerbi's blistering public criticism of Spurs star with standout display as Tottenham are held by high-flying Brighton, writes MATT BARLOW",
+     "url": "https://www.dailymail.com/sport/football/article-16396211/Roberto-Zerbis-scathing-criticism-awakens-Omar-Marmoush-Spurs-hold-form-Brighton-1-1-draw-fail-break-half-bid-good-riddance-2026.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-29T21:47+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
-     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-apology-alonso-38020531",
-     "pub": "2026-12-29T13:30+00:00"
+     "medio": "Football365",
+     "titulo": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+     "url": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+     "pub": "2026-12-29T21:33+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview",
-     "url": "https://sports.yahoo.com/general/articles/wesley-fofana-apologises-chelsea-fans-145118165.html",
-     "pub": "2026-12-29T14:51+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "« Je n'ai jamais voulu manquer de respect au club » : Wesley Fofana s'excuse auprès des supporters de Chelsea après son interview polémique chez Zack Nani",
-     "url": "https://www.lequipe.fr/Football/Actualites/-je-n-ai-jamais-voulu-manquer-de-respect-au-club-wesley-fofana-s-excuse-aupres-des-supporters-de-chelsea-apres-son-interview-polemique-chez-zack-nani/1753702#at_medium=RSS_feeds",
-     "pub": "2026-12-29T14:16+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Sommé de s'excuser après son interview avec Zack Nani, Wesley Fofana pourrait quitter Chelsea",
-     "url": "https://www.lequipe.fr/Football/Article/Somme-de-s-excuser-apres-son-interview-avec-zack-nani-wesley-fofana-pourrait-quitter-chelsea/1753611#at_medium=RSS_feeds",
-     "pub": "2026-12-29T08:02+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Wesley Fofana présente ses excuses aux supporters de Chelsea !",
-     "url": "https://www.footmercato.net/a4132608002931353535-wesley-fofana-presente-ses-excuses-aux-supporters-de-chelsea",
-     "pub": "2026-12-29T14:27+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Chelsea : les tensions explosent avec Wesley Fofana, poussé vers la sortie cet hiver",
-     "url": "https://www.footmercato.net/a4927390249818181144-chelsea-les-tensions-explosent-avec-wesley-fofana-pousse-vers-la-sortie-cet-hiver",
-     "pub": "2026-12-28T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Paul",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "Foot Mercato",
-    "Google News EN",
-    "Infobae",
-    "L'Equipe",
-    "Mirror"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Sutton's predictions v superstar DJ Paul Oakenfold",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-28T16:21+00:00"
+     "titulo": "Tottenham’s Omar Marmoush has perfect response to Roberto De Zerbi’s criticism",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-omar-marmoush-perfect-response-215032007.html",
+     "pub": "2026-12-29T21:50+00:00"
     },
     {
      "medio": "Google News EN",
-     "titulo": "Premier League predictions: Chris Sutton v superstar DJ Paul Oakenfold - & AI",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zeFFFaHF4aUxCRTFvYThNVWY4R2VBeUg4bXpVSmJ4Rkp4dVNkYUdmOVNtR3BHU3hfNjFpQ1djanBsZFk5NjJFREVPc1lZVnFNX1BTZDBjZEN2SlJQU3ptb0ttbTZ2NTZD?oc=5",
-     "pub": "2026-12-28T16:21+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La respuesta del padre de Rodrigo De Paul a los que difunden teorías conspirativas por la caída de Argentina en la final del Mundial",
-     "url": "https://www.infobae.com/deportes/2026/07/21/la-respuesta-del-padre-de-rodrigo-de-paul-a-los-que-difunden-teorias-conspirativas-por-la-caida-de-argentina-en-la-final-del-mundial/",
-     "pub": "2026-12-28T14:28+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
-     "url": "https://www.mirror.co.uk/sport/football/news/paul-pogba-slams-man-utd-38019745",
-     "pub": "2026-12-29T11:07+00:00"
+     "titulo": "Spurs vs Brighton: Omar Marmoush hits the crossbar for Tottenham",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkZTOUpIRXVhR21mSGxxRUhsNXkxNjhiZlZDQVJ5eHpTVGxFSjRSd2ZVc011VThEZEpNdHI3S1FqS2gzLWV6dnVaejl4U241WGhuMmw1aFlJT2p5YVJpVmdEZG0zNXpGN3lZZTdwOGx0VmFFODBFWWRzUmtzMGI1WEp3SnJneGFjajQ2SjBBR0lJeDJEWVRzdnZxbnRybHZi?oc=5",
+     "pub": "2026-12-29T20:55+00:00"
     },
     {
      "medio": "L'Equipe",
-     "titulo": "Paul Pogba appelle les anciennes légendes de Manchester United à ménager les joueurs : « Ne soyons pas trop durs avec eux »",
-     "url": "https://www.lequipe.fr/Football/Actualites/Paul-pogba-appelle-les-anciennes-legendes-de-manchester-united-a-menager-les-joueurs-ne-soyons-pas-trop-durs-avec-eux/1753680#at_medium=RSS_feeds",
-     "pub": "2026-12-29T11:45+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Paul Pogba recadre les légendes de Manchester United !",
-     "url": "https://www.footmercato.net/a7751622720613289364-paul-pogba-recadre-les-legendes-de-manchester-united",
-     "pub": "2026-12-29T11:51+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La tajante sentencia de Jake Paul al hablar de su futuro tras la brutal derrota por KO: “Tiene consecuencias para la salud”",
-     "url": "https://www.infobae.com/deportes/2026/12/28/la-tajante-sentencia-de-jake-paul-al-hablar-de-su-futuro-tras-la-brutal-derrota-por-ko-tiene-consecuencias-para-la-salud/",
-     "pub": "2026-12-28T21:33+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Revelaron los diálogos íntimos que tuvo Lionel Messi con Scaloni, De Paul y Cuti Romero en cancha tras el histórico 2-1 sobre Inglaterra",
-     "url": "https://www.infobae.com/deportes/2026/07/16/revelaron-los-dialogos-intimos-que-tuvo-lionel-messi-con-scaloni-de-paul-y-cuti-romero-en-cancha-tras-el-historico-2-1-sobre-inglaterra/",
-     "pub": "2026-12-28T19:12+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Munich",
-   "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "L'Equipe",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "talkSPORT",
-     "titulo": "Bayern Munich told to sign ‘perfect’ England star to be Harry Kane’s next teammate",
-     "url": "https://talksport.com/football/4791244/bayern-munich-marcus-rashford-man-united-transfer-harry-kane/",
-     "pub": "2026-12-28T12:12+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
-     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T10:16+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Official | Bayern Munich attacking prospect Arijon Ibrahimovic opts to represent Kosovo",
-     "url": "https://sports.yahoo.com/soccer/articles/official-bayern-munich-attacking-prospect-150500673.html",
-     "pub": "2026-12-28T15:05+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Hasan Salihamidzic révèle que le Bayern Munich a tenté de signer Jamal Musiala et Jude Bellingham en même temps en 2019",
-     "url": "https://www.lequipe.fr/Football/Actualites/Hasan-salihamidzic-revele-que-le-bayern-munich-a-tente-de-signer-jamal-musiala-et-jude-bellingham-en-meme-temps-en-2019/1753523#at_medium=RSS_feeds",
-     "pub": "2026-12-28T12:14+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Real Madrid : le Bayern Munich a tenté le coup Jude Bellingham",
-     "url": "https://www.footmercato.net/a8089953980959944803-real-madrid-le-bayern-munich-a-tente-le-coup-jude-bellingham",
-     "pub": "2026-12-28T08:53+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
-     "url": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
-     "pub": "2026-12-29T09:53+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Marcus",
-   "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Football365",
-    "Mirror",
-    "Planet Football",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'",
-     "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T10:16+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/rashford-man-utd-future-pochettino-38016833",
-     "pub": "2026-12-28T06:39+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Can you name every club Marcus Rashford has scored against for Man Utd?",
-     "url": "https://www.planetfootball.com/quizzes/can-you-name-every-club-marcus-rashford-scored-against-man-utd",
-     "pub": "2026-12-28T10:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United tranche pour l’avenir de Marcus Rashford, le PSG veut finir l’année en beauté",
-     "url": "https://www.footmercato.net/a3823529977184666367-manchester-united-tranche-pour-lavenir-de-marcus-rashford-le-psg-veut-finir-lannee-en-beaute",
-     "pub": "2026-12-28T09:23+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Manchester United fans need to relax, one goal does not change Marcus Rashford",
-     "url": "https://talksport.com/football/4791729/manchester-united-marcus-rashford-darren-bent/",
-     "pub": "2026-12-28T21:45+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Marcus Rashford 'doesn't want to be at Man United' - and ALL of their flops should be up for sale in January, says Wayne Rooney - before naming three who are 'very difficult to get out'",
-     "url": "https://www.dailymail.com/sport/football/article-16399095/Marcus-Rashford-doesnt-want-Man-United-flops-sale-January-says-Wayne-Rooney-naming-three-difficult-out.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T12:02+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Inside Marcus Rashford's uneasy Man United reunion: He could yet be their saviour in the fight against relegation - but will Ineos finally cash in on a player whose camp were left bemused by Mauricio Pochettino?",
-     "url": "https://www.dailymail.com/sport/football/article-16397441/marcus-rashford-man-united-bayern-munich.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-29T02:40+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
-     "url": "https://www.mirror.co.uk/sport/football/news/victor-osimhen-man-utd-swap-38019867",
-     "pub": "2026-12-29T11:09+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
-     "url": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
-     "pub": "2026-12-29T09:53+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
-     "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-     "pub": "2026-12-29T08:41+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Maresca",
-   "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Guardian",
-    "L'Equipe",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-28T17:09+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "'He's calm on the outside, but inside there's a fire': Sources reveal why mentality monster Geronimo Rulli is the perfect replacement for Gianluigi Donnarumma, as Enzo Maresca finally considers axing Man City No1 over high-profile errors",
-     "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-28T17:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "\"Is Gigio Going to Play Against Everton?!\" - Enzo Maresca Pre-Empts Gianluigi Donnarumma Selection Question After Newcastle United Error",
-     "url": "https://sports.yahoo.com/soccer/articles/gigio-going-play-against-everton-163000719.html",
-     "pub": "2026-12-28T16:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester City : Enzo Maresca fait une blague sur Gianluigi Donnarumma",
-     "url": "https://www.footmercato.net/a6867158968610095777-manchester-city-enzo-maresca-fait-une-blague-sur-gianluigi-donnarumma",
-     "pub": "2026-12-28T14:39+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-     "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
-     "pub": "2026-12-29T08:00+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Enzo Maresca labelled a tool over bold Gianluigi Donnarumma claim as Man City star faces the axe",
-     "url": "https://talksport.com/football/4791692/enzo-maresca-gianluigi-donnarumma-man-city-troy-deeney/",
-     "pub": "2026-12-28T20:15+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Devenu second rôle à Manchester City, peu en confiance avec son entraîneur Enzo Maresca, Rayan Cherki s'interroge sur son avenir",
-     "url": "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds",
-     "pub": "2026-12-29T14:13+00:00"
+     "titulo": "Critiqué par son coach De Zerbi, Omar Marmoush répond sur le terrain face à Brighton en Premier League",
+     "url": "https://www.lequipe.fr/Football/Actualites/Critique-par-son-entraineur-omar-marmoush-repond-sur-le-terrain-face-a-brighton-en-premier-league/1753759#at_medium=RSS_feeds",
+     "pub": "2026-12-29T20:13+00:00"
     }
    ]
   }
