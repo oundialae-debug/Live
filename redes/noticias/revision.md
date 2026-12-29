@@ -1791,3 +1791,21 @@
 - Football365: Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa
 - Football365: Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all
 
+## 29/12 16:22 · Rashford eyes Bayern move · revisar
+- Motivo: datos que no salen en los titulares: Allianz, German, Trafford
+- Temas: Manchester, Man, Bayern
+- talkSPORT: Manchester United star being considered by two European giants
+- Daily Mail: Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists under-fire striker can be 'decisive'
+- Yahoo: Manager reveals Champions League winner will leave Manchester City
+- Yahoo: Manchester United reject Dorgu and Zirkzee loan proposals from Juventus and Como
+- Yahoo: Manchester United consider post-season tour of South Africa - despite possibility of relegation
+
+## 29/12 16:22 · Everton in Moyes turmoil · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Everton
+- Planet Football: Everton: Five potential replacements for David Moyes as discontent grows
+- FourFourTwo: HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake
+- Football365: Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms
+- Football365: Leeds, Everton duos join Fulham four in Premier League’s worst XI…
+- Yahoo: "Is Gigio Going to Play Against Everton?!" - Enzo Maresca Pre-Empts Gianluigi Donnarumma Selection Question After Newcastle United Error
+

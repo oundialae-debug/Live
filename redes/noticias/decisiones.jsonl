@@ -403,3 +403,8 @@
 {"t": "2026-12-28T17:09+00:00", "estado": "revisar", "temas": ["Rashford", "Forest"], "clave": "rashford-forest", "motivo": "palabra sensible en los titulares: bombshell"}
 {"t": "2026-12-28T17:09+00:00", "estado": "revisar", "temas": ["Chelsea", "Coventry"], "clave": "chelsea-coventry", "motivo": "sin foto buena con cara visible"}
 {"t": "2026-12-28T17:09+00:00", "estado": "revisar", "temas": ["Arsenal", "Palace"], "clave": "arsenal-palace", "motivo": "palabra sensible en los titulares: war"}
+{"t": "2026-12-29T15:22+00:00", "estado": "revisar", "temas": ["Manchester", "Man", "Bayern"], "clave": "rashford-bayern-transfer", "motivo": "datos que no salen en los titulares: Allianz, German, Trafford"}
+{"t": "2026-12-29T15:22+00:00", "estado": "revisar", "temas": ["Everton"], "clave": "everton-moyes-crisis", "motivo": "sin foto buena con cara visible"}
+{"t": "2026-12-29T15:22+00:00", "estado": "descartar", "temas": ["Ronaldo"], "clave": "ronaldo-globe-awards", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-29T15:22+00:00", "estado": "descartar", "temas": ["Manchester"], "clave": "man-city-champ-leave", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-29T15:22+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "real-madrid-dubai-show", "motivo": "importancia 5 < 7"}
