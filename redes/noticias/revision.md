@@ -1809,3 +1809,12 @@
 - Football365: Leeds, Everton duos join Fulham four in Premier League’s worst XI…
 - Yahoo: "Is Gigio Going to Play Against Everton?!" - Enzo Maresca Pre-Empts Gianluigi Donnarumma Selection Question After Newcastle United Error
 
+## 29/12 22:55 · Brighton hold Tottenham · revisar
+- Motivo: datos que no salen en los titulares: European, London, Stadium
+- Temas: Tottenham, Brighton
+- Football365: Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed
+- Football365: Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining
+- Football365: Man Utd pushing to sign £35m Tottenham flop – ‘Pochettino wants to take him’
+- Yahoo: Omar Marmoush offered route back to Tottenham team
+- Kicker: Marmoushs Tiefschlag bei Tottenham: "Manchmal muss man ehrlich sein"
+
