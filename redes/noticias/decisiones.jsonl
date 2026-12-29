@@ -408,3 +408,4 @@
 {"t": "2026-12-29T15:22+00:00", "estado": "descartar", "temas": ["Ronaldo"], "clave": "ronaldo-globe-awards", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-29T15:22+00:00", "estado": "descartar", "temas": ["Manchester"], "clave": "man-city-champ-leave", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-29T15:22+00:00", "estado": "descartar", "temas": ["Madrid"], "clave": "real-madrid-dubai-show", "motivo": "importancia 5 < 7"}
+{"t": "2026-12-29T21:55+00:00", "estado": "publicado", "temas": ["Tottenham", "Liverpool"], "clave": "tottenham-liverpool-transfer", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-29_2255_tottenham-liverpool-transfer.mp4"}
