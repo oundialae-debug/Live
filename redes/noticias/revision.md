@@ -1818,3 +1818,12 @@
 - Yahoo: Omar Marmoush offered route back to Tottenham team
 - Kicker: Marmoushs Tiefschlag bei Tottenham: "Manchmal muss man ehrlich sein"
 
+## 30/12 15:40 · Donnarumma dropped by City · revisar
+- Motivo: datos que no salen en los titulares: 16
+- Temas: Donnarumma
+- Mirror: Gianluigi Donnarumma has Man City exit route with early transfer moves already made
+- Football Italia: Report: Donnarumma ‘says yes’ to Inter but January deal remains unlikely
+- Football Italia: Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United
+- Kicker: Luis Enriques Vorahnung: Was ist nur mit Donnarumma los?
+- BBC: Man City's Donnarumma dropped for Everton game
+

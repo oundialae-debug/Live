@@ -411,3 +411,5 @@
 {"t": "2026-12-29T21:55+00:00", "estado": "publicado", "temas": ["Tottenham", "Liverpool"], "clave": "tottenham-liverpool-transfer", "video": "https://raw.githubusercontent.com/oundialae-debug/live/main/media/noticias/2026-12-29_2255_tottenham-liverpool-transfer.mp4"}
 {"t": "2026-12-29T21:55+00:00", "estado": "revisar", "temas": ["Tottenham", "Brighton"], "clave": "brighton-tottenham-draw", "motivo": "datos que no salen en los titulares: European, London, Stadium"}
 {"t": "2026-12-29T21:55+00:00", "estado": "descartar", "temas": ["Fofana"], "clave": "fofana-apology", "motivo": "importancia 6 < 7"}
+{"t": "2026-12-30T14:40+00:00", "estado": "revisar", "temas": ["Donnarumma"], "clave": "donnarumma-man-city-drop", "motivo": "datos que no salen en los titulares: 16"}
+{"t": "2026-12-30T14:40+00:00", "estado": "descartar", "temas": ["Fofana"], "clave": "fofana-apology-chelsea", "motivo": "calidad 6 < 7"}
