@@ -1,23 +1,40 @@
-# Tendencias de fútbol (2026-12-30 14:38 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-30 21:36 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | liverpool fc january striker transfer | 200+ | Liverpool to add new striker in January after transfer meeting |
-| UK | leonel flores | 200+ | Man Utd eyeing swoop for Argentina forward that selling club can’t stop – report |
-| Spain | f c barcelona | 200+ | El Espanyol calienta el derbi ante el Barça en redes sociales: "La Barcelona auténtica" |
-| Spain | sanción | 200+ | Antiviolencia saca la libreta y hace balance: 2.056 propuestas de sanción y dos grupos ultras vetado |
-| Spain | thiago pitarch | 500+ | Trent fue la llave de Thiago |
-| Italy | khéphren thuram | 200+ | Thuram, finalmente ci siamo: la data cerchiata in rosso dalla Juve e tutta la verità sul caso Pogba |
-| Germany | explosion dortmund | 500+ | Wieder eine Explosion in NRW: Pizzeria vor Dortmunder Nordstadt beschädigt |
-| Germany | balogun | 500+ | Balogun World Cup ban row backfired on USA - Pochettino |
-| France | joueur de football | 200+ | Ana Gabriela Amato, femme du footballeur Julián Quiñones, est morte brutalement après un malaise |
-| France | adil hamdani | 500+ | L'OL parvient à vérouiller son plus grand espoir : Adil Hamdani devrait signer pro jusqu'en 2030 |
-| France | andré-frank zambo anguissa | 200+ | Un retour d'Anguissa à l'OM conditionné par le calendrier européen de Naples ? |
-| Argentina | santos fc | 200+ | Corpo de Diógenes, goleiro do Santos, é encontrado após acidente em Búzios |
-| Portugal | club sport marítimo | 100+ | Relvado e balneários alagados contra o FC Porto custam caro ao Marítimo |
-| Mexico | accidente | 500+ | Luto en el fútbol mundial: murió Diógenes, arquero del Santos, tras accidente de lancha |
-| Mexico | zeus munive que dijo | 200+ | Qué se sabe de la muerte de Ana Gabriela Esparza Flores, la esposa del futbolista mexicano Julián Qu |
-| Mexico | diogenes | 500+ | Diogenes Vinicius da Silva: Santos goalkeeper missing after fatal boating accident kills three peopl |
-| Mexico | vinicius jr | 200+ | LaLiga: Vinícius Faces New Drama at Real Madrid—Is His Future on the Line? |
+| UK | epl table | 1000+ | Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah |
+| UK | football scores today | 500+ | Big Blue Preview: Kentucky vs. Penn State (Music City Bowl) |
+| UK | fulham manager | 200+ | Michael Carrick on ‘Shortlist’ for Quick Return to Premier League Management |
+| UK | tyler fletcher | 200+ | Manchester United’s academy is providing hope of a brighter future - The Athletic |
+| UK | premier league table 2026/27 | 500+ | Supercomputer makes confident Man Utd relegation prediction and who will win title |
+| UK | saka | 200+ | Bukayo Saka’s return can turbocharge Arsenal |
+| UK | ruben van bommel | 100+ | Van Bommels duiken op bij Manchester United, dat PSV-aanvaller Ruben van Bommel in de gaten houdt |
+| Spain | premier league table | 200+ | Arsenal must use 'special talent' Dowman - Arteta |
+| Spain | premier league | 5000+ | Premier League: Villa lead Liverpool, wins for Man Utd, Arsenal, Brentford and Bournemouth |
+| Spain | vinicius jr | 100+ | Real Madrid January Transfer DealSheet: Are the Spanish giants still thinking about Nico Paz? - The  |
+| Italy | dan peterson | 500+ | Olimpia, ancora tu: oltre diecimila in Fiera per la Virtus in Eurolega |
+| Germany | premier league standings | 100+ | Arsenal must use 'special talent' Dowman - Arteta |
+| Germany | trey nyoni | 200+ | Trey Nyoni: Midfielder on his rise at Liverpool and why this is just the start |
+| France | celine dion | 500+ | En images. Du « for sure » de Macron à Céline Dion… Ces moments de pop cult… |
+| France | crystal palace | 200+ | Douglas Freedman, ex-directeur sportif de Crystal Palace, pourrait être recruté par Manchester Unite |
+| France | paris basket | 200+ | Entre hausse de spectateurs et délocalisations, le basket et le volley font le plein entre Noël et l |
+| France | aston villa | 500+ | DIRECT. Aston Villa - Liverpool, Premier League : Villa mène à la pause face à Liverpool |
+| France | bae jun-ho | 200+ | L’OL s’intéresse toujours à Jun-ho Bae |
+| France | flechette championnat du monde | 200+ | DIRECT. Manchester United - Sunderland, Premier League : match en direct |
+| USA | trey nyoni | 1000+ | Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser |
+| Argentina | gianluigi buffon | 100+ | Cassano failed 6 times, CR7 suspended: footballers and school, a difficult relationship. But one gra |
+| Argentina | premier league hoy | 500+ | Los elogios del técnico de Manchester City a Gerónimo Rulli en su debut en la Premier League |
+| Argentina | united fc | 200+ | On This Day | Ferdinand and Upson head Hammers to Manchester United victory |
+| Brazil | newcastle united football club | 500+ | Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James' Park with Dan Burn sent off |
+| Brazil | bournemouth | 1000+ | Crystal Palace vs Bournemouth: Premier League preview, team news, stats & head-to-head |
+| Brazil | six kings slam | 500+ | Licensable picture: Six Kings Slam |
+| Brazil | jogo do chelsea | 200+ | Estevão não é nem relacionado para jogo do Chelsea por motivos técnicos: 'Decisões que temos que tom |
+| Portugal | liga inglesa | 200+ | Jogos em Direto - Crystal Palace vs Bournemouth - Jornal Record |
+| Portugal | ipswich town - chelsea | 500+ | Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head |
+| Portugal | luis alberto suárez | 2000+ | Sporting mostra novas imagens do lance de Suárez |
+| Mexico | estadísticas de fulham contra arsenal | 100+ | Fulham vs Arsenal: Canales y horario de transmisión del juego de Premier League |
+| Mexico | kevin álvarez | 500+ | Tigres le puede solucionar un problema al América con su fichaje |
+| Mexico | club de fútbol monterrey | 500+ | CONFIRMADO: Monterrey alcanzaría acuerdo salarial con FIGURA de la Liga Argentina para ser su refuer |
+| Mexico | piero hincapié | 100+ | Hincapie hungry to hunt titles after signing new deal |
