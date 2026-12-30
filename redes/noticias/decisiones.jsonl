@@ -413,3 +413,7 @@
 {"t": "2026-12-29T21:55+00:00", "estado": "descartar", "temas": ["Fofana"], "clave": "fofana-apology", "motivo": "importancia 6 < 7"}
 {"t": "2026-12-30T14:40+00:00", "estado": "revisar", "temas": ["Donnarumma"], "clave": "donnarumma-man-city-drop", "motivo": "datos que no salen en los titulares: 16"}
 {"t": "2026-12-30T14:40+00:00", "estado": "descartar", "temas": ["Fofana"], "clave": "fofana-apology-chelsea", "motivo": "calidad 6 < 7"}
+{"t": "2026-12-30T21:37+00:00", "estado": "descartar", "temas": ["Santos"], "clave": "santos-goalkeeper-death", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-30T21:37+00:00", "estado": "descartar", "temas": ["Chelsea"], "clave": "fofana-apology", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-30T21:37+00:00", "estado": "descartar", "temas": ["Arsenal"], "clave": "arsenal-transfer-rumours", "motivo": "repetida (ya publicada/decidida)"}
+{"t": "2026-12-30T21:37+00:00", "estado": "descartar", "temas": ["Chelsea"], "clave": "palestra-injury", "motivo": "repetida (ya publicada/decidida)"}
