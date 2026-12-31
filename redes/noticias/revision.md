@@ -1827,3 +1827,39 @@
 - Kicker: Luis Enriques Vorahnung: Was ist nur mit Donnarumma los?
 - BBC: Man City's Donnarumma dropped for Everton game
 
+## 31/12 15:52 · Villa vs Liverpool clash · revisar
+- Motivo: datos que no salen en los titulares: Match
+- Temas: Villa, Aston
+- Planet Football: Aston Villa vs. Liverpool: Everybody to play for both in the Premier League
+- Football365: Chris Sutton ‘not convinced’ by Liverpool or Isak as Aston Villa tipped to smash them
+- Football365: Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash
+- Google News EN: STAR FOOTBALL PREVIEW Weds: Aston Villa v Liverpool
+- L'Equipe: À quelle heure et sur quelle chaîne voir Aston Villa - Liverpool en Premier League ?
+
+## 31/12 15:52 · Arsenal eye big signings · revisar
+- Motivo: palabra sensible en los titulares: dies
+- Temas: Arsenal
+- talkSPORT: Premier League boosted bet builders including 9/1 Arsenal shot + £40 in free bets with talkSPORT BET
+- Daily Mail: Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too
+- Daily Mail: REVEALED: Mikel Arteta's rules on five-yard passes, body positions and banning 'half-turns' - and how it could be stifling his Arsenal stars' creativity
+- Football365: Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026
+- Football365: Arsenal receive immediate response as Gunners submit double offer to sign ‘next Gabriel’
+
+## 31/12 15:52 · Santos keeper dies · revisar
+- Motivo: categoría sensible: death
+- Temas: Santos
+- BBC: Santos goalkeeper and baby son die in speedboat accident
+- Guardian: Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil
+- talkSPORT: Santos goalkeeper Diogenes dies after tragic speedboat accident
+- Yahoo: Santos goalkeeper found dead after fatal speedboat accident
+- Yahoo: Football mourns: Santos, Neymar and other clubs pay tribute to Diógenes
+
+## 31/12 15:52 · Real Madrid moves · revisar
+- Motivo: palabra sensible en los titulares: fallecimiento
+- Temas: Madrid
+- Football365: Arsenal reach decision on signing Vinicius Junior in January after making ‘infected’ Real Madrid fans claim
+- Football365: Arsenal transfer: Declan Rice tipped to leave for Real Madrid: ‘You’re 100 per cent there’
+- Yahoo: Real Madrid planning to sell 50% of on-loan midfielder’s rights next summer
+- Yahoo: Davide Ancelotti explored possibility of reuniting with Real Madrid defender on loan in January- report
+- Yahoo: Real Madrid set to contact experienced Serie A defender’s entourage over summer move
+
