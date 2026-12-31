@@ -1863,3 +1863,21 @@
 - Yahoo: Davide Ancelotti explored possibility of reuniting with Real Madrid defender on loan in January- report
 - Yahoo: Real Madrid set to contact experienced Serie A defender’s entourage over summer move
 
+## 31/12 22:31 · JJ Gabriel joins Real Madrid · revisar
+- Motivo: datos que no salen en los titulares: 7, Spanish
+- Temas: Gabriel
+- Football365: Arsenal receive immediate response as Gunners submit double offer to sign ‘next Gabriel’
+- ge.globo: Primo de Richarlison e sucessor de Phillipe Gabriel no Sub-20: conheça Lucas Andrade, goleiro do Vasco
+- BBC: Real Madrid agree to sign Gabriel, 16, on three-year deal
+- Guardian: JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause
+- Sky Sports: Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel
+
+## 31/12 22:31 · Pochettino hails United win · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Pochettino
+- Mirror: Man Utd untouchable is entering last-chance saloon ahead of Mauricio Pochettino overhaul
+- Kicker: Pochettino appelliert: "Ein Spieler von Manchester United zu sein, ist ein Privileg"
+- Yahoo: Mauricio Pochettino reaction: What did Manchester United boss say after another clean sheet win?
+- BBC: Man Utd have clicked under Pochettino - Mainoo
+- BBC: Man Utd starting to play like a Pochettino team - Hart
+
