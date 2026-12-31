@@ -1,122 +1,128 @@
-# Titulares de fútbol (2026-12-31 14:50 UTC, últimas 36 h)
+# Titulares de fútbol (2026-12-31 21:30 UTC, últimas 36 h)
 
-Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 24 de 34 medios; fuentes en `redes/fuentes.md`.
+Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 25 de 34 medios; fuentes en `redes/fuentes.md`.
 
 ## Temas que salen en más medios (la noticia del día está arriba)
 
 | Tema | Nº medios | Medios | Ejemplo |
 |---|---|---|---|
-| Arsenal | 16 | BBC, Daily Mail, ESPN, Foot Mercato, Football365, FourFourTwo, Google News EN, G | Maguire penalty award at Arsenal was incorrect - panel |
-| Liverpool | 13 | BBC, Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Google | A sliding-doors moment - so will the real Liverpool now stand up? |
-| Villa | 13 | BBC, Daily Mail, ESPN, Foot Mercato, Football Italia, Football365, FourFourTwo,  | How Alisson and Nyoni inspired Liverpool's comeback win over Villa |
-| Madrid | 12 | AS, BBC, Foot Mercato, Football365, Google News EN, Google News ES, Infobae, L'E | Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights |
-| Dowman | 11 | BBC, ESPN, Foot Mercato, Google News EN, Guardian, Kicker, L'Equipe, Mirror, Pla | Arsenal's Dowman signs first professional contract |
-| Chelsea | 11 | BBC, Daily Mail, ESPN, Foot Mercato, Football365, FourFourTwo, Guardian, Infobae | Rogers scores stunner as Chelsea add to Ipswich's woes |
-| Man | 10 | BBC, Daily Mail, ESPN, Football Italia, Football365, Google News EN, Mirror, Pla | Man Utd have clicked under Pochettino - Mainoo |
-| Aston | 9 | Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Guardian, I | Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa |
-| Manchester | 9 | Daily Mail, ESPN, Foot Mercato, Football365, FourFourTwo, Guardian, Infobae, L'E | Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United |
-| Pochettino | 8 | BBC, Daily Mail, ESPN, Infobae, L'Equipe, Mirror, Sky Sports, Yahoo | Man Utd have clicked under Pochettino - Mainoo |
-| Courtois | 8 | AS, ESPN, Foot Mercato, Google News ES, L'Equipe, Mundo Deportivo, Yahoo, ge.glo | Sources: Real Madrid's Courtois out 3 weeks with ankle injury |
-| Leeds | 7 | BBC, Daily Mail, Foot Mercato, Google News EN, Guardian, Sky Sports, Yahoo | Farke signs new Leeds deal until 2029 |
-| Utd | 7 | BBC, Football Italia, Football365, Google News EN, Mirror, Planet Football, Yaho | Man Utd have clicked under Pochettino - Mainoo |
-| Fulham | 7 | BBC, Football365, FourFourTwo, Guardian, L'Equipe, Mirror, ge.globo | Arsenal extend lead at the top after fighting back to beat Fulham |
-| Lewis-Skelly | 7 | BBC, Daily Mail, ESPN, Football365, L'Equipe, Mirror, Sky Sports | 'He's a player I love' - Arteta rules out Lewis-Skelly move |
-| Ipswich | 7 | Daily Mail, Foot Mercato, Football365, FourFourTwo, Guardian, L'Equipe, ge.globo | Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich |
-| Farke | 6 | BBC, Daily Mail, Foot Mercato, Google News EN, Sky Sports, Yahoo | Farke signs new Leeds deal until 2029 |
-| Sunderland | 6 | BBC, Daily Mail, Football365, FourFourTwo, Mirror, Yahoo | Man Utd beat Sunderland to earn consecutive wins |
-| Arteta | 6 | BBC, ESPN, L'Equipe, Mirror, Sky Sports, Yahoo | 'He's a player I love' - Arteta rules out Lewis-Skelly move |
-| Max | 6 | Foot Mercato, Google News EN, Guardian, L'Equipe, Mirror, Yahoo | From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden |
-| Rashford | 6 | Daily Mail, Foot Mercato, Football365, Guardian, L'Equipe, Mirror | Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United |
-| Paredes | 6 | Foot Mercato, Infobae, Mundo Deportivo, Ole, Yahoo, ge.globo | Paredes beats Palmeiras rivals to be crowned King of America for 2026 |
+| Madrid | 17 | AS, BBC, Daily Mail, Foot Mercato, Football Italia, Football365, Google News ES, | Real Madrid agree to sign Gabriel, 16, on three-year deal |
+| Arsenal | 14 | BBC, Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Guardi | Arsenal to rival Chelsea for Scott - Friday's gossip |
+| Gabriel | 13 | AS, BBC, Daily Mail, Foot Mercato, Google News ES, Guardian, Kicker, L'Equipe, M | Real Madrid agree to sign Gabriel, 16, on three-year deal |
+| Villa | 13 | BBC, Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Guardi | How Alisson and Nyoni inspired Liverpool's comeback win over Villa |
+| Liverpool | 13 | BBC, Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Guardi | Liverpool score five as they fight back to beat 10-man Villa |
+| Chelsea | 10 | BBC, Daily Mail, Football Italia, Football365, FourFourTwo, Guardian, Mirror, Ya | Arsenal to rival Chelsea for Scott - Friday's gossip |
+| Man | 10 | BBC, Daily Mail, Football Italia, Football365, Mirror, Planet Football, Sky Spor | Man Utd beat Sunderland to earn consecutive wins |
+| Aston | 10 | Daily Mail, Foot Mercato, Football Italia, Football365, FourFourTwo, Guardian, L | Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game |
+| Leeds | 9 | BBC, Daily Mail, Foot Mercato, Football365, Guardian, Kicker, L'Equipe, Sky Spor | Farke signs new Leeds deal until 2029 |
+| Everton | 8 | BBC, Daily Mail, Football365, Guardian, L'Equipe, Mirror, Sky Sports, Yahoo | Everton to open talks with Espanyol striker Fernandez |
+| Dowman | 8 | BBC, Foot Mercato, Guardian, L'Equipe, Mirror, Planet Football, Sky Sports, talk | Arsenal's Dowman signs first professional contract |
+| Endrick | 8 | AS, Foot Mercato, Football Italia, Kicker, L'Equipe, Mundo Deportivo, Record, ge | Otro palo para Endrick: lesionado de tres a cinco meses |
+| Espanyol | 7 | BBC, Google News ES, Guardian, L'Equipe, Mundo Deportivo, Sky Sports, Yahoo | Everton to open talks with Espanyol striker Fernandez |
+| Pochettino | 7 | BBC, Daily Mail, Football365, L'Equipe, Mirror, Sky Sports, Telegraph | Man Utd have clicked under Pochettino - Mainoo |
+| Lewis-Skelly | 7 | BBC, Daily Mail, Football365, L'Equipe, Mirror, Sky Sports, talkSPORT | 'He's a player I love' - Arteta rules out Lewis-Skelly move |
+| Manchester | 7 | Foot Mercato, Football365, FourFourTwo, Guardian, L'Equipe, Yahoo, talkSPORT | JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause |
+| Lamine | 7 | AS, Daily Mail, Foot Mercato, Football Italia, Google News ES, Mirror, Mundo Dep | Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on r |
+| Farke | 6 | BBC, Daily Mail, Foot Mercato, Kicker, L'Equipe, Sky Sports | Farke signs new Leeds deal until 2029 |
+| Utd | 6 | BBC, Football Italia, Football365, Mirror, Planet Football, Sky Sports | Man Utd beat Sunderland to earn consecutive wins |
+| Sunderland | 6 | BBC, Football365, FourFourTwo, Mirror, Yahoo, talkSPORT | Man Utd beat Sunderland to earn consecutive wins |
+| Yamal | 6 | Foot Mercato, Football Italia, Google News ES, Mirror, Mundo Deportivo, Planet F | David Raya uses Lamine Yamal example after Max Dowman signs Arsenal contract |
+| Roma | 6 | Football Italia, Google News ES, Infobae, Mundo Deportivo, Record, Yahoo | Roma seal agreement for Malen&#8217;s new contract: Dutchman set to become highest paid player |
+| Courtois | 6 | AS, Foot Mercato, Kicker, L'Equipe, Mundo Deportivo, ge.globo | Casi un mes sin Courtois |
 | Messi | 6 | Foot Mercato, Google News AR, Infobae, Mundo Deportivo, Ole, ge.globo | Messi reina en Estados Unidos y Paredes se corona como el nuevo 'Rey de América' |
-| Forest | 5 | BBC, Foot Mercato, FourFourTwo, Google News EN, Guardian | Nottingham Forest fight back to snatch draw against Newcastle |
-| Crystal | 5 | BBC, Daily Mail, Foot Mercato, Football365, FourFourTwo | Brooks helps Bournemouth beat Crystal Palace to end winless run |
+| Scott | 5 | BBC, Football365, Mirror, Yahoo, talkSPORT | Arsenal to rival Chelsea for Scott - Friday's gossip |
 
 ## Titulares por medio
 
-**BBC** (37)
+**BBC** (40)
+- The men's footballers who could be on the move in January
+- Everton to open talks with Espanyol striker Fernandez
+- Real Madrid agree to sign Gabriel, 16, on three-year deal
 - Farke signs new Leeds deal until 2029
-- Man Utd have clicked under Pochettino - Mainoo
 - Arsenal's Dowman signs first professional contract
-- A sliding-doors moment - so will the real Liverpool now stand up?
-- 'Make or break' - Championship transfer window preview
-- Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights
+- Sutton's predictions v singer-songwriter & Spurs fan Nippa
 - Transfer sagas and wonder kids - young players to watch in 2027
-- Maguire penalty award at Arsenal was incorrect - panel
-- Why Man Utd's January agenda hangs on Rashford's future
-- Arsenal top, Spurs 15th again - how a 2026 Premier League table would look
-- Who has made Troy's Premier League team of the week?
+- Black football pioneer Stacey dies aged 82
+- Everton aiming to have new owners by summer 2027
+- Arsenal to rival Chelsea for Scott - Friday's gossip
 - How Alisson and Nyoni inspired Liverpool's comeback win over Villa
+- Liverpool score five as they fight back to beat 10-man Villa
 
-**Guardian** (19)
+**Guardian** (20)
+- JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause
+- Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol
+- Five great Premier League free transfers, from Gullit to Okocha
 - From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden
+- Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game
 - January transfer window 2027: what every Women’s Super League club wants
-- Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance
-- Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner
 - January transfer window 2027: what every Premier League club wants
-- Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start
 - Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high
+- Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner
+- Europe’s wanted men: 10 transfer targets to keep an eye on in the January window
+- Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance
 - Back of the net: can you identify these football moments from behind the goal? – quiz
-- Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa
-- The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans
-- Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United
-- Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich
 
-**Sky Sports** (20)
-- Everton latest: Moyes keen to get January business done early
+**Sky Sports** (19)
+- Incredible Loughnane signs off 2026 with five-timer to bring final tally to 312
+- Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel
+- Everton latest: Offer made for Espanyol striker
 - Farke signs new Leeds contract
 - Dowman signs first professional Arsenal contract after turning 17
 - Dev's Digest: Team of the Season race heats up
 - 'Not acceptable' - Carra critical of Liverpool despite comeback at Villa
 - Williams gets lucrative contract boost from first Pro Bowl selection
+- Parkinson on setting standards that help Wrexham's Premier League bid
+- Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!
 - 'Beautiful!' - Stokes hits his first half-century in Big Bash
-- Why wide-open draw will create surprise World Championship finalist
-- Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!
-- 'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal
-- Tribe reveals he was at risk of losing some sight before emergency surgery
-- Referee for Old Firm revealed as RefCam set for Premiership debut
+- Stokes urges England to react after 'disastrous' South Africa collapse
 
-**ESPN** (22)
-- After a frustrating year, Man United finally have reason for hope in 2027
-- Key transfer questions Man United must answer this January
-- Pochettino: Man United still need signings despite easing relegation fears
-- United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules
-- Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal
-- Wrexham's Parkinson to join Fergie, Guardiola, Mourinho, Klopp in LMA 1,000 Club
-- Sources: Real Madrid's Courtois out 3 weeks with ankle injury
-- Arteta after Lewis-Skelly chants: We 'need to go for form' in Arsenal squad
-- Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa
-- Alonso praises 'massive impact' of Rogers after goal in Chelsea rout
-- 😬 2026's biggest goalkeeping howler or worst referee mistake?
-- 4 innovations to alter soccer's future: Set piece focus, a movement equation, turning stats
+**talkSPORT** (29)
+- Wrexham manager Phil Parkinson to be inducted into Hall of Fame alongside Alex Ferguson and Pep Guardiola
+- Fulham&#8217;s immediate stance on Alvaro Arbeloa revealed after Arsenal defeat
+- Man United transfer target watches Sunderland win from the stands
+- Brighton v Manchester United LIVE commentary and team news for New Year clash
+- When does the January transfer window open and close?
+- 2026 Calendar Year Table: Encouraging signs for Manchester United but not for Tottenham
+- Arsenal ready to rival Chelsea for £100million Alex Scott amid Myles Lewis-Skelly saga
+- Late Brazilian footballer&#8217;s widow releases statement after surviving horror speedboat incident
+- The five biggest victims of terrible transfers from Eden Hazard to Philippe Coutinho
+- Transfer news LIVE: Real Madrid agree JJ Gabriel deal, Dowman signs pro Arsenal contract, Chelsea face Scott competition
+- Andoni Iraola told how to fix Alexander Isak issue as Liverpool star achieves unwanted first
+- Surprise FA Cup winners and unthinkable Arsenal heartbreak: Football predictions for 2027
 
 **Daily Mail** (35)
+- Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination
+- Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to res
+- Leeds are marching on to Europe, Newcastle still searching for home comforts... and the Man United circus just keeps on rolling: Premier Lea
+- Everton expect to have new owners lined up within months - with multiple parties showing interest after Americans announced plans to sell
+- Man United finally agree SEVEN-FIGURE deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract 
+- Title-chasing women's team Stoke City REJECT chance to be promoted, blaming 'massive jump' in costs... just hours before Bet365 boss Denise 
 - Andy Carroll reveals how booze sessions on yachts and private jets turned 'dark' in candid alcohol confession - as ex-England star launches 
 - Wife of Brazilian footballer Diogenes breaks her silence on tragic boat crash that killed him and their 11-month-old baby... as footage show
 - Harry Maguire's 'exaggerated falling' is called out by the Premier League's refereeing decisions panel: Man United star rapped over 'incorre
 - 'Utterly bizarre and, frankly, inexcusable': Goalkeeper is left baffled in one of the season's strangest red cards - which gave Rangers an 1
-- Liverpool were on the ropes before Tyrone Mings' brainless red card sparked Aston Villa's spectacular collapse - as Reds close out the year 
-- Mauricio Pochettino urges Man United's board to use 'common sense' and back him in January despite ending nightmare 2026 with back-to-back w
 - Boring, failing and struggling... Arsenal just keep on winning: Mikel Arteta's men aren't at their fluent best, but their indomitability is 
-- Chelsea's boy wonder 'Chizzy', 18, repays Xabi Alonso's remarkable show of faith in style - as Danny Welbeck handed damning blow after being
-- Forget the new super stadium - first Newcastle must rebuild Fortress St James' as dismal home record continues thanks to Liam Delap's second
-- It would be an act of reckless self-sabotage for Man United to let Marcus Rashford leave in January, writes CHRIS WHEELER, after starring ro
-- Thomas Frank is handed reality check after Crystal Palace's recent resurgence as Bournemouth show their quality to finally get back to winni
-- MAN ON FIRE! Magical Minsu is unstoppable right now, says Rangers defender James Penrice
+- Everton transfer briefing: The four signings David Moyes wants in January, latest on Roberto Fernandez hunt as three rivals circle and the y
 
 **Mirror** (25)
+- Everton takeover timeline revealed as David Moyes explains January transfer plans
+- Transfer news LIVE: Man Utd strike agreement, Liverpool face Ngumoha fight, Arsenal latest
+- Kelly Cates makes raunchy gag on Match of the Day as pundit exclaims 'Oh my goodness'
+- David Raya uses Lamine Yamal example after Max Dowman signs Arsenal contract
+- Man Utd end JJ Gabriel transfer saga as agreement finally reached with Real Madrid
+- Kobbie Mainoo explains how Mauricio Pochettino's drastic changes have forced Man Utd into action
 - Arsenal plan to rival Chelsea for £100m Alex Scott transfer despite Mikel Arteta vow
 - Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel
 - Arsenal confirm Max Dowman contract after young star's record-breaking year
 - January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool
 - Unai Emery launches angry rant after red card vs Liverpool as apology issued
 - Arsenal need backing in January - and this time Andrea Berta can't afford to get it wrong
-- Man Utd transfer target spotted at Old Trafford hours ahead of January window
-- Mikel Arteta gives new Myles Lewis-Skelly exit update after THIRD Arsenal snub
-- Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest
-- The 10 biggest sporting villains of 2026 – from Premier League scoundrel to Gianni Infantino
-- Liverpool news: Andoni Iraola approves £42m deal with star to arrive next week
-- Man Utd news: Negotiations underway for £40m move as Pochettino warned over ‘panic buy’
+
+**Telegraph** (4)
+- Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track
+- Man Utd’s 2027 already looks better than 2026 as Pochettino revival has lift-off
+- Liverpool stage stunning comeback after red card triggers Villa implosion
+- Rulli justifies Donnarumma axe but rest of Man City team-mates fail to turn up
 
 **90min** (0)
 
@@ -132,7 +138,9 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 24 de 34 me
 - Top 10 teenagers who gained the most value in 2026: Yamal, Vuskovic, Dowman…
 - The final calendar year Premier League table of 2026: Man Utd surprisingly decent…
 
-**FourFourTwo** (23)
+**FourFourTwo** (21)
+- “I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking mo
+- ‘If I’d come into your dressing room after the 1999 Champions League final at Camp Nou to apologise for disallowing Ole Gunnar Solskjaer’s g
 - Why Brighton's 'black box' tactics are breaking Premier League managers' brains
 - ‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Form
 - “It was less a game of football, and more a religious experience” Pat Nevin and Gordon Strachan on Scotland’s unforgettable Hampden Park nig
@@ -143,96 +151,84 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 24 de 34 me
 - Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history
 - Quickfire Quiz 279: Can you answer 10 questions in 90 seconds?
 - Watch Aston Villa vs Liverpool: FREE streams and TV channels
-- Watch Ipswich Town vs Chelsea: Live streams and TV channels
-- How to watch Crystal Palace vs Bournemouth: Live streams
 
-**Football365** (36)
+**Football365** (39)
+- Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing
+- Everton offer to pay Roberto Fernandez release clause as Man Utd, Arsenal chances of hijack revealed
+- Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid &#8216;deal on&#8217; claim
+- Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener
+- Arsenal now accelerate &#8216;priority&#8217; deal after green light from Man Utd, Liverpool target
+- Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed
+- Man Utd: Romano reveals &#8216;here we go&#8217; for first 2027 transfer as Real Madrid deal &#8216;signed and sealed&#8217;
+- Rio Ngumoha: &#8216;Deal on&#8217; as Bayern Munich take &#8216;official&#8217; step to sign Liverpool sensation in January
+- Gary Neville makes huge Man Utd relegation claim as he issues clear verdict on Mauricio Pochettino
+- Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce
+- Man Utd told to sign ex-Liverpool star in &#8216;surprise&#8217; deal as Romano reveals chances of January transfer
 - Man Utd centre-back transfer approved as INEOS accelerate contract talks for Paris star
-- Chelsea react to Arsenal hijacking Scott transfer as Blues shock moves for Gunners duo ON in January
-- Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made
-- Haaland, Rice and Fernandes among every Premier League club&#8217;s standout players of 2026
-- Man Utd star reaches verdict on leaving in January after receiving multiple offers
-- Liverpool: Romano reveals Camara &#8216;concrete&#8217; update as decision reached amid transfer agreement
-- Liverpool: Carragher slams &#8216;not acceptable&#8217; Reds as he picks out &#8216;worry&#8217; in Aston Villa win
-- Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match &#8211; &#8216;it&#8217;s a tall order&#8217;
-- Arsenal now &#8216;serious contender&#8217; for PL star as £100m deal is approved &#8211; top source
-- Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January
-- Record-breaking Arsenal transfer sanctioned as Bundesliga side give stance on Berta favourite
-- Arsenal crowned Premier League champions of 2026 with Man Utd among most improved&#8230;
 
 **Yahoo** (40)
-- Farke signs new Leeds deal until 2029
-- &#39;Confidence surging through Rangers squad&#39;
-- &#39;It&#39;s a great honour&#39; - Farke on new deal
-- Now is the time for Arteta to release Dowman
-- &#39;If letter of the law is red for handling in these circumstances, law is faulty&#39;
-- &#39;I&#39;m hopeful we will get something done&#39; - Moyes on transfers
-- Robert Lewandowski trains at Barcelona facilities during MLS break
-- Arsenal to make move for Juventus forward Kenan Yildiz, with PSG leading competition
-- Real Madrid forward motivated for comeback after ten-month absence: &#8216;If I stay injury-free, things will go well&#8217;
-- Former Gunner officially joins Championship club as manager
-- Report: Inter have not ruled out bringing Donnarumma transfer forward to January
-- Manchester City Set to Beat Barcelona and Premier League Rivals to Spanish Centre-Back in 2027
-
-**Google News EN** (40)
-- King's New Year's Honours 2027 published
-- Live sport on Sky Sports over Christmas and New Year
-- From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden
-- Fantasy Football Scout: Gameweek 19 hints, tips and advice
-- 'It's a great honour' - Farke on new deal
-- Mexico, Madrid and Macclesfield - BBC pundits pick their 2026 football highlights
-- Laurence Jones has joined the Southern Football League as Strategic Development Manager
-- Lia Wälti on street football and using both feet | BWSL
-- Chairman’s New Year’s Eve message
-- Turkish football fans set to unite at New Year’s march for Gaza in Istanbul
-- Girls Post 16 Football & Education – Expressions of interest now open
-- Data killed football’s long-range goals – now for a resurrection
+- Romano: Direct contact between Roma-Garnacho
+- Roma seal agreement for Malen&#8217;s new contract: Dutchman set to become highest paid player
+- Everton Raise The Stakes Over £12.5m Defender: Would He End Moyes’ Right-Back Headache?
+- Sunderland considering move to sign 19-year-old striker
+- Journalist: Liverpool ready to sell star in January
+- Everton to open talks with Espanyol striker Fernandez
+- Newcastle United And A 27-Year-Old Goal Machine: Should They Still Chase Him In January?
+- Arsenal to rival Chelsea for Scott - Friday&#39;s gossip
+- The men&#39;s footballers who could be on the move in January
+- What The Athletic Said About Aston Villa’s £59.5m Man: Can He Become A Superstar?
+- Manchester United reject loan approaches from Juventus and Roma for Patrick Dorgu
+- Roma and Donyell Malen agree terms over new long term deal
 
 **AS** (27)
+- De la Fuente: “Les he dicho cosas que no les ha dicho ningún otro entrenador”
+- Otro palo para Endrick: lesionado de tres a cinco meses
+- Oficial: JJ Gabriel, al Real Madrid
+- El sanedrín que decide lo que dice tu equipo
 - Mbappé, rey indiscutible
 - Casi un mes sin Courtois
+- El vídeo con el que JJ Gabriel celebra su fichaje por el Real Madrid: “Cumplo un sueño”
 - Rubí Blanc: “Es más difícil el fútbol que perseguir el narcotráfico”
 - 38 fichajes para enero
 - Vinicius se prepara para todo
 - Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...
-- Surrealista lo sucedido en Japón: un técnico saca un dibujo de una palmera en pleno partido y vean lo que sucede
-- Beñat San José: “El Atlético es un equipo muy versátil”
-- Bernardo Silva, galáctico terrenal
-- Simeone acaba el año sonriendo: Sorloth y Lookman, con el grupo
-- El Sevilla cerca a Gorosabel
-- El gafe físico frena a Zakaria, baja ante el Celta
+- El Sevilla recupera a una de las revelaciones de LaLiga
 
 **Mundo Deportivo** (40)
-- Los otros derbis de los debutantes culés
-- El Real Madrid celebra su tradicional entrenamiento navideño, marcado por las malas noticias
-- Las imágenes de las vacaciones de Lamine Yamal en Dubai
-- Lamine Yamal cuelga todas las fotos de sus vacaciones navideñas en Dubai
-- "¡No lo vamos a vender!"
-- Los elogios del entrenador del Racing al Athletic: "Mete miedo"
-- "Julián Alvarez es un jugador total y Simeone está dentro de los elegidos en el fútbol"
-- El Barça recibirá finalmente 838.970 euros del Mundial de Clubes 2025
-- Se confirma la lesión de Courtois y el tiempo que estará de baja
-- Jonathan David se postula al primer once del año como pareja de Julián Alvarez
-- Del Atlético de Madrid a mejor jugador de la liga de Brasil
-- Zakaria Eddahchouri, baja para el derbi ante el Celta
+- ¡Endrick, KO, y podría decir adiós a la temporada!
+- Mercado de fichajes de fútbol, en directo
+- Fichaje de fin de año en el Madrid
+- Acuerdo entre el Valencia y la Roma para la cesión de Dovbyk
+- Djené cumple 35 años con su futuro en el Getafe por resolver
+- Tres futbolistas del Barça, en el Top10 de los mejores del mundo
+- El Nápoles anuncia el fichaje de André Luiz
+- El claro y conciso mensaje de Álvaro Arbeloa
+- El Europa anuncia "tolerancia cero" con la reventa para el duelo ante el Madrid
+- Presentan varias querella contra el Real Madrid por falsedad en la expulsión de varios socios
+- Fin de Año de Laporta en Dubai
+- Courtois rebaja la alarma: "Un susto pero nada serio"
 
 **Google News ES** (40)
+- Real Sociedad
+- El Terrassa Fútbol Club visita a los niños ingresados en el Hospital Universitari de Terrassa - Inici
+- El Barça se lanza a por una promesa del fútbol de Marruecos
 - Omonia: fútbol, división y pesadillas
 - Del Barrio Obrero al fútbol: el legado británico de Huelva ya tiene su propio libro
 - STUDIO ROMAREDA #07 | La diferencia entre el fútbol argentino y el fútbol europeo
-- El Barça se lanza a por una promesa del fútbol de Marruecos
-- Anuar Abde y Laaroussi, convocados con la selección de Marruecos de fútbol sala
-- El Juvenil DH visita a la RS Gimnástica en Santa Ana el domingo a las 12:00
-- RDP Prepartido J20 Sergio Francisco | Burgos Club de Fútbol
-- Los mejores momentos deportivos de 2026: oros catalanes, el Mundial de fútbol y el adiós de Marc Márquez
-- Alexia Putellas y la selección española de fútbol, protagonistas de los premios AIPS 2026
-- Partidos de hoy de fútbol: horario y dónde ver por TV
-- Cerrando el año en Zubieta
-- El entrenador catalán que hace más de una década que da vueltas por el mundo
+- Top 5: los mejores partidos del fútbol mundial en 2026
+- Cata Coll: «Quiero que el fútbol femenino en Menorca crezca» - Menorca
+- Otro Mundial femenino... ¿con Rubiales de presidente?
+- Horario, canal y dónde ver por TV el RCD Espanyol - FC Barcelona de LaLiga EA Sports: Primera división de fútbol
+- El madridismo disfrutó en el Di Stéfano
+- El II Campus de Fútbol de Navidad de Tarancón reúne a una treintena de jóvenes
 
 **Gazzetta** (0)
 
 **Football Italia** (20)
+- Como rule out Ramón sale to Arsenal or Chelsea as Real Madrid wait
+- Lazio reject €40m Isaksen offer as Premier League clubs circle
+- Pjanic: ‘Juventus senior players taught us the weight of the shirt’
+- Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’
 - Report: Inter have not ruled out bringing Donnarumma transfer forward to January
 - Milan identify Man Utd winger Amad Diallo as Endrick alternative
 - Done deal: Roma have agreement to send Dovbyk to Valencia
@@ -241,105 +237,115 @@ Generado por `scripts/titulares.py` (workflow `tendencias`). Leídos 24 de 34 me
 - Leoni finally earns Premier League debut 16 months on from €35m Parma transfer
 - Modric undecided on Milan future but backs Amorim
 - Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’
-- Video: Chiesa nets first Premier League goal in 15 months in Aston Villa 2-5 Liverpool
-- Pio Esposito names Italy’s best footballer and argues ‘I’m not like Lamine Yamal’
-- Today’s Papers – Esposito talks, Pjanic calls for ‘Juve DNA’
-- Como chief: ‘Big clubs chased Fabregas but he chose to stay’
 
 **Kicker** (20)
-- Schalke an Cerny dran - Dowman verlängert - PSG plant Angebot für Yildiz
+- Schock-Diagnose bei Endrick - Courtois fehlt Real wochenlang
+- Traum vom Ballon d'Or: Hochbegabter Gabriel schließt sich Real Madrid an
+- FC Bayern führt zum Jahreswechsel zwei UEFA-Rankings an
+- Bayern spricht mit Liverpool wegen Ngumoha - Schalke an Cerny dran
+- Beeindruckender Fünfter: Leeds verlängert mit Erfolgstrainer Farke
+- Bayern II verliert den Kapitän: Heindl wechselt zur SV Ried
 - Schon drei Premier-League-Rekorde: Arsenal verkündet Dowman-Deal
 - Umfrage: Rettet der bisherige Co-Trainer Petrovic das Kleeblatt?
 - Bittere Parallele: Hollerbach fehlt Mainz bis Saisonende
 - Das sind die Zweitliga-Trainer der Saison 2026/27
 - Petrovic übernimmt Fürth-Profis - Auch Schwarz freigestellt
 - Die Winter-Neuzugänge der Frauen-Bundesliga im Überblick
-- Alemannias Jahresrückblick: Rekordzahlen, neue Strukturen - und kein "Harakiri"
-- "Spürbarer Impact": Schüller wechselt auf Leihbasis nach Frankfurt
-- Feuerwerke der Offensive: Die torreichsten Spiele im Jahr 2026
-- Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker
-- Verlängerung bei Bayern offen: Auch Lyon ist eine realistische Option für Gwinn
 
 **L'Equipe** (40)
-- « Luis Enrique nous demande de presser fort » : Fabian Ruiz se confie sur le style de jeu de l'entraîneur du PSG
-- Max Dowman signe son premier contrat pro avec Arsenal le jour de ses 17 ans
-- Découvrez les trois épisodes de la série «Luis Enrique : vous ne pouvez pas comprendre !»
-- Bruno Genesio, l'entraîneur de l'OM avant d'aller à Brest : « Malgré la décision de la DNCG, on n'a pas la possibilité de faire tout et n'im
-- Pochettino espère des renforts cet hiver
-- Après des mois de crise, la FIFA en plein spleen avant un duel Infantino-Diallo pour la présidence
-- Nouvelles rassurantes pour Bradley Barcola après sa sortie sur blessure contre Aston Villa
 - Avec son record de matches disputés, où Cherki se situe-t-il parmi les forçats du jeu des dernières décennies ?
-- « C'était quand même un sacré pari » : Noah Codjo-Evora, la folle ascension d'Annecy jusqu'au Bayern Munich
-- Mercato : Everton a fait une offre pour Ola Aina
-- Le gardien de but de Dundee Owen Goodman expulsé après une incompréhension
-- Arteta rassure les supporters concernant Lewis-Skelly
+- « Il y a peu de monde pour poser des questions » : la FIFA suscite des débats politiques en Suisse à propos de son opacité
+- Bilan du top 30 des meilleurs espoirs nés en 2008 (1/2) : la marche est haute pour Ahanor et Satpaev
+- Luis Enrique, en mémoire de sa fille Xana
+- Souvenirs d'enfance, mobilité 3.0, rapport à son vestiaire, rôle de son psychologue Joaquin Valdes : l'entraîneur du PSG Luis Enrique nous f
+- Blessé à l'entraînement mercredi, l'attaquant du Real Madrid Endrick absent plusieurs mois ?
+- Mort de Diogenes : l'attitude du capitaine du bateau au coeur de l'enquête
+- Billets chers ou prix populaires : le dilemme des petits clubs face au PSG, à l'OM et aux cadors de Ligue 1 en Coupe de France
+- Courbis, Bergougnoux, Roy, Keegan, Molinari, Nouzaret... Ces grands noms du foot morts en 2026
+- Le Real Madrid et Manchester United s'accordent sur le transfert de la pépite JJ Gabriel
+- À quelle CAN 2027 s'attendre pour la première en Afrique de l'Est depuis 50 ans ?
+- Léa-Laëtitia Morissaint, du Championnat de France Élite de gymnastique artistique au PSG : « Avant, c'était l'agrès et moi. Maintenant, c'es
 
 **Foot Mercato** (40)
-- JT Foot Mercato : coup dur pour le Real Madrid !
-- Naples s’offre sa première recrue de l’hiver
-- De la Ligue 3 à la Ligue Europa en 6 mois, le destin inspirant de Nohim Chibani
-- Daniel Farke prolonge à Leeds
-- Leandro Paredes sacré meilleur joueur d’Amérique du Sud devant Lionel Messi
-- OM : Bruno Genesio jette un énorme froid sur le mercato d’hiver !
-- Bayern Munich : Lennart Karl perd déjà son permis de conduire
-- OM : Himad Abdelli pointe ce qu’il manque dans son jeu
-- OM : Bruno Genesio sort du silence après la polémique de la vidéo de Keyliane Abdallah
-- Real Madrid : mauvaise nouvelle pour Thibaut Courtois !
-- Arsenal annonce la signature du premier contrat pro de Max Dowman
-- « Qu’il installe une statue de moi à l’entrée de son stade » : la punchline de Mauro Icardi
+- FC Nantes : le surprenant revirement de situation qui bloque le départ d’Ignatius Ganago
+- Real Madrid : blessé au pied, Endrick va être absent 5 mois !
+- Ronaldo et Roberto Carlos rachètent un club ensemble
+- Le Real Madrid annonce l’arrivée de la pépite JJ Gabriel
+- Le Havre cible l’explosif Landry Dimata
+- FIFA : Gianni Infantino affaibli avant son duel face à Philippe Diallo
+- « Aussi incroyable que ça puisse paraître, on n’a pas parlé » : les révélations surprenantes de João Pedro sur Carlo Ancelotti
+- Le Bayern contacte Liverpool pour Rio Ngumoha !
+- Juventus : trois clubs anglais se penchent sur un cadre
+- Ligue 2 : les révélations de cette première moitié de saison
+- PSG : Rennes parmi les prétendants de Lucas Chevalier ?
+- Alexis Sanchez est sans club
+
+**Record** (20)
+- <![CDATA[ Fogo de artifício ilumina Torres Petronas na passagem de ano na Malásia ]]>
+- <![CDATA[ O momento em que homem salta de paraquedas da Torre de Pisa  ]]>
+- <![CDATA[ José Carlos Pinto terceiro nos 5 km da Cursa dels Nassos 2026 ]]>
+- <![CDATA[ Nem Mourinho, nem Amorim: lesão grave de Endrick trava saída do Real Madrid e adia futuro no Milan ]]>
+- <![CDATA[ Mercado a mexer: siga todos os rumores e confirmações ]]>
+- <![CDATA[ Imprensa polaca garante que FC Porto e Benfica fizeram ofertas por central da Roma no verão ]]>
+- <![CDATA[ V. Guimarães derrota Vizela em jogo particular ]]>
+- <![CDATA[ Quase 200 comboios da CP suprimidos até às 16 horas devido à greve de maquinistas ]]>
+- <![CDATA[ Oficial: JJ Gabriel é reforço no Real Madrid ]]>
+- <![CDATA[ Ambiente aquece na Fiorentina: adeptos deixam cenouras, fraldas e estrume à porta do centro de treinos ]]>
+- <![CDATA[ Torreense renova com Lucas Paes ]]>
+- <![CDATA[ Fogo de artifício e espetáculo de luzes marcam entrada em 2027 na Coreia do Sul ]]>
 
 **Ole** (10)
-- "Perentiel", el apodo con el que bautizaron a la amistad entre Paredes y Merentiel
-- Racing y San Lorenzo avanzan por Alexis Cuello
-- Con referencia a Malvinas incluida: el video que publicó la Selección Argentina para despedir el 2026
-- Lionel Messi no frena: se entrenó en Leones FC, el club de su familia que juega en la Primera C
-- “Vení a comerte un lomo, Alfredo”: el divertido encuentro entre Berti y un grupo de hinchas de Independiente Rivadavia que se volvió viral
-- Los impresionantes números en Arabia de Mateo Retegui, el goleador que busca River
-- Payne y circo: un recap del 2026 en las redes
-- La dura respuesta de Tarragona al comunicado de Unión
-- Nelson Pugliese, presidente de Vélez, apuntó contra la TV del fútbol argentino: "Todos son millonarios menos los clubes"
-- Premios El País: Arruabarrena y Scaloni en el podio de DT's, cinco argentinos en el 11 ideal y los top país por país
+- El anuario de Olé: el 2026 en datos, con los tres títulos de Boca en 25 días, los dos de River, el adiós de Messi a la Selección, Colapinto,
+- Por qué Paredes generó un reconocimiento unánime en el 2026 y se consagró como el mejor de todos
+- El día que Ponzio tuvo que marcar a Gallardo y sufrió una de sus mañas
+- El 2026 de Messi: la histórica despedida de la Selección, su Mundial récord y una temporada MVP en Inter Miami
+- El calendario de la Selección Argentina en 2027: las fechas FIFA, la gira por Asia y cuándo arrancan las Eliminatorias
+- Gimnasia: mientras espera por la vuelta de Casco, Thaller y Campos pasaron la revisión médica
+- El club de Brasil que quiere llevarse a Nahuel Losada, arquero de Lanús
+- El jugador que se despidió de Boca agradeciendo por el sueño cumplido
+- Mar del Plata corrió para despedir el año con sol, Love y solidaridad
+- Todos los jugadores nacidos en África que sumaron minutos en la Primera División argentina en este siglo
 
 **Infobae** (40)
-- La decisión de Neymar y su pareja Bruna Biancardi en las fiestas de Fin de Año tras la trágica muerte del arquero del Santos Diógenes
-- “Parentiel”: el álbum de fotos de las vacaciones familiares que compartieron Paredes y Merentiel en Miami
-- Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi
-- Dieron a conocer un video del arquero del Santos en la lancha antes del trágico accidente en Búzios
-- Los 10 mejores triunfos del tenis argentino en 2026: de los batacazos ante Novak Djokovic y Jannik Sinner a los títulos que hicieron histori
-- “Vení a comerte un lomo”: el momento viral que vivió un DT de Primera con los hinchas de su equipo
-- La alianza estratégica y la lucha con una potencia que mantienen en vilo el futuro de Alpine en la F1
-- Mano a mano con Luciano Benavides: “Hay  veces que somos inconscientes para ganar el Rally Dakar”
-- San Lorenzo: los jugadores que podrían ser vendidos y los puestos que quiere reforzar Insua
-- Las nueve competencias que disputará Boca Juniors en 2027
-- Las perlitas de las vacaciones de Lionel Messi: tres horas de pádel, anécdotas y el detalle que causó furor
-- El profundo mensaje de Gael Monfils en medio de la polémica por su separación de Elina Svitolina: “Recibí muchas lecciones”
+- El Santos le pagará todo el contrato del arquero Diógenes a su esposa: el debate sobre su sueldo y el seguro
+- River Plate hizo una oferta por un subcampeón del mundo con la selección argentina: los detalles
+- El nuevo destino de Kishi Núñez tras haber puesto en pausa su carrera y la emotiva despedida de Boca Juniors
+- Los ácidos posteos del arquero de Palmeiras contra la elección de Leandro Paredes como mejor jugador de América
+- La broma de Franco Colapinto tras recorrer más de 200 kilómetros en cinco horas en bicicleta
+- El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre
+- La historia de resiliencia detrás de Byanca Brasil, elegida como mejor futbolista de América: las ocho argentinas que recibieron votos
+- La publicación de Mateo Retegui en las redes sociales que encendió la ilusión de los hinchas de River Plate
+- El gesto de Carlo Ancelotti durante el himno de Brasil que emocionó a los fanáticos: “Con honor, soy parte de este país”
+- El filoso mensaje de Cafú para los que no eligen a Brasil como candidato a ganar el Mundial
+- Asistencia de lujo y definición ajustada: así fue el gol de Martinelli que le dio el triunfo a Brasil ante Japón en el Mundial
+- El desaforado grito del Kun Agüero tras el golazo de Messi en el triunfo de Argentina ante Jordania en el Mundial
 
 **Google News AR** (40)
+- Mercado de pases del Fútbol Argentino, EN VIVO: Independiente sorprendió pero River quiere romper el mercado
+- La salvaje “patada de fútbol” al rostro de un rival caído durante una pelea de MMA en Japón que desató un debate: “Me salió por costumbre”
+- Alexis Sánchez tiene chances de volver al fútbol sudamericano
+- Uno por cada mes: los 12 momentos que marcaron el fútbol argentino en 2026
 - La historia de Martín Pino, el goleador del fútbol argentino convocado por Messi
-- Radiografía de los penales en el fútbol argentino 2026: más sanciones en el Clausura, el peso del VAR y quiénes dominaron desde los doce pas
-- Rubens Sambueza se suma a Cipolletti: será Director Deportivo de Fútbol Profesional
-- Fútbol a la hora del brindis: los 10 insólitos partidos oficiales que se jugaron un 31 de diciembre
+- Mauro Icardi le cerró la puerta al fútbol argentino y explicó por qué sigue sin club
+- El primer partido de fútbol de 2027 se jugará apenas 1 hora después de Año Nuevo en Argentina: dónde será y qué torneo inaugura el calendari
+- Liga Santafesina de Fútbol: con valores ganamos todos: una fiesta para despedir el año y celebrar a los semilleros
+- Clima, fútbol y más: las búsquedas que marcaron el 2026 en Google Argentina
 - Fútbol, empatía e inclusión en Tafí Viejo: la historia de Agustina Juárez y su sobrina Vicky
-- En espiral y sobre una antigua cancha de fútbol: así es la la huerta patagónica elegida entre las mejores del mundo
-- La noche de fueria de Mauro Icardi: descartó el fútbol argentino, negó haberse ofrecido a River y se cruzó con periodistas
-- La alegría de Jonatan Gómez por su vuelta al fútbol en Brasil: "Mi cara lo dice todo" :: Olé - ole.com.ar
-- Mercado de pases del fútbol argentino: altas, bajas y negociaciones de todos los equipos de la Liga Profesional
-- Handball, vóley y fútbol beach en la costanera
-- Un múltiple campeón con River negó su vuelta al fútbol argentino con un mensaje picante en redes
-- Cambio en el Nacional de Baby Fútbol: L.A. Fútbol reemplazará a Primer Toque en la zona 3 - El Periódico
+- Alexis Sánchez se acerca a su regreso al fútbol chileno tras dejar Montreal Impact
+- 2026: un año de emociones, ascensos y desafíos para el fútbol
 
 **ge.globo** (40)
-- Vasco anuncia empréstimo de Spinelli ao Mirassol
-- Com filho de Hulk, Atlético-MG divulga jogadores para a Copinha; veja lista
-- Camboriú anuncia novo patrocinador para a temporada de 2027
-- Corinthians vende André ao Napoli por 11 milhões de euros
-- Entenda por que Léo Nannetti, promovido ao profissional do Flamengo, carrega tanta expectativa para 2027
-- São Paulo se acerta com Vila Nova, libera Mailton e impõe cláusula de retorno; entenda
-- Avaí anuncia a contratação de Emerson Galego, artilheiro do Figueirense em 2026
-- Retrospectiva 2026: confira momentos de destaques de atletas piauienses no futebol internacional
-- Rainha da América 2026: artilheira do Cruzeiro, Byanca Brasil amplia hegemonia do Brasil
-- Avaí estreia na Copinha neste domingo e reencontra algoz de 2026 na primeira fase
-- Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista
-- Courtois sofre lesão em treino aberto do Real Madrid
+- Ganso se despede e lamenta saída do Fluminense: "Nem tudo depende da nossa vontade"
+- CBF prepara novas marcas para competições e começa pela Copa do Brasil
+- Coritiba tem proposta recusada por Igor Rabello, do Fluminense
+- Entenda por que o Flamengo não disputará a Copinha em 2027
+- Fluminense terá jogadores de cinco países diferentes na Copinha 2027
+- Endrick sofre fratura no pé esquerdo e vai precisar passar por cirurgia
+- Tiquinho Soares e Júnior Santos se despedem: "Não nasci Botafogo, mas prometo ser para sempre"
+- Fluminense usará início de 2027 para observar elenco, identificar carências e definir futuros de jogadores
+- Vila Nova oficializa a contratação de Mailton, do São Paulo
+- Conheça o barbeiro convocado por Vini Jr. para cuidar do visual do atacante nas férias
+- Torcida do Cruzeiro elege clássico com o Atlético-MG como o melhor jogo de 2026; veja lista
+- Rwan Cruz rescinde contrato com Botafogo e segue em definitivo para o Ludogorets
 
-Fallaron: Goal (HTTPError), talkSPORT (ParseError), Independent (ParseError), Telegraph (HTTPError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), Record (URLError), TN (HTTPError), r/soccer (top día) (HTTPError)
+Fallaron: ESPN (ParseError), Goal (HTTPError), Independent (ParseError), Google News EN (HTTPError), Marca (HTTPError), Sport (HTTPError), Calciomercato (HTTPError), TN (HTTPError), r/soccer (top día) (HTTPError)

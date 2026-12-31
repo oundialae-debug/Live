@@ -1,25 +1,26 @@
-# Alertas de noticias (2026-12-31 14:51 UTC)
+# Alertas de noticias (2026-12-31 21:30 UTC)
 
 Temas en >= 7 medios. La rutina diaria y cualquier sesión deben mirar esto ANTES de elegir tema (regla 6: la noticia que todos comentan va primero).
 
 ## Grandes SIN publicar en las últimas 48 h (hacer post si pasa el listón: nada repetido, foto del momento)
 
-- **Arsenal** (16 medios): Maguire penalty award at Arsenal was incorrect - panel
-- **Liverpool** (13 medios): A sliding-doors moment - so will the real Liverpool now stand up?
+- **Madrid** (17 medios): Real Madrid agree to sign Gabriel, 16, on three-year deal
+- **Arsenal** (14 medios): Arsenal to rival Chelsea for Scott - Friday's gossip
+- **Gabriel** (13 medios): Real Madrid agree to sign Gabriel, 16, on three-year deal
 - **Villa** (13 medios): How Alisson and Nyoni inspired Liverpool's comeback win over Villa
-- **Madrid** (12 medios): Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights
-- **Dowman** (11 medios): Arsenal's Dowman signs first professional contract
-- **Chelsea** (11 medios): Rogers scores stunner as Chelsea add to Ipswich's woes
-- **Man** (10 medios): Man Utd have clicked under Pochettino - Mainoo
-- **Aston** (9 medios): Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa
-- **Manchester** (9 medios): Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United
-- **Pochettino** (8 medios): Man Utd have clicked under Pochettino - Mainoo
-- **Courtois** (8 medios): Sources: Real Madrid's Courtois out 3 weeks with ankle injury
-- **Leeds** (7 medios): Farke signs new Leeds deal until 2029
-- **Utd** (7 medios): Man Utd have clicked under Pochettino - Mainoo
-- **Fulham** (7 medios): Arsenal extend lead at the top after fighting back to beat Fulham
+- **Liverpool** (13 medios): Liverpool score five as they fight back to beat 10-man Villa
+- **Chelsea** (10 medios): Arsenal to rival Chelsea for Scott - Friday's gossip
+- **Man** (10 medios): Man Utd beat Sunderland to earn consecutive wins
+- **Aston** (10 medios): Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game
+- **Leeds** (9 medios): Farke signs new Leeds deal until 2029
+- **Everton** (8 medios): Everton to open talks with Espanyol striker Fernandez
+- **Dowman** (8 medios): Arsenal's Dowman signs first professional contract
+- **Endrick** (8 medios): Otro palo para Endrick: lesionado de tres a cinco meses
+- **Espanyol** (7 medios): Everton to open talks with Espanyol striker Fernandez
+- **Pochettino** (7 medios): Man Utd have clicked under Pochettino - Mainoo
 - **Lewis-Skelly** (7 medios): 'He's a player I love' - Arteta rules out Lewis-Skelly move
-- **Ipswich** (7 medios): Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich
+- **Manchester** (7 medios): JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause
+- **Lamine** (7 medios): Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on r
 
 ## Grandes ya cubiertas
 
