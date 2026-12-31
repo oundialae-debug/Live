@@ -1,40 +1,20 @@
-# Tendencias de fútbol (2026-12-30 21:36 UTC, Google Trends)
+# Tendencias de fútbol (2026-12-31 14:50 UTC, Google Trends)
 
 Generado por el workflow `tendencias`. Úsalo para elegir temas de memes, curiosos y jugador vs jugador.
 
 | País | Búsqueda | Tráfico | Titular |
 |---|---|---|---|
-| UK | epl table | 1000+ | Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah |
-| UK | football scores today | 500+ | Big Blue Preview: Kentucky vs. Penn State (Music City Bowl) |
-| UK | fulham manager | 200+ | Michael Carrick on ‘Shortlist’ for Quick Return to Premier League Management |
-| UK | tyler fletcher | 200+ | Manchester United’s academy is providing hope of a brighter future - The Athletic |
-| UK | premier league table 2026/27 | 500+ | Supercomputer makes confident Man Utd relegation prediction and who will win title |
-| UK | saka | 200+ | Bukayo Saka’s return can turbocharge Arsenal |
-| UK | ruben van bommel | 100+ | Van Bommels duiken op bij Manchester United, dat PSV-aanvaller Ruben van Bommel in de gaten houdt |
-| Spain | premier league table | 200+ | Arsenal must use 'special talent' Dowman - Arteta |
-| Spain | premier league | 5000+ | Premier League: Villa lead Liverpool, wins for Man Utd, Arsenal, Brentford and Bournemouth |
-| Spain | vinicius jr | 100+ | Real Madrid January Transfer DealSheet: Are the Spanish giants still thinking about Nico Paz? - The  |
-| Italy | dan peterson | 500+ | Olimpia, ancora tu: oltre diecimila in Fiera per la Virtus in Eurolega |
-| Germany | premier league standings | 100+ | Arsenal must use 'special talent' Dowman - Arteta |
-| Germany | trey nyoni | 200+ | Trey Nyoni: Midfielder on his rise at Liverpool and why this is just the start |
-| France | celine dion | 500+ | En images. Du « for sure » de Macron à Céline Dion… Ces moments de pop cult… |
-| France | crystal palace | 200+ | Douglas Freedman, ex-directeur sportif de Crystal Palace, pourrait être recruté par Manchester Unite |
-| France | paris basket | 200+ | Entre hausse de spectateurs et délocalisations, le basket et le volley font le plein entre Noël et l |
-| France | aston villa | 500+ | DIRECT. Aston Villa - Liverpool, Premier League : Villa mène à la pause face à Liverpool |
-| France | bae jun-ho | 200+ | L’OL s’intéresse toujours à Jun-ho Bae |
-| France | flechette championnat du monde | 200+ | DIRECT. Manchester United - Sunderland, Premier League : match en direct |
-| USA | trey nyoni | 1000+ | Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser |
-| Argentina | gianluigi buffon | 100+ | Cassano failed 6 times, CR7 suspended: footballers and school, a difficult relationship. But one gra |
-| Argentina | premier league hoy | 500+ | Los elogios del técnico de Manchester City a Gerónimo Rulli en su debut en la Premier League |
-| Argentina | united fc | 200+ | On This Day | Ferdinand and Upson head Hammers to Manchester United victory |
-| Brazil | newcastle united football club | 500+ | Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James' Park with Dan Burn sent off |
-| Brazil | bournemouth | 1000+ | Crystal Palace vs Bournemouth: Premier League preview, team news, stats & head-to-head |
-| Brazil | six kings slam | 500+ | Licensable picture: Six Kings Slam |
-| Brazil | jogo do chelsea | 200+ | Estevão não é nem relacionado para jogo do Chelsea por motivos técnicos: 'Decisões que temos que tom |
-| Portugal | liga inglesa | 200+ | Jogos em Direto - Crystal Palace vs Bournemouth - Jornal Record |
-| Portugal | ipswich town - chelsea | 500+ | Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head |
-| Portugal | luis alberto suárez | 2000+ | Sporting mostra novas imagens do lance de Suárez |
-| Mexico | estadísticas de fulham contra arsenal | 100+ | Fulham vs Arsenal: Canales y horario de transmisión del juego de Premier League |
-| Mexico | kevin álvarez | 500+ | Tigres le puede solucionar un problema al América con su fichaje |
-| Mexico | club de fútbol monterrey | 500+ | CONFIRMADO: Monterrey alcanzaría acuerdo salarial con FIGURA de la Liga Argentina para ser su refuer |
-| Mexico | piero hincapié | 100+ | Hincapie hungry to hunt titles after signing new deal |
+| UK | lamine camara | 200+ | Lamine Camara decides on blockbuster Liverpool transfer as broad agreement is reached - Exclusive |
+| Spain | basura | 200+ | El Ayuntamiento intensificará la recogida de residuos tras Año Nuevo y pide colaboración ciudadana d |
+| Spain | cursa dels nassos 2026 | 200+ | Watch LIVE! Records under threat over 5km at the Cursa dels Nassos |
+| Spain | san silvestre vallecana | 500+ | Jimmy Gressier quiere ser el europeo más rápido de la historia de la San Silvestre Vallecana |
+| Italy | allenatore | 200+ | Pjanic esclusivo: “Serve il DNA Juve! Spalletti top allenatore". Su Alajbegovic e Andrea Agnelli... |
+| Italy | rangers football club | 200+ | Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card |
+| France | al-kholood club – al hazm | 200+ | Preview: Al Kholood vs Al Hazem - prediction, team news, lineups |
+| Argentina | leandro paredes | 200+ | Lionel Messi named finalist for prestigious South American award that has eluded him |
+| Argentina | club atlético independiente | 2000+ | Independiente y Racing, con los mismos intereses |
+| Brazil | al kholood x al hazm | 500+ | Preview: Al Kholood vs Al Hazem - prediction, team news, lineups |
+| Brazil | zamalek x enppi | 1000+ | Dores no adutor tiram Omar Gaber do jogo do Zamalek na Copa |
+| Mexico | al-kholood club - al-hazm | 200+ | Preview: Al Kholood vs Al Hazem - prediction, team news, lineups |
+| Mexico | schumacher | 100+ | Michael Schumacher’s crashed, flooded Bugatti is up for auction |
+| Mexico | américa | 2000+ | Tigres le puede solucionar un problema al América con su fichaje |
