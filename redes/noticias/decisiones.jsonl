@@ -428,3 +428,7 @@
 {"t": "2027-01-01T15:17+00:00", "estado": "revisar", "temas": ["Liverpool"], "clave": "liverpool-criticism-red-card", "motivo": "sin foto buena con cara visible"}
 {"t": "2027-01-01T15:17+00:00", "estado": "revisar", "temas": ["Leeds"], "clave": "leeds-farke-contract", "motivo": "datos que no salen en los titulares: European"}
 {"t": "2027-01-01T15:17+00:00", "estado": "descartar", "temas": ["Dowman"], "clave": "arsenal-dowman-pro-contract", "motivo": "importancia 6 < 7"}
+{"t": "2027-01-01T21:48+00:00", "estado": "revisar", "temas": ["Endrick"], "clave": "endrick-injury", "motivo": "categoría sensible: injury"}
+{"t": "2027-01-01T21:48+00:00", "estado": "revisar", "temas": ["Everton"], "clave": "everton-fernandez-bid", "motivo": "datos que no salen en los titulares: Blues, Brazilian"}
+{"t": "2027-01-01T21:48+00:00", "estado": "revisar", "temas": ["Sales"], "clave": "arthur-sales-death", "motivo": "categoría sensible: death"}
+{"t": "2027-01-01T21:48+00:00", "estado": "descartar", "temas": ["Chelsea"], "clave": "chelsea-arsenal-alex-scott", "motivo": "repetida (ya publicada/decidida)"}

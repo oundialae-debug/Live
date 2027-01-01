@@ -1899,3 +1899,30 @@
 - Daily Mail: Daniel Farke signs new Leeds contract: These are the secrets of his success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role
 - Google News EN: Leeds United news: Farke signs new deal
 
+## 01/01 22:48 · Endrick out months · revisar
+- Motivo: categoría sensible: injury
+- Temas: Endrick
+- Yahoo: Milan identify Man Utd winger Amad Diallo as Endrick alternative
+- Football Italia: Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links
+- AS: Otro palo para Endrick: lesionado de tres a cinco meses
+- Mundo Deportivo: ¡Endrick, KO, y podría decir adiós a la temporada!
+- Kicker: Schock-Diagnose bei Endrick - Courtois fehlt Real wochenlang
+
+## 01/01 22:48 · Everton chase Fernández · revisar
+- Motivo: datos que no salen en los titulares: Blues, Brazilian
+- Temas: Everton
+- L'Equipe: Mercato : Everton a fait une offre pour Ola Aina
+- BBC: Everton to open talks with Espanyol striker Fernandez
+- BBC: Everton aiming to have new owners by summer 2027
+- Guardian: Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol
+- Daily Mail: Everton expect to have new owners lined up within months - with multiple parties showing interest after Americans announced plans to sell
+
+## 01/01 22:48 · Arthur Sales dies · revisar
+- Motivo: categoría sensible: death
+- Temas: Sales
+- BBC: Brazilian striker Sales, 24, dies after suffering head injury in training
+- Guardian: Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision
+- Daily Mail: Brazilian star Arthur Sales, 24, dies just two weeks after suffering head injury in training
+- Mirror: Brazilian footballer Arthur Sales dies aged 24 after suffering head injury in training
+- Yahoo: Sales, 24, dies after suffering head injury in training
+
