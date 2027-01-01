@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T15:16+00:00",
+ "generado": "2027-01-01T21:47+00:00",
  "temas": [
   {
    "tema": "Madrid",
@@ -18,20 +18,14 @@
     "L'Equipe",
     "Mirror",
     "Mundo Deportivo",
+    "Planet Football",
     "Record",
     "Sky Sports",
     "Yahoo",
-    "ge.globo",
-    "talkSPORT"
+    "ge.globo"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-     "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T07:56+00:00"
-    },
     {
      "medio": "Yahoo",
      "titulo": "Real Madrid forward motivated for comeback after ten-month absence: ‘If I stay injury-free, things will go well’",
@@ -55,12 +49,6 @@
      "titulo": "Real Madrid trio absent from training ahead of Getafe clash",
      "url": "https://sports.yahoo.com/soccer/articles/real-madrid-trio-absent-training-122700395.html",
      "pub": "2026-12-31T12:27+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Mexico, Madrid and Macclesfield - BBC pundits pick their 2026 football highlights",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YN3pIdjNMck92cWNDbHl2NXV0MU5BUUJoblV4QmlYdng3OS1qcFo3TXREWmw5a0dhVFhoam9lenBKWXJobnZOcDRQQTF2NlQyUktRNU5rNmdWbThzeEx0cV9zQm5yOHRW?oc=5",
-     "pub": "2026-12-31T07:56+00:00"
     },
     {
      "medio": "AS",
@@ -97,6 +85,18 @@
      "titulo": "Courtois se hace un esguince de tobillo en el entrenamiento abierto al público del Real Madrid",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORUUtODNaTF8wbGJkLW5SNXpXdWhCWGxWeTM1eC1vTWhBQmFIM0RZaUJwQjlUZU9MYndtSjk1RTlCYkU1TzgxNjNRWW5RQVl5Y0pDa2VkNEY4Yzl1aXZGdi14S3BMRFlhSVQ3dHRvM05uYmZUdm9JM0ZPbXdVZzNPbm54ZUZrcU1NSHhUNTJtYWxaRHB2RHlOTEVhRENfVjBBWWdSTXczcVRmQnd4LWlqbl9B?oc=5",
      "pub": "2026-12-31T13:36+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Thibaut Courtois touché à l'entraînement du Real Madrid",
+     "url": "https://www.lequipe.fr/Football/Actualites/Thibaut-courtois-touche-a-l-entrainement-du-real-madrid/1753988#at_medium=RSS_feeds",
+     "pub": "2026-12-31T10:59+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "JT Foot Mercato : coup dur pour le Real Madrid !",
+     "url": "https://www.footmercato.net/a6923839296950325462-jt-foot-mercato-coup-dur-pour-le-real-madrid",
+     "pub": "2026-12-31T14:47+00:00"
     }
    ]
   },
@@ -147,12 +147,6 @@
      "pub": "2026-12-31T12:00+00:00"
     },
     {
-     "medio": "Sky Sports",
-     "titulo": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-     "pub": "2026-12-31T09:25+00:00"
-    },
-    {
      "medio": "ESPN",
      "titulo": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules",
      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
@@ -177,12 +171,6 @@
      "pub": "2026-12-31T12:35+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to Chelsea and Man United: ISAAN KHAN",
-     "url": "https://www.dailymail.com/sport/football/article-16397377/Inside-curious-case-Myles-Lewis-Skelly-successive-snub-mystery-surrounding-Arsenal-future-ISAAN-KHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T08:10+00:00"
-    },
-    {
      "medio": "Mirror",
      "titulo": "Arsenal plan to rival Chelsea for £100m Alex Scott transfer despite Mikel Arteta vow",
      "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-chelsea-alex-scott-transfer-38027266",
@@ -193,209 +181,35 @@
      "titulo": "Arsenal confirm Max Dowman contract after young star's record-breaking year",
      "url": "https://www.mirror.co.uk/sport/football/news/arsenal-max-dowman-signs-contract-38026342",
      "pub": "2026-12-31T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Gabriel",
-   "medios": 14,
-   "lista_medios": [
-    "AS",
-    "BBC",
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News EN",
-    "Google News ES",
-    "Guardian",
-    "Kicker",
-    "L'Equipe",
-    "Mirror",
-    "Record",
-    "Sky Sports",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-31T21:30+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T16:28+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-     "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-     "pub": "2026-12-31T17:43+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-     "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-     "pub": "2026-12-31T16:14+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Transfer news LIVE: Real Madrid agree JJ Gabriel deal, Dowman signs pro Arsenal contract, Chelsea face Scott competition",
-     "url": "https://talksport.com/football/4795161/transfer-news-rumours-live-january-done-deal/",
-     "pub": "2026-12-31T09:26+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Man United finally agree SEVEN-FIGURE deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract with significant sell-on clause three months after walking out on Old Trafford club",
-     "url": "https://www.dailymail.com/sport/football/article-16404413/man-united-real-madrid-jj-gabriel.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T19:35+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Man Utd end JJ Gabriel transfer saga as agreement finally reached with Real Madrid",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-jj-gabriel-real-38028122",
-     "pub": "2026-12-31T16:45+00:00"
+     "titulo": "Arsenal need backing in January - and this time Andrea Berta can't afford to get it wrong",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-january-transfer-window-news-38026235",
+     "pub": "2026-12-31T10:41+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "JJ Gabriel sends a message to Real Madrid fans after transfer: ‘I know what this badge means’",
-     "url": "https://sports.yahoo.com/soccer/articles/jj-gabriel-sends-message-real-185000864.html",
-     "pub": "2026-12-31T18:50+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
-     "pub": "2026-12-31T16:28+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Oficial: JJ Gabriel, al Real Madrid",
-     "url": "https://as.com/futbol/primera-rfef/oficial-jj-gabriel-al-real-madrid-f202612-n/",
-     "pub": "2026-12-31T17:05+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "El vídeo con el que JJ Gabriel celebra su fichaje por el Real Madrid: “Cumplo un sueño”",
-     "url": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v/",
-     "pub": "2026-12-31T17:26+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "JJ Gabriel, perla inglesa y gran promesa del fútbol mundial, ya es jugador del Real Madrid",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWRCMHIyMlZlYnNyTFV3WTBHaXB2SXhGREJRVnpDQWJmM2I1OTFlSHU0M1lQTXg1dm9uaTVkc3dFZTlCWXVQUGRSM0dWRTRJbERGLVhSM0dnOE5GSlF0ZXVUUnZrRnRLbk5ZWDdvWk1BcmRKSnI1VURtcXNGUjlaMEk0eHZFdGNuUmVJREpqNVU5UFlqVmxud1VZS3VCb1hZaUdfZVZ5dUEySEJHeWpwWG5wbF93X25kWFVvSFZSVmNoZU5yVnlVR1hlQ0JIbUk?oc=5",
-     "pub": "2026-12-31T18:31+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "El Real Madrid hace oficial el fichaje de JJ Gabriel, la nueva perla del fútbol mundial",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjhFOUlUU19TZFZ3ZHdNSFhuNWEwQVVEZEwwQ2I2YTJHS0ZOYW5yYnFrck1oSnZYN2hoeGVsVk01dkhVdUIzMExDdUJJSENPdzFqZ3lnWlg5N3FjcDMydmJkWVVlWmpwYkdUUXhTWm4zZWcwWEltNXBHQm9QdVd4enNxb1drbXhmQW5yQWlkbGpPc0dxY1N3ejRiM25lMzU2MTJSNnd2OGw2Znlma3hPRTRnUDNfOHdyMWM1aHpHZE1lLU52RjFIUkdtQlY?oc=5",
-     "pub": "2026-12-31T18:30+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Villa",
-   "medios": 12,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Football Italia",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Ole",
-    "Sky Sports",
-    "Telegraph",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Sky Sports",
-     "titulo": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-     "url": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-     "pub": "2026-12-31T09:10+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa",
-     "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-     "pub": "2026-12-31T13:50+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
-     "url": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
-     "pub": "2026-12-31T12:33+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Rose on fitness, facing Villa and Pinto rumours",
-     "url": "https://sports.yahoo.com/soccer/articles/rose-fitness-facing-villa-pinto-134942314.html",
-     "pub": "2026-12-31T13:49+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Video: Chiesa nets first Premier League goal in 15 months in Aston Villa 2-5 Liverpool",
-     "url": "https://football-italia.net/video-chiesa-first-prem-goal-in-15-months/",
-     "pub": "2026-12-31T09:45+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Nouvelles rassurantes pour Bradley Barcola après sa sortie sur blessure contre Aston Villa",
-     "url": "https://www.lequipe.fr/Football/Actualites/Nouvelles-rassurantes-pour-bradley-barcola-apres-sa-sortie-sur-blessure-contre-aston-villa/1754007#at_medium=RSS_feeds",
-     "pub": "2026-12-31T13:17+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "« From North to South », instantanés d'Angleterre du nord au sud : autour de Villa Park, le goût du danger",
-     "url": "https://www.lequipe.fr/Football/Actualites/-from-north-to-south-instantanes-d-angleterre-du-nord-au-sud-autour-de-villa-park-le-gout-du-danger/1753910#at_medium=RSS_feeds",
-     "pub": "2026-12-31T05:00+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Aston Villa va casser le prêt d’Alejandro Garnacho",
-     "url": "https://www.footmercato.net/a5063897476161106691-aston-villa-va-casser-le-pret-dalejandro-garnacho",
-     "pub": "2026-12-31T11:50+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-     "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-     "pub": "2026-12-31T16:00+00:00"
-    },
-    {
-     "medio": "Telegraph",
-     "titulo": "Liverpool stage stunning comeback after red card triggers Villa implosion",
-     "url": "https://www.telegraph.co.uk/football/2026/12/30/aston-villa-vs-liverpool-live-score-latest-premier-league/",
-     "pub": "2026-12-31T07:09+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Florian Wirtz sends message to Liverpool fans after Aston Villa masterclass",
-     "url": "https://sports.yahoo.com/soccer/articles/florian-wirtz-sends-message-liverpool-195000884.html",
-     "pub": "2026-12-31T19:50+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barkley And Alysson To Start | 4-2-3-1 Aston Villa Predicted Lineup Vs Bournemouth",
-     "url": "https://sports.yahoo.com/soccer/articles/barkley-alysson-start-4-2-190000984.html",
-     "pub": "2026-12-31T19:00+00:00"
+     "medio": "Planet Football",
+     "titulo": "Premier League table of VAR errors 2026-27: Arsenal have had the luck, Man City worst off…",
+     "url": "https://www.planetfootball.com/premier-league/premier-league-table-of-var-errors-2026-27",
+     "pub": "2026-12-31T13:05+00:00"
     }
    ]
   },
   {
    "tema": "Leeds",
-   "medios": 11,
+   "medios": 13,
    "lista_medios": [
     "BBC",
     "Daily Mail",
     "Foot Mercato",
     "Football365",
+    "FourFourTwo",
     "Google News EN",
     "Guardian",
     "Kicker",
     "L'Equipe",
+    "Mundo Deportivo",
     "Planet Football",
     "Sky Sports",
     "Yahoo"
@@ -477,8 +291,102 @@
    ]
   },
   {
+   "tema": "Gabriel",
+   "medios": 13,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Daily Mail",
+    "Foot Mercato",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Record",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-31T21:30+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T16:28+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+     "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+     "pub": "2026-12-31T17:43+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+     "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+     "pub": "2026-12-31T16:14+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Man United finally agree SEVEN-FIGURE deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract with significant sell-on clause three months after walking out on Old Trafford club",
+     "url": "https://www.dailymail.com/sport/football/article-16404413/man-united-real-madrid-jj-gabriel.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T19:35+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Man Utd end JJ Gabriel transfer saga as agreement finally reached with Real Madrid",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-jj-gabriel-real-38028122",
+     "pub": "2026-12-31T16:45+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "JJ Gabriel sends a message to Real Madrid fans after transfer: ‘I know what this badge means’",
+     "url": "https://sports.yahoo.com/soccer/articles/jj-gabriel-sends-message-real-185000864.html",
+     "pub": "2026-12-31T18:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
+     "pub": "2026-12-31T16:28+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Oficial: JJ Gabriel, al Real Madrid",
+     "url": "https://as.com/futbol/primera-rfef/oficial-jj-gabriel-al-real-madrid-f202612-n/",
+     "pub": "2026-12-31T17:05+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "El vídeo con el que JJ Gabriel celebra su fichaje por el Real Madrid: “Cumplo un sueño”",
+     "url": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v/",
+     "pub": "2026-12-31T17:26+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "JJ Gabriel, perla inglesa y gran promesa del fútbol mundial, ya es jugador del Real Madrid",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWRCMHIyMlZlYnNyTFV3WTBHaXB2SXhGREJRVnpDQWJmM2I1OTFlSHU0M1lQTXg1dm9uaTVkc3dFZTlCWXVQUGRSM0dWRTRJbERGLVhSM0dnOE5GSlF0ZXVUUnZrRnRLbk5ZWDdvWk1BcmRKSnI1VURtcXNGUjlaMEk0eHZFdGNuUmVJREpqNVU5UFlqVmxud1VZS3VCb1hZaUdfZVZ5dUEySEJHeWpwWG5wbF93X25kWFVvSFZSVmNoZU5yVnlVR1hlQ0JIbUk?oc=5",
+     "pub": "2026-12-31T18:31+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "El Real Madrid hace oficial el fichaje de JJ Gabriel, la nueva perla del fútbol mundial",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjhFOUlUU19TZFZ3ZHdNSFhuNWEwQVVEZEwwQ2I2YTJHS0ZOYW5yYnFrck1oSnZYN2hoeGVsVk01dkhVdUIzMExDdUJJSENPdzFqZ3lnWlg5N3FjcDMydmJkWVVlWmpwYkdUUXhTWm4zZWcwWEltNXBHQm9QdVd4enNxb1drbXhmQW5yQWlkbGpPc0dxY1N3ejRiM25lMzU2MTJSNnd2OGw2Znlma3hPRTRnUDNfOHdyMWM1aHpHZE1lLU52RjFIUkdtQlY?oc=5",
+     "pub": "2026-12-31T18:30+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Traum vom Ballon d'Or: Hochbegabter Gabriel schließt sich Real Madrid an",
+     "url": "https://www.kicker.de/traum-vom-ballon-d-or-hochbegabter-gabriel-schliesst-sich-real-madrid-an-1272588/artikel#omrss",
+     "pub": "2026-12-31T17:15+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Pochettino",
-   "medios": 11,
+   "medios": 12,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -488,9 +396,10 @@
     "Guardian",
     "L'Equipe",
     "Mirror",
+    "Mundo Deportivo",
     "Sky Sports",
-    "Telegraph",
-    "Yahoo"
+    "Yahoo",
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
@@ -519,18 +428,6 @@
      "pub": "2026-12-31T09:49+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "It could take time for Man United to find their difference-makers in the transfer market: NATHAN SALT on how Mauricio Pochettino is stopping chaos for now - with double sessions, new accountability and keeping cool",
-     "url": "https://www.dailymail.com/sport/football/article-16396251/training-Mauricio-Pochettino-defensive-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T07:27+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd news: Negotiations underway for £40m move as Pochettino warned over ‘panic buy’",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfer-news-kelly-38024888",
-     "pub": "2026-12-31T05:00+00:00"
-    },
-    {
      "medio": "Yahoo",
      "titulo": "Mauricio Pochettino makes Man United transfer demand after Sunderland win",
      "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-makes-man-united-125000350.html",
@@ -543,18 +440,6 @@
      "pub": "2026-12-31T13:26+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Pochettino : « Je suis tellement heureux pour les joueurs »",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-pochettino-je-suis-tellement-heureux-pour-les-joueurs/20248478#at_medium=RSS_feeds",
-     "pub": "2026-12-31T08:33+00:00"
-    },
-    {
-     "medio": "Telegraph",
-     "titulo": "Man Utd’s 2027 already looks better than 2026 as Pochettino revival has lift-off",
-     "url": "https://www.telegraph.co.uk/football/2026/12/30/man-utd-vs-sunderland-live-score-latest-premier-league/",
-     "pub": "2026-12-31T07:58+00:00"
-    },
-    {
      "medio": "Football365",
      "titulo": "Gary Neville makes huge Man Utd relegation claim as he issues clear verdict on Mauricio Pochettino",
      "url": "https://www.football365.com/news/gary-neville-huge-man-utd-relegation-claim-issues-clear-verdict-mauricio-pochettino",
@@ -565,380 +450,129 @@
      "titulo": "Now not the time for Shaw and Maguire contract talks - Pochettino",
      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
      "pub": "2027-01-01T14:09+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Man",
-   "medios": 11,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "ESPN",
-    "Football365",
-    "Google News EN",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports",
-    "Telegraph",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Man Utd have clicked under Pochettino - Mainoo",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T12:00+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "How Pochettino has reawakened Man Utd's difference-makers",
-     "url": "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-     "pub": "2026-12-31T12:00+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "After a frustrating year, Man United finally have reason for hope in 2027",
-     "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
-     "pub": "2026-12-31T09:11+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Key transfer questions Man United must answer this January",
-     "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-     "pub": "2026-12-31T10:32+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Pochettino: Man United still need signings despite easing relegation fears",
-     "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-     "pub": "2026-12-31T13:50+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Transfer rumors, news: Man United want Besiktas striker Vlahovic",
-     "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-     "pub": "2026-12-31T09:48+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Harry Maguire's 'exaggerated falling' is called out by the Premier League's refereeing decisions panel: Man United star rapped over 'incorrect' Arsenal penalty, hours after he went down for another spot kick",
-     "url": "https://www.dailymail.com/sport/football/article-16403887/harry-maguire-premier-league-referee-arsenal-penalty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T12:35+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to Chelsea and Man United: ISAAN KHAN",
-     "url": "https://www.dailymail.com/sport/football/article-16397377/Inside-curious-case-Myles-Lewis-Skelly-successive-snub-mystery-surrounding-Arsenal-future-ISAAN-KHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T08:10+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "It could take time for Man United to find their difference-makers in the transfer market: NATHAN SALT on how Mauricio Pochettino is stopping chaos for now - with double sessions, new accountability and keeping cool",
-     "url": "https://www.dailymail.com/sport/football/article-16396251/training-Mauricio-Pochettino-defensive-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T07:27+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
-     "pub": "2026-12-31T12:30+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd transfer target spotted at Old Trafford hours ahead of January window",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-united-ruben-van-bommel-38026028",
-     "pub": "2026-12-31T09:39+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-van-bommel-38025678",
-     "pub": "2026-12-31T07:49+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Dowman",
-   "medios": 11,
-   "lista_medios": [
-    "BBC",
-    "ESPN",
-    "Foot Mercato",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Arsenal's Dowman signs first professional contract",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T12:01+00:00"
     },
     {
      "medio": "Guardian",
-     "titulo": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-     "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-     "pub": "2026-12-31T13:13+00:00"
+     "titulo": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+     "url": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+     "pub": "2027-01-01T14:00+00:00"
     },
     {
-     "medio": "Sky Sports",
-     "titulo": "Dowman signs first professional Arsenal contract after turning 17",
-     "url": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
-     "pub": "2026-12-31T12:00+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal",
-     "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
-     "pub": "2026-12-31T13:50+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Thanks Paul! Mauricio Pochettino hails ex-Man United star Pogba after he called out club legends for 'killing' his players with brutal punditry criticism",
+     "url": "https://www.dailymail.com/sport/football/article-16405271/Pochettino-Man-United-Pogba-killing-players.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T14:24+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Arsenal confirm Max Dowman contract after young star's record-breaking year",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-max-dowman-signs-contract-38026342",
-     "pub": "2026-12-31T12:00+00:00"
+     "titulo": "Man Utd ‘close in on transfer’ as Mauricio Pochettino intervenes in PSG revenge mission",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfer-news-psg-38029062",
+     "pub": "2027-01-01T09:11+00:00"
     },
     {
-     "medio": "Planet Football",
-     "titulo": "Top 10 teenagers who gained the most value in 2026: Yamal, Vuskovic, Dowman…",
-     "url": "https://www.planetfootball.com/lists-and-rankings/top-teenagers-biggest-market-value-gains-2026",
-     "pub": "2026-12-31T09:13+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Now is the time for Arteta to release Dowman",
-     "url": "https://sports.yahoo.com/soccer/articles/now-time-arteta-release-dowman-142659697.html",
-     "pub": "2026-12-31T14:26+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Arsenal midfielder Max Dowman signs first professional contract on 17th birthday",
-     "url": "https://sports.yahoo.com/soccer/articles/arsenal-midfielder-max-dowman-signs-133643625.html",
-     "pub": "2026-12-31T13:36+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "What football thinks of Max Dowman, the boy born to glide: ‘It’s freakish’",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFdqLU56SElma0plZGN2MUFsejQ0ampjOE9vaHoxZzVWQmJ6UnRVQjd1RnBkMHBJQnktZUtnUVJVM0sySmdIOTJsQnREcHJIaDF3NGRRT2RYNzVMUURPajJSRGJ6dVJrb3JkRm55eXpsLUdPZU16V09GY0VFNV9IREtQbjQzQkFINnZhY0ozZW1XZ2FROTFV?oc=5",
-     "pub": "2026-12-31T12:15+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Max Dowman signe son premier contrat pro avec Arsenal le jour de ses 17 ans",
-     "url": "https://www.lequipe.fr/Football/Actualites/Max-dowman-signe-son-premier-contrat-pro-avec-arsenal-le-jour-de-ses-17-ans/1754018#at_medium=RSS_feeds",
-     "pub": "2026-12-31T13:57+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal annonce la signature du premier contrat pro de Max Dowman",
-     "url": "https://www.footmercato.net/a3446168140850720810-arsenal-annonce-la-signature-du-premier-contrat-pro-de-max-dowman",
-     "pub": "2026-12-31T12:17+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Transfer news LIVE: Real Madrid agree JJ Gabriel deal, Dowman signs pro Arsenal contract, Chelsea face Scott competition",
-     "url": "https://talksport.com/football/4795161/transfer-news-rumours-live-january-done-deal/",
-     "pub": "2026-12-31T09:26+00:00"
+     "medio": "Mirror",
+     "titulo": "The 10 Man Utd transfers set to happen this month if Mauricio Pochettino gets his way",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-transfer-news-january-38027241",
+     "pub": "2027-01-01T06:30+00:00"
     }
    ]
   },
   {
-   "tema": "Liverpool",
-   "medios": 11,
+   "tema": "Everton",
+   "medios": 12,
    "lista_medios": [
+    "BBC",
     "Daily Mail",
-    "Foot Mercato",
-    "Football Italia",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "Mirror",
-    "Sky Sports",
-    "Telegraph",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
-     "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
-     "pub": "2026-12-31T12:05+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-     "url": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-     "pub": "2026-12-31T09:10+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool",
-     "url": "https://www.mirror.co.uk/sport/football/news/januarys-blood-red-celebrates-40th-38026545",
-     "pub": "2026-12-31T11:09+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Unai Emery launches angry rant after red card vs Liverpool as apology issued",
-     "url": "https://www.mirror.co.uk/sport/football/news/unai-emery-liverpool-aston-villa-38025968",
-     "pub": "2026-12-31T10:53+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-van-bommel-38025678",
-     "pub": "2026-12-31T07:49+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Liverpool news: Andoni Iraola approves £42m deal with star to arrive next week",
-     "url": "https://www.mirror.co.uk/sport/football/news/liverpool-transfer-news-latest-january-38024856",
-     "pub": "2026-12-31T05:30+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
-     "url": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
-     "pub": "2026-12-31T12:50+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
-     "url": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
-     "pub": "2026-12-31T12:33+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January",
-     "url": "https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january",
-     "pub": "2026-12-31T11:55+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool to launch formal offer after €70m star agrees to join in January",
-     "url": "https://www.football365.com/news/liverpool-formal-offer-e70m-lamine-camara-agrees-join-january",
-     "pub": "2026-12-31T10:23+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-     "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-     "pub": "2026-12-31T09:09+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
-     "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
-     "pub": "2026-12-31T08:50+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Manchester",
-   "medios": 11,
-   "lista_medios": [
-    "Foot Mercato",
     "Football365",
     "FourFourTwo",
     "Google News EN",
     "Guardian",
-    "Infobae",
     "L'Equipe",
+    "Mirror",
     "Mundo Deportivo",
-    "Record",
-    "Yahoo",
-    "talkSPORT"
+    "Planet Football",
+    "Sky Sports",
+    "Yahoo"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
     {
-     "medio": "FourFourTwo",
-     "titulo": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
-     "url": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
-     "pub": "2026-12-31T14:00+00:00"
+     "medio": "L'Equipe",
+     "titulo": "Mercato : Everton a fait une offre pour Ola Aina",
+     "url": "https://www.lequipe.fr/Football/Actualites/Mercato-everton-a-fait-une-offre-pour-ola-aina/1753997#at_medium=RSS_feeds",
+     "pub": "2026-12-31T11:52+00:00"
     },
     {
-     "medio": "FourFourTwo",
-     "titulo": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
-     "url": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
-     "pub": "2026-12-31T07:00+00:00"
+     "medio": "BBC",
+     "titulo": "Everton to open talks with Espanyol striker Fernandez",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T20:03+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Manchester City and Infantino among 2026 villains of football as heroes crowned too",
-     "url": "https://www.football365.com/news/2026-heroes-villains-infantino-bellingham-man-city",
-     "pub": "2026-12-31T08:12+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Manchester City Set to Beat Barcelona and Premier League Rivals to Spanish Centre-Back in 2027",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-set-beat-barcelona-140000885.html",
-     "pub": "2026-12-31T14:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "AC Milan seriously considering move for Manchester United winger Amad Diallo",
-     "url": "https://sports.yahoo.com/soccer/articles/ac-milan-seriously-considering-move-135300896.html",
-     "pub": "2026-12-31T13:53+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester City : Donnarumma prêt à faire une croix sur des millions pour l’Inter",
-     "url": "https://www.footmercato.net/a7063897645630969879-manchester-city-donnarumma-pret-a-faire-une-croix-sur-des-millions-pour-linter",
-     "pub": "2026-12-31T09:37+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Manchester United : tout le monde retourne sa veste sur Marcus Rashford",
-     "url": "https://www.footmercato.net/a2161010333312095793-manchester-united-marcus-rashford-est-en-train-de-fermer-des-bouches",
-     "pub": "2026-12-31T07:43+00:00"
+     "medio": "BBC",
+     "titulo": "Everton aiming to have new owners by summer 2027",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T17:01+00:00"
     },
     {
      "medio": "Guardian",
-     "titulo": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-     "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-     "pub": "2026-12-31T17:43+00:00"
+     "titulo": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+     "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+     "pub": "2026-12-31T21:00+00:00"
     },
     {
-     "medio": "talkSPORT",
-     "titulo": "Brighton v Manchester United LIVE commentary and team news for New Year clash",
-     "url": "https://talksport.com/football/4795657/brighton-v-manchester-united-live-commentary-teams-score/",
-     "pub": "2026-12-31T13:10+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Everton expect to have new owners lined up within months - with multiple parties showing interest after Americans announced plans to sell",
+     "url": "https://www.dailymail.com/sport/football/article-16404325/everton-new-owners-sell-february.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T19:42+00:00"
     },
     {
-     "medio": "talkSPORT",
-     "titulo": "2026 Calendar Year Table: Encouraging signs for Manchester United but not for Tottenham",
-     "url": "https://talksport.com/football/4795232/man-utd-premier-league-calendar-table-2026/",
-     "pub": "2026-12-31T12:15+00:00"
+     "medio": "Daily Mail",
+     "titulo": "Everton transfer briefing: The four signings David Moyes wants in January, latest on Roberto Fernandez hunt as three rivals circle and the young star set to go on loan",
+     "url": "https://www.dailymail.com/sport/football/article-16401449/Everton-transfer-news-Moyes-Fernandez.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T21:21+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Everton takeover timeline revealed as David Moyes explains January transfer plans",
+     "url": "https://www.mirror.co.uk/sport/football/news/everton-takeover-timeline-january-transfers-38028367",
+     "pub": "2026-12-31T18:13+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Everton offer to pay Roberto Fernandez release clause as Man Utd, Arsenal chances of hijack revealed",
+     "url": "https://www.football365.com/news/everton-offer-pay-fernandez-release-clause-man-utd-arsenal-chances-hijack-revealed",
+     "pub": "2026-12-31T19:12+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
+     "url": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
+     "pub": "2026-12-31T18:24+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Manchester United reject loan approaches from Juventus and Roma for Patrick Dorgu",
-     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-reject-loan-approaches-202700964.html",
-     "pub": "2026-12-31T20:27+00:00"
+     "titulo": "Everton Raise The Stakes Over £12.5m Defender: Would He End Moyes’ Right-Back Headache?",
+     "url": "https://sports.yahoo.com/soccer/articles/everton-raise-stakes-over-12-210000439.html",
+     "pub": "2026-12-31T21:00+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Dalot To Play From The Start | 4-2-3-1 Manchester United Predicted Lineup Vs Brighton",
-     "url": "https://sports.yahoo.com/soccer/articles/dalot-play-start-4-2-184500962.html",
-     "pub": "2026-12-31T18:45+00:00"
+     "titulo": "Gudmundsson To Start, Rodon On The Bench | 3-4-2-1 Leeds United Predicted Lineup Vs Everton",
+     "url": "https://sports.yahoo.com/soccer/articles/gudmundsson-start-rodon-bench-3-183000412.html",
+     "pub": "2026-12-31T18:30+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "'The toughest year yet': Jack Grealish opens up on nightmare 2026 marred by injury hell, England World Cup heartache and Everton disciplinary exile",
+     "url": "https://www.dailymail.com/sport/football/article-16405377/toughest-year-Jack-Grealish-nightmare-2026-marred-injury-hell-England-World-Cup-heartache-Everton-disciplinary-exile.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T10:39+00:00"
     }
    ]
   },
   {
    "tema": "Chelsea",
-   "medios": 10,
+   "medios": 11,
    "lista_medios": [
     "BBC",
     "Daily Mail",
@@ -946,6 +580,7 @@
     "Football365",
     "FourFourTwo",
     "Google News EN",
+    "L'Equipe",
     "Mirror",
     "Yahoo",
     "ge.globo",
@@ -958,18 +593,6 @@
      "titulo": "Alonso praises 'massive impact' of Rogers after goal in Chelsea rout",
      "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
      "pub": "2026-12-31T13:50+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "ESPN ScoutCenter: Which midfielder should Chelsea sign to replace Fernández?",
-     "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-     "pub": "2026-12-31T09:13+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to Chelsea and Man United: ISAAN KHAN",
-     "url": "https://www.dailymail.com/sport/football/article-16397377/Inside-curious-case-Myles-Lewis-Skelly-successive-snub-mystery-surrounding-Arsenal-future-ISAAN-KHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T08:10+00:00"
     },
     {
      "medio": "Mirror",
@@ -1002,12 +625,6 @@
      "pub": "2026-12-31T10:59+00:00"
     },
     {
-     "medio": "talkSPORT",
-     "titulo": "Transfer news LIVE: Real Madrid agree JJ Gabriel deal, Dowman signs pro Arsenal contract, Chelsea face Scott competition",
-     "url": "https://talksport.com/football/4795161/transfer-news-rumours-live-january-done-deal/",
-     "pub": "2026-12-31T09:26+00:00"
-    },
-    {
      "medio": "Football365",
      "titulo": "Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed",
      "url": "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling",
@@ -1024,103 +641,122 @@
      "titulo": "Como rule out Ramón sale to Arsenal or Chelsea as Real Madrid wait",
      "url": "https://sports.yahoo.com/soccer/articles/como-rule-ram-n-sale-190000860.html",
      "pub": "2026-12-31T19:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Chelsea ready to make move to sign 18-year-old forward",
+     "url": "https://sports.yahoo.com/soccer/articles/chelsea-ready-move-sign-18-185000909.html",
+     "pub": "2026-12-31T18:50+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Estêvão fica fora de jogo do Chelsea por decisão técnica de Xabi Alonso",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/31/estevao-fica-fora-de-jogo-do-chelsea-por-decisao-tecnica-de-xabi-alonso.ghtml",
+     "pub": "2026-12-31T16:29+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "'Do I hit team-mates? Not anymore': Former Chelsea and Man City target Mike Maignan reveals 'uncontrollable urges' force him to 'smash walls and TVs' in astonishing confession",
+     "url": "https://www.dailymail.com/sport/football/article-16405369/Mike-Maignan-uncontrollable-rage-AC-Milan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T11:42+00:00"
     }
    ]
   },
   {
-   "tema": "Yamal",
-   "medios": 10,
+   "tema": "Manchester",
+   "medios": 11,
    "lista_medios": [
-    "AS",
     "Foot Mercato",
-    "Football Italia",
-    "Google News ES",
-    "Kicker",
-    "Mirror",
+    "Football365",
+    "FourFourTwo",
+    "Google News EN",
+    "Guardian",
+    "Infobae",
+    "L'Equipe",
     "Mundo Deportivo",
-    "Planet Football",
+    "Record",
     "Yahoo",
-    "ge.globo"
+    "talkSPORT"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
     {
-     "medio": "Planet Football",
-     "titulo": "The top goalscorers for club & country in 2026 final rankings: Kane, Yamal, Mbappe, Raphinha…",
-     "url": "https://www.planetfootball.com/stats-tables/2026-top-scorers-europe-club-country-list",
-     "pub": "2026-12-31T11:23+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Top 10 teenagers who gained the most value in 2026: Yamal, Vuskovic, Dowman…",
-     "url": "https://www.planetfootball.com/lists-and-rankings/top-teenagers-biggest-market-value-gains-2026",
-     "pub": "2026-12-31T09:13+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Las imágenes de las vacaciones de Lamine Yamal en Dubai",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268695/imagenes-vacaciones-lamine-yamal-dubai.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Lamine Yamal cuelga todas las fotos de sus vacaciones navideñas en Dubai",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268693/lamine-yamal-cuelga-todas-fotos-vacaciones-navidenas-dubai.html",
-     "pub": ""
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Pio Esposito names Italy’s best footballer and argues ‘I’m not like Lamine Yamal’",
-     "url": "https://football-italia.net/pio-esposito-names-italys-best-footballer/",
-     "pub": "2026-12-31T09:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Les dossiers de Luis Campos font peur à l’Europe, bonne nouvelle pour Lamine Yamal",
-     "url": "https://www.footmercato.net/a8340512835847368172-les-dossiers-de-luis-campos-font-peur-a-leurope-bonne-nouvelle-pour-lamine-yamal",
-     "pub": "2026-12-31T09:30+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "David Raya uses Lamine Yamal example after Max Dowman signs Arsenal contract",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-news-raya-dowman-yamal-38027497",
-     "pub": "2026-12-31T17:00+00:00"
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "Jota Jordi desvela lo que le decían en el Barça sobre Lamine Yamal cuando tenía ocho años: \"Este va a ser el mejor jugador del mundo\"",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObk1lLWFtVW5EWFB5QjE2U0VpTkxRTkRIeGp2bTV4UXZzRTJmLXU0NG1kZXpZTFhuNjM4T2FTS0NUanMtcDlnTERUdXV3QnNEZk5SVWlKZHd0cDd3MG9IZ3FSMHhMLU5ELU85QzNKb2xOS20waWx2Q0xnZi1qYTEyQUlYd2ZXQzdEemFldTN6RlY2WDVtSUltSDhjVzBaWE12TjRQQWliOFNOQVnSAasBQVVfeXFMTVNrRGl5YTlqM1F1Sms2V01pSzdiV3lRVVlPc1FNMG9YcjhCZ3RRelBXMTZBRjlqWlpXY2E4d1N4d2JKcVBWdzB4TGVzekRLZy0xSUl5Sm1FSW9mWjdMZE5FX2p0LUZTN25IUmRzOGdEYUcxU2d4eGxqTkRCQk5PelpJaHVKSlVuTlduUVRNSGRDRGF5MDUwRDJlWm5CQjFFVkNEUG9uRFdrQ253?oc=5",
-     "pub": "2026-12-31T16:10+00:00"
+     "medio": "FourFourTwo",
+     "titulo": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
+     "url": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
+     "pub": "2026-12-31T14:00+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Hansi Flick ahead of Espanyol-Barcelona: Lamine Yamal could start",
-     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-ahead-espanyol-barcelona-131900532.html",
-     "pub": "2027-01-01T13:19+00:00"
+     "titulo": "Manchester City Set to Beat Barcelona and Premier League Rivals to Spanish Centre-Back in 2027",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-set-beat-barcelona-140000885.html",
+     "pub": "2026-12-31T14:00+00:00"
     },
     {
-     "medio": "AS",
-     "titulo": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
-     "url": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v/",
-     "pub": "2027-01-01T13:10+00:00"
+     "medio": "Yahoo",
+     "titulo": "AC Milan seriously considering move for Manchester United winger Amad Diallo",
+     "url": "https://sports.yahoo.com/soccer/articles/ac-milan-seriously-considering-move-135300896.html",
+     "pub": "2026-12-31T13:53+00:00"
     },
     {
-     "medio": "Kicker",
-     "titulo": "Barcelona kann wieder auf Lamine Yamal setzen",
-     "url": "https://www.kicker.de/barcelona-kann-wieder-auf-lamine-yamal-setzen-1285306/artikel#omrss",
-     "pub": "2027-01-01T14:15+00:00"
+     "medio": "Guardian",
+     "titulo": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+     "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+     "pub": "2026-12-31T17:43+00:00"
     },
     {
-     "medio": "ge.globo",
-     "titulo": "Yamal se recupera de lesão e volta ao Barcelona contra o Espanyol",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/yamal-se-recupera-de-lesao-e-volta-ao-barcelona-contra-o-espanyol.ghtml",
+     "medio": "talkSPORT",
+     "titulo": "Brighton v Manchester United LIVE commentary and team news for New Year clash",
+     "url": "https://talksport.com/football/4795657/brighton-v-manchester-united-live-commentary-teams-score/",
+     "pub": "2026-12-31T13:10+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "2026 Calendar Year Table: Encouraging signs for Manchester United but not for Tottenham",
+     "url": "https://talksport.com/football/4795232/man-utd-premier-league-calendar-table-2026/",
+     "pub": "2026-12-31T12:15+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Manchester United reject loan approaches from Juventus and Roma for Patrick Dorgu",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-reject-loan-approaches-202700964.html",
+     "pub": "2026-12-31T20:27+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Dalot To Play From The Start | 4-2-3-1 Manchester United Predicted Lineup Vs Brighton",
+     "url": "https://sports.yahoo.com/soccer/articles/dalot-play-start-4-2-184500962.html",
+     "pub": "2026-12-31T18:45+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
+     "pub": "2026-12-31T16:28+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Le Real Madrid et Manchester United s'accordent sur le transfert de la pépite JJ Gabriel",
+     "url": "https://www.lequipe.fr/Football/Actualites/Le-real-madrid-et-manchester-united-s-accordent-sur-le-transfert-de-la-pepite-jj-gabriel/1754074#at_medium=RSS_feeds",
+     "pub": "2026-12-31T17:29+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+     "url": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
      "pub": "2027-01-01T14:00+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+     "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+     "pub": "2027-01-01T00:00+00:00"
     }
    ]
   },
   {
    "tema": "Endrick",
-   "medios": 10,
+   "medios": 11,
    "lista_medios": [
     "AS",
     "Foot Mercato",
@@ -1129,6 +765,7 @@
     "Kicker",
     "L'Equipe",
     "Mundo Deportivo",
+    "Planet Football",
     "Record",
     "Yahoo",
     "ge.globo"
@@ -1210,18 +847,384 @@
    ]
   },
   {
+   "tema": "Sales",
+   "medios": 11,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Google News AR",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Yahoo"
+   ],
+   "primera_vez": "2027-01-01T21:47+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+     "pub": "2027-01-01T19:08+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+     "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+     "pub": "2027-01-01T16:51+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Brazilian star Arthur Sales, 24, dies just two weeks after suffering head injury in training",
+     "url": "https://www.dailymail.com/sport/football/article-16406009/Brazilian-star-Arthur-Sales-tragically-dies-24-suffering-head-injury-training.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T21:15+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Brazilian footballer Arthur Sales dies aged 24 after suffering head injury in training",
+     "url": "https://www.mirror.co.uk/sport/football/news/arthur-sales-dead-mamelodi-sundowns-38030369",
+     "pub": "2027-01-01T16:38+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Sales, 24, dies after suffering head injury in training",
+     "url": "https://sports.yahoo.com/soccer/articles/sales-24-dies-suffering-head-172513627.html",
+     "pub": "2027-01-01T19:08+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Arthur Sales dies aged 24 after suffering serious head injury in training",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XMko5TlpNQTVyX2RxdVJ1MjFsa1JOUEt1ZkVnM3RTSVBVZ2ZMZTd3MEQ3OUVuUVVsd05xdF9DWDJPSWJVNVVDakRiMHFNSkNKZGFTYnZ3T1BTTnVjRF9RZ1VxVGkxZlNh?oc=5",
+     "pub": "2027-01-01T17:25+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Las tragedias se ceban con el mundo del fútbol: muere el jugador de élite Arthur Sales a los 24 años",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcldlNElvVE80dVNPU2lCYS1BaTZMMUdCaGtiNkdQOEhaVnFxSVFiSTlKRjI0c0tLMGE0MFBaYkRSbmdmejdqWVdmblVCY1hOTjRaZUFaeFhqWVE4a1Q0cGVYTWgxNzZycWZVTEpVbk9PcWZQY3FVYVdNRGlVWlJ6UE1jQ3psbXhmckctVWt0YjdWYS1JdGx0UmtITERVUTFQLWc?oc=5",
+     "pub": "2027-01-01T17:37+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Tragedia en el fútbol: muere Arthur Sales (24 años) tras sufrir un golpe en la cabeza durante un entrenamiento",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmgycGN4TEh1OWhDUW1zX1JaM1VTQ1VZYVpwTXgwM2FWWm9TZk1lMEN5OGVaMVBobElWRWFoX29JNi1aYmlDTmN2cmI1WVkwWWZKMGd0MVFfUTVZTzI4OUk1LV9OQTNydUdxSFREQS1uejNRY3FfajhzVFFKeWp3dk5sMXA3WmN3T0FncUFVS0tya2xpTnVrNjhGUdIBoAFBVV95cUxOSHh4OVZuTERyXzhGYjg2NGp1UWg4c3BCZElTX0xlOXRPOHpUMHVwd0UyeW5USUVoVl8xbTM1aDdycDV4S0FhcUt1NUhqRXRBaWlMWFQzT3Z3RFg4czl4VVZRX0NrLTZEa0NtQmwzRDl3ZWpDU01BcXpEWnEtdGNuRHJQdERiaVFkT1Fuck9jVnZtS3Nuelp6LWlOeDdsejdD?oc=5",
+     "pub": "2027-01-01T18:17+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Nueva tragedia en el fútbol: muere Arthur Sales a los 24 años tras sufrir un golpe en la cabeza",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN0czR0U4ZENBUkNOU19qM1F5aUh1QnBPYk5DUEU4LTJyTkhuWWVPQW1YVy10a3ozTGZMVUJ6QTNfVkFQRDgxaThhdmIwcXZ0clkyQm93LUMtU1pueDdOSHBnSmJ3UnFQTGFxREZNb01vV0duckc0SG1jMktERS1ZazZ0UV9lUjlXOVRlN3J6bkNMMlk1UjZ0RWFQOXdIVTJxTmVMWmZZOWpzbGdFRmpfa1lyQVdVNXdFV2hyNnJ1czBvbmZYRUdjZ0dFblN1Q2hH?oc=5",
+     "pub": "2027-01-01T18:09+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Tragedia en el mundo del fútbol: muere Arthur Sales, de 24 años, tras sufrir un grave golpe en la cabeza",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTkQtWVdoMEdIUS1ERW9JSVJ0T2ZxZkZ1QlpRUWlJR3ZsdTdyTHpXTzBPYUdtTzVDT1dkOVNFVktnTDQ3N3JQUzZMOEVBWnJDME5QbHhzWElyS0JNRmRTUlZxVWJZczNkTVAtZFpyTjBjUTVIR0Jrd3JwSEFUS2JWazFoMFhjVmsyd2hER2RfOThJWl9VUExfZG1XQlRIcnRLcTJBRmxWbUI1eXhtMDZ4LVA0MTh0QjVDLVpJX1psUmlRT2hBSHZmWnVMUXc0MTZHbFN1Ng?oc=5",
+     "pub": "2027-01-01T16:33+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Mamelodi trauert um zweiten Profi binnen weniger Monate: Arthur Sales nach Trainingsunfall gestorben",
+     "url": "https://www.kicker.de/mamelodi-trauert-um-zweiten-profi-binnen-weniger-monate-arthur-sales-nach-trainingsunfall-gestorben-1285338/artikel#omrss",
+     "pub": "2027-01-01T17:26+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Arthur",
+   "medios": 11,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "Google News AR",
+    "Google News EN",
+    "Google News ES",
+    "Guardian",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Record"
+   ],
+   "primera_vez": "2027-01-01T21:47+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+     "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+     "pub": "2027-01-01T16:51+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Brazilian star Arthur Sales, 24, dies just two weeks after suffering head injury in training",
+     "url": "https://www.dailymail.com/sport/football/article-16406009/Brazilian-star-Arthur-Sales-tragically-dies-24-suffering-head-injury-training.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T21:15+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Brazilian footballer Arthur Sales dies aged 24 after suffering head injury in training",
+     "url": "https://www.mirror.co.uk/sport/football/news/arthur-sales-dead-mamelodi-sundowns-38030369",
+     "pub": "2027-01-01T16:38+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Arthur Sales dies aged 24 after suffering serious head injury in training",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XMko5TlpNQTVyX2RxdVJ1MjFsa1JOUEt1ZkVnM3RTSVBVZ2ZMZTd3MEQ3OUVuUVVsd05xdF9DWDJPSWJVNVVDakRiMHFNSkNKZGFTYnZ3T1BTTnVjRF9RZ1VxVGkxZlNh?oc=5",
+     "pub": "2027-01-01T17:25+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Otra tragedia en Brasil: muere Arthur a los 24 años",
+     "url": "https://as.com/futbol/internacional/otra-tragedia-en-brasil-muere-arthur-a-los-24-anos-f202701-n/",
+     "pub": "2027-01-01T16:58+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html",
+     "pub": ""
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Las tragedias se ceban con el mundo del fútbol: muere el jugador de élite Arthur Sales a los 24 años",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcldlNElvVE80dVNPU2lCYS1BaTZMMUdCaGtiNkdQOEhaVnFxSVFiSTlKRjI0c0tLMGE0MFBaYkRSbmdmejdqWVdmblVCY1hOTjRaZUFaeFhqWVE4a1Q0cGVYTWgxNzZycWZVTEpVbk9PcWZQY3FVYVdNRGlVWlJ6UE1jQ3psbXhmckctVWt0YjdWYS1JdGx0UmtITERVUTFQLWc?oc=5",
+     "pub": "2027-01-01T17:37+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Tragedia en el fútbol: muere Arthur Sales (24 años) tras sufrir un golpe en la cabeza durante un entrenamiento",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmgycGN4TEh1OWhDUW1zX1JaM1VTQ1VZYVpwTXgwM2FWWm9TZk1lMEN5OGVaMVBobElWRWFoX29JNi1aYmlDTmN2cmI1WVkwWWZKMGd0MVFfUTVZTzI4OUk1LV9OQTNydUdxSFREQS1uejNRY3FfajhzVFFKeWp3dk5sMXA3WmN3T0FncUFVS0tya2xpTnVrNjhGUdIBoAFBVV95cUxOSHh4OVZuTERyXzhGYjg2NGp1UWg4c3BCZElTX0xlOXRPOHpUMHVwd0UyeW5USUVoVl8xbTM1aDdycDV4S0FhcUt1NUhqRXRBaWlMWFQzT3Z3RFg4czl4VVZRX0NrLTZEa0NtQmwzRDl3ZWpDU01BcXpEWnEtdGNuRHJQdERiaVFkT1Fuck9jVnZtS3Nuelp6LWlOeDdsejdD?oc=5",
+     "pub": "2027-01-01T18:17+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Nueva tragedia en el fútbol: muere Arthur Sales a los 24 años tras sufrir un golpe en la cabeza",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN0czR0U4ZENBUkNOU19qM1F5aUh1QnBPYk5DUEU4LTJyTkhuWWVPQW1YVy10a3ozTGZMVUJ6QTNfVkFQRDgxaThhdmIwcXZ0clkyQm93LUMtU1pueDdOSHBnSmJ3UnFQTGFxREZNb01vV0duckc0SG1jMktERS1ZazZ0UV9lUjlXOVRlN3J6bkNMMlk1UjZ0RWFQOXdIVTJxTmVMWmZZOWpzbGdFRmpfa1lyQVdVNXdFV2hyNnJ1czBvbmZYRUdjZ0dFblN1Q2hH?oc=5",
+     "pub": "2027-01-01T18:09+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Tragedia en el mundo del fútbol: muere Arthur Sales, de 24 años, tras sufrir un grave golpe en la cabeza",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTkQtWVdoMEdIUS1ERW9JSVJ0T2ZxZkZ1QlpRUWlJR3ZsdTdyTHpXTzBPYUdtTzVDT1dkOVNFVktnTDQ3N3JQUzZMOEVBWnJDME5QbHhzWElyS0JNRmRTUlZxVWJZczNkTVAtZFpyTjBjUTVIR0Jrd3JwSEFUS2JWazFoMFhjVmsyd2hER2RfOThJWl9VUExfZG1XQlRIcnRLcTJBRmxWbUI1eXhtMDZ4LVA0MTh0QjVDLVpJX1psUmlRT2hBSHZmWnVMUXc0MTZHbFN1Ng?oc=5",
+     "pub": "2027-01-01T16:33+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Mamelodi trauert um zweiten Profi binnen weniger Monate: Arthur Sales nach Trainingsunfall gestorben",
+     "url": "https://www.kicker.de/mamelodi-trauert-um-zweiten-profi-binnen-weniger-monate-arthur-sales-nach-trainingsunfall-gestorben-1285338/artikel#omrss",
+     "pub": "2027-01-01T17:26+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Hospitalisé en urgence après une grave blessure à la tête, le joueur du Mamelodi Sundowns Arthur Sales est mort à 24 ans",
+     "url": "https://www.lequipe.fr/Football/Actualites/Hospitalise-en-urgence-apres-une-grave-blessure-a-la-tete-le-joueur-du-mamelodi-sundowns-arthur-sales-est-mort-a-24-ans/1754162#at_medium=RSS_feeds",
+     "pub": "2027-01-01T17:18+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Man",
+   "medios": 10,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "ESPN",
+    "Football365",
+    "Google News EN",
+    "Mirror",
+    "Planet Football",
+    "Sky Sports",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T12:00+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "How Pochettino has reawakened Man Utd's difference-makers",
+     "url": "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+     "pub": "2026-12-31T12:00+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Key transfer questions Man United must answer this January",
+     "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+     "pub": "2026-12-31T10:32+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Pochettino: Man United still need signings despite easing relegation fears",
+     "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+     "pub": "2026-12-31T13:50+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Transfer rumors, news: Man United want Besiktas striker Vlahovic",
+     "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+     "pub": "2026-12-31T09:48+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Harry Maguire's 'exaggerated falling' is called out by the Premier League's refereeing decisions panel: Man United star rapped over 'incorrect' Arsenal penalty, hours after he went down for another spot kick",
+     "url": "https://www.dailymail.com/sport/football/article-16403887/harry-maguire-premier-league-referee-arsenal-penalty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T12:35+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
+     "pub": "2026-12-31T12:30+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Premier League table of VAR errors 2026-27: Arsenal have had the luck, Man City worst off…",
+     "url": "https://www.planetfootball.com/premier-league/premier-league-table-of-var-errors-2026-27",
+     "pub": "2026-12-31T13:05+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Starting XI: Man Utd’s team from Sir Alex Ferguson’s final game in 2013",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-man-utds-xi-from-sir-alex-fergusons-final-game-in-2013",
+     "pub": "2026-12-31T13:05+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name Sir Alex Ferguson’s 30 most-used players at Man Utd?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-alex-fergusons-most-used-30-players-at-man-utd",
+     "pub": "2026-12-31T11:32+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name Man Utd’s top 25 assist makers under Sir Alex Ferguson?",
+     "url": "https://www.planetfootball.com/quizzes/man-utd-top-assist-makers-sir-alex-ferguson",
+     "pub": "2026-12-31T11:32+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Man Utd quiz: Every £10m+ signing made by Sir Alex Ferguson",
+     "url": "https://www.planetfootball.com/quizzes/man-utd-sir-alex-ferguson-every-10-million-player-signing",
+     "pub": "2026-12-31T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Villa",
+   "medios": 10,
+   "lista_medios": [
+    "Daily Mail",
+    "ESPN",
+    "Foot Mercato",
+    "Football365",
+    "Google News EN",
+    "Guardian",
+    "L'Equipe",
+    "Ole",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "ESPN",
+     "titulo": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa",
+     "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+     "pub": "2026-12-31T13:50+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+     "url": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+     "pub": "2026-12-31T12:33+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Rose on fitness, facing Villa and Pinto rumours",
+     "url": "https://sports.yahoo.com/soccer/articles/rose-fitness-facing-villa-pinto-134942314.html",
+     "pub": "2026-12-31T13:49+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Nouvelles rassurantes pour Bradley Barcola après sa sortie sur blessure contre Aston Villa",
+     "url": "https://www.lequipe.fr/Football/Actualites/Nouvelles-rassurantes-pour-bradley-barcola-apres-sa-sortie-sur-blessure-contre-aston-villa/1754007#at_medium=RSS_feeds",
+     "pub": "2026-12-31T13:17+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Aston Villa va casser le prêt d’Alejandro Garnacho",
+     "url": "https://www.footmercato.net/a5063897476161106691-aston-villa-va-casser-le-pret-dalejandro-garnacho",
+     "pub": "2026-12-31T11:50+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+     "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+     "pub": "2026-12-31T16:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Florian Wirtz sends message to Liverpool fans after Aston Villa masterclass",
+     "url": "https://sports.yahoo.com/soccer/articles/florian-wirtz-sends-message-liverpool-195000884.html",
+     "pub": "2026-12-31T19:50+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barkley And Alysson To Start | 4-2-3-1 Aston Villa Predicted Lineup Vs Bournemouth",
+     "url": "https://sports.yahoo.com/soccer/articles/barkley-alysson-start-4-2-190000984.html",
+     "pub": "2026-12-31T19:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "“It’s difficult” – Liverpool star opens up on recent struggles after Aston Villa win",
+     "url": "https://sports.yahoo.com/soccer/articles/difficult-liverpool-star-opens-recent-185000396.html",
+     "pub": "2026-12-31T18:50+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUEJNQTJFMXduQzFPMEdfZGZyNzk2NVJSVzVpNFM2U3lXT3hPY2pVSVJUY0tFQjNpdU41dkdMdlZiWHlfekh5MDNUaDdjekZvSnY0TlRCSEFwMGtiU2JidXNDY19MLTZvVXRHakIwdEFCU3pYNHV3MURlRE9KdVdIcEVVV1k1TzA1cmg4a0Y1SW9QdWFZZ1M1Q0tJTUFQX08yMi1BUTgwV0d0OW9lZDB0TjVuemQ5RzBwRU1DYjZFT296bTJEZDdLZDB2bEY1alhTN1g0RkpHSEVKaEpWRWNUTFE1cjFNM0VONE9ZZU9qYWxuWTgyeEE?oc=5",
+     "pub": "2026-12-31T21:02+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Villa latest: Emery hopeful club can continue progression in 2027",
+     "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+     "pub": "2027-01-01T13:31+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "The transfer window is OPEN! Roma look to offer Alejandro Garnacho escape from Aston Villa nightmare, the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Championship club",
+     "url": "https://www.dailymail.com/sport/football/article-16405611/Rayan-Ait-Nouri-Man-City-Saudi-Arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T15:11+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Lamine",
    "medios": 10,
    "lista_medios": [
     "AS",
     "Daily Mail",
-    "Foot Mercato",
-    "Football Italia",
     "Football365",
     "Google News ES",
     "Kicker",
+    "L'Equipe",
     "Mirror",
     "Mundo Deportivo",
+    "Planet Football",
     "Yahoo"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
@@ -1243,18 +1246,6 @@
      "titulo": "Lamine Yamal cuelga todas las fotos de sus vacaciones navideñas en Dubai",
      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268693/lamine-yamal-cuelga-todas-fotos-vacaciones-navidenas-dubai.html",
      "pub": ""
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Pio Esposito names Italy’s best footballer and argues ‘I’m not like Lamine Yamal’",
-     "url": "https://football-italia.net/pio-esposito-names-italys-best-footballer/",
-     "pub": "2026-12-31T09:30+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Les dossiers de Luis Campos font peur à l’Europe, bonne nouvelle pour Lamine Yamal",
-     "url": "https://www.footmercato.net/a8340512835847368172-les-dossiers-de-luis-campos-font-peur-a-leurope-bonne-nouvelle-pour-lamine-yamal",
-     "pub": "2026-12-31T09:30+00:00"
     },
     {
      "medio": "Daily Mail",
@@ -1297,6 +1288,18 @@
      "titulo": "Flick talks Lamine, Balde, Eric, Joan Garcia, De Jong, Christensen, Espart, Pesquer ahead of Espanyol vs Barcelona",
      "url": "https://sports.yahoo.com/soccer/articles/flick-talks-lamine-balde-eric-132100401.html",
      "pub": "2027-01-01T13:21+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Hansi Flick ahead of Espanyol-Barcelona: Lamine Yamal could start",
+     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-ahead-espanyol-barcelona-131900532.html",
+     "pub": "2027-01-01T13:19+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
+     "url": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n/",
+     "pub": "2027-01-01T13:24+00:00"
     }
    ]
   },
@@ -1375,6 +1378,90 @@
      "titulo": "Ranking every Leeds signing made by Daniel Farke from worst to best",
      "url": "https://www.planetfootball.com/leeds-united/daniel-farke-leeds-united-signings-ranked-worst-best",
      "pub": "2027-01-01T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Dowman",
+   "medios": 9,
+   "lista_medios": [
+    "BBC",
+    "ESPN",
+    "Foot Mercato",
+    "Google News EN",
+    "Guardian",
+    "L'Equipe",
+    "Mirror",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Arsenal's Dowman signs first professional contract",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T12:01+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+     "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+     "pub": "2026-12-31T13:13+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Dowman signs first professional Arsenal contract after turning 17",
+     "url": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+     "pub": "2026-12-31T12:00+00:00"
+    },
+    {
+     "medio": "ESPN",
+     "titulo": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal",
+     "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
+     "pub": "2026-12-31T13:50+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Arsenal confirm Max Dowman contract after young star's record-breaking year",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-max-dowman-signs-contract-38026342",
+     "pub": "2026-12-31T12:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Now is the time for Arteta to release Dowman",
+     "url": "https://sports.yahoo.com/soccer/articles/now-time-arteta-release-dowman-142659697.html",
+     "pub": "2026-12-31T14:26+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Arsenal midfielder Max Dowman signs first professional contract on 17th birthday",
+     "url": "https://sports.yahoo.com/soccer/articles/arsenal-midfielder-max-dowman-signs-133643625.html",
+     "pub": "2026-12-31T13:36+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "What football thinks of Max Dowman, the boy born to glide: ‘It’s freakish’",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFdqLU56SElma0plZGN2MUFsejQ0ampjOE9vaHoxZzVWQmJ6UnRVQjd1RnBkMHBJQnktZUtnUVJVM0sySmdIOTJsQnREcHJIaDF3NGRRT2RYNzVMUURPajJSRGJ6dVJrb3JkRm55eXpsLUdPZU16V09GY0VFNV9IREtQbjQzQkFINnZhY0ozZW1XZ2FROTFV?oc=5",
+     "pub": "2026-12-31T12:15+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Max Dowman signe son premier contrat pro avec Arsenal le jour de ses 17 ans",
+     "url": "https://www.lequipe.fr/Football/Actualites/Max-dowman-signe-son-premier-contrat-pro-avec-arsenal-le-jour-de-ses-17-ans/1754018#at_medium=RSS_feeds",
+     "pub": "2026-12-31T13:57+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Arsenal annonce la signature du premier contrat pro de Max Dowman",
+     "url": "https://www.footmercato.net/a3446168140850720810-arsenal-annonce-la-signature-du-premier-contrat-pro-de-max-dowman",
+     "pub": "2026-12-31T12:17+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "David Raya uses Lamine Yamal example after Max Dowman signs Arsenal contract",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-news-raya-dowman-yamal-38027497",
+     "pub": "2026-12-31T17:00+00:00"
     }
    ]
   },
@@ -1469,26 +1556,288 @@
    ]
   },
   {
-   "tema": "Everton",
+   "tema": "Alonso",
    "medios": 9,
    "lista_medios": [
-    "BBC",
-    "Daily Mail",
+    "AS",
+    "ESPN",
     "Football365",
-    "Google News EN",
     "Guardian",
+    "Kicker",
     "L'Equipe",
     "Mirror",
-    "Planet Football",
-    "Yahoo"
+    "Mundo Deportivo",
+    "ge.globo"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
     {
+     "medio": "ESPN",
+     "titulo": "Alonso praises 'massive impact' of Rogers after goal in Chelsea rout",
+     "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
+     "pub": "2026-12-31T13:50+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Estêvão fica fora de jogo do Chelsea por decisão técnica de Xabi Alonso",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/31/estevao-fica-fora-de-jogo-do-chelsea-por-decisao-tecnica-de-xabi-alonso.ghtml",
+     "pub": "2026-12-31T16:29+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+     "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+     "pub": "2027-01-01T13:00+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
+     "url": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
+     "pub": "2027-01-01T07:15+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "Marcos Alonso: “Hala Celta y Arriba España”",
+     "url": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
+     "pub": "2027-01-01T13:17+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Xabi Alonso saca la cara por su pupilo tras sonrojar a toda la afición: \"La disculpa fue necesaria\"",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20270101/1004268895/xabi-alonso-saca-cara-pupilo-sonrojar-toda-aficion-disculpa-necesaria.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Xabi Alonso reveals Wesley Fofana's fate after Chelsea star apologises to fans",
+     "url": "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-xabi-alonso-38030449",
+     "pub": "2027-01-01T18:27+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Polémica con Marcos Alonso ante del derbi contra el Deportivo: \"Arriba España\"",
+     "url": "https://www.mundodeportivo.com/futbol/celta-vigo/20270101/1004268913/polemica-marcos-alonso-derbi-deportivo-espana.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Xabi Alonso: Rogers wird \"mit Sicherheit noch besser werden\"",
+     "url": "https://www.kicker.de/xabi-alonso-rogers-wird-mit-sicherheit-noch-besser-werden-1285325/video#omrss",
+     "pub": "2027-01-01T15:03+00:00"
+    },
+    {
      "medio": "L'Equipe",
-     "titulo": "Mercato : Everton a fait une offre pour Ola Aina",
-     "url": "https://www.lequipe.fr/Football/Actualites/Mercato-everton-a-fait-une-offre-pour-ola-aina/1753997#at_medium=RSS_feeds",
-     "pub": "2026-12-31T11:52+00:00"
+     "titulo": "L'entraîneur de Chelsea Xabi Alonso a apprécié les excuses de Wesley Fofana et ferme la porte à un départ du joueur",
+     "url": "https://www.lequipe.fr/Football/Actualites/L-entraineur-de-chelsea-xabi-alonso-a-apprecie-les-excuses-de-wesley-fofana-et-ferme-la-porte-a-un-depart-du-joueur/1754157#at_medium=RSS_feeds",
+     "pub": "2027-01-01T16:55+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Yamal",
+   "medios": 9,
+   "lista_medios": [
+    "AS",
+    "Google News ES",
+    "Kicker",
+    "L'Equipe",
+    "Mirror",
+    "Mundo Deportivo",
+    "Planet Football",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "Planet Football",
+     "titulo": "The top goalscorers for club & country in 2026 final rankings: Kane, Yamal, Mbappe, Raphinha…",
+     "url": "https://www.planetfootball.com/stats-tables/2026-top-scorers-europe-club-country-list",
+     "pub": "2026-12-31T11:23+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Las imágenes de las vacaciones de Lamine Yamal en Dubai",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268695/imagenes-vacaciones-lamine-yamal-dubai.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Lamine Yamal cuelga todas las fotos de sus vacaciones navideñas en Dubai",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268693/lamine-yamal-cuelga-todas-fotos-vacaciones-navidenas-dubai.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "David Raya uses Lamine Yamal example after Max Dowman signs Arsenal contract",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-news-raya-dowman-yamal-38027497",
+     "pub": "2026-12-31T17:00+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Jota Jordi desvela lo que le decían en el Barça sobre Lamine Yamal cuando tenía ocho años: \"Este va a ser el mejor jugador del mundo\"",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObk1lLWFtVW5EWFB5QjE2U0VpTkxRTkRIeGp2bTV4UXZzRTJmLXU0NG1kZXpZTFhuNjM4T2FTS0NUanMtcDlnTERUdXV3QnNEZk5SVWlKZHd0cDd3MG9IZ3FSMHhMLU5ELU85QzNKb2xOS20waWx2Q0xnZi1qYTEyQUlYd2ZXQzdEemFldTN6RlY2WDVtSUltSDhjVzBaWE12TjRQQWliOFNOQVnSAasBQVVfeXFMTVNrRGl5YTlqM1F1Sms2V01pSzdiV3lRVVlPc1FNMG9YcjhCZ3RRelBXMTZBRjlqWlpXY2E4d1N4d2JKcVBWdzB4TGVzekRLZy0xSUl5Sm1FSW9mWjdMZE5FX2p0LUZTN25IUmRzOGdEYUcxU2d4eGxqTkRCQk5PelpJaHVKSlVuTlduUVRNSGRDRGF5MDUwRDJlWm5CQjFFVkNEUG9uRFdrQ253?oc=5",
+     "pub": "2026-12-31T16:10+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Hansi Flick ahead of Espanyol-Barcelona: Lamine Yamal could start",
+     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-ahead-espanyol-barcelona-131900532.html",
+     "pub": "2027-01-01T13:19+00:00"
+    },
+    {
+     "medio": "AS",
+     "titulo": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
+     "url": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v/",
+     "pub": "2027-01-01T13:10+00:00"
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Barcelona kann wieder auf Lamine Yamal setzen",
+     "url": "https://www.kicker.de/barcelona-kann-wieder-auf-lamine-yamal-setzen-1285306/artikel#omrss",
+     "pub": "2027-01-01T14:15+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Yamal se recupera de lesão e volta ao Barcelona contra o Espanyol",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/yamal-se-recupera-de-lesao-e-volta-ao-barcelona-contra-o-espanyol.ghtml",
+     "pub": "2027-01-01T14:00+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "8 incredible records Lamine Yamal could break in 2027 with Barcelona",
+     "url": "https://www.planetfootball.com/barcelona/records-lamine-yamal-could-break-2027",
+     "pub": "2027-01-01T16:28+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Cancelo, Pedri And Yamal To Start | 4-3-3 Barcelona Predicted Lineup Vs Espanyol",
+     "url": "https://sports.yahoo.com/soccer/articles/cancelo-pedri-yamal-start-4-193000275.html",
+     "pub": "2027-01-01T19:30+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Hansi Flick confirme la disponibilité de Lamine Yamal avec le Barça pour le derby face à l'Espanyol samedi : « Il est apte à être titulaire »",
+     "url": "https://www.lequipe.fr/Football/Actualites/Hansi-flick-confirme-la-disponibilite-de-lamine-yamal-avec-le-barca-pour-le-derby-face-a-l-espanyol-samedi-il-est-apte-a-etre-titulaire/1754140#at_medium=RSS_feeds",
+     "pub": "2027-01-01T15:52+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Liverpool",
+   "medios": 8,
+   "lista_medios": [
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Google News EN",
+    "Guardian",
+    "Mirror",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "Guardian",
+     "titulo": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
+     "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
+     "pub": "2026-12-31T12:05+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool",
+     "url": "https://www.mirror.co.uk/sport/football/news/januarys-blood-red-celebrates-40th-38026545",
+     "pub": "2026-12-31T11:09+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Unai Emery launches angry rant after red card vs Liverpool as apology issued",
+     "url": "https://www.mirror.co.uk/sport/football/news/unai-emery-liverpool-aston-villa-38025968",
+     "pub": "2026-12-31T10:53+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
+     "url": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
+     "pub": "2026-12-31T12:50+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+     "url": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+     "pub": "2026-12-31T12:33+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January",
+     "url": "https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january",
+     "pub": "2026-12-31T11:55+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool to launch formal offer after €70m star agrees to join in January",
+     "url": "https://www.football365.com/news/liverpool-formal-offer-e70m-lamine-camara-agrees-join-january",
+     "pub": "2026-12-31T10:23+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Fabrizio Romano rules out potential Liverpool January signing",
+     "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-rules-potential-liverpool-125000559.html",
+     "pub": "2026-12-31T12:50+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+     "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+     "pub": "2026-12-31T16:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to rescue Harvey Elliott from Valencia",
+     "url": "https://www.dailymail.com/sport/football/article-16403997/Liverpool-transfer-news-Camara-Minteh-Elliott.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T20:02+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
+     "url": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
+     "pub": "2026-12-31T18:45+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal now accelerate ‘priority’ deal after green light from Man Utd, Liverpool target",
+     "url": "https://www.football365.com/news/arsenal-now-accelerate-priority-deal-green-light-man-utd-liverpool-target",
+     "pub": "2026-12-31T17:48+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Espanyol",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "BBC",
+    "Google News ES",
+    "Guardian",
+    "L'Equipe",
+    "Mundo Deportivo",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "AS",
+     "titulo": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+     "url": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n/",
+     "pub": "2026-12-31T11:39+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El Espanyol cierra 2026 con un entrenamiento multitudinario antes del derbi",
+     "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261231/1004268650/espanyol-cierra-2026-entrenamiento-multitudinario-derbi.html",
+     "pub": ""
     },
     {
      "medio": "BBC",
@@ -1497,10 +1846,81 @@
      "pub": "2026-12-31T20:03+00:00"
     },
     {
-     "medio": "BBC",
-     "titulo": "Everton aiming to have new owners by summer 2027",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T17:01+00:00"
+     "medio": "Guardian",
+     "titulo": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+     "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+     "pub": "2026-12-31T21:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Hansi Flick’s big dilemma ahead of Barcelona’s derby showdown vs Espanyol",
+     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-big-dilemma-ahead-182400862.html",
+     "pub": "2026-12-31T18:24+00:00"
+    },
+    {
+     "medio": "Google News ES",
+     "titulo": "Horario, canal y dónde ver por TV el RCD Espanyol - FC Barcelona de LaLiga EA Sports: Primera división de fútbol",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR1UtMGVLQlJhbGRuOV81UkY3clJjWUkxZ1FEam4xbTZUOGxVOXFWNzdHQk42OUgxN3VkeGFDMkUyY2hnZlpJajNZNUhKRDlkTnA0YThUV0g5Y1lhRjItdW10NlJfVEx0ejBBZ0Z3bHVnUTQ2ZUtsVkRyTWtzbzRGU3lVZXI0Zm5LSXRyZ3RXUFNHTzdJaFFOQ2dheDh4TUF4STJtSGtrOVlIa3RaaFJ5Ni02Tm1kTWM4TkIxTGtkeUh2dlB3NVROa29va3lCUFg3dWNXenlKMDNFbVU5X1dvS09YTkRhVWRPUUJ2UEQyUW7SAf4BQVVfeXFMUGQ5al8waXJrTWFsaXIyYnM2azg4aDJHN2ZFdlUyZVc4MGV1SUtpWkxOaWxqUlhjanBjYkZsX2tSZHFlNXE1TnNkXzNLQl9CY1lBY3ZiODU0S1ZhSHFjaEVQZlVYbzJoVTNVRDR2TVc3OGhFN3VDTVV5dUFFMTZmZExncGYtWkxRM0hPZmQ1QzRaN1VLTGhEeFhDekdLTC1JMUgteDg1VWF1UjlJamp4YkRfZE1ibFN1WmZOR3hWNDNsUTdlRzVTN3d4U2pWakF1ZVN5a0VtRWo4Ql9ROF9Ua19zVFdRZ19JYmN3dnlTdXRyVDdHdWZTUjVhZE44TVE?oc=5",
+     "pub": "2026-12-31T18:11+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Koeman de passage à l'entraînement avant le derby contre l'Espanyol",
+     "url": "https://www.lequipe.fr/Football/Video/Liga-barca-koeman-de-passage-a-l-entrainement-du-barca-avant-le-derby-contre-l-espanyol/20248495#at_medium=RSS_feeds",
+     "pub": "2026-12-31T15:42+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona to wear traditional garnet and blue kit for Espanyol derby with red shorts",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-wear-traditional-garnet-blue-134000523.html",
+     "pub": "2027-01-01T13:40+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Flick talks Lamine, Balde, Eric, Joan Garcia, De Jong, Christensen, Espart, Pesquer ahead of Espanyol vs Barcelona",
+     "url": "https://sports.yahoo.com/soccer/articles/flick-talks-lamine-balde-eric-132100401.html",
+     "pub": "2027-01-01T13:21+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona and Espanyol to skip traditional directors’ lunch ahead of Catalan derby",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-espanyol-skip-traditional-directors-123000640.html",
+     "pub": "2027-01-01T12:30+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Rueda de prensa de Flick, en directo: última hora del Espanyol - Barcelona",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268661/rueda-prensa-flick-directo-ultima-hora-espanyol-barcelona.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Olmo vuelve al feudo del Espanyol, donde inició con golazo un 2026 imborrable",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268833/olmo.html",
+     "pub": ""
+    }
+   ]
+  },
+  {
+   "tema": "Roberto",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "Daily Mail",
+    "Foot Mercato",
+    "Football365",
+    "Guardian",
+    "Mundo Deportivo",
+    "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "AS",
+     "titulo": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+     "url": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n/",
+     "pub": "2026-12-31T11:39+00:00"
     },
     {
      "medio": "Guardian",
@@ -1510,21 +1930,9 @@
     },
     {
      "medio": "Daily Mail",
-     "titulo": "Everton expect to have new owners lined up within months - with multiple parties showing interest after Americans announced plans to sell",
-     "url": "https://www.dailymail.com/sport/football/article-16404325/everton-new-owners-sell-february.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T19:42+00:00"
-    },
-    {
-     "medio": "Daily Mail",
      "titulo": "Everton transfer briefing: The four signings David Moyes wants in January, latest on Roberto Fernandez hunt as three rivals circle and the young star set to go on loan",
      "url": "https://www.dailymail.com/sport/football/article-16401449/Everton-transfer-news-Moyes-Fernandez.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
      "pub": "2026-12-31T21:21+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Everton takeover timeline revealed as David Moyes explains January transfer plans",
-     "url": "https://www.mirror.co.uk/sport/football/news/everton-takeover-timeline-january-transfers-38028367",
-     "pub": "2026-12-31T18:13+00:00"
     },
     {
      "medio": "Football365",
@@ -1533,52 +1941,375 @@
      "pub": "2026-12-31T19:12+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
-     "url": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
-     "pub": "2026-12-31T18:24+00:00"
+     "medio": "Foot Mercato",
+     "titulo": "Ronaldo et Roberto Carlos rachètent un club ensemble",
+     "url": "https://www.footmercato.net/a1991345710415468309-ronaldo-et-roberto-carlos-rachetent-un-club-ensemble",
+     "pub": "2026-12-31T17:32+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Everton Raise The Stakes Over £12.5m Defender: Would He End Moyes’ Right-Back Headache?",
-     "url": "https://sports.yahoo.com/soccer/articles/everton-raise-stakes-over-12-210000439.html",
-     "pub": "2026-12-31T21:00+00:00"
+     "titulo": "Enzo Maresca Full of \"Nice Words\" For Roberto De Zerbi Before Tottenham Clash",
+     "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-full-nice-words-140200304.html",
+     "pub": "2027-01-01T14:02+00:00"
     },
     {
-     "medio": "Yahoo",
-     "titulo": "Gudmundsson To Start, Rodon On The Bench | 3-4-2-1 Leeds United Predicted Lineup Vs Everton",
-     "url": "https://sports.yahoo.com/soccer/articles/gudmundsson-start-rodon-bench-3-183000412.html",
-     "pub": "2026-12-31T18:30+00:00"
+     "medio": "Sky Sports",
+     "titulo": "'Oh Roberto!' - Cross STUNS Littler with clutch 137 to win opening set",
+     "url": "https://www.skysports.com/watch/video/13629230/world-darts-championship-rob-cross-stuns-luke-littler-with-clutch-137-out-to-win-opening-set",
+     "pub": "2027-01-01T21:07+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "'The toughest year yet': Jack Grealish opens up on nightmare 2026 marred by injury hell, England World Cup heartache and Everton disciplinary exile",
-     "url": "https://www.dailymail.com/sport/football/article-16405377/toughest-year-Jack-Grealish-nightmare-2026-marred-injury-hell-England-World-Cup-heartache-Everton-disciplinary-exile.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2027-01-01T10:39+00:00"
+     "medio": "AS",
+     "titulo": "Eder Sarabia: “Roberto quiere quedarse; es feliz y no tiene prisa”",
+     "url": "https://as.com/futbol/eder-sarabia-roberto-quiere-quedarse-es-feliz-y-no-tiene-prisa-f202701-n/",
+     "pub": "2027-01-01T15:35+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Eder Sarabia: \"Roberto Fernández quiere quedarse\"",
+     "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20270101/1004268909/eder-sarabia-roberto-fernandez-quiere-quedarse.html",
+     "pub": ""
     }
    ]
   },
   {
-   "tema": "Lewis-Skelly",
+   "tema": "Messi",
+   "medios": 8,
+   "lista_medios": [
+    "AS",
+    "Foot Mercato",
+    "Google News AR",
+    "Infobae",
+    "Mundo Deportivo",
+    "Ole",
+    "Yahoo",
+    "ge.globo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Messi reina en Estados Unidos y Paredes se corona como el nuevo 'Rey de América'",
+     "url": "https://www.mundodeportivo.com/futbol/internacional/20261231/1004268672/messi-reina-estados-unidos-paredes-corona-nuevo-rey-america.html",
+     "pub": ""
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Messi ata un fichaje para el Eldense: \"Literalmente lo llamó\"",
+     "url": "https://www.mundodeportivo.com/futbol/eldense/20261231/1004268644/messi-ata-fichaje-eldense-literalmente-llamo.html",
+     "pub": ""
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Leandro Paredes sacré meilleur joueur d’Amérique du Sud devant Lionel Messi",
+     "url": "https://www.footmercato.net/a6873655708661353220-leandro-paredes-sacre-meilleur-joueur-damerique-du-sud-devant-lionel-messi",
+     "pub": "2026-12-31T13:51+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "Lionel Messi no frena: se entrenó en Leones FC, el club de su familia que juega en la Primera C",
+     "url": "https://www.ole.com.ar/messi/lionel-messi-vacaciones-entreno-leones-fc-club-familia-jugara-primera-c-rosario_0_Ima1zfDcKH.html",
+     "pub": "2026-12-31T14:30+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
+     "url": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
+     "pub": "2026-12-31T12:39+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "La historia de Martín Pino, el goleador del fútbol argentino convocado por Messi",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjBLV1dOR1o3RWNZaWVZRmhKcVcyT0ZRS3B0MEU3bTE3cmszN25wSUJBcEY1dDdyOG0yV3lnWkFPYVBZMFdPMEJULS02YlBsWVkxVFhrZEx5Z1pvVEpGeHJ3cXNWRVhaS1hndFI4Tzg5eTdrNjVKQ1F6SjZKYmJGSnVPQUxJYzRBelBPSWIzUEw2YkJRUFlseklpOUFBeXBwM0JRa1E3TWNrRHUxNVRWUnhqZlNJakRpNVMw?oc=5",
+     "pub": "2026-12-31T14:02+00:00"
+    },
+    {
+     "medio": "ge.globo",
+     "titulo": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-veja-lista.ghtml",
+     "pub": "2026-12-31T11:55+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "El anuario de Olé: el 2026 en datos, con los tres títulos de Boca en 25 días, los dos de River, el adiós de Messi a la Selección, Colapinto, encuestas y todos los récords",
+     "url": "https://www.ole.com.ar/futbol-primera/ole-anuario-river-boca-belgrano-apertura-clausura-seleccion-messi-copaargentina-copasudamericana-var-lasleonas-faustinooro-francocolapinto-recopa-tablaanual_0_4H6dMLkxcR.html",
+     "pub": "2026-12-31T21:05+00:00"
+    },
+    {
+     "medio": "Ole",
+     "titulo": "El 2026 de Messi: la histórica despedida de la Selección, su Mundial récord y una temporada MVP en Inter Miami",
+     "url": "https://www.ole.com.ar/messi/lionel-messi-ano-fin-2027-seleccion-argentina-inter-miami_0_oxxZwHeSTK.html",
+     "pub": "2026-12-31T20:27+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
+     "url": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
+     "pub": "2026-12-31T18:22+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El desaforado grito del Kun Agüero tras el golazo de Messi en el triunfo de Argentina ante Jordania en el Mundial",
+     "url": "https://www.infobae.com/deportes/2026/06/28/la-reaccion-del-kun-aguero-tras-el-golazo-de-messi-en-el-triunfo-de-argentina-ante-jordania-en-el-mundial/",
+     "pub": "2026-12-31T17:24+00:00"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Mbappé convirtió dos goles en la victoria ante Irak, llegó a los 16 tantos y acecha a Messi como el máximo artillero de los Mundiales",
+     "url": "https://www.infobae.com/deportes/2026/06/23/mbappe-convirtio-dos-goles-en-la-victoria-ante-irak-llego-a-los-16-tantos-y-acecha-a-messi-como-el-maximo-artillero-de-los-mundiales/",
+     "pub": "2026-12-31T17:11+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Hull",
    "medios": 8,
    "lista_medios": [
     "Daily Mail",
-    "ESPN",
-    "Foot Mercato",
-    "Football365",
+    "Kicker",
     "L'Equipe",
     "Mirror",
+    "Mundo Deportivo",
+    "Record",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-31T21:30+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to rescue Harvey Elliott from Valencia",
+     "url": "https://www.dailymail.com/sport/football/article-16403997/Liverpool-transfer-news-Camara-Minteh-Elliott.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T20:02+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Angulo To Play From The Start | 3-4-2-1 Sunderland Predicted Lineup Vs Hull City",
+     "url": "https://sports.yahoo.com/soccer/articles/angulo-play-start-3-4-191500362.html",
+     "pub": "2026-12-31T19:15+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Sergej Jakirovic has not seen Hull player since before Christmas as January decision looms",
+     "url": "https://talksport.com/football/4796003/sergej-jakirovic-not-seen-robinio-vaz-roma-return/",
+     "pub": "2027-01-01T11:22+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "Premier League star goes AWOL: Hull boss Sergej Jakirovic reveals he 'doesn't know' where striker Robinio Vaz, 19, is - and hasn't seen him since Christmas",
+     "url": "https://www.dailymail.com/sport/football/article-16404669/hull-robinio-vaz-sergej-jakirovic.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T23:52+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "Sorprendente confesión del técnico del Hull: \"No sé dónde está Robinio Vaz, no lo veo desde el 19 de diciembre\"",
+     "url": "https://www.mundodeportivo.com/futbol/20270101/1004268840/sorprendente-confesion-tecnico-hull-no-robinio-vaz-no-veo-19-diciembre.html",
+     "pub": ""
+    },
+    {
+     "medio": "Kicker",
+     "titulo": "Rätselraten bei Hull wegen Stürmer Vaz: \"Ich weiß nicht, wo er ist\"",
+     "url": "https://www.kicker.de/raetselraten-bei-hull-wegen-stuermer-vaz-ich-weiss-nicht-wo-er-ist-1285293/artikel#omrss",
+     "pub": "2027-01-01T12:52+00:00"
+    },
+    {
+     "medio": "L'Equipe",
+     "titulo": "Derrière la « disparition » de Robinio Vaz, un échec à Hull et un départ très probable",
+     "url": "https://www.lequipe.fr/Football/Actualites/Derriere-la-disparition-de-robinio-vaz-un-echec-a-hull-et-un-depart-tres-probable/1754124#at_medium=RSS_feeds",
+     "pub": "2027-01-01T14:10+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Harvey Elliott targeted for ANOTHER loan spell as Liverpool open talks with Hull",
+     "url": "https://www.mirror.co.uk/sport/football/news/liverpool-harvey-elliott-hull-loan-38030822",
+     "pub": "2027-01-01T20:48+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "AS Roma loanee Robinio Vaz to leave Hull City",
+     "url": "https://sports.yahoo.com/soccer/articles/roma-loanee-robinio-vaz-leave-202200885.html",
+     "pub": "2027-01-01T20:22+00:00"
+    },
+    {
+     "medio": "Record",
+     "titulo": "<![CDATA[ Hull City devolve Robinio Vaz à Roma: «Não o vejo desde 19 de dezembro...» ]]>",
+     "url": "https://www.record.pt/internacional/detalhe/hull-e-roma-terminam-emprestimo-de-robinio-vaz-nao-o-vejo-desde-19-de-dezembro",
+     "pub": "2027-01-01T20:59+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Utd",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Football365",
+    "Google News EN",
+    "Mirror",
+    "Planet Football",
     "Sky Sports",
+    "Yahoo"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "BBC",
+     "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T12:00+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
+     "pub": "2026-12-31T12:30+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Can you name Sir Alex Ferguson’s 30 most-used players at Man Utd?",
+     "url": "https://www.planetfootball.com/quizzes/can-you-name-alex-fergusons-most-used-30-players-at-man-utd",
+     "pub": "2026-12-31T11:32+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "Man Utd quiz: Every £10m+ signing made by Sir Alex Ferguson",
+     "url": "https://www.planetfootball.com/quizzes/man-utd-sir-alex-ferguson-every-10-million-player-signing",
+     "pub": "2026-12-31T10:01+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd centre-back transfer approved as INEOS accelerate contract talks for Paris star",
+     "url": "https://www.football365.com/news/man-utd-transfer-approved-sylla-paris-accelerate-contract-talks",
+     "pub": "2026-12-31T14:18+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made",
+     "url": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
+     "pub": "2026-12-31T13:39+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
+     "url": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
+     "pub": "2026-12-31T13:24+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
+     "url": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
+     "pub": "2026-12-31T12:21+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
+     "url": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
+     "pub": "2026-12-31T11:27+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
+     "url": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
+     "pub": "2026-12-31T10:36+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
+     "url": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
+     "pub": "2026-12-31T09:52+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+     "url": "https://sports.yahoo.com/soccer/articles/milan-identify-man-utd-winger-123000048.html",
+     "pub": "2026-12-31T12:30+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Championship",
+   "medios": 7,
+   "lista_medios": [
+    "BBC",
+    "Daily Mail",
+    "Google News EN",
+    "Guardian",
+    "Sky Sports",
+    "Yahoo",
     "talkSPORT"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
     {
-     "medio": "Sky Sports",
-     "titulo": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-     "pub": "2026-12-31T09:25+00:00"
+     "medio": "BBC",
+     "titulo": "'Make or break' - Championship transfer window preview",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+     "pub": "2026-12-31T12:49+00:00"
     },
+    {
+     "medio": "Yahoo",
+     "titulo": "Former Gunner officially joins Championship club as manager",
+     "url": "https://sports.yahoo.com/soccer/articles/former-gunner-officially-joins-championship-140100118.html",
+     "pub": "2026-12-31T14:01+00:00"
+    },
+    {
+     "medio": "Guardian",
+     "titulo": "Championship roundup: Millwall’s Mathis Servais adds to Wolves’ worries",
+     "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+     "pub": "2027-01-01T14:58+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "World Darts Championship LIVE! Anderson in big trouble against Smith",
+     "url": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+     "pub": "2027-01-01T12:00+00:00"
+    },
+    {
+     "medio": "Daily Mail",
+     "titulo": "The transfer window is OPEN! Roma look to offer Alejandro Garnacho escape from Aston Villa nightmare, the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Championship club",
+     "url": "https://www.dailymail.com/sport/football/article-16405611/Rayan-Ait-Nouri-Man-City-Saudi-Arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2027-01-01T15:11+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Championship: Servais' double puts Millwall 2-0 up against Wolves",
+     "url": "https://sports.yahoo.com/soccer/articles/championship-12-games-starting-wolves-120327343.html",
+     "pub": "2027-01-01T12:55+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Millwall 2-0 Wolves – Championship highlights",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGtaODlDT1JNLVNxSnJmNkI4TmNLX1pLeWl5WTd4SGxsMEVCZ2N1QjlSWUZGU2gzcWJDdUNwcURuOUZKQlJlb2ZNcFktdTNiNmhMajkxTjh6WXR0X0RTck5oREt4cG5JbFRJX19yOHpneUVVcHJRM0wxcWtXX2hmUkVIM2tUUFB3Snp1RlNFbXp3aG1Eb1Vjcw?oc=5",
+     "pub": "2027-01-01T14:26+00:00"
+    },
+    {
+     "medio": "Sky Sports",
+     "titulo": "Championship round-up: Leaders Boro crush Preston; WBA beat Stoke to go second",
+     "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
+     "pub": "2027-01-01T19:50+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "West Ham have approach to sign EFL star turned down by Championship rivals",
+     "url": "https://talksport.com/football/4796581/west-ham-approach-cardiff-jack-moylan/",
+     "pub": "2027-01-01T20:26+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Arteta",
+   "medios": 7,
+   "lista_medios": [
+    "ESPN",
+    "Foot Mercato",
+    "Football365",
+    "L'Equipe",
+    "Mirror",
+    "Yahoo",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
     {
      "medio": "ESPN",
      "titulo": "Arteta after Lewis-Skelly chants: We 'need to go for form' in Arsenal squad",
@@ -1586,28 +2317,28 @@
      "pub": "2026-12-31T13:50+00:00"
     },
     {
-     "medio": "Daily Mail",
-     "titulo": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to Chelsea and Man United: ISAAN KHAN",
-     "url": "https://www.dailymail.com/sport/football/article-16397377/Inside-curious-case-Myles-Lewis-Skelly-successive-snub-mystery-surrounding-Arsenal-future-ISAAN-KHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T08:10+00:00"
+     "medio": "Mirror",
+     "titulo": "Arsenal plan to rival Chelsea for £100m Alex Scott transfer despite Mikel Arteta vow",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-chelsea-alex-scott-transfer-38027266",
+     "pub": "2026-12-31T14:16+00:00"
     },
     {
      "medio": "Mirror",
-     "titulo": "Mikel Arteta gives new Myles Lewis-Skelly exit update after THIRD Arsenal snub",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-myles-lewis-skelly-transfer-38025746",
-     "pub": "2026-12-31T09:06+00:00"
+     "titulo": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
+     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
+     "pub": "2026-12-31T12:30+00:00"
     },
     {
-     "medio": "Mirror",
-     "titulo": "Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-van-bommel-38025678",
-     "pub": "2026-12-31T07:49+00:00"
+     "medio": "Yahoo",
+     "titulo": "Now is the time for Arteta to release Dowman",
+     "url": "https://sports.yahoo.com/soccer/articles/now-time-arteta-release-dowman-142659697.html",
+     "pub": "2026-12-31T14:26+00:00"
     },
     {
-     "medio": "Football365",
-     "titulo": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
-     "url": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
-     "pub": "2026-12-31T07:58+00:00"
+     "medio": "Yahoo",
+     "titulo": "Mikel Arteta confirms Arsenal transfer decision ahead of January window",
+     "url": "https://sports.yahoo.com/soccer/articles/mikel-arteta-confirms-arsenal-transfer-135000318.html",
+     "pub": "2026-12-31T13:50+00:00"
     },
     {
      "medio": "L'Equipe",
@@ -1616,38 +2347,95 @@
      "pub": "2026-12-31T11:31+00:00"
     },
     {
+     "medio": "L'Equipe",
+     "titulo": "Arteta : « Une grande victoire »",
+     "url": "https://www.lequipe.fr/Football/Video/Premier-league-arsenal-arteta-une-grande-victoire/20248482#at_medium=RSS_feeds",
+     "pub": "2026-12-31T10:52+00:00"
+    },
+    {
      "medio": "talkSPORT",
-     "titulo": "Arsenal ready to rival Chelsea for £100million Alex Scott amid Myles Lewis-Skelly saga",
-     "url": "https://talksport.com/football/4795441/arsenal-chelsea-alex-scott-myles-lewis-skelly-exit/",
-     "pub": "2026-12-31T10:59+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
-     "url": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
-     "pub": "2026-12-31T19:37+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
-     "url": "https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january",
-     "pub": "2027-01-01T14:05+00:00"
+     "titulo": "Mikel Arteta should leave Arsenal after title win and make way for obvious replacement",
+     "url": "https://talksport.com/football/4795504/mikel-arteta-arsenal-manager-tipped-exit-cesc-fabregas/",
+     "pub": "2027-01-01T11:52+00:00"
     },
     {
      "medio": "Foot Mercato",
      "titulo": "Arsenal : Mikel Arteta ferme la porte à un départ de Myles Lewis-Skelly",
      "url": "https://www.footmercato.net/a752444884924926795-arsenal-mikel-arteta-ferme-la-porte-a-un-depart-de-myles-lewis-skelly",
      "pub": "2027-01-01T14:16+00:00"
+    },
+    {
+     "medio": "Football365",
+     "titulo": "Lewis Skelly is ‘surplus’ at Arsenal as Arteta told ‘huge amount’ can go on new No.9",
+     "url": "https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount",
+     "pub": "2027-01-01T16:41+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Harry",
+   "medios": 7,
+   "lista_medios": [
+    "Daily Mail",
+    "FourFourTwo",
+    "Google News AR",
+    "Google News EN",
+    "Mirror",
+    "Planet Football",
+    "talkSPORT"
+   ],
+   "primera_vez": "2026-12-31T14:50+00:00",
+   "titulares": [
+    {
+     "medio": "Daily Mail",
+     "titulo": "Harry Maguire's 'exaggerated falling' is called out by the Premier League's refereeing decisions panel: Man United star rapped over 'incorrect' Arsenal penalty, hours after he went down for another spot kick",
+     "url": "https://www.dailymail.com/sport/football/article-16403887/harry-maguire-premier-league-referee-arsenal-penalty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "pub": "2026-12-31T12:35+00:00"
+    },
+    {
+     "medio": "Planet Football",
+     "titulo": "2027 Ballon d’Or Power Rankings: Who will follow Harry Kane later this year?",
+     "url": "https://www.planetfootball.com/lists-and-rankings/ballon-dor-2027-power-rankings-contenders-favourites",
+     "pub": "2027-01-01T11:30+00:00"
+    },
+    {
+     "medio": "FourFourTwo",
+     "titulo": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers yo",
+     "url": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
+     "pub": "2027-01-01T15:00+00:00"
+    },
+    {
+     "medio": "Google News EN",
+     "titulo": "Harry Maguire and Luke Shaw contracts: Now not the time for talks, says Mauricio Pochettino",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBTTVfd0l2ZmhXWjBIbWhyMWpNSy0teDF5WDdYSnlmVjZXQkliT25fVkJxc05rVWhZcGtRT3NmY2liQnBSWmQ3eWFaYktNMDNTS21tVkJOQTRmX0hLX0NDTmtBdTE4M0NN?oc=5",
+     "pub": "2027-01-01T14:09+00:00"
+    },
+    {
+     "medio": "talkSPORT",
+     "titulo": "Harry Kane injury update given as huge Bayern Munich declaration made",
+     "url": "https://talksport.com/football/4796299/harry-kane-injury-update-bayern-munich/",
+     "pub": "2027-01-01T17:00+00:00"
+    },
+    {
+     "medio": "Mirror",
+     "titulo": "Mauricio Pochettino gives blunt response to Harry Maguire and Luke Shaw's Man Utd futures",
+     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-maguire-shaw-38030584",
+     "pub": "2027-01-01T18:30+00:00"
+    },
+    {
+     "medio": "Google News AR",
+     "titulo": "Harry Crawford abrió el año con el primer gol del fútbol mundial en 2027",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTml0aERWSnBsWjluSDR4WW5FMGtUT0lteUdRN2dUejg2cTM4VG83Q1hpLTVrSHEtZGhWSFB6dDRDWHVBZ2k0MjVSTHFQOGZRb2JodjRORGFCTy02ZzU2dnBTeGNZNG1tVnBsT2xZdmNzbXlxQWg0ZVVNRC0xYzFsSGEzUFR3aU9HX2pXT2s1Mm91NXRMbzJNUC1QdUttZGFpVmFTLV9BSFRNNlhDaW1KR0Rjay1TSDMwRDdndXZB?oc=5",
+     "pub": "2027-01-01T19:50+00:00"
     }
    ]
   },
   {
    "tema": "Aston",
-   "medios": 8,
+   "medios": 7,
    "lista_medios": [
     "Daily Mail",
     "Foot Mercato",
-    "Football Italia",
     "Football365",
     "Google News EN",
     "Guardian",
@@ -1661,12 +2449,6 @@
      "titulo": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
      "url": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
      "pub": "2026-12-31T12:33+00:00"
-    },
-    {
-     "medio": "Football Italia",
-     "titulo": "Video: Chiesa nets first Premier League goal in 15 months in Aston Villa 2-5 Liverpool",
-     "url": "https://football-italia.net/video-chiesa-first-prem-goal-in-15-months/",
-     "pub": "2026-12-31T09:45+00:00"
     },
     {
      "medio": "L'Equipe",
@@ -1727,59 +2509,64 @@
      "titulo": "Liverpool make Federico Chiesa decision after Aston Villa heroics",
      "url": "https://sports.yahoo.com/soccer/articles/liverpool-federico-chiesa-decision-aston-135000507.html",
      "pub": "2027-01-01T13:50+00:00"
+    },
+    {
+     "medio": "Foot Mercato",
+     "titulo": "Aston Villa : Unai Emery dénonce le manque de cohérence de l’arbitrage",
+     "url": "https://www.footmercato.net/a8629222667919490193-aston-villa-unai-emery-denonce-le-manque-de-coherence-de-larbitrage",
+     "pub": "2027-01-01T08:06+00:00"
     }
    ]
   },
   {
-   "tema": "Espanyol",
-   "medios": 8,
+   "tema": "Barcelona",
+   "medios": 7,
    "lista_medios": [
-    "AS",
-    "BBC",
+    "Football365",
     "Google News ES",
-    "Guardian",
-    "L'Equipe",
+    "Kicker",
     "Mundo Deportivo",
+    "Planet Football",
     "Yahoo",
     "ge.globo"
    ],
    "primera_vez": "2026-12-31T14:50+00:00",
    "titulares": [
     {
-     "medio": "AS",
-     "titulo": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
-     "url": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n/",
-     "pub": "2026-12-31T11:39+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "El Espanyol cierra 2026 con un entrenamiento multitudinario antes del derbi",
-     "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261231/1004268650/espanyol-cierra-2026-entrenamiento-multitudinario-derbi.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News ES",
-     "titulo": "¿Cuándo y dónde ver el RCD Espanyol",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZURWcEY4ekhCU1NTVHZsSzF3TWFCdUJWUHBvbmVod1dmdzB1Y0JxZEk2d1FyeF9OYmVLRGd0M3F3TlBJbGFUM3RWN3YwNFV5QlRfNjdrRUFsQzRDQVFWSHh6VlRzLTlnci1aWjhqTnNlN1VoaW0xS0tDMXRHUEx6Y2xKMWZXalR4S25VNkJpanV3MnFMVk5xbWEzd0xmRE9jSlo3cGIwUEQ5Q01QNnRSVEVGT20yS00?oc=5",
-     "pub": "2026-12-31T09:06+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Everton to open talks with Espanyol striker Fernandez",
-     "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T20:03+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
-     "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-     "pub": "2026-12-31T21:00+00:00"
+     "medio": "Yahoo",
+     "titulo": "Robert Lewandowski trains at Barcelona facilities during MLS break",
+     "url": "https://sports.yahoo.com/soccer/articles/robert-lewandowski-trains-barcelona-facilities-142400857.html",
+     "pub": "2026-12-31T14:24+00:00"
     },
     {
      "medio": "Yahoo",
-     "titulo": "Hansi Flick’s big dilemma ahead of Barcelona’s derby showdown vs Espanyol",
-     "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-big-dilemma-ahead-182400862.html",
-     "pub": "2026-12-31T18:24+00:00"
+     "titulo": "Manchester City Set to Beat Barcelona and Premier League Rivals to Spanish Centre-Back in 2027",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-city-set-beat-barcelona-140000885.html",
+     "pub": "2026-12-31T14:00+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona veteran could return against Osasuna as he enters final phase of recovery",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-veteran-could-return-against-134900350.html",
+     "pub": "2026-12-31T13:49+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona step up efforts to tie down 17-year-old La Masia gem after impressive rise",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-step-efforts-tie-down-133000751.html",
+     "pub": "2026-12-31T13:30+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona closing in on the signing of teenage Moroccan starlet – report",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-closing-signing-teenage-moroccan-130400503.html",
+     "pub": "2026-12-31T13:04+00:00"
+    },
+    {
+     "medio": "Mundo Deportivo",
+     "titulo": "El último entrenamiento del FC Barcelona en 2026, en imágenes",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268708/ultimo-entrenamiento-fc-barcelona-2026-imagenes.html",
+     "pub": ""
     },
     {
      "medio": "Google News ES",
@@ -1788,10 +2575,22 @@
      "pub": "2026-12-31T18:11+00:00"
     },
     {
-     "medio": "L'Equipe",
-     "titulo": "Koeman de passage à l'entraînement avant le derby contre l'Espanyol",
-     "url": "https://www.lequipe.fr/Football/Video/Liga-barca-koeman-de-passage-a-l-entrainement-du-barca-avant-le-derby-contre-l-espanyol/20248495#at_medium=RSS_feeds",
-     "pub": "2026-12-31T15:42+00:00"
+     "medio": "Football365",
+     "titulo": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
+     "url": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
+     "pub": "2027-01-01T14:41+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Barcelona president eyes La Liga and Champions League double in 2027: ‘We are contenders to win every competition’",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-president-eyes-la-liga-145000747.html",
+     "pub": "2027-01-01T14:50+00:00"
+    },
+    {
+     "medio": "Yahoo",
+     "titulo": "Ten major challenges ahead of Barcelona in 2027",
+     "url": "https://sports.yahoo.com/soccer/articles/ten-major-challenges-ahead-barcelona-143000705.html",
+     "pub": "2027-01-01T14:30+00:00"
     },
     {
      "medio": "Yahoo",
@@ -1804,701 +2603,6 @@
      "titulo": "Flick talks Lamine, Balde, Eric, Joan Garcia, De Jong, Christensen, Espart, Pesquer ahead of Espanyol vs Barcelona",
      "url": "https://sports.yahoo.com/soccer/articles/flick-talks-lamine-balde-eric-132100401.html",
      "pub": "2027-01-01T13:21+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Barcelona and Espanyol to skip traditional directors’ lunch ahead of Catalan derby",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-espanyol-skip-traditional-directors-123000640.html",
-     "pub": "2027-01-01T12:30+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Rueda de prensa de Flick, en directo: última hora del Espanyol - Barcelona",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268661/rueda-prensa-flick-directo-ultima-hora-espanyol-barcelona.html",
-     "pub": ""
-    }
-   ]
-  },
-  {
-   "tema": "Messi",
-   "medios": 8,
-   "lista_medios": [
-    "AS",
-    "Foot Mercato",
-    "Google News AR",
-    "Infobae",
-    "Mundo Deportivo",
-    "Ole",
-    "Yahoo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Messi reina en Estados Unidos y Paredes se corona como el nuevo 'Rey de América'",
-     "url": "https://www.mundodeportivo.com/futbol/internacional/20261231/1004268672/messi-reina-estados-unidos-paredes-corona-nuevo-rey-america.html",
-     "pub": ""
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Messi ata un fichaje para el Eldense: \"Literalmente lo llamó\"",
-     "url": "https://www.mundodeportivo.com/futbol/eldense/20261231/1004268644/messi-ata-fichaje-eldense-literalmente-llamo.html",
-     "pub": ""
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Leandro Paredes sacré meilleur joueur d’Amérique du Sud devant Lionel Messi",
-     "url": "https://www.footmercato.net/a6873655708661353220-leandro-paredes-sacre-meilleur-joueur-damerique-du-sud-devant-lionel-messi",
-     "pub": "2026-12-31T13:51+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Le magnifique geste de Lionel Messi pour une ville argentine sinistrée",
-     "url": "https://www.footmercato.net/a5066668878573291587-le-magnifique-geste-de-lionel-messi-pour-une-ville-argentine-sinistree",
-     "pub": "2026-12-31T08:06+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "Lionel Messi no frena: se entrenó en Leones FC, el club de su familia que juega en la Primera C",
-     "url": "https://www.ole.com.ar/messi/lionel-messi-vacaciones-entreno-leones-fc-club-familia-jugara-primera-c-rosario_0_Ima1zfDcKH.html",
-     "pub": "2026-12-31T14:30+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
-     "url": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
-     "pub": "2026-12-31T12:39+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Las perlitas de las vacaciones de Lionel Messi: tres horas de pádel, anécdotas y el detalle que causó furor",
-     "url": "https://www.infobae.com/deportes/2026/12/31/las-perlitas-de-las-vacaciones-de-lionel-messi-tres-horas-de-padel-anecdotas-y-el-detalle-que-causo-furor/",
-     "pub": "2026-12-31T03:36+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "La historia de Martín Pino, el goleador del fútbol argentino convocado por Messi",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjBLV1dOR1o3RWNZaWVZRmhKcVcyT0ZRS3B0MEU3bTE3cmszN25wSUJBcEY1dDdyOG0yV3lnWkFPYVBZMFdPMEJULS02YlBsWVkxVFhrZEx5Z1pvVEpGeHJ3cXNWRVhaS1hndFI4Tzg5eTdrNjVKQ1F6SjZKYmJGSnVPQUxJYzRBelBPSWIzUEw2YkJRUFlseklpOUFBeXBwM0JRa1E3TWNrRHUxNVRWUnhqZlNJakRpNVMw?oc=5",
-     "pub": "2026-12-31T14:02+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-veja-lista.ghtml",
-     "pub": "2026-12-31T11:55+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "El anuario de Olé: el 2026 en datos, con los tres títulos de Boca en 25 días, los dos de River, el adiós de Messi a la Selección, Colapinto, encuestas y todos los récords",
-     "url": "https://www.ole.com.ar/futbol-primera/ole-anuario-river-boca-belgrano-apertura-clausura-seleccion-messi-copaargentina-copasudamericana-var-lasleonas-faustinooro-francocolapinto-recopa-tablaanual_0_4H6dMLkxcR.html",
-     "pub": "2026-12-31T21:05+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "El 2026 de Messi: la histórica despedida de la Selección, su Mundial récord y una temporada MVP en Inter Miami",
-     "url": "https://www.ole.com.ar/messi/lionel-messi-ano-fin-2027-seleccion-argentina-inter-miami_0_oxxZwHeSTK.html",
-     "pub": "2026-12-31T20:27+00:00"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
-     "url": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
-     "pub": "2026-12-31T18:22+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Utd",
-   "medios": 7,
-   "lista_medios": [
-    "BBC",
-    "Football365",
-    "Google News EN",
-    "Mirror",
-    "Planet Football",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "Man Utd have clicked under Pochettino - Mainoo",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T12:00+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
-     "pub": "2026-12-31T12:30+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd transfer target spotted at Old Trafford hours ahead of January window",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-united-ruben-van-bommel-38026028",
-     "pub": "2026-12-31T09:39+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-van-bommel-38025678",
-     "pub": "2026-12-31T07:49+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd news: Negotiations underway for £40m move as Pochettino warned over ‘panic buy’",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfer-news-kelly-38024888",
-     "pub": "2026-12-31T05:00+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Can you name Sir Alex Ferguson’s 30 most-used players at Man Utd?",
-     "url": "https://www.planetfootball.com/quizzes/can-you-name-alex-fergusons-most-used-30-players-at-man-utd",
-     "pub": "2026-12-31T11:32+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Man Utd quiz: Every £10m+ signing made by Sir Alex Ferguson",
-     "url": "https://www.planetfootball.com/quizzes/man-utd-sir-alex-ferguson-every-10-million-player-signing",
-     "pub": "2026-12-31T10:01+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd centre-back transfer approved as INEOS accelerate contract talks for Paris star",
-     "url": "https://www.football365.com/news/man-utd-transfer-approved-sylla-paris-accelerate-contract-talks",
-     "pub": "2026-12-31T14:18+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made",
-     "url": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
-     "pub": "2026-12-31T13:39+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
-     "url": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
-     "pub": "2026-12-31T13:24+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
-     "url": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
-     "pub": "2026-12-31T12:21+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
-     "url": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
-     "pub": "2026-12-31T11:27+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Arteta",
-   "medios": 7,
-   "lista_medios": [
-    "ESPN",
-    "Foot Mercato",
-    "L'Equipe",
-    "Mirror",
-    "Sky Sports",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Sky Sports",
-     "titulo": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-     "url": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-     "pub": "2026-12-31T09:25+00:00"
-    },
-    {
-     "medio": "ESPN",
-     "titulo": "Arteta after Lewis-Skelly chants: We 'need to go for form' in Arsenal squad",
-     "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
-     "pub": "2026-12-31T13:50+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Arsenal plan to rival Chelsea for £100m Alex Scott transfer despite Mikel Arteta vow",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-chelsea-alex-scott-transfer-38027266",
-     "pub": "2026-12-31T14:16+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
-     "pub": "2026-12-31T12:30+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Mikel Arteta gives new Myles Lewis-Skelly exit update after THIRD Arsenal snub",
-     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-myles-lewis-skelly-transfer-38025746",
-     "pub": "2026-12-31T09:06+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Now is the time for Arteta to release Dowman",
-     "url": "https://sports.yahoo.com/soccer/articles/now-time-arteta-release-dowman-142659697.html",
-     "pub": "2026-12-31T14:26+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Mikel Arteta confirms Arsenal transfer decision ahead of January window",
-     "url": "https://sports.yahoo.com/soccer/articles/mikel-arteta-confirms-arsenal-transfer-135000318.html",
-     "pub": "2026-12-31T13:50+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Arteta rassure les supporters concernant Lewis-Skelly",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-arsenal-arteta-rassure-les-supporters-concernant-lewis-skelly/20248485#at_medium=RSS_feeds",
-     "pub": "2026-12-31T11:31+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Arteta : « Une grande victoire »",
-     "url": "https://www.lequipe.fr/Football/Video/Premier-league-arsenal-arteta-une-grande-victoire/20248482#at_medium=RSS_feeds",
-     "pub": "2026-12-31T10:52+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Mikel Arteta should leave Arsenal after title win and make way for obvious replacement",
-     "url": "https://talksport.com/football/4795504/mikel-arteta-arsenal-manager-tipped-exit-cesc-fabregas/",
-     "pub": "2027-01-01T11:52+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal : Mikel Arteta ferme la porte à un départ de Myles Lewis-Skelly",
-     "url": "https://www.footmercato.net/a752444884924926795-arsenal-mikel-arteta-ferme-la-porte-a-un-depart-de-myles-lewis-skelly",
-     "pub": "2027-01-01T14:16+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Alexis",
-   "medios": 7,
-   "lista_medios": [
-    "AS",
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News AR",
-    "Mirror",
-    "Mundo Deportivo",
-    "Ole"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Ole",
-     "titulo": "Racing y San Lorenzo avanzan por Alexis Cuello",
-     "url": "https://www.ole.com.ar/racing/racing-san-lorenzo-cuello_0_3v8n5a4MoG.html",
-     "pub": "2026-12-31T14:39+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination after girlfriend's issues and manager fall-out",
-     "url": "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T20:05+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Alexis García ficha hasta 2029",
-     "url": "https://as.com/futbol/alexis-garcia-ficha-hasta-2029-f202612-n/",
-     "pub": "2026-12-31T16:32+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Alexis Sanchez est sans club",
-     "url": "https://www.footmercato.net/a889516366052765883-alexis-sanchez-est-sans-club",
-     "pub": "2026-12-31T15:23+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Alexis Sánchez tiene chances de volver al fútbol sudamericano",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2I5NElFSEl5QnNDODVoRzlfWjh1QXhtRkl3bFNpd1VmSFU3NWl0THk0QXhXVVVoSjU5d29HZUhrUlZGekF0anlOSDZCVUowbW15TFZ2Mmdad0kxV21rNHU3Nm9sWjI0Y1pSU3pwUFVMekYwY0NleHk1UkZqOXE5SWFLaUpzNElBT2tlNkFjVWFPQ3VnWUFSbnRyZUlBUUxVOGh6eWg5TDZzNjV0TTgxNEFEOFpxVGlRNkpjUWV4QXhOSGpqR3c?oc=5",
-     "pub": "2026-12-31T19:57+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Alexis Sánchez se acerca a su regreso al fútbol chileno tras dejar Montreal Impact",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVnB0WWlub3lDV2tKS3o2WG1jd3luV3B6RzlraFlrdS05eU41c0JCdjlENlUxUzVOYUlnMDVkcmpXMHdlQzZBVll0MlF6MzJINXZPMElsN2k3VWxaRTJMVF9DeXhvenpVSnFQM3I2M01hWTVZaW16Q0lBcEZCYkN4ZFdwb001d3RnWWc5LTJ4SjRWcEJiZU1MTWFtZ0NrbVNaMmhubGRQZlRScHNTQXFKY3k5R1VweG40by1vdmI2ZjJXN3MzMTNfd3h30gHPAUFVX3lxTE9SdWMwbjIwTlpCaFQ1ZzhQRUJsS3FxZ1ZDNS1tbm11ZmRveUxzMUhNM0tHR2l4QlI1NkRnN0pPR2RjMll6RXRBbjZlbUdHSGh0eGV1WTJOOUg4ZlY2cHNHLTM2V1BkOE5jUmw3UkcxZjRqeWttMGYxOTJ3RnVReUZrNl85V3AwYW5GaTRXUU56b2RxcWhNRHM2VVMxNW5PdnE4SVJOZVJOM0RlczBaSDdNTXgxV3M1eldTc3NQalA5dVkxOGhxSlA1MWd1clEwcw?oc=5",
-     "pub": "2026-12-31T20:15+00:00"
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Alexis Sánchez quedó libre y podría regresar al fútbol chileno tras 18 años",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2VKZWFmVnhMUER1NzVSNG9nTTlESDdJRG1TNVpHd2JWbGU4Y2IyNDJKZGp5MUMtSTVZcDFsNEpTQ3pJcFM5STZmNkViNkxqNWYwZTh2QkowSl9BQ3ZWMXdXN01QcV9NUl9iQ3dpQUtuZnNHWHJoTlo3WlFEZXA4NUVUakFiNmkwYnhoVVdYVVZPcngtNlJWbEtVeVN6b0R0WFAzMEtzTktJV09LYjJuTTh3VQ?oc=5",
-     "pub": "2026-12-31T19:40+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Alexis Sanchez sees £3m contract ripped up as ex-Arsenal star suffers latest career blow",
-     "url": "https://www.mirror.co.uk/sport/football/news/alexis-sanchez-mls-contract-terminated-38028885",
-     "pub": "2027-01-01T07:21+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Alexis Sánchez, disponible como agente libre",
-     "url": "https://www.mundodeportivo.com/futbol/20270101/1004268829/alexis-sanchez-disponible-agente-libre.html",
-     "pub": ""
-    },
-    {
-     "medio": "Google News AR",
-     "titulo": "Alexis Sánchez rescindió su contrato en la MLS y regresará al fútbol sudamericano tras 18 años",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZmR3c01lLXRrckFvVHVxUS12ZTBZamRudU9pOWQ0LXFQNV9UekZRZGluQWpFVEUwbExVVHlsZld3aDVRMFA5ZzJSQ1ZLalFqdWlRc0JiRDRRYmVkeXNPX21fanBwNEFHYUxRSFVxSTBEREtuS3dLM1VFT2VkUjQ3V0VYQll0NHdxSTVhSm9ONFUtWjRzSWphaTNVMTNuRnFqU2Znak9yYVhNUWxsNi1sX2pmWWlMUHJuWFVvNzhVbGdXYWFkS2l4cnhaMXl3cG5WTG5YZnFn0gHbAUFVX3lxTE81eVA3bVRtdTB6RXRoYkt5Qi1Eb3UzN056Z3RRelpEMEtnNUxEUFFCeGZ0MjlZdlI0RXlwZWtpTXl5bXktZG9WV196RjhzYno5S0h5RmFVZGd4LVBRdlo0UFUtR1ZIbnE3QWQydFFucVVDTnd3dGYwSHUyTnlVbU5XUFJnTk9QSUxrNG1MVmx6dktxcG9CTWNULWFBeWxiVll6dTFfYnFhSjFqNVRZQWxORk04am8wOGtOazNBSlFBekNKVHlrTUh1Z01rR19USGg1YVBkdmRpaXhMOA?oc=5",
-     "pub": "2027-01-01T13:22+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Championship",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Google News EN",
-    "Guardian",
-    "Sky Sports",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "BBC",
-     "titulo": "'Make or break' - Championship transfer window preview",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-     "pub": "2026-12-31T12:49+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "Why wide-open draw will create surprise World Championship finalist",
-     "url": "https://www.skysports.com/darts/news/12040/13628631/world-darts-championship-gary-anderson-ross-smith-alan-soutar-and-ryan-joyce-vying-for-place-in-the-final",
-     "pub": "2026-12-31T08:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Former Gunner officially joins Championship club as manager",
-     "url": "https://sports.yahoo.com/soccer/articles/former-gunner-officially-joins-championship-140100118.html",
-     "pub": "2026-12-31T14:01+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Championship roundup: Millwall’s Mathis Servais adds to Wolves’ worries",
-     "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-     "pub": "2027-01-01T14:58+00:00"
-    },
-    {
-     "medio": "Sky Sports",
-     "titulo": "World Darts Championship LIVE! Anderson in big trouble against Smith",
-     "url": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
-     "pub": "2027-01-01T12:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "The transfer window is OPEN! Roma look to offer Alejandro Garnacho escape from Aston Villa nightmare, the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Championship club",
-     "url": "https://www.dailymail.com/sport/football/article-16405611/Rayan-Ait-Nouri-Man-City-Saudi-Arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2027-01-01T15:11+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Championship: Servais' double puts Millwall 2-0 up against Wolves",
-     "url": "https://sports.yahoo.com/soccer/articles/championship-12-games-starting-wolves-120327343.html",
-     "pub": "2027-01-01T12:55+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Millwall 2-0 Wolves – Championship highlights",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGtaODlDT1JNLVNxSnJmNkI4TmNLX1pLeWl5WTd4SGxsMEVCZ2N1QjlSWUZGU2gzcWJDdUNwcURuOUZKQlJlb2ZNcFktdTNiNmhMajkxTjh6WXR0X0RTck5oREt4cG5JbFRJX19yOHpneUVVcHJRM0wxcWtXX2hmUkVIM2tUUFB3Snp1RlNFbXp3aG1Eb1Vjcw?oc=5",
-     "pub": "2027-01-01T14:26+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Max",
-   "medios": 6,
-   "lista_medios": [
-    "Foot Mercato",
-    "Google News EN",
-    "Guardian",
-    "L'Equipe",
-    "Mirror",
-    "Yahoo"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Guardian",
-     "titulo": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-     "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-     "pub": "2026-12-31T13:38+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-     "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-     "pub": "2026-12-31T13:13+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Arsenal confirm Max Dowman contract after young star's record-breaking year",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-max-dowman-signs-contract-38026342",
-     "pub": "2026-12-31T12:00+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Arsenal midfielder Max Dowman signs first professional contract on 17th birthday",
-     "url": "https://sports.yahoo.com/soccer/articles/arsenal-midfielder-max-dowman-signs-133643625.html",
-     "pub": "2026-12-31T13:36+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "What football thinks of Max Dowman, the boy born to glide: ‘It’s freakish’",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFdqLU56SElma0plZGN2MUFsejQ0ampjOE9vaHoxZzVWQmJ6UnRVQjd1RnBkMHBJQnktZUtnUVJVM0sySmdIOTJsQnREcHJIaDF3NGRRT2RYNzVMUURPajJSRGJ6dVJrb3JkRm55eXpsLUdPZU16V09GY0VFNV9IREtQbjQzQkFINnZhY0ozZW1XZ2FROTFV?oc=5",
-     "pub": "2026-12-31T12:15+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "Max Dowman signe son premier contrat pro avec Arsenal le jour de ses 17 ans",
-     "url": "https://www.lequipe.fr/Football/Actualites/Max-dowman-signe-son-premier-contrat-pro-avec-arsenal-le-jour-de-ses-17-ans/1754018#at_medium=RSS_feeds",
-     "pub": "2026-12-31T13:57+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Arsenal annonce la signature du premier contrat pro de Max Dowman",
-     "url": "https://www.footmercato.net/a3446168140850720810-arsenal-annonce-la-signature-du-premier-contrat-pro-de-max-dowman",
-     "pub": "2026-12-31T12:17+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "David Raya uses Lamine Yamal example after Max Dowman signs Arsenal contract",
-     "url": "https://www.mirror.co.uk/sport/football/news/arsenal-news-raya-dowman-yamal-38027497",
-     "pub": "2026-12-31T17:00+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Alonso",
-   "medios": 6,
-   "lista_medios": [
-    "AS",
-    "ESPN",
-    "Football365",
-    "Guardian",
-    "Mundo Deportivo",
-    "ge.globo"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "ESPN",
-     "titulo": "Alonso praises 'massive impact' of Rogers after goal in Chelsea rout",
-     "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
-     "pub": "2026-12-31T13:50+00:00"
-    },
-    {
-     "medio": "ge.globo",
-     "titulo": "Estêvão fica fora de jogo do Chelsea por decisão técnica de Xabi Alonso",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/31/estevao-fica-fora-de-jogo-do-chelsea-por-decisao-tecnica-de-xabi-alonso.ghtml",
-     "pub": "2026-12-31T16:29+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
-     "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
-     "pub": "2027-01-01T13:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
-     "url": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
-     "pub": "2027-01-01T07:15+00:00"
-    },
-    {
-     "medio": "AS",
-     "titulo": "Marcos Alonso: “Hala Celta y Arriba España”",
-     "url": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
-     "pub": "2027-01-01T13:17+00:00"
-    },
-    {
-     "medio": "Mundo Deportivo",
-     "titulo": "Xabi Alonso saca la cara por su pupilo tras sonrojar a toda la afición: \"La disculpa fue necesaria\"",
-     "url": "https://www.mundodeportivo.com/futbol/premier-league/20270101/1004268895/xabi-alonso-saca-cara-pupilo-sonrojar-toda-aficion-disculpa-necesaria.html",
-     "pub": ""
-    }
-   ]
-  },
-  {
-   "tema": "Five",
-   "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "ESPN",
-    "Football365",
-    "Google News EN",
-    "Guardian",
-    "Mirror"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "ESPN",
-     "titulo": "Five South American U21 stars who could transfer in January",
-     "url": "https://www.espn.com/soccer/story/_/id/50918605/south-american-stars-transfer-january-brazil-argentina",
-     "pub": "2026-12-31T09:13+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Five record signings among every Prem club’s most disappointing player in 2026",
-     "url": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
-     "pub": "2026-12-31T08:04+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Five in Five: Football quiz No 136",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQS0tM0ZuLUtLTnhfbWhtSTlmR0drajQ5d1hONVR6d0xaRzItc01pSTgzdXhnWHFPc01oY0J3MHF3c0N2QnBFYzhRUllUcnNnMW5uQm1pbmEzUHgyX0hhbXRHOVdBSWp4?oc=5",
-     "pub": "2026-12-31T06:28+00:00"
-    },
-    {
-     "medio": "Guardian",
-     "titulo": "Five great Premier League free transfers, from Gullit to Okocha",
-     "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
-     "pub": "2026-12-31T18:00+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "Five fixes to save Newcastle's season - including the top target they must buy ahead of a striker, what to do with tiring Nico Gonzalez and how to ease the burden on Harvey Barnes",
-     "url": "https://www.dailymail.com/sport/football/article-16404091/Newcastle-transfers-Barnes-Gonzalez.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T19:28+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man City to be relegated as Man Utd learn their fate: Five John Cross predictions for 2027",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-city-relegated-man-utd-38027098",
-     "pub": "2027-01-01T08:00+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Five in Five: Football quiz No 137",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTC11NmtmVmpmclpJQm1tTVJfQ1pqLUtUVGV2cThOV2RpcXZtUVhwVlFEZXRYSWxwYm0zZnlwUzBtbko1aDNwcFdIeXdMTkZjdS1FR2NBUHZ3ZXEzQnZMZTRuRFU4MXJN?oc=5",
-     "pub": "2027-01-01T07:20+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Daniel",
-   "medios": 6,
-   "lista_medios": [
-    "Daily Mail",
-    "Foot Mercato",
-    "Google News EN",
-    "L'Equipe",
-    "Ole",
-    "Planet Football"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Daily Mail",
-     "titulo": "Daniel Farke signs new Leeds contract: These are the secrets of his success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role",
-     "url": "https://www.dailymail.com/sport/football/article-16401963/THE-BREAKDOWN-Leeds-Ethan-Ampadu-Dominic-Calvert-Lewin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2026-12-31T14:15+00:00"
-    },
-    {
-     "medio": "Foot Mercato",
-     "titulo": "Daniel Farke prolonge à Leeds",
-     "url": "https://www.footmercato.net/a6259488127777349974-daniel-farke-prolonge-a-leeds",
-     "pub": "2026-12-31T14:13+00:00"
-    },
-    {
-     "medio": "Google News EN",
-     "titulo": "Leeds United: Daniel Farke signs new contract until 2029",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oRWprSG5kRDBIV3ZQX1RIR0FFT0doNFZKbW1MVlpoNVZ2Y0MwaGFDbmFDTDFHVDJ4b0JveURlMXE3NXdaNjJhaUZscVZqM2g3WlFXeUN4Yk55Z2RFUnJ0YVAtSXNKa2ox?oc=5",
-     "pub": "2026-12-31T13:59+00:00"
-    },
-    {
-     "medio": "L'Equipe",
-     "titulo": "L'entraîneur de Leeds Daniel Farke prolonge jusqu'en 2029",
-     "url": "https://www.lequipe.fr/Football/Actualites/L-entraineur-de-leeds-daniel-farke-prolonge-jusqu-en-2029/1754030#at_medium=RSS_feeds",
-     "pub": "2026-12-31T15:09+00:00"
-    },
-    {
-     "medio": "Planet Football",
-     "titulo": "Ranking every Leeds signing made by Daniel Farke from worst to best",
-     "url": "https://www.planetfootball.com/leeds-united/daniel-farke-leeds-united-signings-ranked-worst-best",
-     "pub": "2027-01-01T14:30+00:00"
-    },
-    {
-     "medio": "Ole",
-     "titulo": "Daniel Garnero asumió por tercera vez como DT de Libertad de Paraguay",
-     "url": "https://www.ole.com.ar/futbol-internacional/garnero-nuevo-dt-libertad-paraguay_0_c4gJeBlnL4.html",
-     "pub": "2027-01-01T13:33+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Brighton",
-   "medios": 6,
-   "lista_medios": [
-    "BBC",
-    "Daily Mail",
-    "Football365",
-    "Mirror",
-    "Yahoo",
-    "talkSPORT"
-   ],
-   "primera_vez": "2026-12-31T14:50+00:00",
-   "titulares": [
-    {
-     "medio": "Football365",
-     "titulo": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
-     "url": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
-     "pub": "2026-12-31T12:21+00:00"
-    },
-    {
-     "medio": "talkSPORT",
-     "titulo": "Brighton v Manchester United LIVE commentary and team news for New Year clash",
-     "url": "https://talksport.com/football/4795657/brighton-v-manchester-united-live-commentary-teams-score/",
-     "pub": "2026-12-31T13:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Dalot To Play From The Start | 4-2-3-1 Manchester United Predicted Lineup Vs Brighton",
-     "url": "https://sports.yahoo.com/soccer/articles/dalot-play-start-4-2-184500962.html",
-     "pub": "2026-12-31T18:45+00:00"
-    },
-    {
-     "medio": "BBC",
-     "titulo": "Charlton sign former Brighton winger March",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-     "pub": "2027-01-01T13:16+00:00"
-    },
-    {
-     "medio": "Daily Mail",
-     "titulo": "The transfer window is OPEN! Roma look to offer Alejandro Garnacho escape from Aston Villa nightmare, the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Championship club",
-     "url": "https://www.dailymail.com/sport/football/article-16405611/Rayan-Ait-Nouri-Man-City-Saudi-Arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "pub": "2027-01-01T15:11+00:00"
-    },
-    {
-     "medio": "Mirror",
-     "titulo": "Man Utd could be without NINE players for Brighton game after Mason Mount injury confirmed",
-     "url": "https://www.mirror.co.uk/sport/football/news/man-utd-injuries-mount-brighton-38028433",
-     "pub": "2027-01-01T06:00+00:00"
-    },
-    {
-     "medio": "Football365",
-     "titulo": "Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check",
-     "url": "https://www.football365.com/match-preview/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-side-a-reality-check",
-     "pub": "2027-01-01T14:10+00:00"
-    },
-    {
-     "medio": "Yahoo",
-     "titulo": "Real Madrid add Brighton defensive talent to their transfer shortlist for 2027 – report",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-add-brighton-defensive-145300653.html",
-     "pub": "2027-01-01T14:53+00:00"
     }
    ]
   }
