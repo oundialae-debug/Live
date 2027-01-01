@@ -1881,3 +1881,21 @@
 - BBC: Man Utd have clicked under Pochettino - Mainoo
 - BBC: Man Utd starting to play like a Pochettino team - Hart
 
+## 01/01 16:17 · Liverpool criticised after red · revisar
+- Motivo: sin foto buena con cara visible
+- Temas: Liverpool
+- Guardian: Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video
+- Sky Sports: 'Not acceptable' - Carra critical of Liverpool despite comeback at Villa
+- Mirror: January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool
+- Mirror: Unai Emery launches angry rant after red card vs Liverpool as apology issued
+- Mirror: Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest
+
+## 01/01 16:17 · Farke signs new deal · revisar
+- Motivo: datos que no salen en los titulares: European
+- Temas: Leeds
+- BBC: Farke signs new Leeds deal until 2029
+- Guardian: Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance
+- Sky Sports: Farke signs new Leeds contract
+- Daily Mail: Daniel Farke signs new Leeds contract: These are the secrets of his success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role
+- Google News EN: Leeds United news: Farke signs new deal
+
